@@ -1,14 +1,16 @@
 # ontap — Ôn tập lớp học cô Trần Thy Trân, THPT Phước Kiển
 
-Trang web: https://npanh89.github.io/ontap/
+Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đợt ôn tập)
+
+Đợt ôn tập: `gk1` Giữa HK1 · `ck1` Cuối HK1 · `gk2` Giữa HK2 · `ck2` Cuối HK2 · `thpt` Thi tốt nghiệp THPT (lớp 12).
 
 | Đường dẫn | Nội dung |
 |---|---|
-| `/` | Menu chính: chọn lớp → chọn môn |
-| `/lop8/` | Lớp 8: KHTN 8 (Toán 8 sắp có) |
-| `/lop12/toan/` | Toán 12 |
+| `/` | Menu chính |
+| `/lop8/khtn/ck1/` | KHTN 8 – Cuối HK1 |
+| `/lop12/toan/ck1/` | Toán 12 – Cuối HK1 |
 
-Thêm lớp/môn mới: sửa mảng `LOP` trong `index.html`.
-Bảng điểm Google Sheet: xem `lop8/README.md` và `lop8/apps-script/Code.gs`.
-
-Link cũ `npanh89.github.io/ontap-toan12/...` được repo `ontap-toan12` tự chuyển sang đây.
+- `/lop8/`, `/lop12/toan/` và repo `ontap-toan12` giữ lại để chuyển hướng các link cũ.
+- Thêm trang cho đợt mới: thêm `{ url, mo }` vào mục `trang` của môn trong mảng `LOP` ở `index.html`.
+- Bảng điểm Google Sheet: `config.js`, `apps-script/Code.gs`, hướng dẫn ở `HUONG-DAN-BANG-DIEM.md`.
+- Mã nguồn dựng trang: `_src/` (chạy `python3 _src/build.py` để dựng lại Menu và các trang lớp 8).

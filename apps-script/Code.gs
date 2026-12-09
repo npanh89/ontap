@@ -10,7 +10,7 @@
  * doGet : học sinh tra cứu lại kết quả của mình theo Họ tên + Lớp.
  */
 const SHEET_NAME = 'KetQua';
-const HEADERS = ['Thời gian', 'Họ và tên', 'Lớp', 'Môn', 'Bộ đề', 'Điểm', 'Trắc nghiệm', 'Đúng/Sai', 'Câu sai', 'Thời gian làm (phút)', 'Mã đề'];
+const HEADERS = ['Thời gian', 'Họ và tên', 'Lớp', 'Môn', 'Bộ đề', 'Điểm', 'Trắc nghiệm', 'Đúng/Sai', 'Câu sai', 'Thời gian làm (phút)', 'Mã đề', 'Đợt'];
 
 function sheet_() {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
@@ -44,7 +44,7 @@ function doPost(e) {
     sheet_().appendRow([
       new Date(), clean_(d.name), txt_(d.cls, 20), clean_(d.subj, 20), clean_(d.title),
       score, txt_(d.mc, 20), txt_(d.tf, 20), txt_(d.wrong, 200),
-      Math.round((Number(d.secs) || 0) / 60), clean_(d.set, 40)
+      Math.round((Number(d.secs) || 0) / 60), clean_(d.set, 40), clean_(d.dot, 20)
     ]);
     return out_({ ok: true });
   } catch (err) {
@@ -64,7 +64,7 @@ function doGet(e) {
     .slice(-100)
     .map(r => ({
       time: r[0] instanceof Date ? Utilities.formatDate(r[0], tz, 'dd/MM HH:mm') : String(r[0]),
-      title: r[4], score: r[5], wrong: r[8]
+      title: r[4], score: r[5], wrong: r[8], dot: r[11] || ''
     }));
   return out_({ rows });
 }

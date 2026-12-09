@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Ôn tập Cuối HK1 | Cô Trần Thy Trân</title>
+<title>Ôn tập | Lớp học cô Trần Thy Trân</title>
 <meta name="description" content="Trang ôn tập của cô Trần Thy Trân, THPT Phước Kiển: chọn lớp, chọn môn để luyện tập, thi thử và xem lời giải.">
 <meta name="theme-color" content="#070b1a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%238b5cf6'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>∑</text></svg>">
@@ -33,6 +33,15 @@
 .subj.soon{opacity:.5;pointer-events:none;background:var(--card)}
 .subj .st{display:inline-block;margin-top:10px;font-size:12px;font-weight:700;padding:3px 9px;border-radius:8px;background:rgba(0,0,0,.25)}
 .hint2{color:var(--mut);font-size:14px;margin:4px 0 0}
+.subj{cursor:pointer;font:inherit;text-align:left;width:100%}
+.subj.on{box-shadow:0 0 0 3px rgba(255,255,255,.55),0 14px 34px rgba(0,0,0,.35)}
+.dots{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.ep{display:block;position:relative;padding:16px 18px;border-radius:18px;border:1.5px solid var(--line);background:var(--card);color:#fff;text-decoration:none;transition:transform .18s,border-color .2s}
+.ep:hover{transform:translateY(-3px);border-color:rgba(255,255,255,.35)}
+.ep b{display:block;font-size:17px}.ep small{display:block;color:var(--mut);font-size:13px;margin-top:4px}
+.ep.now{border-color:var(--c);box-shadow:0 0 0 3px rgba(34,211,238,.25)}
+.ep .now-tag{position:absolute;top:10px;right:10px;font-size:11px;font-weight:800;padding:2px 8px;border-radius:8px;background:var(--c);color:#06202a}
+.ep.soon{opacity:.45;pointer-events:none}
 </style>
 </head>
 <body>
@@ -44,8 +53,9 @@
 <main class="wrap">
 <section class="hero" style="padding-bottom:6px">
   <span class="badge"><span class="dot"></span>Lớp học của cô Trần Thy Trân · THPT Phước Kiển</span>
-  <h1 class="big">Ôn tập <span class="gt">Cuối Học kì I</span></h1>
-  <p class="lead">Chọn lớp của em, rồi chọn môn để luyện tập, thi thử và xem lời giải.</p>
+  <h1 class="big">Ôn tập <span class="gt">cùng cô Thy Trân</span></h1>
+  <p class="lead">Chọn lớp, chọn môn, rồi chọn đợt ôn tập để luyện từng câu, thi thử và xem lời giải.</p>
+  <div class="chips"><span class="chip" id="nowChip"></span></div>
 </section>
 
 <div class="step"><div class="n">1</div><h2>Em học lớp mấy?</h2></div>
@@ -54,53 +64,84 @@
 <div class="step"><div class="n">2</div><h2 id="subjTitle">Chọn môn</h2></div>
 <div class="subjects" id="subjects"></div>
 <p class="hint2" id="subjHint"></p>
+<div class="step"><div class="n">3</div><h2 id="dotTitle">Chọn đợt ôn tập</h2></div>
+<div class="dots" id="dots"></div>
+<p class="hint2" id="dotHint"></p>
 <p style="height:40px"></p>
 </main>
 
 <footer><div class="wrap">
-  <p><b>Ôn tập Cuối HKI</b> — dành cho học sinh của cô <b>Trần Thy Trân</b>, Trường THPT Phước Kiển. Sách giáo khoa <i>Kết nối tri thức với cuộc sống</i>.</p>
+  <p><b>Ôn tập</b> (Giữa HK1 · Cuối HK1 · Giữa HK2 · Cuối HK2 · Thi tốt nghiệp THPT) — dành cho học sinh của cô <b>Trần Thy Trân</b>, Trường THPT Phước Kiển. Sách giáo khoa <i>Kết nối tri thức với cuộc sống</i>.</p>
 </div></footer>
 
 <script>
 !function () {
 "use strict";
-/* ====== DANH MUC LOP / MON ======
-   Them lop moi: them 1 muc vao LOP. Them mon: them vao mang mon cua lop do.
-   url de trong ("") = hien "Sắp có". */
+/* ====== DANH MUC: LOP → MON → DOT ======
+   Them trang moi: them { url, mo } vao "trang" cua mon, voi khoa la ma dot (gk1, ck1, gk2, ck2, thpt).
+   Them lop/mon: them vao LOP. Dot nao chua co trang thi hien "Sắp có". */
+const DOTS = [
+  { id: "gk1", ten: "Giữa Học kì I", thang: [8, 9, 10] },
+  { id: "ck1", ten: "Cuối Học kì I", thang: [11, 12, 1] },
+  { id: "gk2", ten: "Giữa Học kì II", thang: [2, 3] },
+  { id: "ck2", ten: "Cuối Học kì II", thang: [4, 5] },
+  { id: "thpt", ten: "Thi tốt nghiệp THPT", thang: [6], chiLop: ["12"] }
+];
 const LOP = [
   { lop: "8", ten: "Lớp 8", g: "linear-gradient(120deg,#22d3ee,#8b5cf6)", mon: [
-    { ten: "Khoa học tự nhiên 8", em: "🔬", mo: "3 bộ đề ôn tập · luyện từng câu · thi thử có bấm giờ", url: "lop8/#khtn", nen: "linear-gradient(135deg,#0891b2,#7c3aed)" },
-    { ten: "Toán 8", em: "📐", mo: "Đang soạn đề", url: "", nen: "" }
+    { id: "khtn", ten: "Khoa học tự nhiên 8", em: "🔬", nen: "linear-gradient(135deg,#0891b2,#7c3aed)",
+      trang: { ck1: { url: "lop8/khtn/ck1/", mo: "3 bộ đề · luyện từng câu · thi thử" } } },
+    { id: "toan", ten: "Toán 8", em: "📐", nen: "linear-gradient(135deg,#059669,#0891b2)", trang: {} }
   ]},
   { lop: "12", ten: "Lớp 12", g: "linear-gradient(120deg,#8b5cf6,#f472b6)", mon: [
-    { ten: "Toán 12", em: "∂", mo: "Luyện theo dạng · thi thử 90 phút · bấm máy · học vui", url: "lop12/toan/", nen: "linear-gradient(135deg,#7c3aed,#db2777)" }
+    { id: "toan", ten: "Toán 12", em: "∂", nen: "linear-gradient(135deg,#7c3aed,#db2777)",
+      trang: { ck1: { url: "lop12/toan/ck1/", mo: "Luyện theo dạng · thi thử 90 phút" } } }
   ]},
   { lop: "", ten: "Lớp khác", g: "linear-gradient(120deg,#9aa6d1,#9aa6d1)", mon: [] }
 ];
-const KEY = "menu_lop";
 const $ = q => document.querySelector(q);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-let cur = (location.hash.match(/^#lop(\d+)$/) || [])[1];
-if (!cur) { try { cur = localStorage.getItem(KEY) || ""; } catch (e) {} }
-if (!LOP.some(l => l.lop && l.lop === cur)) cur = "";
+const m0 = new Date().getMonth() + 1;
+const dotNow = lop => (DOTS.find(d => d.thang.includes(m0) && (!d.chiLop || d.chiLop.includes(lop)) && d.id === "thpt") || DOTS.find(d => d.thang.includes(m0) && !d.chiLop) || DOTS[0]).id;
+const nOpen = m => Object.keys(m.trang).length;
+let lop = "", mon = "";
+const hm = location.hash.match(/^#lop(\d+)(?:-(\w+))?$/);
+if (hm) { lop = hm[1]; mon = hm[2] || ""; } else { try { lop = localStorage.getItem("menu_lop") || ""; mon = localStorage.getItem("menu_mon") || ""; } catch (e) {} }
+const L = () => LOP.find(l => l.lop && l.lop === lop), M = () => (L() ? L().mon.find(m => m.id === mon) : null);
+if (!L()) { lop = ""; mon = ""; } else if (!M()) mon = "";
+$("#nowChip").innerHTML = "Đợt đang ôn: <b>" + esc(DOTS.find(d => d.id === dotNow("8")).ten) + "</b>";
+function save() { try { localStorage.setItem("menu_lop", lop); localStorage.setItem("menu_mon", mon); } catch (e) {} history.replaceState(null, "", lop ? "#lop" + lop + (mon ? "-" + mon : "") : location.pathname); }
 
 function draw() {
   $("#grades").innerHTML = LOP.map(l => {
-    const ready = l.mon.some(m => m.url);
-    return `<button class="grade${l.lop === cur && cur ? " on" : ""}${ready ? "" : " soon"}" data-lop="${esc(l.lop)}" style="--g1:${l.g}" ${ready ? "" : "disabled"}><b>${l.lop || "…"}</b><span>${esc(l.ten)}</span><small>${ready ? l.mon.filter(m => m.url).length + " môn đang mở" : "Sắp có"}</small></button>`;
+    const n = l.mon.reduce((s, m) => s + nOpen(m), 0);
+    return `<button class="grade${l.lop && l.lop === lop ? " on" : ""}${n ? "" : " soon"}" data-lop="${esc(l.lop)}" style="--g1:${l.g}" ${n ? "" : "disabled"}><b>${l.lop || "…"}</b><span>${esc(l.ten)}</span><small>${n ? l.mon.length + " môn · " + n + " đợt đang mở" : "Sắp có"}</small></button>`;
   }).join("");
-  const L = LOP.find(l => l.lop && l.lop === cur);
-  $("#subjTitle").textContent = L ? `Chọn môn — ${L.ten}` : "Chọn môn";
-  $("#subjects").innerHTML = L ? L.mon.map(m => m.url
-      ? `<a class="subj" href="${esc(m.url)}" style="background:${m.nen}"><span class="go">→</span><span class="em">${m.em}</span><h3>${esc(m.ten)}</h3><p>${esc(m.mo)}</p></a>`
-      : `<div class="subj soon"><span class="em">${m.em}</span><h3>${esc(m.ten)}</h3><p>${esc(m.mo)}</p><span class="st">Sắp có</span></div>`).join("") : "";
-  $("#subjHint").textContent = L ? "" : "Chọn lớp ở bước 1 để xem các môn.";
+  const l = L();
+  $("#subjTitle").textContent = l ? `Chọn môn — ${l.ten}` : "Chọn môn";
+  $("#subjects").innerHTML = l ? l.mon.map(m => {
+    const n = nOpen(m);
+    return `<button class="subj${m.id === mon ? " on" : ""}${n ? "" : " soon"}" data-mon="${esc(m.id)}" style="background:${n ? m.nen : "var(--card)"}">${n ? '<span class="go">→</span>' : ""}<span class="em">${m.em}</span><h3>${esc(m.ten)}</h3><p>${n ? n + " đợt ôn tập đang mở" : "Đang soạn đề"}</p>${n ? "" : '<span class="st">Sắp có</span>'}</button>`;
+  }).join("") : "";
+  $("#subjHint").textContent = l ? "" : "Chọn lớp ở bước 1 để xem các môn.";
+  const m = M();
+  $("#dotTitle").textContent = m ? `Chọn đợt ôn tập — ${m.ten}` : "Chọn đợt ôn tập";
+  const now = dotNow(lop);
+  $("#dots").innerHTML = m ? DOTS.filter(d => !d.chiLop || d.chiLop.includes(lop)).map(d => {
+    const p = m.trang[d.id], isNow = d.id === now;
+    return p ? `<a class="ep${isNow ? " now" : ""}" href="${esc(p.url)}">${isNow ? '<span class="now-tag">Đang ôn</span>' : ""}<b>${esc(d.ten)}</b><small>${esc(p.mo)}</small></a>`
+             : `<div class="ep soon"><b>${esc(d.ten)}</b><small>Sắp có</small></div>`;
+  }).join("") : "";
+  $("#dotHint").textContent = m ? "" : l ? "Chọn môn ở bước 2 để xem các đợt ôn tập." : "";
 }
 $("#grades").addEventListener("click", e => {
   const b = e.target.closest(".grade"); if (!b || b.disabled) return;
-  cur = b.dataset.lop; try { localStorage.setItem(KEY, cur); } catch (x) {}
-  history.replaceState(null, "", "#lop" + cur); draw();
-  $("#subjects").scrollIntoView({ behavior: "smooth", block: "center" });
+  lop = b.dataset.lop; const ms = L().mon.filter(m => nOpen(m)); mon = ms.length === 1 ? ms[0].id : ""; save(); draw();
+  $(mon ? "#dots" : "#subjects").scrollIntoView({ behavior: "smooth", block: "center" });
+});
+$("#subjects").addEventListener("click", e => {
+  const b = e.target.closest(".subj"); if (!b || b.classList.contains("soon")) return;
+  mon = b.dataset.mon; save(); draw(); $("#dots").scrollIntoView({ behavior: "smooth", block: "center" });
 });
 draw();
 }();

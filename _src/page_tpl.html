@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ôn tập {{DOT_SHORT}} – {{MON_NAME}} | Cô Trần Thy Trân</title>
+<meta name="description" content="Ôn tập {{DOT_NAME}} – {{MON_NAME}} (Kết nối tri thức): luyện từng câu, thi thử có bấm giờ, xem lời giải, lưu kết quả.">
+<meta name="theme-color" content="#070b1a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%2322d3ee'/><text x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>8</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/mhchem.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+<style>/*T12CSS*/</style>
+<style>
+/* Bo sung rieng cho trang lop 8 (dung chung giao dien voi trang Toan 12) */
+.brand .logo{background:linear-gradient(120deg,#22d3ee,#8b5cf6)}
+.hello input.cls{width:110px}
+.modes{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:10px}
+.qcard .verdict{display:block}
+.esnote{font-size:14px;color:var(--mut);margin-top:8px}
+.kq-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}@media (max-width:820px){.kq-grid{grid-template-columns:1fr}}
+.res-tb td.n{text-align:right;white-space:nowrap}
+.syncnote{font-size:13px;color:var(--mut);margin-top:10px}
+.lookup{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}
+.lookup input{background:rgba(255,255,255,.07);color:#fff;border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;font:inherit;outline:0;width:200px}
+.lookup input.cls{width:100px}
+.opt .tx{flex:1}
+@media (max-width:760px){.exbar{top:104px}}
+</style>
+</head>
+<body>
+<noscript><div style="padding:20px;background:#fde68a;color:#111">Trang cần bật JavaScript để chạy.</div></noscript>
+<div class="bgfx"><div class="grid-bg"></div><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
+<header class="top"><div class="wrap">
+  <a class="brand" href="{{ROOT}}#lop{{LOP}}-{{MON}}" title="Về Menu chính" style="color:inherit;text-decoration:none"><div class="logo">{{LOP}}</div><div>{{MON_SHORT}} · Cô Thy Trân<small>🏠 Menu · {{DOT_SHORT}}</small></div></a>
+  <nav class="tabs" id="tabs">
+    <button class="tab on" data-v="khtn">📚 Bộ đề</button>
+    <button class="tab" data-v="kq">📈 Kết quả</button>
+  </nav>
+  <div class="xp" id="xpPill" title="Cấp độ của em"><div class="lvl" id="lvlRing"><span id="lvlNum">1</span></div><span id="xpTxt">0 XP</span></div>
+</div></header>
+
+<main class="wrap">
+<section class="hero" id="hero">
+  <div class="hero-grid">
+    <div>
+      <span class="badge"><span class="dot"></span>Lớp học của cô Trần Thy Trân · THPT Phước Kiển</span>
+      <h1 class="big">Ôn tập <span class="gt">{{DOT_NAME}}</span><br>{{MON_NAME}}</h1>
+      <p class="lead">Sách Kết nối tri thức với cuộc sống. Luyện từng câu có lời giải, thi thử có bấm giờ, nộp bài là biết điểm ngay.</p>
+      <div class="hello"><input id="inName" placeholder="Họ và tên của em" autocomplete="name"><input id="inCls" class="cls" placeholder="Lớp ({{LOP}}A1)"></div>
+      <div class="cta">
+        <button class="btn pri" data-go="khtn">📚 Vào bộ đề</button>
+        <button class="btn" data-go="kq">📈 Xem kết quả của em</button>
+      </div>
+      <div class="chips">{{CHIPS}}</div>
+    </div>
+    <div class="glass panel mx">
+{{PANEL}}
+      <div class="me"><div class="ring" id="meRing"><span id="meLvl">1</span></div><div class="t"><b id="meName">Tân binh</b><br><span id="meInfo">Làm câu đầu tiên để nhận XP nhé!</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="view on" id="v-khtn">
+  <div class="sec-h"><div><h2>{{MON_EMOJI}} {{MON_NAME}} · {{DOT_NAME}}</h2><p>Chọn bộ đề → <b>Luyện từng câu</b> (kiểm tra ngay, xem lời giải) hoặc <b>Thi thử</b> (bấm giờ, nộp bài chấm điểm).</p></div></div>
+  <div id="setList"></div>
+</section>
+
+
+<section class="view" id="v-thi"><div id="examRoot"></div></section>
+
+<section class="view" id="v-kq">
+  <div class="sec-h"><div><h2>📈 Kết quả của em</h2><p>Lịch sử các lần thi thử trên máy này và tra cứu kết quả đã gửi cho cô.</p></div></div>
+  <div class="kq-grid">
+    <div class="glass panel"><h3 style="margin:0">🗂️ Lịch sử thi thử</h3><div class="kpis" id="kpis"></div><div class="tkwrap" style="overflow-x:auto"><table class="res-tb"><thead><tr><th>Thời gian</th><th>Bộ đề</th><th>Điểm</th><th>Trắc nghiệm</th><th>Đ/S</th></tr></thead><tbody id="histBody"></tbody></table></div></div>
+    <div class="glass panel"><h3 style="margin:0">🔎 Tra cứu trên bảng điểm của cô</h3>
+      <p class="syncnote" id="syncInfo"></p>
+      <div class="lookup" id="lookupBox"><input id="lkName" placeholder="Họ và tên"><input id="lkCls" class="cls" placeholder="Lớp"><button class="btn sm pri" id="lkGo">Tra cứu</button></div>
+      <div id="lkOut"></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <p><b>Ôn tập {{DOT_SHORT}} · {{MON_NAME}}</b> — dành cho học sinh lớp {{LOP}} của cô <b>Trần Thy Trân</b>, Trường THPT Phước Kiển. Sách giáo khoa <i>Kết nối tri thức với cuộc sống</i>.</p>
+  <p>Đáp án và lời giải đã được kiểm tra. Điểm thi thử: mỗi câu trắc nghiệm và mỗi câu Đúng/Sai có cùng số điểm; câu Đúng/Sai chấm theo số ý đúng (1 ý: 10%, 2 ý: 25%, 3 ý: 50%, 4 ý: 100%). Phần tự luận em tự chấm theo lời giải. <a href="{{ROOT}}#lop{{LOP}}-{{MON}}">🏠 Về Menu (chọn đợt ôn tập khác)</a></p>
+</div></footer>
+
+<div class="sheet" id="sheet"><div class="box">
+  <div class="bh"><h3 id="shTitle">Luyện từng câu</h3><span class="streak" id="shStreak">🔥 0</span><button class="x" id="shClose" aria-label="Đóng">✕</button></div>
+  <div class="bb" id="shBody"></div>
+  <div class="bf"><button class="btn sm" id="shPrev">← Câu trước</button><button class="btn sm" id="shSol">💡 Lời giải</button><span class="sp"></span><button class="btn sm ok" id="shCheck">✔ Kiểm tra</button><button class="btn sm pri" id="shNext">Câu tiếp →</button></div>
+</div></div>
+<div class="modal" id="modal"><div class="mb"><h3 id="mTitle"></h3><p id="mText"></p><div class="cta" id="mBtns"></div></div></div>
+<div id="toast"></div>
+
+<script src="{{ROOT}}config.js"></script>
+<script type="application/json" id="data">/*SETS*/</script>
+<script>
+!function () {
+"use strict";
+/* ====== CAU HINH ======
+   SHEET_URL lay tu /config.js (URL Web App cua Google Apps Script, xem lop8/apps-script/Code.gs).
+   De trong thi ket qua chi luu tren may cua hoc sinh. */
+const SHEET_URL = window.ONTAP_SHEET_URL || "";
+const TIME_MIN = { "khtn-decuong-ck1": 60, "khtn-baitap-ck1": 45, "khtn-de2-ck1": 60 };
+
+const $ = (q, r = document) => r.querySelector(q), $$ = (q, r = document) => [...r.querySelectorAll(q)];
+const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h !== undefined) e.innerHTML = h; return e; };
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const vn = x => String(Math.round(x * 100) / 100).replace(".", ",");
+const when = t => { const d = new Date(t), p = n => String(n).padStart(2, "0"); return `${p(d.getDate())}/${p(d.getMonth() + 1)} ${p(d.getHours())}:${p(d.getMinutes())}`; };
+const SETS = JSON.parse($("#data").textContent);
+const KEY = "lop8_ttt_v1";
+let st = { name: "", cls: "", xp: 0, hist: [], prac: {} };
+try { const v = localStorage.getItem(KEY); if (v) st = Object.assign(st, JSON.parse(v)); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) {} };
+function math(n) { if (window.renderMathInElement) try { renderMathInElement(n, { delimiters: [{ left: "$", right: "$", display: false }], throwOnError: false }); } catch (e) {} }
+window.addEventListener("load", () => math(document.body));
+function toast(m) { const t = $("#toast"); t.textContent = m; t.classList.add("on"); clearTimeout(toast.h); toast.h = setTimeout(() => t.classList.remove("on"), 2600); }
+function modal(title, text, btns) {
+  $("#mTitle").textContent = title; $("#mText").textContent = text; const b = $("#mBtns"); b.innerHTML = "";
+  btns.forEach(([lab, cls, fn]) => { const x = el("button", "btn " + cls, lab); x.onclick = () => { $("#modal").classList.remove("on"); fn && fn(); }; b.appendChild(x); });
+  $("#modal").classList.add("on");
+}
+
+/* ---- XP & cap do ---- */
+const LV = [0, 50, 120, 220, 350, 520, 740, 1000, 1300, 1700], LN = ["Tân binh", "Nhà thám hiểm", "Thợ cân mol", "Bậc thầy dung dịch", "Hiệp sĩ pH", "Thợ săn oxide", "Cao thủ áp suất", "Chuyên gia KHTN", "Nhà khoa học nhí", "Huyền thoại lớp 8"];
+function lv(x) { let i = 0; while (i + 1 < LV.length && x >= LV[i + 1]) i++; const nx = LV[i + 1] || LV[i] + 500; return { l: i + 1, name: LN[i], pc: Math.min(100, Math.round((x - LV[i]) / (nx - LV[i]) * 100)), nx }; }
+function addXP(n) { st.xp += n; save(); drawMe(); }
+function drawMe() {
+  const L = lv(st.xp);
+  $("#lvlNum").textContent = L.l; $("#lvlRing").style.setProperty("--pc", L.pc + "%"); $("#xpTxt").textContent = st.xp + " XP";
+  $("#meLvl").textContent = L.l; $("#meRing").style.setProperty("--p", L.pc); $("#meName").textContent = L.name;
+  $("#meInfo").textContent = st.xp ? `${st.xp} XP · còn ${L.nx - st.xp} XP để lên cấp` : "Làm câu đầu tiên để nhận XP nhé!";
+}
+
+/* ---- ten, lop ---- */
+$("#inName").value = st.name; $("#inCls").value = st.cls;
+$("#inName").oninput = e => { st.name = e.target.value.trim(); save(); };
+$("#inCls").oninput = e => { st.cls = e.target.value.trim(); save(); };
+
+/* ---- dieu huong ---- */
+function go(v) {
+  $$(".tab").forEach(t => t.classList.toggle("on", t.dataset.v === v || (v === "thi" && t.dataset.v === "khtn")));
+  $$("section.view").forEach(s => s.classList.toggle("on", s.id === "v-" + v));
+  if (v === "kq") drawKQ();
+  if (v === "khtn") drawSets();
+}
+$$(".tab").forEach(t => t.onclick = () => { if (examLive() && !confirmLeave(() => go(t.dataset.v))) return; go(t.dataset.v); window.scrollTo({ top: $("#v-" + t.dataset.v).offsetTop - 80, behavior: "smooth" }); });
+$$("[data-go]").forEach(b => b.onclick = () => { go(b.dataset.go); window.scrollTo({ top: $("#v-" + b.dataset.go).offsetTop - 80, behavior: "smooth" }); });
+
+/* ---- danh sach bo de ---- */
+const CH = ["ch1", "ch2", "ch3"], ACC = ["#8b5cf6", "#22d3ee", "#f472b6"];
+const TAGLV = { "Cơ bản": "NB", "Vừa": "TH", "Nâng cao": "VD" };
+function drawSets() {
+  const root = $("#setList"); root.innerHTML = "";
+  SETS.forEach((s, k) => {
+    const n = s.mc.length + s.tf.length + s.es.length;
+    root.appendChild(el("div", "chap " + CH[k % 3], `<div class="num">${k + 1}</div><div><h3>${esc(s.title)}</h3><p>${esc(s.note)}</p></div>`));
+    const pr = st.prac[s.id] || { d: 0, r: 0 }, pc = pr.d ? Math.round(pr.r / pr.d * 100) : 0;
+    const ex = st.hist.filter(a => a.set === s.id), best = ex.length ? Math.max(...ex.map(a => a.score)) : null;
+    const g = el("div", "modes");
+    const c1 = el("button", "tcard", `<span class="go">→</span><h4>🎯 Luyện từng câu</h4><div class="tags"><span class="tag ${TAGLV[s.level] || "MIX"}">${esc(s.level)}</span><span class="tag">${n} câu · có lời giải</span></div><div class="prog"><span>${pr.d ? `Đã làm ${pr.d} lượt · đúng ${pc}%` : "Chưa làm"}</span><span>${pr.d ? pc >= 80 ? "⭐" : pc >= 50 ? "👍" : "💪" : ""}</span></div><div class="prog" style="display:block;margin-top:0"><div class="pb"><i style="width:${pc}%"></i></div></div>`);
+    const c2 = el("button", "tcard", `<span class="go">→</span><h4>⏱️ Thi thử ${TIME_MIN[s.id] || 45} phút</h4><div class="tags"><span class="tag MIX">${s.mc.length} TN · ${s.tf.length} Đ/S · ${s.es.length} tự luận</span></div><div class="prog"><span>${ex.length ? `Đã thi ${ex.length} lần · cao nhất ${vn(best)} điểm` : "Chưa thi"}</span><span>${best != null ? best >= 8 ? "🏆" : best >= 5 ? "👍" : "💪" : ""}</span></div>`);
+    c1.style.setProperty("--acc", ACC[k % 3]); c2.style.setProperty("--acc", ACC[k % 3]);
+    c1.onclick = () => openPrac(s); c2.onclick = () => startExam(s);
+    g.append(c1, c2); root.appendChild(g);
+  });
+}
+
+/* ---- danh sach cau hoi phang ---- */
+function flat(s) {
+  const q = [];
+  s.mc.forEach((m, i) => q.push({ t: "mc", i, n: i + 1, d: m }));
+  s.tf.forEach((m, i) => q.push({ t: "tf", i, n: s.mc.length + i + 1, d: m }));
+  s.es.forEach((m, i) => q.push({ t: "es", i, n: s.mc.length + s.tf.length + i + 1, d: m }));
+  return q;
+}
+/* ve 1 cau: tra ve {node, get(), show(reveal)} */
+function qNode(q, onChange) {
+  const box = el("div", "qcard"), d = q.d;
+  const kind = q.t === "mc" ? "Trắc nghiệm" : q.t === "tf" ? "Đúng / Sai" : "Tự luận";
+  box.id = "q" + q.n;
+  box.innerHTML = `<div class="qhead"><span class="qno">Câu ${q.n}</span><span class="tag ${q.t === "mc" ? "NB" : q.t === "tf" ? "TH" : "VD"}">${kind}</span></div><div class="stem">${d.q}</div>`;
+  let pick = null, picks = [null, null, null, null], locked = false;
+  if (q.t === "mc") {
+    const o = el("div", "opts");
+    d.o.forEach((t, k) => { const b = el("button", "opt", `<span class="L">${"ABCD"[k]}</span><span class="tx">${t}</span>`);
+      b.onclick = () => { if (locked) return; pick = k; $$(".opt", o).forEach(x => x.classList.toggle("sel", x === b)); onChange && onChange(); }; o.appendChild(b); });
+    box.appendChild(o);
+  } else if (q.t === "tf") {
+    d.s.forEach((s, j) => { const r = el("div", "dsrow", `<span class="lt">${"abcd"[j]})</span><div class="st">${s.t}</div><div class="tf"><button data-v="1">Đ</button><button data-v="0">S</button></div>`);
+      $$(".tf button", r).forEach(b => b.onclick = () => { if (locked) return; picks[j] = b.dataset.v === "1"; $$(".tf button", r).forEach(x => x.classList.toggle("sel", x === b)); onChange && onChange(); });
+      box.appendChild(r); });
+  } else box.appendChild(el("div", "esnote", "✍️ Làm ra giấy, sau đó xem lời giải để tự chấm."));
+  const ver = el("div", "verdict"), sol = el("div", "sol hidden"); box.append(ver, sol);
+  return {
+    node: box, q,
+    answered() { return q.t === "mc" ? pick != null : q.t === "tf" ? picks.filter(x => x != null).length : 0; },
+    grade() { // diem cua cau (0..1), so y dung
+      if (q.t === "mc") return { pts: pick === d.a ? 1 : 0, ok: pick === d.a };
+      const c = d.s.filter((s, j) => picks[j] === s.a).length; return { pts: [0, .1, .25, .5, 1][c], ok: c === 4, c };
+    },
+    reveal() {
+      locked = true;
+      if (q.t === "mc") {
+        $$(".opt", box).forEach((b, k) => { b.disabled = true; if (k === d.a) b.classList.add("right"); else if (k === pick) b.classList.add("wrong"); });
+        ver.className = "verdict " + (pick === d.a ? "ok" : "no"); ver.textContent = pick === d.a ? "✔ Chính xác!" : pick == null ? `Chưa chọn. Đáp án đúng: ${"ABCD"[d.a]}` : `✘ Chưa đúng. Đáp án đúng: ${"ABCD"[d.a]}`;
+        sol.innerHTML = `<h5>Lời giải</h5>${d.e}`;
+      } else if (q.t === "tf") {
+        const rows = $$(".dsrow", box); let c = 0;
+        d.s.forEach((s, j) => { const ok = picks[j] === s.a; if (ok) c++; rows[j].classList.add(ok ? "right" : "wrong");
+          $$(".tf button", rows[j]).forEach(b => { b.disabled = true; if ((b.dataset.v === "1") === s.a) b.classList.add("key"); }); });
+        ver.className = "verdict " + (c === 4 ? "ok" : "no"); ver.textContent = `Đúng ${c}/4 ý` + (c === 4 ? " — tuyệt vời!" : "");
+        sol.innerHTML = `<h5>Lời giải</h5>` + d.s.map((s, j) => `<div><b>${"abcd"[j]})</b> ${s.e}</div>`).join("");
+      } else { ver.className = "verdict"; sol.innerHTML = `<h5>Hướng dẫn giải</h5>${d.e}`; }
+      sol.classList.remove("hidden"); math(box);
+    },
+    showSol() { sol.innerHTML = q.t === "mc" ? `<h5>Lời giải</h5>${d.e}` : q.t === "tf" ? `<h5>Lời giải</h5>` + d.s.map((s, j) => `<div><b>${"abcd"[j]})</b> ${s.e}</div>`).join("") : `<h5>Hướng dẫn giải</h5>${d.e}`; sol.classList.remove("hidden"); math(sol); }
+  };
+}
+
+/* ---- Luyen tung cau ---- */
+let P = null;
+function openPrac(s) { P = { s, list: flat(s), i: 0, streak: 0, cur: null, checked: false }; $("#shTitle").textContent = s.title; document.body.classList.add("lock"); $("#sheet").classList.add("on"); showP(); }
+function showP() {
+  const q = P.list[P.i]; P.cur = qNode(q); P.checked = false;
+  const b = $("#shBody"); b.innerHTML = `<p class="hint" style="margin:0 0 10px">Câu ${P.i + 1}/${P.list.length}</p>`; b.appendChild(P.cur.node); b.scrollTop = 0; math(b);
+  $("#shStreak").textContent = "🔥 " + P.streak; $("#shCheck").classList.toggle("hidden", q.t === "es"); $("#shPrev").disabled = P.i === 0;
+}
+$("#shCheck").onclick = () => {
+  if (!P || P.checked) return; const q = P.cur.q;
+  if (!P.cur.answered()) return toast(q.t === "mc" ? "Em chọn một đáp án trước nhé" : "Em chọn Đ hoặc S cho các ý nhé");
+  if (q.t === "tf" && P.cur.answered() < 4) return toast("Em chọn đủ 4 ý nhé");
+  P.checked = true; const g = P.cur.grade(); P.cur.reveal();
+  const pr = st.prac[P.s.id] || { d: 0, r: 0 }; pr.d++; if (g.ok) pr.r++; st.prac[P.s.id] = pr;
+  if (g.ok) { P.streak++; addXP(10 + Math.min(P.streak, 5) * 2); toast(P.streak >= 3 ? `🔥 Chuỗi ${P.streak} câu đúng!` : "✔ +XP"); } else { P.streak = 0; save(); }
+  $("#shStreak").textContent = "🔥 " + P.streak;
+};
+$("#shSol").onclick = () => P && P.cur.showSol();
+$("#shNext").onclick = () => { if (!P) return; P.i = (P.i + 1) % P.list.length; showP(); };
+$("#shPrev").onclick = () => { if (!P || P.i === 0) return; P.i--; showP(); };
+$("#shClose").onclick = () => { $("#sheet").classList.remove("on"); document.body.classList.remove("lock"); P = null; drawSets(); };
+
+/* ---- Thi thu ---- */
+let E = null;
+const examLive = () => E && !E.done;
+function confirmLeave(fn) { modal("Đang thi dở", "Rời khỏi bài thi thì bài làm sẽ bị hủy. Em chắc chứ?", [["Ở lại làm tiếp", "pri"], ["Hủy bài thi", "", () => { clearInterval(E.tm); E = null; fn(); }]]); return false; }
+function startExam(s) {
+  if (!st.name || !st.cls) { toast("Em nhập họ tên và lớp ở đầu trang trước khi thi nhé"); window.scrollTo({ top: 0, behavior: "smooth" }); $(st.name ? "#inCls" : "#inName").focus(); return; }
+  const mins = TIME_MIN[s.id] || 45, list = flat(s), R = $("#examRoot"); R.innerHTML = "";
+  E = { s, list, nodes: [], t0: Date.now(), end: Date.now() + mins * 60000, done: false };
+  const bar = el("div", "exbar", `<div class="timer" id="tmr">${mins}:00</div><div class="pg"><span id="pgTxt"></span><div class="tr"><i id="pgBar" style="width:0"></i></div></div><button class="btn sm pri" id="btnSubmit">Nộp bài</button>`);
+  R.appendChild(el("div", "sec-h", `<div><h2>⏱️ ${esc(s.title)}</h2><p>${esc(st.name)} · ${esc(st.cls)} — ${mins} phút. Hết giờ bài sẽ tự nộp.</p></div>`));
+  R.appendChild(bar);
+  const nav = el("div", "nav-grid"); R.appendChild(nav);
+  const parts = { mc: ["Phần I. Trắc nghiệm", "Chọn một phương án đúng"], tf: ["Phần II. Đúng / Sai", "Mỗi ý chọn Đ hoặc S"], es: ["Phần III. Tự luận", "Làm ra giấy, nộp bài xong xem lời giải để tự chấm"] };
+  let last = "";
+  list.forEach(q => {
+    if (q.t !== last) { last = q.t; R.appendChild(el("div", "part-h", `<h3>${parts[q.t][0]}</h3><span>${parts[q.t][1]}</span>`)); }
+    const n = qNode(q, prog); E.nodes.push(n); R.appendChild(n.node);
+    if (q.t !== "es") { const a = el("a", "", q.n); a.href = "#q" + q.n; a.onclick = ev => { ev.preventDefault(); n.node.scrollIntoView({ behavior: "smooth" }); }; nav.appendChild(a); n.nav = a; }
+  });
+  $("#btnSubmit").onclick = () => { const left = E.nodes.filter(n => n.q.t !== "es" && (n.q.t === "mc" ? !n.answered() : n.answered() < 4)).length;
+    left ? modal("Nộp bài?", `Em còn ${left} câu chưa làm xong. Nộp luôn chứ?`, [["Làm tiếp", ""], ["Nộp bài", "pri", () => finish(false)]]) : finish(false); };
+  E.tm = setInterval(tick, 1000); prog(); go("thi"); math(R); window.scrollTo({ top: $("#v-thi").offsetTop - 70 });
+}
+function tick() {
+  if (!E || E.done) return; const ms = E.end - Date.now();
+  if (ms <= 0) return finish(true);
+  const m = Math.floor(ms / 60000), s = Math.floor(ms / 1000) % 60, t = $("#tmr");
+  t.textContent = m + ":" + String(s).padStart(2, "0"); t.className = "timer" + (ms < 60000 ? " dang" : ms < 300000 ? " warn" : "");
+}
+function prog() {
+  if (!E) return; let done = 0, tot = 0;
+  E.nodes.forEach(n => { if (n.q.t === "es") return; tot++; const f = n.q.t === "mc" ? n.answered() : n.answered() === 4; if (f) done++; n.nav && n.nav.classList.toggle("done", !!f); });
+  $("#pgTxt").textContent = `Đã làm ${done}/${tot} câu`; $("#pgBar").style.width = (100 * done / tot) + "%";
+}
+function finish(auto) {
+  if (!E || E.done) return; E.done = true; clearInterval(E.tm);
+  let pts = 0, n = 0, mcC = 0, tfP = 0; const wrong = [];
+  E.nodes.forEach(x => { if (x.q.t === "es") { x.reveal(); return; } n++; const g = x.grade(); pts += g.pts; if (x.q.t === "mc") { if (g.ok) mcC++; } else tfP += g.pts;
+    if (!g.ok) wrong.push(x.q.n); x.nav && x.nav.classList.add(g.ok ? "r" : "w"); x.reveal(); });
+  const score = Math.round(pts / n * 1000) / 100, secs = Math.round((Date.now() - E.t0) / 1000), s = E.s;
+  const a = { set: s.id, subj: s.subj, title: s.title, score, mc: [mcC, s.mc.length], tf: [Math.round(tfP * 100) / 100, s.tf.length], wrong, secs, at: Date.now(), name: st.name, cls: st.cls };
+  st.hist.push(a); st.hist = st.hist.slice(-200); addXP(Math.round(score * 10));
+  const msg = score >= 9 ? ["🏆", "Xuất sắc!"] : score >= 8 ? ["🌟", "Rất tốt! Xem lại vài câu sai là lên 9+"] : score >= 6.5 ? ["👍", "Khá lắm! Ôn lại các câu sai nhé"] : score >= 5 ? ["🚀", "Đạt rồi! Cố thêm chút nữa nhé"] : ["📚", "Luyện từng câu phần cơ bản trước rồi thi lại nhé"];
+  const R = $("#examRoot"), res = el("div", "result", `<div class="bigring" style="--p:${score * 10}"><div><b>${vn(score)}</b><small>/ 10 điểm</small></div></div><div><h3>${msg[0]} ${esc(st.name)} ơi, ${msg[1]}</h3><p class="rk">${auto ? "⏰ Hết giờ — bài đã được nộp tự động. " : ""}Thời gian làm bài ${Math.max(1, Math.round(secs / 60))} phút${wrong.length ? " · Câu cần xem lại: " + wrong.join(", ") : ""}</p>
+    <div class="bk"><div>Trắc nghiệm<b>${mcC}/${s.mc.length} câu</b></div><div>Đúng / Sai (quy đổi)<b>${vn(a.tf[0])}/${s.tf.length}</b></div><div>Tự luận<b>Tự chấm</b></div></div><p class="syncnote" id="sendSt">${SHEET_URL ? "Đang gửi kết quả cho cô…" : "Kết quả đã lưu trên máy này (xem ở mục 📈 Kết quả)."}</p>
+    <div class="cta" style="margin-top:10px"><button class="btn sm" id="rAgain">🔁 Thi lại</button><button class="btn sm" id="rCopy">📋 Sao chép kết quả</button><button class="btn sm pri" id="rBack">Về danh sách đề</button></div></div>`);
+  $(".exbar", R).remove(); R.insertBefore(res, R.children[1]);
+  $("#rAgain").onclick = () => startExam(s); $("#rBack").onclick = () => { E = null; go("khtn"); window.scrollTo({ top: $("#v-khtn").offsetTop - 80 }); };
+  const txt = `${a.name} – ${a.cls} – ${a.title}: ${vn(score)} điểm (TN ${mcC}/${s.mc.length}, Đ/S ${vn(a.tf[0])}/${s.tf.length})${wrong.length ? " – câu sai: " + wrong.join(", ") : ""} – ${when(a.at)}`;
+  $("#rCopy").onclick = async () => { try { await navigator.clipboard.writeText(txt); toast("Đã sao chép, em dán gửi cô qua Zalo nhé"); } catch (e) { modal("Kết quả của em", txt, [["Đóng", "pri"]]); } };
+  window.scrollTo({ top: $("#v-thi").offsetTop - 70, behavior: "smooth" });
+  if (SHEET_URL) sendSheet(a).then(ok => { const x = $("#sendSt"); if (x) x.textContent = ok ? "✔ Đã gửi kết quả vào bảng điểm của cô." : "Chưa gửi được (mạng yếu?). Kết quả vẫn lưu trên máy — em bấm “Sao chép kết quả” gửi cô nhé."; });
+}
+async function sendSheet(a) {
+  try { await fetch(SHEET_URL, { method: "POST", mode: "no-cors", body: JSON.stringify({ ...a, dot: "{{DOT_SHORT}}", wrong: a.wrong.join(" "), mc: a.mc.join("/"), tf: a.tf.join("/") }) }); return true; } catch (e) { return false; }
+}
+
+/* ---- Ket qua ---- */
+function drawKQ() {
+  const h = st.hist.slice().reverse(), sc = h.map(a => a.score);
+  $("#kpis").innerHTML = `<div>Lần thi<b>${h.length}</b></div><div>Điểm TB<b>${h.length ? vn(sc.reduce((x, y) => x + y, 0) / h.length) : "–"}</b></div><div>Cao nhất<b>${h.length ? vn(Math.max(...sc)) : "–"}</b></div><div>XP<b>${st.xp}</b></div>`;
+  $("#histBody").innerHTML = h.length ? h.map(a => `<tr><td>${when(a.at)}</td><td>${esc(a.title)}</td><td class="n"><b>${vn(a.score)}</b></td><td class="n">${a.mc[0]}/${a.mc[1]}</td><td class="n">${vn(a.tf[0])}/${a.tf[1]}</td></tr>`).join("") : `<tr><td colspan="5">Em chưa thi thử lần nào.</td></tr>`;
+  $("#syncInfo").textContent = SHEET_URL ? "Mỗi lần nộp bài thi thử, kết quả được gửi vào bảng điểm của cô. Nhập đúng họ tên và lớp như lúc làm bài để xem lại, kể cả khi làm trên máy khác." : "Cô chưa bật bảng điểm trực tuyến. Hiện kết quả chỉ lưu trên máy này — sau mỗi lần thi, em bấm “Sao chép kết quả” để gửi cô.";
+  $("#lookupBox").classList.toggle("hidden", !SHEET_URL);
+  $("#lkName").value = $("#lkName").value || st.name; $("#lkCls").value = $("#lkCls").value || st.cls;
+}
+$("#lkGo").onclick = async () => {
+  const n = $("#lkName").value.trim(), c = $("#lkCls").value.trim(), out = $("#lkOut");
+  if (!n || !c) return toast("Nhập họ tên và lớp nhé");
+  out.innerHTML = `<p class="syncnote">Đang tra cứu…</p>`;
+  try {
+    const r = await fetch(SHEET_URL + "?name=" + encodeURIComponent(n) + "&cls=" + encodeURIComponent(c)); const j = await r.json();
+    const rows = (j.rows || []).slice().reverse();
+    out.innerHTML = rows.length ? `<div style="overflow-x:auto"><table class="res-tb"><thead><tr><th>Thời gian</th><th>Bộ đề</th><th>Điểm</th><th>Câu sai</th></tr></thead><tbody>${rows.map(x => `<tr><td>${esc(x.time)}</td><td>${esc(x.title)}${x.dot ? " · " + esc(x.dot) : ""}</td><td class="n"><b>${esc(String(x.score).replace(".", ","))}</b></td><td>${esc(x.wrong)}</td></tr>`).join("")}</tbody></table></div>`
+      : `<p class="syncnote">Chưa có kết quả nào mang tên này. Kiểm tra lại cách viết họ tên và lớp.</p>`;
+  } catch (e) { out.innerHTML = `<p class="syncnote">Không kết nối được bảng điểm. Em thử lại sau nhé.</p>`; }
+};
+
+/* ---- khoi dong ---- */
+$$(".bar .fl").forEach(f => f.style.width = f.dataset.w + "%");
+drawMe(); drawSets();
+const h0 = location.hash.slice(1); if (["khtn", "kq"].includes(h0)) go(h0);
+window.addEventListener("beforeunload", e => { if (examLive()) { e.preventDefault(); e.returnValue = ""; } });
+}();
+</script>
+</body>
+</html>
