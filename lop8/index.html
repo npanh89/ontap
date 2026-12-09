@@ -35,7 +35,7 @@
 <noscript><div style="padding:20px;background:#fde68a;color:#111">Trang cần bật JavaScript để chạy.</div></noscript>
 <div class="bgfx"><div class="grid-bg"></div><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div></div>
 <header class="top"><div class="wrap">
-  <div class="brand"><div class="logo">8</div><div>Lớp 8 · Cô Thy Trân<small>Ôn tập Cuối Học kì I</small></div></div>
+  <a class="brand" href="../" title="Về Menu chính" style="color:inherit;text-decoration:none"><div class="logo">8</div><div>Lớp 8 · Cô Thy Trân<small>🏠 Menu · Ôn tập Cuối HKI</small></div></a>
   <nav class="tabs" id="tabs">
     <button class="tab on" data-v="khtn">🔬 KHTN 8</button>
     <button class="tab" data-v="toan">📐 Toán 8</button>
@@ -99,7 +99,7 @@
 
 <footer><div class="wrap">
   <p><b>Ôn tập Cuối HKI · Lớp 8</b> — dành cho học sinh lớp 8 của cô <b>Trần Thy Trân</b>, Trường THPT Phước Kiển. Sách giáo khoa <i>Kết nối tri thức với cuộc sống</i>.</p>
-  <p>Đáp án và lời giải đã được kiểm tra. Điểm thi thử: mỗi câu trắc nghiệm và mỗi câu Đúng/Sai có cùng số điểm; câu Đúng/Sai chấm theo số ý đúng (1 ý: 10%, 2 ý: 25%, 3 ý: 50%, 4 ý: 100%). Phần tự luận em tự chấm theo lời giải. <a href="../">← Sang trang Toán 12</a></p>
+  <p>Đáp án và lời giải đã được kiểm tra. Điểm thi thử: mỗi câu trắc nghiệm và mỗi câu Đúng/Sai có cùng số điểm; câu Đúng/Sai chấm theo số ý đúng (1 ý: 10%, 2 ý: 25%, 3 ý: 50%, 4 ý: 100%). Phần tự luận em tự chấm theo lời giải. <a href="../">🏠 Về Menu chính</a></p>
 </div></footer>
 
 <div class="sheet" id="sheet"><div class="box">
@@ -339,6 +339,7 @@ $("#lkGo").onclick = async () => {
 /* ---- khoi dong ---- */
 $$(".bar .fl").forEach(f => f.style.width = f.dataset.w + "%");
 drawMe(); drawSets();
+const h0 = location.hash.slice(1); if (["khtn", "toan", "kq"].includes(h0)) go(h0);
 window.addEventListener("beforeunload", e => { if (examLive()) { e.preventDefault(); e.returnValue = ""; } });
 }();
 </script>
