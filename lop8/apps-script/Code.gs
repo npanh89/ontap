@@ -30,6 +30,8 @@ function clean_(v, max) {
   if (/^[=+\-@]/.test(s)) s = "'" + s;
   return s;
 }
+// Luôn lưu dạng chữ (tránh Sheet tự đổi '2/4', '8/1' thành ngày tháng)
+const txt_ = (v, max) => { const s = clean_(v, max); return s && s[0] !== "'" ? "'" + s : s; };
 const norm_ = s => String(s || '').trim().toLowerCase().replace(/\s+/g, ' ');
 
 function doPost(e) {
@@ -40,8 +42,8 @@ function doPost(e) {
     const score = Number(d.score);
     if (!d.name || !d.cls || !(score >= 0 && score <= 10)) return out_({ ok: false, error: 'invalid' });
     sheet_().appendRow([
-      new Date(), clean_(d.name), clean_(d.cls, 20), clean_(d.subj, 20), clean_(d.title),
-      score, clean_(d.mc, 20), clean_(d.tf, 20), clean_(d.wrong, 200),
+      new Date(), clean_(d.name), txt_(d.cls, 20), clean_(d.subj, 20), clean_(d.title),
+      score, txt_(d.mc, 20), txt_(d.tf, 20), txt_(d.wrong, 200),
       Math.round((Number(d.secs) || 0) / 60), clean_(d.set, 40)
     ]);
     return out_({ ok: true });
