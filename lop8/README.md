@@ -1,7 +1,7 @@
 # Ôn tập Cuối HK1 – Lớp 8
 
 Trang ôn tập cho học sinh lớp 8 (KHTN 8, sau này thêm Toán 8), cùng giao diện với trang Toán 12.
-Địa chỉ trên GitHub Pages: `https://npanh89.github.io/ontap-toan12/lop8/`
+Địa chỉ trên GitHub Pages: `https://npanh89.github.io/ontap/lop8/`
 
 ## Bật bảng điểm trực tuyến (Google Sheet)
 

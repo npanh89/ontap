@@ -1,6 +1,6 @@
-# ontap-toan12 — Ôn tập lớp học cô Trần Thy Trân, THPT Phước Kiển
+# ontap — Ôn tập lớp học cô Trần Thy Trân, THPT Phước Kiển
 
-Trang web: https://npanh89.github.io/ontap-toan12/
+Trang web: https://npanh89.github.io/ontap/
 
 | Đường dẫn | Nội dung |
 |---|---|
@@ -10,3 +10,5 @@ Trang web: https://npanh89.github.io/ontap-toan12/
 
 Thêm lớp/môn mới: sửa mảng `LOP` trong `index.html`.
 Bảng điểm Google Sheet: xem `lop8/README.md` và `lop8/apps-script/Code.gs`.
+
+Link cũ `npanh89.github.io/ontap-toan12/...` được repo `ontap-toan12` tự chuyển sang đây.
