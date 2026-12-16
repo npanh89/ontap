@@ -14,8 +14,20 @@ PANEL_KHTN8_CK1 = '''      <h3>📚 Nội dung ôn tập</h3>
         <div class="row"><div class="ic" style="background:rgba(244,114,182,.22)">🌱</div><div><b>Acid · Base · Oxide · Muối · Phân bón</b><small>Thang pH, phản ứng theo bảng tính tan</small></div></div>
         <div class="row"><div class="ic" style="background:rgba(251,191,36,.2)">⚖️</div><div><b>Khối lượng riêng và áp suất</b><small>D = m/V, p = F/S, áp suất chất lỏng, khí quyển</small></div></div>
       </div>'''
+PANEL_TOAN8_CK1 = '''      <h3>📚 Nội dung ôn tập</h3>
+      <p>Sách Kết nối tri thức, Toán 8 tập một (chương I–V)</p>
+      <div class="struct">
+        <div class="row"><div class="ic" style="background:rgba(139,92,246,.25)">✖️</div><div><b>Đa thức</b><small>Đơn thức, đa thức; cộng, trừ, nhân, chia</small></div></div>
+        <div class="row"><div class="ic" style="background:rgba(34,211,238,.2)">🧮</div><div><b>Hằng đẳng thức đáng nhớ</b><small>7 hằng đẳng thức, phân tích đa thức thành nhân tử</small></div></div>
+        <div class="row"><div class="ic" style="background:rgba(244,114,182,.22)">🔷</div><div><b>Tứ giác</b><small>Hình thang cân, hình bình hành, chữ nhật, thoi, vuông</small></div></div>
+        <div class="row"><div class="ic" style="background:rgba(251,191,36,.2)">📏</div><div><b>Định lí Thalès · Dữ liệu</b><small>Thalès, đường trung bình, đường phân giác; biểu đồ</small></div></div>
+      </div>'''
+LN_KHTN = ["Tân binh", "Nhà thám hiểm", "Thợ cân mol", "Bậc thầy dung dịch", "Hiệp sĩ pH", "Thợ săn oxide", "Cao thủ áp suất", "Chuyên gia KHTN", "Nhà khoa học nhí", "Huyền thoại lớp 8"]
+LN_TOAN = ["Tân binh", "Thợ nhân đa thức", "Cao thủ hằng đẳng thức", "Bậc thầy nhân tử", "Hiệp sĩ tứ giác", "Thợ săn hình thoi", "Chiến binh Thalès", "Chuyên gia Toán 8", "Nhà toán học nhí", "Huyền thoại lớp 8"]
 PAGES = [dict(lop="8", mon="khtn", dot="ck1", MON_NAME="Khoa học tự nhiên 8", MON_SHORT="KHTN 8", MON_EMOJI="🔬",
-              sets=["khtn-decuong-ck1", "khtn-baitap-ck1", "khtn-de2-ck1"], PANEL=PANEL_KHTN8_CK1)]
+              sets=["khtn-decuong-ck1", "khtn-baitap-ck1", "khtn-de2-ck1"], PANEL=PANEL_KHTN8_CK1, LN=LN_KHTN),
+         dict(lop="8", mon="toan", dot="ck1", MON_NAME="Toán 8", MON_SHORT="Toán 8", MON_EMOJI="📐",
+              sets=["toan8-chude-ck1", "toan8-de1-ck1", "toan8-de2-ck1"], PANEL=PANEL_TOAN8_CK1, LN=LN_TOAN)]
 
 def w(path, s):
     os.makedirs(os.path.dirname(R + path), exist_ok=True); open(R + path, "w", encoding="utf-8").write(s)
@@ -36,7 +48,7 @@ for p in PAGES:
     sets = [s for s in SETS if s["id"] in p["sets"]]
     nq = sum(len(s["mc"]) + len(s["tf"]) + len(s["es"]) for s in sets)
     v = dict(p, LOP=p["lop"], MON=p["mon"], ROOT="../" * path.count("/"), DOT_NAME=DOT[p["dot"]][0], DOT_SHORT=DOT[p["dot"]][1],
-             CHIPS=f'<span class="chip"><b>{len(sets)}</b> bộ đề</span><span class="chip"><b>{nq}</b> câu hỏi có lời giải</span><span class="chip">Thi thử có <b>bấm giờ</b></span>')
+             LN=json.dumps(p["LN"], ensure_ascii=False), CHIPS=f'<span class="chip"><b>{len(sets)}</b> bộ đề</span><span class="chip"><b>{nq}</b> câu hỏi có lời giải</span><span class="chip">Thi thử có <b>bấm giờ</b></span>')
     s = tpl.replace("/*T12CSS*/", css).replace("/*SETS*/", json.dumps(sets, ensure_ascii=False).replace("<", "\\u003c"))
     s = re.sub(r"\{\{(\w+)\}\}", lambda m: str(v[m.group(1)]), s)
     assert "{{" not in s

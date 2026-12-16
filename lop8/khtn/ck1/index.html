@@ -173,7 +173,7 @@ function drawSets() {
     const ex = st.hist.filter(a => a.set === s.id), best = ex.length ? Math.max(...ex.map(a => a.score)) : null;
     const g = el("div", "modes");
     const c1 = el("button", "tcard", `<span class="go">→</span><h4>🎯 Luyện từng câu</h4><div class="tags"><span class="tag ${TAGLV[s.level] || "MIX"}">${esc(s.level)}</span><span class="tag">${n} câu · có lời giải</span></div><div class="prog"><span>${pr.d ? `Đã làm ${pr.d} lượt · đúng ${pc}%` : "Chưa làm"}</span><span>${pr.d ? pc >= 80 ? "⭐" : pc >= 50 ? "👍" : "💪" : ""}</span></div><div class="prog" style="display:block;margin-top:0"><div class="pb"><i style="width:${pc}%"></i></div></div>`);
-    const c2 = el("button", "tcard", `<span class="go">→</span><h4>⏱️ Thi thử ${TIME_MIN[s.id] || 45} phút</h4><div class="tags"><span class="tag MIX">${s.mc.length} TN · ${s.tf.length} Đ/S · ${s.es.length} tự luận</span></div><div class="prog"><span>${ex.length ? `Đã thi ${ex.length} lần · cao nhất ${vn(best)} điểm` : "Chưa thi"}</span><span>${best != null ? best >= 8 ? "🏆" : best >= 5 ? "👍" : "💪" : ""}</span></div>`);
+    const c2 = el("button", "tcard", `<span class="go">→</span><h4>⏱️ Thi thử ${s.time || TIME_MIN[s.id] || 45} phút</h4><div class="tags"><span class="tag MIX">${s.mc.length} TN · ${s.tf.length} Đ/S · ${s.es.length} tự luận</span></div><div class="prog"><span>${ex.length ? `Đã thi ${ex.length} lần · cao nhất ${vn(best)} điểm` : "Chưa thi"}</span><span>${best != null ? best >= 8 ? "🏆" : best >= 5 ? "👍" : "💪" : ""}</span></div>`);
     c1.style.setProperty("--acc", ACC[k % 3]); c2.style.setProperty("--acc", ACC[k % 3]);
     c1.onclick = () => openPrac(s); c2.onclick = () => startExam(s);
     g.append(c1, c2); root.appendChild(g);
@@ -260,7 +260,7 @@ const examLive = () => E && !E.done;
 function confirmLeave(fn) { modal("Đang thi dở", "Rời khỏi bài thi thì bài làm sẽ bị hủy. Em chắc chứ?", [["Ở lại làm tiếp", "pri"], ["Hủy bài thi", "", () => { clearInterval(E.tm); E = null; fn(); }]]); return false; }
 function startExam(s) {
   if (!st.name || !st.cls) { toast("Em nhập họ tên và lớp ở đầu trang trước khi thi nhé"); window.scrollTo({ top: 0, behavior: "smooth" }); $(st.name ? "#inCls" : "#inName").focus(); return; }
-  const mins = TIME_MIN[s.id] || 45, list = flat(s), R = $("#examRoot"); R.innerHTML = "";
+  const mins = s.time || TIME_MIN[s.id] || 45, list = flat(s), R = $("#examRoot"); R.innerHTML = "";
   E = { s, list, nodes: [], t0: Date.now(), end: Date.now() + mins * 60000, done: false };
   const bar = el("div", "exbar", `<div class="timer" id="tmr">${mins}:00</div><div class="pg"><span id="pgTxt"></span><div class="tr"><i id="pgBar" style="width:0"></i></div></div><button class="btn sm pri" id="btnSubmit">Nộp bài</button>`);
   R.appendChild(el("div", "sec-h", `<div><h2>⏱️ ${esc(s.title)}</h2><p>${esc(st.name)} · ${esc(st.cls)} — ${mins} phút. Hết giờ bài sẽ tự nộp.</p></div>`));
@@ -313,7 +313,7 @@ async function sendSheet(a) {
 
 /* ---- Ket qua ---- */
 function drawKQ() {
-  const h = st.hist.slice().reverse(), sc = h.map(a => a.score);
+  const h = st.hist.filter(a => SETS.some(x => x.id === a.set)).reverse(), sc = h.map(a => a.score);
   $("#kpis").innerHTML = `<div>Lần thi<b>${h.length}</b></div><div>Điểm TB<b>${h.length ? vn(sc.reduce((x, y) => x + y, 0) / h.length) : "–"}</b></div><div>Cao nhất<b>${h.length ? vn(Math.max(...sc)) : "–"}</b></div><div>XP<b>${st.xp}</b></div>`;
   $("#histBody").innerHTML = h.length ? h.map(a => `<tr><td>${when(a.at)}</td><td>${esc(a.title)}</td><td class="n"><b>${vn(a.score)}</b></td><td class="n">${a.mc[0]}/${a.mc[1]}</td><td class="n">${vn(a.tf[0])}/${a.tf[1]}</td></tr>`).join("") : `<tr><td colspan="5">Em chưa thi thử lần nào.</td></tr>`;
   $("#syncInfo").textContent = SHEET_URL ? "Mỗi lần nộp bài thi thử, kết quả được gửi vào bảng điểm của cô. Nhập đúng họ tên và lớp như lúc làm bài để xem lại, kể cả khi làm trên máy khác." : "Cô chưa bật bảng điểm trực tuyến. Hiện kết quả chỉ lưu trên máy này — sau mỗi lần thi, em bấm “Sao chép kết quả” để gửi cô.";

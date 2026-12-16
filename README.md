@@ -8,6 +8,7 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 |---|---|
 | `/` | Menu chính |
 | `/lop8/khtn/ck1/` | KHTN 8 – Cuối HK1 |
+| `/lop8/toan/ck1/` | Toán 8 – Cuối HK1 |
 | `/lop12/toan/ck1/` | Toán 12 – Cuối HK1 |
 
 - `/lop8/`, `/lop12/toan/` và repo `ontap-toan12` giữ lại để chuyển hướng các link cũ.
