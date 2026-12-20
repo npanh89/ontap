@@ -66,9 +66,9 @@ PAGES = [dict(lop="8", mon="khtn", dot="ck1", MON_NAME="Khoa học tự nhiên 8
          dict(lop="8", mon="toan", dot="ck1", MON_NAME="Toán 8", MON_SHORT="Toán 8", MON_EMOJI="📐",
               sets=["toan8-chude-ck1", "toan8-c1-ck1", "toan8-c2-ck1", "toan8-c3-ck1", "toan8-c4-ck1", "toan8-de1-ck1", "toan8-de2-ck1", "toan8-de3-ck1"], PANEL=PANEL_TOAN8_CK1, LN=LN_TOAN),
          dict(lop="10", mon="toan", dot="ck1", MON_NAME="Toán 10", MON_SHORT="Toán 10", MON_EMOJI="📐",
-              sets=["toan10-minhhoa-ck1", "toan10-de2-ck1"], PANEL=PANEL_TOAN10_CK1, LN=LN_T10, EXTRA=EXTRA_TOAN10_CK1, SCORE_NOTE=NOTE_4PHAN),
+              sets=["toan10-minhhoa-ck1", "toan10-de2-ck1", "toan10-de3-ck1", "toan10-de4-ck1"], PANEL=PANEL_TOAN10_CK1, LN=LN_T10, EXTRA=EXTRA_TOAN10_CK1, SCORE_NOTE=NOTE_4PHAN),
          dict(lop="11", mon="toan", dot="ck1", MON_NAME="Toán 11", MON_SHORT="Toán 11", MON_EMOJI="∞",
-              sets=["toan11-minhhoa-ck1", "toan11-de2-ck1"], PANEL=PANEL_TOAN11_CK1, LN=LN_T11, EXTRA=EXTRA_TOAN11_CK1, SCORE_NOTE=NOTE_4PHAN)]
+              sets=["toan11-minhhoa-ck1", "toan11-de2-ck1", "toan11-de3-ck1", "toan11-de4-ck1"], PANEL=PANEL_TOAN11_CK1, LN=LN_T11, EXTRA=EXTRA_TOAN11_CK1, SCORE_NOTE=NOTE_4PHAN)]
 
 def w(path, s):
     os.makedirs(os.path.dirname(R + path), exist_ok=True); open(R + path, "w", encoding="utf-8").write(s)
