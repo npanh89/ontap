@@ -33,26 +33,26 @@ def bars(title, sub, rows, parts):
     return b
 G1, G2, G3, G4 = ("linear-gradient(90deg,#8b5cf6,#a78bfa)", "linear-gradient(90deg,#0891b2,#22d3ee)", "linear-gradient(90deg,#db2777,#f472b6)", "linear-gradient(90deg,#d97706,#fbbf24)")
 PARTS4 = [("3đ", "12 câu TN"), ("2đ", "2 câu Đ/S"), ("2đ", "4 câu TLN"), ("3đ", "Tự luận")]
-PANEL_TOAN10_CK1 = bars("📊 Ma trận đề cuối HK1", "Theo ma trận của tổ Toán · 60 phút · năm học 2026 – 2027",
+PANEL_TOAN10_CK1 = bars("📊 Cấu trúc bài kiểm tra cuối HK1", "Làm bài 60 phút · điểm từng phần như bên dưới",
     [("Vectơ (gồm tọa độ, tích vô hướng)", "6,5đ", 65, G1), ("Số gần đúng · Số đặc trưng mẫu số liệu", "3,5đ", 35, G3)], PARTS4)
-PANEL_TOAN11_CK1 = bars("📊 Ma trận đề cuối HK1", "Theo ma trận của tổ Toán · năm học 2026 – 2027 (điểm tính theo nội dung từng câu)",
+PANEL_TOAN11_CK1 = bars("📊 Cấu trúc bài kiểm tra cuối HK1", "Điểm của từng chủ đề và từng phần",
     [("Giới hạn · Hàm số liên tục", "4,25đ", 42.5, G1), ("Quan hệ song song", "3,5đ", 35, G2), ("Mẫu số liệu ghép nhóm", "1,25đ", 12.5, G3), ("Cấp số nhân", "1,0đ", 10, G4)], PARTS4)
 
 def matrix(intro, parts, table=""):
-    h = '<details class="glass panel" style="margin-top:22px"><summary style="cursor:pointer;font-weight:800;font-size:18px">📋 Ma trận và nội dung chi tiết đề kiểm tra</summary>\n'
+    h = '<details class="glass panel" style="margin-top:22px"><summary style="cursor:pointer;font-weight:800;font-size:18px">📋 Bài kiểm tra cuối HK1 hỏi những gì?</summary>\n'
     h += f'<p style="color:var(--mut)">{intro}</p>{table}'
     for name, items in parts:
         h += f'<h4 style="margin:16px 0 6px">{name}</h4><ol style="margin:0;padding-left:22px">' + "".join(f"<li>{x}</li>" for x in items) + "</ol>"
     return h + "</details>"
 TK = lambda rows: '<div class="tkwrap"><table class="tk">' + "".join("<tr>" + "".join(f"<{'th' if i == 0 else 'td'}>{c}</{'th' if i == 0 else 'td'}>" for c in r) + "</tr>" for i, r in enumerate(rows)) + "</table></div>"
-EXTRA_TOAN10_CK1 = matrix("Đề 60 phút gồm 4 phần: trắc nghiệm nhiều lựa chọn (12 câu – 3 điểm), Đúng/Sai (2 câu – 2 điểm), trả lời ngắn (4 câu – 2 điểm), tự luận (3 câu – 3 điểm). Mức độ: Biết 32,5% · Hiểu 42,5% · Vận dụng 25%.",
+EXTRA_TOAN10_CK1 = matrix("Bài kiểm tra 60 phút gồm 4 phần: trắc nghiệm nhiều lựa chọn (12 câu – 3 điểm), Đúng/Sai (2 câu – 2 điểm), trả lời ngắn (4 câu – 2 điểm), tự luận (3 câu – 3 điểm). Khoảng 32,5% câu ở mức biết, 42,5% hiểu, 25% vận dụng. Em ôn đủ các dạng dưới đây là nắm chắc điểm.",
   [("Phần I. Trắc nghiệm nhiều lựa chọn", ["Nhận biết công thức sai số tuyệt đối hoặc sai số tương đối.", "Tìm số quy tròn của số gần đúng $a$ với độ chính xác $d$.", "Nhận diện công thức phương sai, độ lệch chuẩn hoặc số trung bình của mẫu số liệu không ghép nhóm.", "Tìm mốt của mẫu số liệu không ghép nhóm.", "Nhận biết các vectơ cùng phương, cùng hướng, ngược hướng, bằng nhau hay đối nhau dựa vào hình ảnh.", "Tính độ dài của vectơ áp dụng quy tắc hình bình hành.", "Phân tích một vectơ theo một vectơ cùng phương.", "Xác định góc giữa hai vectơ.", "Tính tích vô hướng của hai vectơ đúng định nghĩa (không biến đổi).", "Tìm tọa độ điểm, tọa độ vectơ hoặc phân tích vectơ theo hai vectơ đơn vị $\\vec i,\\vec j$.", "Tìm tọa độ trung điểm đoạn thẳng hoặc trọng tâm tam giác.", "Tính tọa độ tổng, hiệu của hai vectơ."]),
    ("Phần II. Đúng/Sai", ["Số đặc trưng của mẫu số liệu không ghép nhóm (4 ý): cỡ mẫu; phương sai hoặc độ lệch chuẩn; tứ phân vị, trung vị; ý nghĩa.", "Vectơ trong mặt phẳng tọa độ (4 ý): lý thuyết; tọa độ của vectơ; độ dài cạnh, góc của tam giác; tìm điểm thỏa mãn điều kiện (đẳng thức vectơ, ba điểm thẳng hàng…)."]),
    ("Phần III. Trả lời ngắn", ["Tìm tọa độ điểm thỏa mãn hình bình hành.", "Tính phương sai hoặc độ lệch chuẩn của mẫu số liệu không ghép nhóm.", "(Vận dụng) Tính công sinh bởi lực $\\vec F$.", "(Vận dụng) Bài toán thực tế về vectơ trong mặt phẳng tọa độ."]),
    ("Phần IV. Tự luận", ["Tìm khoảng biến thiên, khoảng tứ phân vị của mẫu số liệu không ghép nhóm.", "Chứng minh đẳng thức vectơ.", "(Vận dụng) Phân tích một vectơ theo hai vectơ không cùng phương hoặc chứng minh ba điểm thẳng hàng."])],
-  TK([["Chủ đề / nội dung", "Biết", "Hiểu", "Vận dụng", "Tỉ lệ điểm"], ["Các khái niệm mở đầu (vectơ)", "1", "0", "0", "2,5%"], ["Tổng và hiệu của hai vectơ", "0", "2", "0", "12,5%"], ["Tích của một vectơ với một số", "1", "0", "1", "12,5%"],
+  TK([["Chủ đề", "Số câu mức biết", "Số câu mức hiểu", "Số câu vận dụng", "Tỉ lệ điểm"], ["Các khái niệm mở đầu (vectơ)", "1", "0", "0", "2,5%"], ["Tổng và hiệu của hai vectơ", "0", "2", "0", "12,5%"], ["Tích của một vectơ với một số", "1", "0", "1", "12,5%"],
       ["Vectơ trong mặt phẳng tọa độ", "4", "3", "2", "27,5%"], ["Tích vô hướng của hai vectơ", "0", "0", "1", "10%"], ["Số gần đúng và sai số", "2", "0", "0", "5%"], ["Số đặc trưng đo xu thế trung tâm", "2", "1", "1", "10%"], ["Số đặc trưng đo mức độ phân tán", "1", "3", "0", "20%"], ["<b>Tổng</b>", "<b>11</b>", "<b>9</b>", "<b>5</b>", "<b>100%</b>"]]))
-EXTRA_TOAN11_CK1 = matrix("Đề gồm 4 phần: trắc nghiệm nhiều lựa chọn (12 câu – 3 điểm), Đúng/Sai (2 câu – 2 điểm), trả lời ngắn (4 câu – 2 điểm), tự luận (3 điểm).",
+EXTRA_TOAN11_CK1 = matrix("Bài kiểm tra gồm 4 phần: trắc nghiệm nhiều lựa chọn (12 câu – 3 điểm), Đúng/Sai (2 câu – 2 điểm), trả lời ngắn (4 câu – 2 điểm), tự luận (3 điểm).",
   [("Phần I. Trắc nghiệm nhiều lựa chọn", ["(NB) Nhận biết dãy số nào là cấp số nhân.", "(NB) Tìm $u_n$ của cấp số nhân khi biết $u_1$, $q$.", "(NB) Mẫu số liệu ghép nhóm: số nhóm, độ dài nhóm, tần số, cỡ mẫu, giá trị đại diện, tổng tần số các nhóm thỏa điều kiện (ý 1).", "(NB) Mẫu số liệu ghép nhóm (ý 2).", "(NB) Mẫu số liệu ghép nhóm (ý 3).", "(NB) Tính chất hoặc công thức giới hạn cơ bản (lý thuyết).", "(NB) Tổng cấp số nhân lùi vô hạn.", "(TH) Tính giới hạn hàm số dựa vào tính chất giới hạn hữu hạn khi biết trước giới hạn của $f(x)$, $g(x)$.", "(NB) Giới hạn của hàm số tại một điểm hoặc giới hạn một bên cơ bản.", "(NB) Hàm số liên tục qua đồ thị hoặc các hàm số liên tục trên tập xác định.", "(NB) Khái niệm, tính chất hai mặt phẳng song song (lý thuyết).", "(VD) Điều kiện để hai mặt phẳng song song (có hoặc không có hình vẽ)."]),
    ("Phần II. Đúng/Sai", ["(TH) Hàm số liên tục tại một điểm hoặc trên tập xác định.", "(TH) Vị trí tương đối (đường thẳng song song mặt phẳng, hai mặt phẳng song song) kết hợp tính chất hình lăng trụ, hình hộp (số mặt, cạnh, đỉnh…), có hình vẽ."]),
    ("Phần III. Trả lời ngắn", ["(VD) Bài toán thực tế liên quan đến giới hạn hàm số.", "(VD) Giới hạn hữu hạn của dãy số (không dùng nhân liên hợp).", "(VD) Mẫu số liệu ghép nhóm: số trung bình, trung vị, tứ phân vị hoặc mốt.", "(VD) Bài toán thực tế áp dụng cấp số nhân."]),
@@ -66,9 +66,9 @@ PAGES = [dict(lop="8", mon="khtn", dot="ck1", MON_NAME="Khoa học tự nhiên 8
          dict(lop="8", mon="toan", dot="ck1", MON_NAME="Toán 8", MON_SHORT="Toán 8", MON_EMOJI="📐",
               sets=["toan8-chude-ck1", "toan8-c1-ck1", "toan8-c2-ck1", "toan8-c3-ck1", "toan8-c4-ck1", "toan8-de1-ck1", "toan8-de2-ck1", "toan8-de3-ck1"], PANEL=PANEL_TOAN8_CK1, LN=LN_TOAN),
          dict(lop="10", mon="toan", dot="ck1", MON_NAME="Toán 10", MON_SHORT="Toán 10", MON_EMOJI="📐",
-              sets=["toan10-minhhoa-ck1", "toan10-de2-ck1", "toan10-de3-ck1", "toan10-de4-ck1"], PANEL=PANEL_TOAN10_CK1, LN=LN_T10, EXTRA=EXTRA_TOAN10_CK1, SCORE_NOTE=NOTE_4PHAN),
+              sets=["toan10-de1-ck1", "toan10-de2-ck1", "toan10-de3-ck1", "toan10-de4-ck1"], PANEL=PANEL_TOAN10_CK1, LN=LN_T10, EXTRA=EXTRA_TOAN10_CK1, SCORE_NOTE=NOTE_4PHAN),
          dict(lop="11", mon="toan", dot="ck1", MON_NAME="Toán 11", MON_SHORT="Toán 11", MON_EMOJI="∞",
-              sets=["toan11-minhhoa-ck1", "toan11-de2-ck1", "toan11-de3-ck1", "toan11-de4-ck1"], PANEL=PANEL_TOAN11_CK1, LN=LN_T11, EXTRA=EXTRA_TOAN11_CK1, SCORE_NOTE=NOTE_4PHAN)]
+              sets=["toan11-de1-ck1", "toan11-de2-ck1", "toan11-de3-ck1", "toan11-de4-ck1"], PANEL=PANEL_TOAN11_CK1, LN=LN_T11, EXTRA=EXTRA_TOAN11_CK1, SCORE_NOTE=NOTE_4PHAN)]
 
 def w(path, s):
     os.makedirs(os.path.dirname(R + path), exist_ok=True); open(R + path, "w", encoding="utf-8").write(s)
