@@ -11,7 +11,8 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 | `/lop8/toan/ck1/` | Toán 8 – Cuối HK1 |
 | `/lop10/toan/ck1/` | Toán 10 – Cuối HK1 (Đề 1–4) |
 | `/lop11/toan/ck1/` | Toán 11 – Cuối HK1 (Đề 1–4) |
-| `/lop12/toan/ck1/` | Toán 12 – Cuối HK1 |
+| `/lop12/toan/ck1/` | Toán 12 – Cuối HK1 (luyện theo dạng, làm riêng) |
+| `/lop12/toan/ck1/de/` | Toán 12 – Cuối HK1 (Đề 1–4) |
 
 - `/lop8/`, `/lop12/toan/` và repo `ontap-toan12` giữ lại để chuyển hướng các link cũ.
 - Thêm trang cho đợt mới: thêm `{ url, mo }` vào mục `trang` của môn trong mảng `LOP` ở `index.html`.

@@ -59,6 +59,12 @@ EXTRA_TOAN11_CK1 = matrix("Bài kiểm tra gồm 4 phần: trắc nghiệm nhi�
    ("Phần IV. Tự luận", ["(1 điểm) Tính giới hạn hàm số dạng cơ bản.", "(2 điểm) a) Chứng minh đường thẳng song song với mặt phẳng; b) (Vận dụng) Chứng minh mặt phẳng song song với mặt phẳng."])])
 NOTE_DEFAULT = "Đáp án và lời giải đã được kiểm tra. Điểm thi thử: mỗi câu trắc nghiệm và mỗi câu Đúng/Sai có cùng số điểm; câu Đúng/Sai chấm theo số ý đúng (1 ý: 10%, 2 ý: 25%, 3 ý: 50%, 4 ý: 100%). Phần tự luận em tự chấm theo lời giải."
 NOTE_4PHAN = "Đáp án và lời giải đã được kiểm tra. Thang điểm như đề thật: trắc nghiệm 0,25 điểm/câu; Đúng/Sai 1 điểm/câu, chấm theo số ý đúng (1 ý: 0,1 · 2 ý: 0,25 · 3 ý: 0,5 · 4 ý: 1 điểm); trả lời ngắn 0,5 điểm/câu. Máy chấm 7 điểm trắc nghiệm, phần tự luận (3 điểm) em tự chấm theo lời giải."
+NOTE_3PHAN = "Đáp án và lời giải đã được kiểm tra. Thang điểm 10: trắc nghiệm 0,25 điểm/câu; Đúng/Sai 1 điểm/câu, chấm theo số ý đúng (1 ý: 0,1 · 2 ý: 0,25 · 3 ý: 0,5 · 4 ý: 1 điểm); trả lời ngắn 0,5 điểm/câu."
+PANEL_TOAN12_CK1 = bars("📊 Cấu trúc bài kiểm tra cuối HK1", "Làm bài 90 phút · thang điểm 10",
+    [("Ứng dụng đạo hàm, khảo sát hàm số", "5,0đ", 50, G1), ("Vectơ và tọa độ trong không gian", "2,75đ", 27.5, G2), ("Mẫu số liệu ghép nhóm", "2,25đ", 22.5, G3)],
+    [("3đ", "12 câu TN"), ("4đ", "4 câu Đ/S"), ("3đ", "6 câu TLN")]).replace("repeat(4,1fr)", "repeat(3,1fr)")
+EXTRA_TOAN12_CK1 = '<div class="glass panel" style="margin-top:22px"><h3 style="margin:0 0 6px">🎯 Muốn luyện thêm từng dạng?</h3><p style="color:var(--mut)">Trang luyện theo dạng tự đổi số liệu sau mỗi câu, em làm bao nhiêu câu cũng được.</p><a class="btn pri" href="../">Vào trang luyện theo dạng</a></div>'
+LN_T12 = ["Tân binh", "Thợ săn cực trị", "Người vẽ đồ thị", "Cao thủ tiệm cận", "Bậc thầy tối ưu", "Hiệp sĩ Oxyz", "Thám tử số liệu", "Chuyên gia Toán 12", "Nhà toán học nhí", "Huyền thoại lớp 12"]
 LN_T10 = ["Tân binh", "Thợ đo sai số", "Người săn vectơ", "Cao thủ quy tắc hình bình hành", "Hiệp sĩ tọa độ", "Bậc thầy tích vô hướng", "Thám tử số liệu", "Chuyên gia Toán 10", "Nhà toán học nhí", "Huyền thoại lớp 10"]
 LN_T11 = ["Tân binh", "Thợ săn cấp số nhân", "Người đọc số liệu", "Chiến binh giới hạn", "Cao thủ liên tục", "Hiệp sĩ song song", "Bậc thầy hình hộp", "Chuyên gia Toán 11", "Nhà toán học nhí", "Huyền thoại lớp 11"]
 PAGES = [dict(lop="8", mon="khtn", dot="ck1", MON_NAME="Khoa học tự nhiên 8", MON_SHORT="KHTN 8", MON_EMOJI="🔬",
@@ -68,7 +74,10 @@ PAGES = [dict(lop="8", mon="khtn", dot="ck1", MON_NAME="Khoa học tự nhiên 8
          dict(lop="10", mon="toan", dot="ck1", MON_NAME="Toán 10", MON_SHORT="Toán 10", MON_EMOJI="📐",
               sets=["toan10-de1-ck1", "toan10-de2-ck1", "toan10-de3-ck1", "toan10-de4-ck1"], PANEL=PANEL_TOAN10_CK1, LN=LN_T10, EXTRA=EXTRA_TOAN10_CK1, SCORE_NOTE=NOTE_4PHAN),
          dict(lop="11", mon="toan", dot="ck1", MON_NAME="Toán 11", MON_SHORT="Toán 11", MON_EMOJI="∞",
-              sets=["toan11-de1-ck1", "toan11-de2-ck1", "toan11-de3-ck1", "toan11-de4-ck1"], PANEL=PANEL_TOAN11_CK1, LN=LN_T11, EXTRA=EXTRA_TOAN11_CK1, SCORE_NOTE=NOTE_4PHAN)]
+              sets=["toan11-de1-ck1", "toan11-de2-ck1", "toan11-de3-ck1", "toan11-de4-ck1"], PANEL=PANEL_TOAN11_CK1, LN=LN_T11, EXTRA=EXTRA_TOAN11_CK1, SCORE_NOTE=NOTE_4PHAN),
+         # Trang bo de lop 12 nam trong thu muc con; lop12/toan/ck1/ la trang luyen theo dang, lam rieng
+         dict(lop="12", mon="toan", dot="ck1", path="lop12/toan/ck1/de/", MON_NAME="Toán 12", MON_SHORT="Toán 12", MON_EMOJI="∂",
+              sets=["toan12-de1-ck1", "toan12-de2-ck1", "toan12-de3-ck1", "toan12-de4-ck1"], PANEL=PANEL_TOAN12_CK1, LN=LN_T12, EXTRA=EXTRA_TOAN12_CK1, SCORE_NOTE=NOTE_3PHAN)]
 
 def w(path, s):
     os.makedirs(os.path.dirname(R + path), exist_ok=True); open(R + path, "w", encoding="utf-8").write(s)
@@ -85,7 +94,7 @@ w("index.html", open(W + "menu_tpl.html", encoding="utf-8").read().replace("/*T1
 # 2. Trang lop/mon/dot
 tpl = open(W + "page_tpl.html", encoding="utf-8").read()
 for p in PAGES:
-    path = f"lop{p['lop']}/{p['mon']}/{p['dot']}/"
+    path = p.get("path") or f"lop{p['lop']}/{p['mon']}/{p['dot']}/"
     sets = [s for s in SETS if s["id"] in p["sets"]]
     nq = sum(len(s["mc"]) + len(s["tf"]) + len(s.get("sa", [])) + len(s["es"]) for s in sets)
     p = dict(dict(EXTRA="", SCORE_NOTE=NOTE_DEFAULT), **p)
