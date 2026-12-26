@@ -1,9 +1,10 @@
 # Dung toan bo trang tu template: menu + trang (lop/mon/dot) + trang chuyen huong
-import json, os, re
+import importlib, json, os, re, sys
 import pathlib
 W = str(pathlib.Path(__file__).parent) + "/"; R = str(pathlib.Path(__file__).parent.parent) + "/"
 css = open(W + "t12.css", encoding="utf-8").read()
 SETS = json.load(open(W + "sets.json", encoding="utf-8"))
+sys.dont_write_bytecode = True; sys.path[:0] = [W, W + "bai"]
 DOT = {"gk1": ("Giữa Học kì I", "Giữa HK1"), "ck1": ("Cuối Học kì I", "Cuối HK1"), "gk2": ("Giữa Học kì II", "Giữa HK2"),
        "ck2": ("Cuối Học kì II", "Cuối HK2"), "thpt": ("Thi tốt nghiệp THPT", "Thi TN THPT")}
 PANEL_KHTN8_CK1 = '''      <h3>📚 Nội dung ôn tập</h3>
@@ -79,6 +80,26 @@ PAGES = [dict(lop="8", mon="khtn", dot="ck1", MON_NAME="Khoa học tự nhiên 8
          dict(lop="12", mon="toan", dot="ck1", path="lop12/toan/ck1/de/", MON_NAME="Toán 12", MON_SHORT="Toán 12", MON_EMOJI="∂",
               sets=["toan12-de1-ck1", "toan12-de2-ck1", "toan12-de3-ck1", "toan12-de4-ck1"], PANEL=PANEL_TOAN12_CK1, LN=LN_T12, EXTRA=EXTRA_TOAN12_CK1, SCORE_NOTE=NOTE_3PHAN)]
 
+# Trang theo bai hoc: noi dung (PHIEU, BAI_TAP) nam trong _src/bai/<module>.py, hinh mach dien ve bang _src/mach.py
+def struct(rows):
+    return '      <h3>📚 Trong bài này</h3>\n      <div class="struct" style="margin-top:12px">' + "".join(f'<div class="row"><div class="ic" style="background:{c}">{i}</div><div><b>{t}</b><small>{d}</small></div></div>' for i, c, t, d in rows) + "</div>"
+BAI = [dict(module="khtn8_bai22", lop="8", mon="khtn", so=22, ten="Mạch điện đơn giản", MON_NAME="Khoa học tự nhiên 8", MON_SHORT="KHTN 8", MON_EMOJI="🔌", LN=LN_KHTN,
+            PANEL=struct([("🔋", "rgba(139,92,246,.25)", "Mạch điện và sơ đồ mạch điện", "Kí hiệu các bộ phận, cách vẽ sơ đồ"), ("➡️", "rgba(34,211,238,.2)", "Chiều dòng điện", "Từ cực dương, qua dụng cụ điện, tới cực âm"),
+                          ("🛡️", "rgba(244,114,182,.22)", "Thiết bị trong mạch điện", "Cầu chì, cầu dao tự động, rơle, chuông điện")]))]
+for b in BAI:
+    m = importlib.import_module(b["module"]); SETS += m.BAI_TAP; n = f"Bài {b['so']}"
+    from mach import mach
+    thu = [mach(tren=[("den", 170, "")], duoi=[("pin", 110, ""), (k, 230, "")]) for k in ("ctmo", "ctdong")]
+    thu[1] = thu[1].replace('</svg>', '<circle cx="170" cy="45" r="30" fill="#facc15" opacity=".4"/></svg>').replace('<circle r="14" ', '<circle r="14" style="fill:#fde047" ')
+    data = json.dumps(dict(key=m.KEY, muc=m.PHIEU, thu=thu), ensure_ascii=False).replace("<", "\\u003c")
+    PAGES.append(dict(b, dot=f"bai{b['so']}", DOT=(b["ten"], n), sets=[s["id"] for s in m.BAI_TAP], TITLE=f"{n}. {b['ten']} – {b['MON_SHORT']}", TITLE_FOOT=f"{n}. {b['ten']} · {b['MON_NAME']}",
+        DESC=f"{n}. {b['ten']} – {b['MON_NAME']} (Kết nối tri thức): phiếu học tập và bài tập có lời giải.", H1=f'{n}. <span class="gt">{b["ten"]}</span>',
+        LEAD="Làm phiếu học tập trước để nắm kiến thức, rồi luyện bài tập có lời giải.", TAB_DE="Bài tập", TEN_BO="bộ bài tập", MENU_FOOT="chọn bài khác",
+        CTA_DE='        <button class="btn pri" data-go="phieu">📝 Làm phiếu học tập</button>\n        <button class="btn" data-go="khtn">📚 Làm bài tập</button>',
+        TAB_PHIEU='    <button class="tab" data-v="phieu">📝 Phiếu học tập</button>\n', CSS_THEM=open(W + "phieu.css", encoding="utf-8").read(),
+        PHIEU=f'<section class="view" id="v-phieu">\n  <div class="sec-h"><div><h2>📝 Phiếu học tập {n}</h2><p>Bài làm tự lưu trên máy này. Em làm xong mỗi phần rồi mới mở đáp án nhé.</p></div></div>\n  <div id="phieuRoot"></div>\n  <div class="cta"><button class="btn pri" data-go="khtn">Làm xong rồi, sang bài tập →</button></div>\n</section>\n<script type="application/json" id="phieuData">{data}</script>\n\n',
+        JS_PHIEU=open(W + "phieu.js", encoding="utf-8").read() + "\n", HASH_THEM=', "phieu"', MO_DAU=' else go("phieu");'))
+
 def w(path, s):
     os.makedirs(os.path.dirname(R + path), exist_ok=True); open(R + path, "w", encoding="utf-8").write(s)
 
@@ -97,9 +118,14 @@ for p in PAGES:
     path = p.get("path") or f"lop{p['lop']}/{p['mon']}/{p['dot']}/"
     sets = [s for s in SETS if s["id"] in p["sets"]]
     nq = sum(len(s["mc"]) + len(s["tf"]) + len(s.get("sa", [])) + len(s["es"]) for s in sets)
-    p = dict(dict(EXTRA="", SCORE_NOTE=NOTE_DEFAULT), **p)
-    v = dict(p, LOP=p["lop"], MON=p["mon"], ROOT="../" * path.count("/"), DOT_NAME=DOT[p["dot"]][0], DOT_SHORT=DOT[p["dot"]][1],
-             LN=json.dumps(p["LN"], ensure_ascii=False), CHIPS=f'<span class="chip"><b>{len(sets)}</b> bộ đề</span><span class="chip"><b>{nq}</b> câu hỏi có lời giải</span><span class="chip">Thi thử có <b>bấm giờ</b></span>')
+    dn, ds = p.get("DOT") or DOT[p["dot"]]
+    p = dict(dict(EXTRA="", SCORE_NOTE=NOTE_DEFAULT, TITLE=f"Ôn tập {ds} – {p['MON_NAME']}", TITLE_FOOT=f"Ôn tập {ds} · {p['MON_NAME']}",
+        DESC=f"Ôn tập {dn} – {p['MON_NAME']} (Kết nối tri thức): luyện từng câu, thi thử có bấm giờ, xem lời giải, lưu kết quả.",
+        H1=f'Ôn tập <span class="gt">{dn}</span><br>{p["MON_NAME"]}', LEAD="Sách Kết nối tri thức với cuộc sống. Luyện từng câu có lời giải, thi thử có bấm giờ, nộp bài là biết điểm ngay.",
+        CTA_DE='        <button class="btn pri" data-go="khtn">📚 Vào bộ đề</button>', TAB_DE="Bộ đề", TEN_BO="bộ đề", MENU_FOOT="chọn đợt ôn tập khác",
+        TAB_PHIEU="", CSS_THEM="", PHIEU="", JS_PHIEU="", HASH_THEM="", MO_DAU=""), **p)
+    v = dict(p, LOP=p["lop"], MON=p["mon"], ROOT="../" * path.count("/"), DOT_NAME=dn, DOT_SHORT=ds,
+             LN=json.dumps(p["LN"], ensure_ascii=False), CHIPS=f'<span class="chip"><b>{len(sets)}</b> {p["TEN_BO"]}</span><span class="chip"><b>{nq}</b> câu hỏi có lời giải</span><span class="chip">Thi thử có <b>bấm giờ</b></span>')
     s = tpl.replace("/*T12CSS*/", css).replace("/*SETS*/", json.dumps(sets, ensure_ascii=False).replace("<", "\\u003c"))
     s = re.sub(r"\{\{(\w+)\}\}", lambda m: str(v[m.group(1)]), s)
     assert "{{" not in s, (p["lop"], s[s.find("{{")-80:s.find("{{")+40])

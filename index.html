@@ -67,6 +67,10 @@
 <div class="step"><div class="n">3</div><h2 id="dotTitle">Chọn đợt ôn tập</h2></div>
 <div class="dots" id="dots"></div>
 <p class="hint2" id="dotHint"></p>
+<div id="baiBox" hidden>
+<div class="step"><div class="n">📖</div><h2 id="baiTitle">Học theo bài</h2></div>
+<div class="dots" id="bais"></div>
+</div>
 <p style="height:40px"></p>
 </main>
 
@@ -79,6 +83,7 @@
 "use strict";
 /* ====== DANH MUC: LOP → MON → DOT ======
    Them trang moi: them { url, mo } vao "trang" cua mon, voi khoa la ma dot (gk1, ck1, gk2, ck2, thpt).
+   Trang theo bai hoc: them { url, ten, mo } vao "bai" cua mon.
    Them lop/mon: them vao LOP. Dot nao chua co trang thi hien "Sắp có". */
 const DOTS = [
   { id: "gk1", ten: "Giữa Học kì I", thang: [8, 9, 10] },
@@ -90,7 +95,8 @@ const DOTS = [
 const LOP = [
   { lop: "8", ten: "Lớp 8", g: "linear-gradient(120deg,#22d3ee,#8b5cf6)", mon: [
     { id: "khtn", ten: "Khoa học tự nhiên 8", em: "🔬", nen: "linear-gradient(135deg,#0891b2,#7c3aed)",
-      trang: { ck1: { url: "lop8/khtn/ck1/", mo: "3 bộ đề · luyện từng câu · thi thử" } } },
+      trang: { ck1: { url: "lop8/khtn/ck1/", mo: "3 bộ đề · luyện từng câu · thi thử" } },
+      bai: [{ url: "lop8/khtn/bai22/", ten: "Bài 22. Mạch điện đơn giản", mo: "Phiếu học tập · bài tập có lời giải" }] },
     { id: "toan", ten: "Toán 8", em: "📐", nen: "linear-gradient(135deg,#059669,#0891b2)",
       trang: { ck1: { url: "lop8/toan/ck1/", mo: "8 bộ đề · luyện theo chương · thi thử" } } }
   ]},
@@ -141,6 +147,9 @@ function draw() {
     return p ? `<a class="ep${isNow ? " now" : ""}" href="${esc(p.url)}">${isNow ? '<span class="now-tag">Đang ôn</span>' : ""}<b>${esc(d.ten)}</b><small>${esc(p.mo)}</small></a>`
              : `<div class="ep soon"><b>${esc(d.ten)}</b><small>Sắp có</small></div>`;
   }).join("") : "";
+  const bs = (m && m.bai) || [];
+  $("#baiBox").hidden = !bs.length; $("#baiTitle").textContent = m ? `Học theo bài — ${m.ten}` : "Học theo bài";
+  $("#bais").innerHTML = bs.map(b => `<a class="ep" href="${esc(b.url)}"><b>${esc(b.ten)}</b><small>${esc(b.mo)}</small></a>`).join("");
   $("#dotHint").textContent = m ? "" : l ? "Chọn môn ở bước 2 để xem các đợt ôn tập." : "";
 }
 $("#grades").addEventListener("click", e => {

@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Ôn tập {{DOT_SHORT}} – {{MON_NAME}} | Cô Trần Thy Trân</title>
-<meta name="description" content="Ôn tập {{DOT_NAME}} – {{MON_NAME}} (Kết nối tri thức): luyện từng câu, thi thử có bấm giờ, xem lời giải, lưu kết quả.">
+<title>{{TITLE}} | Cô Trần Thy Trân</title>
+<meta name="description" content="{{DESC}}">
 <meta name="theme-color" content="#070b1a">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%2322d3ee'/><text x='50' y='70' font-size='60' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>8</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -29,7 +29,7 @@
 .lookup input.cls{width:100px}
 .opt .tx{flex:1}
 @media (max-width:760px){.exbar{top:104px}}
-</style>
+{{CSS_THEM}}</style>
 </head>
 <body>
 <noscript><div style="padding:20px;background:#fde68a;color:#111">Trang cần bật JavaScript để chạy.</div></noscript>
@@ -37,7 +37,7 @@
 <header class="top"><div class="wrap">
   <a class="brand" href="{{ROOT}}#lop{{LOP}}-{{MON}}" title="Về Menu chính" style="color:inherit;text-decoration:none"><div class="logo">{{LOP}}</div><div>{{MON_SHORT}} · Cô Thy Trân<small>🏠 Menu · {{DOT_SHORT}}</small></div></a>
   <nav class="tabs" id="tabs">
-    <button class="tab on" data-v="khtn">📚 Bộ đề</button>
+{{TAB_PHIEU}}    <button class="tab on" data-v="khtn">📚 {{TAB_DE}}</button>
     <button class="tab" data-v="kq">📈 Kết quả</button>
   </nav>
   <div class="xp" id="xpPill" title="Cấp độ của em"><div class="lvl" id="lvlRing"><span id="lvlNum">1</span></div><span id="xpTxt">0 XP</span></div>
@@ -48,11 +48,11 @@
   <div class="hero-grid">
     <div>
       <span class="badge"><span class="dot"></span>Lớp học của cô Trần Thy Trân · THPT Phước Kiển</span>
-      <h1 class="big">Ôn tập <span class="gt">{{DOT_NAME}}</span><br>{{MON_NAME}}</h1>
-      <p class="lead">Sách Kết nối tri thức với cuộc sống. Luyện từng câu có lời giải, thi thử có bấm giờ, nộp bài là biết điểm ngay.</p>
+      <h1 class="big">{{H1}}</h1>
+      <p class="lead">{{LEAD}}</p>
       <div class="hello"><input id="inName" placeholder="Họ và tên của em" autocomplete="name"><input id="inCls" class="cls" placeholder="Lớp ({{LOP}}A1)"></div>
       <div class="cta">
-        <button class="btn pri" data-go="khtn">📚 Vào bộ đề</button>
+{{CTA_DE}}
         <button class="btn" data-go="kq">📈 Xem kết quả của em</button>
       </div>
       <div class="chips">{{CHIPS}}</div>
@@ -64,8 +64,8 @@
   </div>
 </section>
 
-<section class="view on" id="v-khtn">
-  <div class="sec-h"><div><h2>{{MON_EMOJI}} {{MON_NAME}} · {{DOT_NAME}}</h2><p>Chọn bộ đề → <b>Luyện từng câu</b> (kiểm tra ngay, xem lời giải) hoặc <b>Thi thử</b> (bấm giờ, nộp bài chấm điểm).</p></div></div>
+{{PHIEU}}<section class="view on" id="v-khtn">
+  <div class="sec-h"><div><h2>{{MON_EMOJI}} {{MON_NAME}} · {{DOT_NAME}}</h2><p>Chọn {{TEN_BO}} → <b>Luyện từng câu</b> (kiểm tra ngay, xem lời giải) hoặc <b>Thi thử</b> (bấm giờ, nộp bài chấm điểm).</p></div></div>
   <div id="setList"></div>
 {{EXTRA}}
 </section>
@@ -87,8 +87,8 @@
 </main>
 
 <footer><div class="wrap">
-  <p><b>Ôn tập {{DOT_SHORT}} · {{MON_NAME}}</b> — dành cho học sinh lớp {{LOP}} của cô <b>Trần Thy Trân</b>, Trường THPT Phước Kiển. Sách giáo khoa <i>Kết nối tri thức với cuộc sống</i>.</p>
-  <p>{{SCORE_NOTE}} <a href="{{ROOT}}#lop{{LOP}}-{{MON}}">🏠 Về Menu (chọn đợt ôn tập khác)</a></p>
+  <p><b>{{TITLE_FOOT}}</b> — dành cho học sinh lớp {{LOP}} của cô <b>Trần Thy Trân</b>, Trường THPT Phước Kiển. Sách giáo khoa <i>Kết nối tri thức với cuộc sống</i>.</p>
+  <p>{{SCORE_NOTE}} <a href="{{ROOT}}#lop{{LOP}}-{{MON}}">🏠 Về Menu ({{MENU_FOOT}})</a></p>
 </div></footer>
 
 <div class="sheet" id="sheet"><div class="box">
@@ -343,10 +343,10 @@ $("#lkGo").onclick = async () => {
   } catch (e) { out.innerHTML = `<p class="syncnote">Không kết nối được bảng điểm. Em thử lại sau nhé.</p>`; }
 };
 
-/* ---- khoi dong ---- */
+{{JS_PHIEU}}/* ---- khoi dong ---- */
 $$(".bar .fl").forEach(f => f.style.width = f.dataset.w + "%");
 drawMe(); drawSets();
-const h0 = location.hash.slice(1); if (["khtn", "kq"].includes(h0)) go(h0);
+const h0 = location.hash.slice(1); if (["khtn", "kq"{{HASH_THEM}}].includes(h0)) go(h0);{{MO_DAU}}
 window.addEventListener("beforeunload", e => { if (examLive()) { e.preventDefault(); e.returnValue = ""; } });
 }();
 </script>
