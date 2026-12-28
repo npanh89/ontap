@@ -21,6 +21,8 @@
 .modes{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin-top:10px}
 .qcard .verdict{display:block}
 .esnote{font-size:14px;color:var(--mut);margin-top:8px}
+.ph-ta{width:100%;margin-top:12px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:rgba(255,255,255,.07);color:#fff;font:inherit;resize:vertical}
+.ph-ta:focus-visible{outline:3px solid var(--c);outline-offset:2px}.ph-ta[readonly]{opacity:.8}
 .kq-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}@media (max-width:820px){.kq-grid{grid-template-columns:1fr}}
 .res-tb td.n{text-align:right;white-space:nowrap}
 .syncnote{font-size:13px;color:var(--mut);margin-top:10px}
@@ -156,6 +158,43 @@ $("#inName").value = st.name; $("#inCls").value = st.cls;
 $("#inName").oninput = e => { st.name = e.target.value.trim(); save(); };
 $("#inCls").oninput = e => { st.cls = e.target.value.trim(); save(); };
 
+const coTen = viec => { if (st.name && st.cls) return true; toast(`Em nhập họ tên và lớp ở đầu trang trước khi ${viec} nhé`); window.scrollTo({ top: 0, behavior: "smooth" }); $(st.name ? "#inCls" : "#inName").focus(); return false; };
+
+/* ---- Nop bai lam (chu go) cho co ----
+   Bai nam trong hang cho tren may cho den khi Apps Script tra ve dung ma nop, nen mat mang hay script chua cap nhat cung khong mat bai.
+   Moi lan nop co mot ma rieng: gui lai nhieu lan thi bang van chi ghi mot lan. */
+const QKEY = "ontap_cho_nop", TEN_BAI = "Cuối HK1. Cuối Học kì I";
+const docCho = () => { try { const q = JSON.parse(localStorage.getItem(QKEY)); return Array.isArray(q) ? q : []; } catch (e) { return []; } };
+const ghiCho = q => { try { localStorage.setItem(QKEY, JSON.stringify(q)); return true; } catch (e) { return false; } };
+const chuThuong = h => { const d = new DOMParser().parseFromString(h, "text/html"); $$("svg", d).forEach(x => x.remove()); $$("br,p,div", d).forEach(x => x.after(" ")); return d.body.textContent.replace(/\s+/g, " ").trim(); };
+let veNop = () => {};
+async function guiBai(b) {
+  const ctl = new AbortController(), tm = setTimeout(() => ctl.abort(), 45000);
+  let ok = false;
+  try { const r = await fetch(SHEET_URL, { method: "POST", body: JSON.stringify(b), signal: ctl.signal }), j = await r.json(); ok = j.ok === true && j.ma === b.ma; } catch (e) {}
+  clearTimeout(tm);
+  if (ok) ghiCho(docCho().filter(x => x.ma !== b.ma));
+  return ok;
+}
+/* b: { set, title, phan, cau: [{ id, de, tl, may }] } */
+async function nopBai(b) {
+  b = { loai: "bailam", ma: Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 10), at: Date.now(), name: st.name, cls: st.cls, subj: "toan", dot: "Cuối HK1", ...b };
+  const giu = ghiCho([...docCho(), b].slice(-30));
+  return { b, giu, ok: await guiBai(b) };
+}
+async function guiLai() {
+  if (!SHEET_URL) return;
+  let n = 0; for (const b of docCho()) if (await guiBai(b)) n++;
+  if (n) { toast("✔ Đã gửi cho cô bài làm còn chờ trên máy này"); veNop(); }
+}
+function baoNop(x, { b, giu, ok }) {
+  x.textContent = ok ? `✔ ${b.phan} đã nộp cho cô.` : `${b.phan} chưa nộp được. ` + (giu ? "Bài vẫn giữ trên máy này và sẽ tự gửi lại khi em mở lại trang. " : "") + "Nếu cần gấp, em sao chép rồi gửi cô qua Zalo.";
+  if (ok) return;
+  const c = el("button", "btn sm", "📋 Sao chép bài làm"), txt = `${b.name} – ${b.cls} – ${b.title}\n\n` + b.cau.map(k => `${k.de}\n→ ${k.tl}`).join("\n\n");
+  c.style.marginLeft = "8px"; c.onclick = async () => { try { await navigator.clipboard.writeText(txt); toast("Đã sao chép, em dán gửi cô qua Zalo nhé"); } catch (e) { modal("Bài làm của em", txt, [["Đóng", "pri"]]); } };
+  x.appendChild(c);
+}
+
 /* ---- dieu huong ---- */
 function go(v) {
   $$(".tab").forEach(t => t.classList.toggle("on", t.dataset.v === v || (v === "thi" && t.dataset.v === "khtn")));
@@ -215,10 +254,14 @@ function qNode(q, onChange) {
     const t = el("div", "tlnbox", '<input inputmode="decimal" autocomplete="off" placeholder="Nhập đáp số">' + (d.unit ? ` <span class="unit">${d.unit}</span>` : ""));
     box.appendChild(t); box.appendChild(el("div", "hint", "Ghi số thập phân bằng dấu phẩy hoặc dấu chấm, ví dụ 2,25 hoặc −3."));
     $("input", t).addEventListener("input", () => onChange && onChange());
-  } else box.appendChild(el("div", "esnote", "✍️ Làm ra giấy, sau đó xem lời giải để tự chấm."));
+  } else if (onChange && SHEET_URL) {
+    const t = el("textarea", "ph-ta"); t.rows = 6; t.maxLength = 3000; t.placeholder = "Gõ bài làm của em…"; t.setAttribute("aria-label", `Bài làm câu ${q.n}`); box.appendChild(t);
+    box.appendChild(el("div", "esnote", "✍️ Bài gõ ở đây được gửi cho cô khi em nộp bài. Câu cần vẽ hình thì em vẽ ra giấy."));
+  } else box.appendChild(el("div", "esnote", "✍️ Làm ra giấy, sau đó xem lời giải để tự chấm." + (SHEET_URL ? " Muốn gửi bài cho cô, em làm ở phần Thi thử." : "")));
   const ver = el("div", "verdict"), sol = el("div", "sol hidden"); box.append(ver, sol);
   return {
     node: box, q,
+    text() { const t = $(".ph-ta", box); return t ? t.value.trim() : ""; },
     answered() { return q.t === "mc" ? pick != null : q.t === "tf" ? picks.filter(x => x != null).length : q.t === "sa" ? $("input", box).value.trim() !== "" : 0; },
     grade() { // diem cua cau (0..1), so y dung
       if (q.t === "mc") return { pts: pick === d.a ? 1 : 0, ok: pick === d.a };
@@ -241,7 +284,7 @@ function qNode(q, onChange) {
         const ok = this.grade().ok, inp = $("input", box); inp.disabled = true; $(".tlnbox", box).classList.add(ok ? "right" : "wrong");
         ver.className = "verdict " + (ok ? "ok" : "no"); ver.textContent = ok ? "✔ Chính xác!" : `✘ Chưa đúng. Đáp số: ${vn(d.a)}${d.unit ? " " + d.unit : ""}`;
         sol.innerHTML = `<h5>Lời giải</h5>${d.e}`;
-      } else { ver.className = "verdict"; sol.innerHTML = `<h5>Hướng dẫn giải</h5>${d.e}`; }
+      } else { const t = $(".ph-ta", box); if (t) t.readOnly = true; ver.className = "verdict"; sol.innerHTML = `<h5>Hướng dẫn giải</h5>${d.e}`; }
       sol.classList.remove("hidden"); math(box);
     },
     showSol() { sol.innerHTML = q.t === "mc" || q.t === "sa" ? `<h5>Lời giải</h5>${d.e}` : q.t === "tf" ? `<h5>Lời giải</h5>` + d.s.map((s, j) => `<div><b>${"abcd"[j]})</b> ${s.e}</div>`).join("") : `<h5>Hướng dẫn giải</h5>${d.e}`; sol.classList.remove("hidden"); math(sol); }
@@ -275,14 +318,14 @@ let E = null;
 const examLive = () => E && !E.done;
 function confirmLeave(fn) { modal("Đang thi dở", "Rời khỏi bài thi thì bài làm sẽ bị hủy. Em chắc chứ?", [["Ở lại làm tiếp", "pri"], ["Hủy bài thi", "", () => { clearInterval(E.tm); E = null; fn(); }]]); return false; }
 function startExam(s) {
-  if (!st.name || !st.cls) { toast("Em nhập họ tên và lớp ở đầu trang trước khi thi nhé"); window.scrollTo({ top: 0, behavior: "smooth" }); $(st.name ? "#inCls" : "#inName").focus(); return; }
+  if (!coTen("thi")) return;
   const mins = s.time || TIME_MIN[s.id] || 45, list = flat(s), R = $("#examRoot"); R.innerHTML = "";
   E = { s, list, nodes: [], t0: Date.now(), end: Date.now() + mins * 60000, done: false };
   const bar = el("div", "exbar", `<div class="timer" id="tmr">${mins}:00</div><div class="pg"><span id="pgTxt"></span><div class="tr"><i id="pgBar" style="width:0"></i></div></div><button class="btn sm pri" id="btnSubmit">Nộp bài</button>`);
   R.appendChild(el("div", "sec-h", `<div><h2>⏱️ ${esc(s.title)}</h2><p>${esc(st.name)} · ${esc(st.cls)} — ${mins} phút. Hết giờ bài sẽ tự nộp.</p></div>`));
   R.appendChild(bar);
   const nav = el("div", "nav-grid"); R.appendChild(nav);
-  const parts = { mc: ["Trắc nghiệm", "Chọn một phương án đúng"], tf: ["Đúng / Sai", "Mỗi ý chọn Đ hoặc S"], sa: ["Trả lời ngắn", "Ghi đáp số vào ô"], es: ["Tự luận", "Làm ra giấy, nộp bài xong xem lời giải để tự chấm"] };
+  const parts = { mc: ["Trắc nghiệm", "Chọn một phương án đúng"], tf: ["Đúng / Sai", "Mỗi ý chọn Đ hoặc S"], sa: ["Trả lời ngắn", "Ghi đáp số vào ô"], es: ["Tự luận", SHEET_URL ? "Gõ vào ô để gửi cho cô, nộp xong xem lời giải" : "Làm ra giấy, nộp bài xong xem lời giải để tự chấm"] };
   let last = "", pn = 0;
   list.forEach(q => {
     if (q.t !== last) { last = q.t; pn++; const w = s.w ? (q.t === "es" ? s.w.es : s.w[q.t] * list.filter(x => x.t === q.t).length) : 0;
@@ -318,13 +361,18 @@ function finish(auto) {
   st.hist.push(a); st.hist = st.hist.slice(-200); addXP(Math.round(r10 * 10));
   const msg = r10 >= 9 ? ["🏆", "Xuất sắc!"] : r10 >= 8 ? ["🌟", "Rất tốt! Xem lại vài câu sai là lên 9+"] : r10 >= 6.5 ? ["👍", "Khá lắm! Ôn lại các câu sai nhé"] : r10 >= 5 ? ["🚀", "Đạt rồi! Cố thêm chút nữa nhé"] : ["📚", "Luyện từng câu phần cơ bản trước rồi thi lại nhé"];
   const R = $("#examRoot"), res = el("div", "result", `<div class="bigring" style="--p:${r10 * 10}"><div><b>${vn(score)}</b><small>/ ${vn(max)} điểm</small></div></div><div><h3>${msg[0]} ${esc(st.name)} ơi, ${msg[1]}</h3><p class="rk">${auto ? "⏰ Hết giờ — bài đã được nộp tự động. " : ""}Thời gian làm bài ${Math.max(1, Math.round(secs / 60))} phút${wrong.length ? " · Câu cần xem lại: " + wrong.join(", ") : ""}</p>
-    <div class="bk"><div>Trắc nghiệm<b>${mcC}/${s.mc.length} câu</b></div><div>Đúng / Sai (quy đổi)<b>${vn(a.tf[0])}/${s.tf.length}</b></div>${a.sa ? `<div>Trả lời ngắn<b>${saC}/${a.sa[1]} câu</b></div>` : ""}${s.es.length ? `<div>Tự luận<b>${s.w ? vn(s.w.es) + "đ · tự chấm" : "Tự chấm"}</b></div>` : ""}</div>${s.w && s.es.length ? `<p class="rk" style="margin-top:10px">Điểm trên máy là phần trắc nghiệm (tối đa ${vn(max)} điểm). Em tự chấm phần tự luận theo lời giải rồi cộng vào.</p>` : ""}<p class="syncnote" id="sendSt">${SHEET_URL ? "Đang gửi kết quả cho cô…" : "Kết quả đã lưu trên máy này (xem ở mục 📈 Kết quả)."}</p>
+    <div class="bk"><div>Trắc nghiệm<b>${mcC}/${s.mc.length} câu</b></div><div>Đúng / Sai (quy đổi)<b>${vn(a.tf[0])}/${s.tf.length}</b></div>${a.sa ? `<div>Trả lời ngắn<b>${saC}/${a.sa[1]} câu</b></div>` : ""}${s.es.length ? `<div>Tự luận<b>${s.w ? vn(s.w.es) + "đ · tự chấm" : "Tự chấm"}</b></div>` : ""}</div>${s.w && s.es.length ? `<p class="rk" style="margin-top:10px">Điểm trên máy là phần trắc nghiệm (tối đa ${vn(max)} điểm). Em tự chấm phần tự luận theo lời giải rồi cộng vào.</p>` : ""}<p class="syncnote" id="sendSt">${SHEET_URL ? "Đang gửi kết quả cho cô…" : "Kết quả đã lưu trên máy này (xem ở mục 📈 Kết quả)."}</p><p class="syncnote" id="esSt"></p>
     <div class="cta" style="margin-top:10px"><button class="btn sm" id="rAgain">🔁 Thi lại</button><button class="btn sm" id="rCopy">📋 Sao chép kết quả</button><button class="btn sm pri" id="rBack">Về danh sách đề</button></div></div>`);
   $(".exbar", R).remove(); R.insertBefore(res, R.children[1]);
   $("#rAgain").onclick = () => startExam(s); $("#rBack").onclick = () => { E = null; go("khtn"); window.scrollTo({ top: $("#v-khtn").offsetTop - 80 }); };
   const txt = `${a.name} – ${a.cls} – ${a.title}: ${vn(score)}${s.w ? "/" + vn(max) : ""} điểm (TN ${mcC}/${s.mc.length}, Đ/S ${vn(a.tf[0])}/${s.tf.length}${a.sa ? `, TLN ${saC}/${a.sa[1]}` : ""})${wrong.length ? " – câu sai: " + wrong.join(", ") : ""} – ${when(a.at)}`;
   $("#rCopy").onclick = async () => { try { await navigator.clipboard.writeText(txt); toast("Đã sao chép, em dán gửi cô qua Zalo nhé"); } catch (e) { modal("Kết quả của em", txt, [["Đóng", "pri"]]); } };
   window.scrollTo({ top: $("#v-thi").offsetTop - 70, behavior: "smooth" });
+  const es = SHEET_URL ? E.nodes.filter(x => x.q.t === "es" && x.text()) : [];
+  if (es.length) {
+    const x = $("#esSt", res); x.textContent = "Đang nộp bài tự luận…";
+    nopBai({ set: s.id, title: s.title, phan: "Tự luận", cau: es.map(k => ({ id: "c" + k.q.n, de: `Câu ${k.q.n}. ` + chuThuong(k.q.d.q), tl: k.text() })) }).then(r => baoNop(x, r));
+  }
   if (SHEET_URL) sendSheet(a).then(ok => { const x = $("#sendSt"); if (x) x.textContent = ok ? "✔ Đã gửi kết quả vào bảng điểm của cô." : "Chưa gửi được (mạng yếu?). Kết quả vẫn lưu trên máy — em bấm “Sao chép kết quả” gửi cô nhé."; });
 }
 async function sendSheet(a) {
@@ -354,7 +402,7 @@ $("#lkGo").onclick = async () => {
 
 /* ---- khoi dong ---- */
 $$(".bar .fl").forEach(f => f.style.width = f.dataset.w + "%");
-drawMe(); drawSets();
+drawMe(); drawSets(); guiLai();
 const h0 = location.hash.slice(1); if (["khtn", "kq"].includes(h0)) go(h0);
 window.addEventListener("beforeunload", e => { if (examLive()) { e.preventDefault(); e.returnValue = ""; } });
 }();

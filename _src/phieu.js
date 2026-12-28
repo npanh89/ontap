@@ -29,7 +29,7 @@ function drawPhieu() {
       l.onclick = () => { S.v = []; savePh(); sels.forEach(x => { x.value = ""; x.classList.remove("ok", "no"); }); ver.className = "verdict"; };
       bar.append(c, a, l);
     } else {
-      if (m.o) { const t = el("textarea", "ph-ta"); t.rows = 5; t.placeholder = "Viết câu trả lời của em…"; t.setAttribute("aria-label", m.ten); t.value = S.v[0] || ""; t.oninput = () => { S.v[0] = t.value; savePh(); }; box.appendChild(t); }
+      if (m.o) { const t = el("textarea", "ph-ta"); t.rows = 5; t.maxLength = 3000; t.placeholder = "Viết câu trả lời của em…"; t.setAttribute("aria-label", m.ten); t.value = S.v[0] || ""; t.oninput = () => { S.v[0] = t.value; savePh(); }; box.appendChild(t); }
       sol.innerHTML = `<h5>${m.o ? "Gợi ý trả lời" : "Hình mẫu"}</h5>${m.mau}`;
       const a = el("button", "btn sm", "💡 " + (m.nut || "Xem gợi ý trả lời"));
       a.onclick = () => { if (m.o && !(S.v[0] || "").trim()) return toast("Em viết thử câu trả lời trước nhé"); sol.classList.toggle("hidden"); };
@@ -43,4 +43,33 @@ function machThu() {
   const ve = () => { f.innerHTML = `<button class="ph-mach" aria-pressed="${on}" aria-label="Công tắc đang ${on ? "đóng, đèn sáng" : "mở, đèn tắt"}. Bấm để đổi.">${on ? PH.thu[1] : PH.thu[0]}<span>${on ? "💡 Công tắc đóng: đèn sáng" : "Công tắc mở: đèn tắt"} · bấm để ${on ? "mở" : "đóng"}</span></button>`; $("button", f).onclick = () => { on = !on; ve(); $("button", f).focus(); }; };
   ve(); return f;
 }
-drawPhieu();
+/* Nop ca phieu: cau chon gui kem ket qua may cham, cau viet gui nguyen van */
+function baiPhieu() {
+  return PH.muc.map(m => {
+    const S = ph[m.id] || { v: [] }, de = m.ten + (m.loai === "chon" ? "" : (/[?.!]$/.test(m.ten) ? " " : ". ") + chuThuong(m.de));
+    if (m.loai !== "chon") return m.o && (S.v[0] || "").trim() ? { id: m.id, de, tl: S.v[0].trim() } : null;
+    if (!m.dap.some((_, i) => S.v[i])) return null;
+    const dung = m.dap.filter((d, i) => S.v[i] === d).length;
+    return { id: m.id, de, tl: m.dap.map((d, i) => `${i + 1}) ${S.v[i] || "(trống)"}${S.v[i] && S.v[i] !== d ? " ✘" : ""}`).join("\n"), may: `${dung}/${m.dap.length} ô đúng${S.xem ? ", có mở đáp án" : ""}` };
+  }).filter(Boolean);
+}
+function drawNop() {
+  if (!SHEET_URL) return;
+  const box = el("div", "qcard ph", `<div class="qhead"><span class="qno">Nộp phiếu cho cô</span></div><div class="stem">Làm xong, em bấm nút bên dưới để cô xem và chấm. Sửa bài rồi thì em nộp lại được.</div>`);
+  const b = el("button", "btn pri", "📤 Nộp cho cô"), x = el("p", "syncnote"), bar = el("div", "cta ph-bar"); x.setAttribute("role", "status");
+  veNop = () => { const n = ph._nop; x.textContent = !n ? "" : docCho().some(k => k.ma === n.ma) ? `Phiếu em nộp lúc ${when(n.at)} đang chờ gửi, cô chưa nhận được.` : n.ok ? `✔ Đã nộp cho cô lúc ${when(n.at)}.` : ""; };
+  const nop = async () => {
+    b.disabled = true; x.textContent = "Đang nộp…";
+    ghiCho(docCho().filter(k => !(k.set === PH.key && k.phan === "Phiếu học tập" && k.name === st.name && k.cls === st.cls))); // ban moi thay ban cu con cho
+    const r = await nopBai({ set: PH.key, title: TEN_BAI, phan: "Phiếu học tập", cau: baiPhieu() });
+    ph._nop = { ma: r.b.ma, at: r.b.at, ok: r.ok || r.giu }; savePh(); b.disabled = false; baoNop(x, r);
+  };
+  b.onclick = () => {
+    if (!coTen("nộp")) return;
+    if (!baiPhieu().length) return toast("Phiếu còn trống, em làm bài trước nhé");
+    const co = baiPhieu().map(k => k.id), thieu = PH.muc.filter(m => (m.loai === "chon" || m.o) && !co.includes(m.id)).length;
+    thieu ? modal("Nộp phiếu?", `Em còn ${thieu} phần chưa làm. Nộp luôn chứ?`, [["Làm tiếp", ""], ["Nộp cho cô", "pri", nop]]) : nop();
+  };
+  bar.append(b); box.append(bar, x); $("#phieuRoot").appendChild(box); veNop();
+}
+drawPhieu(); drawNop();
