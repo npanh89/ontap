@@ -73,27 +73,16 @@ PAGES = [dict(lop="8", mon="khtn", dot="ck1", MON_NAME="Khoa học tự nhiên 8
          dict(lop="8", mon="toan", dot="ck1", MON_NAME="Toán 8", MON_SHORT="Toán 8", MON_EMOJI="📐",
               sets=["toan8-chude-ck1", "toan8-c1-ck1", "toan8-c2-ck1", "toan8-c3-ck1", "toan8-c4-ck1", "toan8-de1-ck1", "toan8-de2-ck1", "toan8-de3-ck1"], PANEL=PANEL_TOAN8_CK1, LN=LN_TOAN),
          dict(lop="10", mon="toan", dot="ck1", MON_NAME="Toán 10", MON_SHORT="Toán 10", MON_EMOJI="📐",
-              sets=["toan10-de1-ck1", "toan10-de2-ck1", "toan10-de3-ck1", "toan10-de4-ck1"], PANEL=PANEL_TOAN10_CK1, LN=LN_T10, EXTRA=EXTRA_TOAN10_CK1, SCORE_NOTE=NOTE_4PHAN),
+              sets=["toan10-de1-ck1", "toan10-de2-ck1", "toan10-de3-ck1", "toan10-de4-ck1"], video="bai11", PANEL=PANEL_TOAN10_CK1, LN=LN_T10, EXTRA=EXTRA_TOAN10_CK1, SCORE_NOTE=NOTE_4PHAN),
          dict(lop="11", mon="toan", dot="ck1", MON_NAME="Toán 11", MON_SHORT="Toán 11", MON_EMOJI="∞",
-              sets=["toan11-de1-ck1", "toan11-de2-ck1", "toan11-de3-ck1", "toan11-de4-ck1"], PANEL=PANEL_TOAN11_CK1, LN=LN_T11, EXTRA=EXTRA_TOAN11_CK1, SCORE_NOTE=NOTE_4PHAN),
+              sets=["toan11-de1-ck1", "toan11-de2-ck1", "toan11-de3-ck1", "toan11-de4-ck1"], video="bai6-7", PANEL=PANEL_TOAN11_CK1, LN=LN_T11, EXTRA=EXTRA_TOAN11_CK1, SCORE_NOTE=NOTE_4PHAN),
          # Trang bo de lop 12 nam trong thu muc con; lop12/toan/ck1/ la trang luyen theo dang, lam rieng
          dict(lop="12", mon="toan", dot="ck1", path="lop12/toan/ck1/de/", MON_NAME="Toán 12", MON_SHORT="Toán 12", MON_EMOJI="∂",
-              sets=["toan12-de1-ck1", "toan12-de2-ck1", "toan12-de3-ck1", "toan12-de4-ck1"], PANEL=PANEL_TOAN12_CK1, LN=LN_T12, EXTRA=EXTRA_TOAN12_CK1, SCORE_NOTE=NOTE_3PHAN)]
+              sets=["toan12-de1-ck1", "toan12-de2-ck1", "toan12-de3-ck1", "toan12-de4-ck1"], video="bai2", PANEL=PANEL_TOAN12_CK1, LN=LN_T12, EXTRA=EXTRA_TOAN12_CK1, SCORE_NOTE=NOTE_3PHAN)]
 
 # Trang theo bai hoc: noi dung (PHIEU, BAI_TAP) nam trong _src/bai/<module>.py, hinh mach dien ve bang _src/mach.py
 def struct(rows):
     return '      <h3>📚 Trong bài này</h3>\n      <div class="struct" style="margin-top:12px">' + "".join(f'<div class="row"><div class="ic" style="background:{c}">{i}</div><div><b>{t}</b><small>{d}</small></div></div>' for i, c, t, d in rows) + "</div>"
-# Video bai giang (khong bat buoc): them video=["link YouTube", ...] vao bai. Khong co thi trang khong hien khung video.
-def khung_video(links, ten):
-    h = ""
-    for k, u in enumerate(links):
-        m = re.search(r"(?:youtu\.be/|[?&]v=|/embed/|/shorts/|/live/)([\w-]{11})(?![\w-])", u)
-        assert m, f"Link YouTube khong hop le: {u}"
-        t = f"Video bài giảng {ten}" + (f" (phần {k + 1})" if len(links) > 1 else "")
-        h += (f'<div class="qcard vd"><div class="qhead"><span class="qno">🎬 {t}</span></div><div class="vd-k"><iframe src="https://www.youtube-nocookie.com/embed/{m[1]}?rel=0" title="{t}" loading="lazy" '
-              f'referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>'
-              f'<a class="vd-l" href="https://www.youtube.com/watch?v={m[1]}" target="_blank" rel="noopener">Không xem được? Mở trên YouTube</a></div>')
-    return h
 BAI = [dict(module="khtn8_bai22", lop="8", mon="khtn", so=22, ten="Mạch điện đơn giản", MON_NAME="Khoa học tự nhiên 8", MON_SHORT="KHTN 8", MON_EMOJI="🔌", LN=LN_KHTN,
             PANEL=struct([("🔋", "rgba(139,92,246,.25)", "Mạch điện và sơ đồ mạch điện", "Kí hiệu các bộ phận, cách vẽ sơ đồ"), ("➡️", "rgba(34,211,238,.2)", "Chiều dòng điện", "Từ cực dương, qua dụng cụ điện, tới cực âm"),
                           ("🛡️", "rgba(244,114,182,.22)", "Thiết bị trong mạch điện", "Cầu chì, cầu dao tự động, rơle, chuông điện")])),
@@ -111,7 +100,7 @@ for b in BAI:
         LEAD="Làm phiếu học tập trước để nắm kiến thức, rồi luyện bài tập có lời giải.", TAB_DE="Bài tập", TEN_BO="bộ bài tập", MENU_FOOT="chọn bài khác",
         CTA_DE='        <button class="btn pri" data-go="phieu">📝 Làm phiếu học tập</button>\n        <button class="btn" data-go="khtn">📚 Làm bài tập</button>',
         TAB_PHIEU='    <button class="tab" data-v="phieu">📝 Phiếu học tập</button>\n', CSS_THEM=open(W + "phieu.css", encoding="utf-8").read(),
-        PHIEU=f'<section class="view" id="v-phieu">\n  <div class="sec-h"><div><h2>📝 Phiếu học tập {n}</h2><p>Bài làm tự lưu trên máy này. Em làm xong mỗi phần rồi mới mở đáp án nhé.</p></div></div>\n  {khung_video(b.get("video", []), n)}<div id="phieuRoot"></div>\n  <div class="cta"><button class="btn pri" data-go="khtn">Làm xong rồi, sang bài tập →</button></div>\n</section>\n<script type="application/json" id="phieuData">{data}</script>\n\n',
+        PHIEU=f'<section class="view" id="v-phieu">\n  <div class="sec-h"><div><h2>📝 Phiếu học tập {n}</h2><p>Bài làm tự lưu trên máy này. Em làm xong mỗi phần rồi mới mở đáp án nhé.</p></div></div>\n  <div data-video="{b["lop"]}-{b["mon"]}-bai{b["so"]}"></div><div id="phieuRoot"></div>\n  <div class="cta"><button class="btn pri" data-go="khtn">Làm xong rồi, sang bài tập →</button></div>\n</section>\n<script type="application/json" id="phieuData">{data}</script>\n\n',
         JS_PHIEU=open(W + "phieu.js", encoding="utf-8").read() + "\n", HASH_THEM=', "phieu"', MO_DAU=' else go("phieu");'))
 
 def w(path, s):
@@ -134,6 +123,7 @@ for p in PAGES:
     nq = sum(len(s["mc"]) + len(s["tf"]) + len(s.get("sa", [])) + len(s["es"]) for s in sets)
     dn, ds = p.get("DOT") or DOT[p["dot"]]
     p = dict(dict(EXTRA="", SCORE_NOTE=NOTE_DEFAULT, TITLE=f"Ôn tập {ds} – {p['MON_NAME']}", TITLE_FOOT=f"Ôn tập {ds} · {p['MON_NAME']}",
+        VIDEO=f'  <div data-video="{p["lop"]}-{p["mon"]}-{p["video"]}"></div>\n' if p.get("video") else "",
         DESC=f"Ôn tập {dn} – {p['MON_NAME']} (Kết nối tri thức): luyện từng câu, thi thử có bấm giờ, xem lời giải, lưu kết quả.",
         H1=f'Ôn tập <span class="gt">{dn}</span><br>{p["MON_NAME"]}', LEAD="Sách Kết nối tri thức với cuộc sống. Luyện từng câu có lời giải, thi thử có bấm giờ, nộp bài là biết điểm ngay.",
         CTA_DE='        <button class="btn pri" data-go="khtn">📚 Vào bộ đề</button>', TAB_DE="Bộ đề", TEN_BO="bộ đề", MENU_FOOT="chọn đợt ôn tập khác",

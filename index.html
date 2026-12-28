@@ -41,6 +41,7 @@
 .ep b{display:block;font-size:17px}.ep small{display:block;color:var(--mut);font-size:13px;margin-top:4px}
 .ep.now{border-color:var(--c);box-shadow:0 0 0 3px rgba(34,211,238,.25)}
 .ep .now-tag{position:absolute;top:10px;right:10px;font-size:11px;font-weight:800;padding:2px 8px;border-radius:8px;background:var(--c);color:#06202a}
+[hidden]{display:none!important}
 .ep.soon{opacity:.45;pointer-events:none}
 </style>
 </head>
@@ -54,7 +55,7 @@
 <section class="hero" style="padding-bottom:6px">
   <span class="badge"><span class="dot"></span>Lớp học của cô Trần Thy Trân · THPT Phước Kiển</span>
   <h1 class="big">Ôn tập <span class="gt">cùng cô Thy Trân</span></h1>
-  <p class="lead">Chọn lớp, chọn môn, rồi chọn đợt ôn tập để luyện từng câu, thi thử và xem lời giải.</p>
+  <p class="lead">Chọn lớp, chọn môn, rồi chọn đợt ôn tập để xem video bài giảng, luyện từng câu, thi thử và xem lời giải.</p>
   <div class="chips"><span class="chip" id="nowChip"></span></div>
 </section>
 
@@ -64,12 +65,16 @@
 <div class="step"><div class="n">2</div><h2 id="subjTitle">Chọn môn</h2></div>
 <div class="subjects" id="subjects"></div>
 <p class="hint2" id="subjHint"></p>
-<div class="step"><div class="n">3</div><h2 id="dotTitle">Chọn đợt ôn tập</h2></div>
+<div class="step" id="dotStep"><div class="n">3</div><h2 id="dotTitle">Chọn đợt ôn tập</h2></div>
 <div class="dots" id="dots"></div>
 <p class="hint2" id="dotHint"></p>
 <div id="baiBox" hidden>
 <div class="step"><div class="n">📖</div><h2 id="baiTitle">Học theo bài</h2></div>
 <div class="dots" id="bais"></div>
+</div>
+<div id="videoBox" hidden>
+<div class="step"><div class="n">🎬</div><h2 id="videoTitle">Video bài giảng</h2></div>
+<div id="videos"></div>
 </div>
 <p style="height:40px"></p>
 </main>
@@ -78,12 +83,14 @@
   <p><b>Ôn tập</b> (Giữa HK1 · Cuối HK1 · Giữa HK2 · Cuối HK2 · Thi tốt nghiệp THPT) — dành cho học sinh của cô <b>Trần Thy Trân</b>, Trường THPT Phước Kiển. Sách giáo khoa <i>Kết nối tri thức với cuộc sống</i>.</p>
 </div></footer>
 
+<script src="video.js"></script>
 <script>
 !function () {
 "use strict";
 /* ====== DANH MUC: LOP → MON → DOT ======
    Them trang moi: them { url, mo } vao "trang" cua mon, voi khoa la ma dot (gk1, ck1, gk2, ck2, thpt).
    Trang theo bai hoc: them { url, ten, mo } vao "bai" cua mon.
+   Video bai giang: them vao /video.js. Mon chi co video thi de "trang: {}", tu hien khi co video dau tien len song.
    Them lop/mon: them vao LOP. Dot nao chua co trang thi hien "Sắp có". */
 const DOTS = [
   { id: "gk1", ten: "Giữa Học kì I", thang: [8, 9, 10] },
@@ -103,7 +110,8 @@ const LOP = [
   ]},
   { lop: "10", ten: "Lớp 10", g: "linear-gradient(120deg,#34d399,#22d3ee)", mon: [
     { id: "toan", ten: "Toán 10", em: "📐", nen: "linear-gradient(135deg,#0d9488,#2563eb)",
-      trang: { ck1: { url: "lop10/toan/ck1/", mo: "4 đề · luyện từng câu · thi thử 60 phút" } } }
+      trang: { ck1: { url: "lop10/toan/ck1/", mo: "4 đề · luyện từng câu · thi thử 60 phút" } } },
+    { id: "dia", ten: "Địa lí 10", em: "🌊", nen: "linear-gradient(135deg,#0369a1,#0d9488)", trang: {} }
   ]},
   { lop: "11", ten: "Lớp 11", g: "linear-gradient(120deg,#fbbf24,#f472b6)", mon: [
     { id: "toan", ten: "Toán 11", em: "∞", nen: "linear-gradient(135deg,#d97706,#db2777)",
@@ -111,7 +119,8 @@ const LOP = [
   ]},
   { lop: "12", ten: "Lớp 12", g: "linear-gradient(120deg,#8b5cf6,#f472b6)", mon: [
     { id: "toan", ten: "Toán 12", em: "∂", nen: "linear-gradient(135deg,#7c3aed,#db2777)",
-      trang: { ck1: { url: "lop12/toan/ck1/", mo: "4 đề · luyện theo dạng · thi thử 90 phút" } } }
+      trang: { ck1: { url: "lop12/toan/ck1/", mo: "4 đề · luyện theo dạng · thi thử 90 phút" } } },
+    { id: "hoa", ten: "Hóa học 12", em: "🧪", nen: "linear-gradient(135deg,#0f766e,#7c3aed)", trang: {} }
   ]},
   { lop: "", ten: "Lớp khác", g: "linear-gradient(120deg,#9aa6d1,#9aa6d1)", mon: [] }
 ];
@@ -120,6 +129,10 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;"
 const m0 = new Date().getMonth() + 1;
 const dotNow = lop => (DOTS.find(d => d.thang.includes(m0) && (!d.chiLop || d.chiLop.includes(lop)) && d.id === "thpt") || DOTS.find(d => d.thang.includes(m0) && !d.chiLop) || DOTS[0]).id;
 const nOpen = m => Object.keys(m.trang).length;
+const V = window.OntapVideo; /* /video.js khong tai duoc thi Menu van chay, chi thieu video */
+const nVideo = (lop, m) => V ? V.dem(lop, m.id) : 0;
+LOP.forEach(l => { l.mon = l.mon.filter(m => nOpen(m) || (m.bai || []).length || nVideo(l.lop, m)); });
+const coGi = (lop, m) => [nOpen(m) && nOpen(m) + " đợt ôn tập", nVideo(lop, m) && nVideo(lop, m) + " video bài giảng"].filter(Boolean).join(" · ");
 let lop = "", mon = "";
 const hm = location.hash.match(/^#lop(\d+)(?:-(\w+))?$/);
 if (hm) { lop = hm[1]; mon = hm[2] || ""; } else { try { lop = localStorage.getItem("menu_lop") || ""; mon = localStorage.getItem("menu_mon") || ""; } catch (e) {} }
@@ -136,13 +149,14 @@ function draw() {
   const l = L();
   $("#subjTitle").textContent = l ? `Chọn môn — ${l.ten}` : "Chọn môn";
   $("#subjects").innerHTML = l ? l.mon.map(m => {
-    const n = nOpen(m);
-    return `<button class="subj${m.id === mon ? " on" : ""}${n ? "" : " soon"}" data-mon="${esc(m.id)}" style="background:${n ? m.nen : "var(--card)"}">${n ? '<span class="go">→</span>' : ""}<span class="em">${m.em}</span><h3>${esc(m.ten)}</h3><p>${n ? n + " đợt ôn tập đang mở" : "Đang soạn đề"}</p>${n ? "" : '<span class="st">Sắp có</span>'}</button>`;
+    const n = coGi(l.lop, m);
+    return `<button class="subj${m.id === mon ? " on" : ""}${n ? "" : " soon"}" data-mon="${esc(m.id)}" style="background:${n ? m.nen : "var(--card)"}">${n ? '<span class="go">→</span>' : ""}<span class="em">${m.em}</span><h3>${esc(m.ten)}</h3><p>${n || "Đang soạn đề"}</p>${n ? "" : '<span class="st">Sắp có</span>'}</button>`;
   }).join("") : "";
   $("#subjHint").textContent = l ? "" : "Chọn lớp ở bước 1 để xem các môn.";
   const m = M();
   $("#dotTitle").textContent = m ? `Chọn đợt ôn tập — ${m.ten}` : "Chọn đợt ôn tập";
-  const now = dotNow(lop);
+  const now = dotNow(lop), chiVideo = !!m && !nOpen(m);
+  ["#dotStep", "#dots", "#dotHint"].forEach(q => { $(q).hidden = chiVideo; });
   $("#dots").innerHTML = m ? DOTS.filter(d => !d.chiLop || d.chiLop.includes(lop)).map(d => {
     const p = m.trang[d.id], isNow = d.id === now;
     return p ? `<a class="ep${isNow ? " now" : ""}" href="${esc(p.url)}">${isNow ? '<span class="now-tag">Đang ôn</span>' : ""}<b>${esc(d.ten)}</b><small>${esc(p.mo)}</small></a>`
@@ -151,16 +165,20 @@ function draw() {
   const bs = (m && m.bai) || [];
   $("#baiBox").hidden = !bs.length; $("#baiTitle").textContent = m ? `Học theo bài — ${m.ten}` : "Học theo bài";
   $("#bais").innerHTML = bs.map(b => `<a class="ep" href="${esc(b.url)}"><b>${esc(b.ten)}</b><small>${esc(b.mo)}</small></a>`).join("");
+  const vs = m && V ? V.loc(lop, mon) : [];
+  $("#videoBox").hidden = !vs.length; $("#videoTitle").textContent = m ? `Video bài giảng — ${m.ten}` : "Video bài giảng";
+  if (V) V.ve($("#videos"), vs, "");
   $("#dotHint").textContent = m ? "" : l ? "Chọn môn ở bước 2 để xem các đợt ôn tập." : "";
 }
+const noiDung = () => nOpen(M()) ? "#dots" : "#videoTitle";
 $("#grades").addEventListener("click", e => {
   const b = e.target.closest(".grade"); if (!b || b.disabled) return;
-  lop = b.dataset.lop; const ms = L().mon.filter(m => nOpen(m)); mon = ms.length === 1 ? ms[0].id : ""; save(); draw();
-  $(mon ? "#dots" : "#subjects").scrollIntoView({ behavior: "smooth", block: "center" });
+  lop = b.dataset.lop; const ms = L().mon; mon = ms.length === 1 ? ms[0].id : ""; save(); draw();
+  $(mon ? noiDung() : "#subjects").scrollIntoView({ behavior: "smooth", block: "center" });
 });
 $("#subjects").addEventListener("click", e => {
   const b = e.target.closest(".subj"); if (!b || b.classList.contains("soon")) return;
-  mon = b.dataset.mon; save(); draw(); $("#dots").scrollIntoView({ behavior: "smooth", block: "center" });
+  mon = b.dataset.mon; save(); draw(); $(noiDung()).scrollIntoView({ behavior: "smooth", block: "center" });
 });
 draw();
 }();
