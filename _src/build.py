@@ -85,13 +85,16 @@ def struct(rows):
     return '      <h3>📚 Trong bài này</h3>\n      <div class="struct" style="margin-top:12px">' + "".join(f'<div class="row"><div class="ic" style="background:{c}">{i}</div><div><b>{t}</b><small>{d}</small></div></div>' for i, c, t, d in rows) + "</div>"
 BAI = [dict(module="khtn8_bai22", lop="8", mon="khtn", so=22, ten="Mạch điện đơn giản", MON_NAME="Khoa học tự nhiên 8", MON_SHORT="KHTN 8", MON_EMOJI="🔌", LN=LN_KHTN,
             PANEL=struct([("🔋", "rgba(139,92,246,.25)", "Mạch điện và sơ đồ mạch điện", "Kí hiệu các bộ phận, cách vẽ sơ đồ"), ("➡️", "rgba(34,211,238,.2)", "Chiều dòng điện", "Từ cực dương, qua dụng cụ điện, tới cực âm"),
-                          ("🛡️", "rgba(244,114,182,.22)", "Thiết bị trong mạch điện", "Cầu chì, cầu dao tự động, rơle, chuông điện")]))]
+                          ("🛡️", "rgba(244,114,182,.22)", "Thiết bị trong mạch điện", "Cầu chì, cầu dao tự động, rơle, chuông điện")])),
+       dict(module="toan8_bai21", lop="8", mon="toan", so=21, ten="Phân thức đại số", MON_NAME="Toán 8", MON_SHORT="Toán 8", MON_EMOJI="📐", LN=LN_TOAN,
+            PANEL=struct([("➗", "rgba(139,92,246,.25)", "Phân thức đại số", "Nhận biết phân thức, tử thức và mẫu thức"), ("⚖️", "rgba(34,211,238,.2)", "Hai phân thức bằng nhau", "Kiểm tra bằng cách so sánh hai tích A·D và B·C"),
+                          ("🔑", "rgba(244,114,182,.22)", "Điều kiện xác định, giá trị", "Mẫu thức khác 0, thay số để tính giá trị")]))]
 for b in BAI:
     m = importlib.import_module(b["module"]); SETS += m.BAI_TAP; n = f"Bài {b['so']}"
-    from mach import mach
+    from mach import mach  # chi dung cho phieu co muc "thu" (bam cong tac de dong, mo mach)
     thu = [mach(tren=[("den", 170, "")], duoi=[("pin", 110, ""), (k, 230, "")]) for k in ("ctmo", "ctdong")]
     thu[1] = thu[1].replace('</svg>', '<circle cx="170" cy="45" r="30" fill="#facc15" opacity=".4"/></svg>').replace('<circle r="14" ', '<circle r="14" style="fill:#fde047" ')
-    data = json.dumps(dict(key=m.KEY, muc=m.PHIEU, thu=thu), ensure_ascii=False).replace("<", "\\u003c")
+    data = json.dumps(dict(key=m.KEY, muc=m.PHIEU, thu=thu if any(x.get("thu") for x in m.PHIEU) else []), ensure_ascii=False).replace("<", "\\u003c")
     PAGES.append(dict(b, dot=f"bai{b['so']}", DOT=(b["ten"], n), sets=[s["id"] for s in m.BAI_TAP], TITLE=f"{n}. {b['ten']} – {b['MON_SHORT']}", TITLE_FOOT=f"{n}. {b['ten']} · {b['MON_NAME']}",
         DESC=f"{n}. {b['ten']} – {b['MON_NAME']} (Kết nối tri thức): phiếu học tập và bài tập có lời giải.", H1=f'{n}. <span class="gt">{b["ten"]}</span>',
         LEAD="Làm phiếu học tập trước để nắm kiến thức, rồi luyện bài tập có lời giải.", TAB_DE="Bài tập", TEN_BO="bộ bài tập", MENU_FOOT="chọn bài khác",

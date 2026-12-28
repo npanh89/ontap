@@ -38,7 +38,8 @@
 @media (max-width:620px){.cd-row{grid-template-columns:1fr;gap:4px}.kh-grid{grid-template-columns:1fr}.kh-it{grid-template-columns:92px minmax(0,1fr);align-items:center}}
 .ph-ta{width:100%;margin-top:12px;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:rgba(255,255,255,.07);color:#fff;font:inherit;resize:vertical}
 .ph-bar{margin-top:14px}.ph-mach{font:inherit;font-weight:700;color:#fff;background:0 0;border:0;cursor:pointer;display:grid;gap:8px;justify-items:center;max-width:100%}
-.opt .tx svg{max-width:100%;height:auto;display:block}
+.opt .tx svg:not(.katex *){max-width:100%;height:auto;display:block}
+.ph .stem:has(.mfrac),.ph .sol:has(.mfrac){line-height:2.5}
 </style>
 </head>
 <body>
@@ -378,7 +379,7 @@ function drawPhieu() {
     ver.setAttribute("role", "status");
     if (m.loai === "chon") {
       const b = el("div", "ph-body");
-      b.innerHTML = m.html.replace(/\{(\d+)\}/g, (_, i) => `<select class="ph-sel" data-i="${i}" aria-label="Ô trống ${+i + 1}"><option value="">Chọn…</option>${m.ngan.map(t => `<option>${esc(t)}</option>`).join("")}</select>`);
+      b.innerHTML = m.html.replace(/\$[^$]*\$|\{(\d+)\}/g, (g, i) => i === undefined ? g : `<select class="ph-sel" data-i="${i}" aria-label="Ô trống ${+i + 1}"><option value="">Chọn…</option>${(Array.isArray(m.ngan[0]) ? m.ngan[i] : m.ngan).map(t => `<option>${esc(t)}</option>`).join("")}</select>`);
       box.appendChild(b); if (m.ghi) box.appendChild(el("div", "warnbox", m.ghi));
       const sels = $$(".ph-sel", b);
       const mark = () => sels.forEach(x => { x.classList.toggle("ok", x.value !== "" && x.value === m.dap[x.dataset.i]); x.classList.toggle("no", x.value !== "" && x.value !== m.dap[x.dataset.i]); });

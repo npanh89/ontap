@@ -13,7 +13,7 @@ function drawPhieu() {
     ver.setAttribute("role", "status");
     if (m.loai === "chon") {
       const b = el("div", "ph-body");
-      b.innerHTML = m.html.replace(/\{(\d+)\}/g, (_, i) => `<select class="ph-sel" data-i="${i}" aria-label="Ô trống ${+i + 1}"><option value="">Chọn…</option>${m.ngan.map(t => `<option>${esc(t)}</option>`).join("")}</select>`);
+      b.innerHTML = m.html.replace(/\$[^$]*\$|\{(\d+)\}/g, (g, i) => i === undefined ? g : `<select class="ph-sel" data-i="${i}" aria-label="Ô trống ${+i + 1}"><option value="">Chọn…</option>${(Array.isArray(m.ngan[0]) ? m.ngan[i] : m.ngan).map(t => `<option>${esc(t)}</option>`).join("")}</select>`);
       box.appendChild(b); if (m.ghi) box.appendChild(el("div", "warnbox", m.ghi));
       const sels = $$(".ph-sel", b);
       const mark = () => sels.forEach(x => { x.classList.toggle("ok", x.value !== "" && x.value === m.dap[x.dataset.i]); x.classList.toggle("no", x.value !== "" && x.value !== m.dap[x.dataset.i]); });
