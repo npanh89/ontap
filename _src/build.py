@@ -83,6 +83,17 @@ PAGES = [dict(lop="8", mon="khtn", dot="ck1", MON_NAME="Khoa học tự nhiên 8
 # Trang theo bai hoc: noi dung (PHIEU, BAI_TAP) nam trong _src/bai/<module>.py, hinh mach dien ve bang _src/mach.py
 def struct(rows):
     return '      <h3>📚 Trong bài này</h3>\n      <div class="struct" style="margin-top:12px">' + "".join(f'<div class="row"><div class="ic" style="background:{c}">{i}</div><div><b>{t}</b><small>{d}</small></div></div>' for i, c, t, d in rows) + "</div>"
+# Video bai giang (khong bat buoc): them video=["link YouTube", ...] vao bai. Khong co thi trang khong hien khung video.
+def khung_video(links, ten):
+    h = ""
+    for k, u in enumerate(links):
+        m = re.search(r"(?:youtu\.be/|[?&]v=|/embed/|/shorts/|/live/)([\w-]{11})(?![\w-])", u)
+        assert m, f"Link YouTube khong hop le: {u}"
+        t = f"Video bài giảng {ten}" + (f" (phần {k + 1})" if len(links) > 1 else "")
+        h += (f'<div class="qcard vd"><div class="qhead"><span class="qno">🎬 {t}</span></div><div class="vd-k"><iframe src="https://www.youtube-nocookie.com/embed/{m[1]}?rel=0" title="{t}" loading="lazy" '
+              f'referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div>'
+              f'<a class="vd-l" href="https://www.youtube.com/watch?v={m[1]}" target="_blank" rel="noopener">Không xem được? Mở trên YouTube</a></div>')
+    return h
 BAI = [dict(module="khtn8_bai22", lop="8", mon="khtn", so=22, ten="Mạch điện đơn giản", MON_NAME="Khoa học tự nhiên 8", MON_SHORT="KHTN 8", MON_EMOJI="🔌", LN=LN_KHTN,
             PANEL=struct([("🔋", "rgba(139,92,246,.25)", "Mạch điện và sơ đồ mạch điện", "Kí hiệu các bộ phận, cách vẽ sơ đồ"), ("➡️", "rgba(34,211,238,.2)", "Chiều dòng điện", "Từ cực dương, qua dụng cụ điện, tới cực âm"),
                           ("🛡️", "rgba(244,114,182,.22)", "Thiết bị trong mạch điện", "Cầu chì, cầu dao tự động, rơle, chuông điện")])),
@@ -100,7 +111,7 @@ for b in BAI:
         LEAD="Làm phiếu học tập trước để nắm kiến thức, rồi luyện bài tập có lời giải.", TAB_DE="Bài tập", TEN_BO="bộ bài tập", MENU_FOOT="chọn bài khác",
         CTA_DE='        <button class="btn pri" data-go="phieu">📝 Làm phiếu học tập</button>\n        <button class="btn" data-go="khtn">📚 Làm bài tập</button>',
         TAB_PHIEU='    <button class="tab" data-v="phieu">📝 Phiếu học tập</button>\n', CSS_THEM=open(W + "phieu.css", encoding="utf-8").read(),
-        PHIEU=f'<section class="view" id="v-phieu">\n  <div class="sec-h"><div><h2>📝 Phiếu học tập {n}</h2><p>Bài làm tự lưu trên máy này. Em làm xong mỗi phần rồi mới mở đáp án nhé.</p></div></div>\n  <div id="phieuRoot"></div>\n  <div class="cta"><button class="btn pri" data-go="khtn">Làm xong rồi, sang bài tập →</button></div>\n</section>\n<script type="application/json" id="phieuData">{data}</script>\n\n',
+        PHIEU=f'<section class="view" id="v-phieu">\n  <div class="sec-h"><div><h2>📝 Phiếu học tập {n}</h2><p>Bài làm tự lưu trên máy này. Em làm xong mỗi phần rồi mới mở đáp án nhé.</p></div></div>\n  {khung_video(b.get("video", []), n)}<div id="phieuRoot"></div>\n  <div class="cta"><button class="btn pri" data-go="khtn">Làm xong rồi, sang bài tập →</button></div>\n</section>\n<script type="application/json" id="phieuData">{data}</script>\n\n',
         JS_PHIEU=open(W + "phieu.js", encoding="utf-8").read() + "\n", HASH_THEM=', "phieu"', MO_DAU=' else go("phieu");'))
 
 def w(path, s):

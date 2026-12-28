@@ -21,3 +21,4 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 - Bảng điểm Google Sheet: `config.js`, `apps-script/Code.gs`, hướng dẫn ở `HUONG-DAN-BANG-DIEM.md`.
 - Mã nguồn dựng trang: `_src/` (chạy `python3 _src/build.py` để dựng lại Menu và các trang lớp 8, 10, 11; trang lớp 12 làm riêng). Bộ đề có thể có `sa` (trả lời ngắn: `{q, a: số, e, unit}`) và `w` (thang điểm từng phần, ví dụ `{mc: .25, tf: 1, sa: .5, es: 3}`)..
 - Trang theo bài học: nội dung ở `_src/bai/<module>.py` (`PHIEU`, `BAI_TAP`), khai báo trong `BAI` của `_src/build.py`, thêm link vào `bai` của môn trong `_src/menu_tpl.html`. Hình mạch điện vẽ bằng `_src/mach.py`.
+- Video bài giảng: thêm `video=["link YouTube"]` vào bài trong `BAI` của `_src/build.py` rồi dựng lại. Video để Công khai hoặc Không công khai (Unlisted) và cho phép nhúng; để Riêng tư thì không phát được. Bài chưa có `video` thì trang không hiện khung.
