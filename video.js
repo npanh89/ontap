@@ -10,6 +10,9 @@ window.ONTAP_VIDEO = [
   { lop: "8", mon: "khtn", ma: "bai22", bai: "Bài 22. Mạch điện đơn giản", trang: "lop8/khtn/bai22/", v: [
     { id: "Jq1IxrriO5Y", ten: "Cách vẽ sơ đồ mạch điện và chiều dòng điện", luc: "2026-12-27 19:00" },
     { id: "OWRbRs5RFFU", ten: "Cầu chì, cầu dao tự động, rơle khác nhau thế nào?", luc: "2026-12-28 17:00" } ] },
+  { lop: "8", mon: "toan", ma: "bai21", bai: "Bài 21. Phân thức đại số", trang: "lop8/toan/bai21/", v: [
+    { id: "DtuyWnvIxA8", ten: "Phân thức đại số là gì? Hai phân thức bằng nhau", luc: "2026-12-29 12:00" },
+    { id: "4znEgFrHJUY", ten: "Điều kiện xác định và giá trị của phân thức", luc: "2026-12-30 12:00" } ] },
   { lop: "10", mon: "toan", ma: "bai11", bai: "Bài 11. Tích vô hướng của hai vectơ", trang: "lop10/toan/ck1/", v: [
     { id: "qcYgYPonTb0", ten: "Tích vô hướng theo tọa độ: tính góc, vuông góc, tìm điểm", luc: "2026-12-18 21:45" } ] },
   { lop: "10", mon: "dia", ma: "bai12", bai: "Bài 12. Nước biển và đại dương", v: [
