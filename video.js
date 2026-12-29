@@ -21,7 +21,7 @@ window.ONTAP_VIDEO = [
     { id: "C33GkM_fdL0", ten: "Cấp số cộng, cấp số nhân: 4 công thức và bẫy n − 1", luc: "2026-12-19 19:00" } ] },
   { lop: "12", mon: "toan", ma: "bai2", bai: "Bài 2. Giá trị lớn nhất, giá trị nhỏ nhất của hàm số", trang: "lop12/toan/ck1/", v: [
     { id: "g1IRgRzrmL8", ten: "GTLN, GTNN trên đoạn: quy tắc 3 bước và bài toán hộp", luc: "2026-12-20 19:00" } ] },
-  { lop: "12", mon: "toan", ma: "bai11", bai: "Bài 11. Nguyên hàm", v: [
+  { lop: "12", mon: "toan", ma: "bai11", bai: "Bài 11. Nguyên hàm", trang: "lop12/toan/bai11/", v: [
     { id: "vnylNzc_1_s", ten: "Nguyên hàm là gì? Vì sao phải cộng C?", luc: "2026-12-22 19:00" },
     { id: "TpAXCj3uI-E", ten: "Tính chất của nguyên hàm và cái bẫy hay sai", luc: "2026-12-24 19:00" },
     { id: "JqH9OBJ3TMo", ten: "Nguyên hàm của hàm số lũy thừa, khi nào ra ln|x|?", luc: "2026-12-26 19:00" },
