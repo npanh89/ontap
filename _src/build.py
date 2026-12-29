@@ -61,6 +61,7 @@ EXTRA_TOAN11_CK1 = matrix("Bài kiểm tra gồm 4 phần: trắc nghiệm nhi�
    ("Phần IV. Tự luận", ["(1 điểm) Tính giới hạn hàm số dạng cơ bản.", "(2 điểm) a) Chứng minh đường thẳng song song với mặt phẳng; b) (Vận dụng) Chứng minh mặt phẳng song song với mặt phẳng."])])
 NOTE_DEFAULT = "Đáp án và lời giải đã được kiểm tra. Điểm thi thử: mỗi câu trắc nghiệm và mỗi câu Đúng/Sai có cùng số điểm; câu Đúng/Sai chấm theo số ý đúng (1 ý: 10%, 2 ý: 25%, 3 ý: 50%, 4 ý: 100%). Phần tự luận em tự chấm theo lời giải."
 NOTE_4PHAN = "Đáp án và lời giải đã được kiểm tra. Thang điểm như đề thật: trắc nghiệm 0,25 điểm/câu; Đúng/Sai 1 điểm/câu, chấm theo số ý đúng (1 ý: 0,1 · 2 ý: 0,25 · 3 ý: 0,5 · 4 ý: 1 điểm); trả lời ngắn 0,5 điểm/câu. Máy chấm 7 điểm trắc nghiệm, phần tự luận (3 điểm) em tự chấm theo lời giải."
+NOTE_TULUAN = "Lời giải đã được kiểm tra. Các câu ở trang này là tự luận, em làm xong rồi so với lời giải để tự chấm."
 NOTE_3PHAN = "Đáp án và lời giải đã được kiểm tra. Thang điểm 10: trắc nghiệm 0,25 điểm/câu; Đúng/Sai 1 điểm/câu, chấm theo số ý đúng (1 ý: 0,1 · 2 ý: 0,25 · 3 ý: 0,5 · 4 ý: 1 điểm); trả lời ngắn 0,5 điểm/câu."
 PANEL_TOAN12_CK1 = bars("📊 Cấu trúc bài kiểm tra cuối HK1", "Làm bài 90 phút · thang điểm 10",
     [("Ứng dụng đạo hàm, khảo sát hàm số", "5,0đ", 50, G1), ("Vectơ và tọa độ trong không gian", "2,75đ", 27.5, G2), ("Mẫu số liệu ghép nhóm", "2,25đ", 22.5, G3)],
@@ -80,11 +81,12 @@ PAGES = [dict(lop="8", mon="khtn", dot="ck1", MON_NAME="Khoa học tự nhiên 8
               SCORE_NOTE=NOTE_4PHAN + " Riêng Đề cơ bản chấm theo thang 10, các câu máy chấm có điểm bằng nhau."),
          # Trang bo de lop 12 nam trong thu muc con; lop12/toan/ck1/ la trang luyen theo dang, lam rieng
          dict(lop="12", mon="toan", dot="ck1", path="lop12/toan/ck1/de/", MON_NAME="Toán 12", MON_SHORT="Toán 12", MON_EMOJI="∂",
-              sets=["toan12-de1-ck1", "toan12-de2-ck1", "toan12-de3-ck1", "toan12-de4-ck1"], video="bai2", PANEL=PANEL_TOAN12_CK1, LN=LN_T12, EXTRA=EXTRA_TOAN12_CK1, SCORE_NOTE=NOTE_3PHAN)]
+              sets=["toan12-de1-ck1", "toan12-de2-ck1", "toan12-de3-ck1", "toan12-de4-ck1", "toan12-de5-ck1", "toan12-de6-ck1", "toan12-de7-ck1", "toan12-luyenthem-ck1"], video="bai2", PANEL=PANEL_TOAN12_CK1, LN=LN_T12, EXTRA=EXTRA_TOAN12_CK1, SCORE_NOTE=NOTE_3PHAN + " Riêng bộ Bài tập luyện thêm, mỗi câu có cùng số điểm.")]
 
-# Trang theo bai hoc: noi dung (PHIEU, BAI_TAP) nam trong _src/bai/<module>.py, hinh mach dien ve bang _src/mach.py
+# Trang theo bai hoc (PHIEU = [] thi trang chi co bai tap): noi dung (PHIEU, BAI_TAP) nam trong _src/bai/<module>.py, hinh mach dien ve bang _src/mach.py
 def struct(rows):
     return '      <h3>📚 Trong bài này</h3>\n      <div class="struct" style="margin-top:12px">' + "".join(f'<div class="row"><div class="ic" style="background:{c}">{i}</div><div><b>{t}</b><small>{d}</small></div></div>' for i, c, t, d in rows) + "</div>"
+T12 = dict(lop="12", mon="toan", MON_NAME="Toán 12", MON_SHORT="Toán 12", MON_EMOJI="∂", LN=LN_T12)
 BAI = [dict(module="khtn8_bai22", lop="8", mon="khtn", so=22, ten="Mạch điện đơn giản", MON_NAME="Khoa học tự nhiên 8", MON_SHORT="KHTN 8", MON_EMOJI="🔌", LN=LN_KHTN,
             PANEL=struct([("🔋", "rgba(139,92,246,.25)", "Mạch điện và sơ đồ mạch điện", "Kí hiệu các bộ phận, cách vẽ sơ đồ"), ("➡️", "rgba(34,211,238,.2)", "Chiều dòng điện", "Từ cực dương, qua dụng cụ điện, tới cực âm"),
                           ("🛡️", "rgba(244,114,182,.22)", "Thiết bị trong mạch điện", "Cầu chì, cầu dao tự động, rơle, chuông điện")])),
@@ -99,20 +101,39 @@ BAI = [dict(module="khtn8_bai22", lop="8", mon="khtn", so=22, ten="Mạch điệ
                           ("📈", "rgba(244,114,182,.22)", "Giới hạn vô cực", "Dần tới dương vô cực, âm vô cực")])),
        dict(module="toan11_bai18", lop="11", mon="toan", so=18, ten="Lũy thừa với số mũ thực", MON_NAME="Toán 11", MON_SHORT="Toán 11", MON_EMOJI="∞", LN=LN_T11,
             PANEL=struct([("🔢", "rgba(139,92,246,.25)", "Số mũ nguyên và căn bậc n", "Định nghĩa, tính giá trị"), ("🧮", "rgba(34,211,238,.2)", "Số mũ hữu tỉ, số mũ thực", "Tính chất, rút gọn biểu thức"),
-                          ("⚖️", "rgba(244,114,182,.22)", "So sánh và ứng dụng", "So sánh hai lũy thừa, lãi kép, định luật Kepler")]))]
+                          ("⚖️", "rgba(244,114,182,.22)", "So sánh và ứng dụng", "So sánh hai lũy thừa, lãi kép, định luật Kepler")])),
+       dict(module="toan12_bai8", so=8, ten="Biểu thức tọa độ của các phép toán vectơ", **T12,
+            PANEL=struct([("🧭", "rgba(139,92,246,.25)", "Tọa độ của tổng, hiệu, tích với một số", "Cộng, trừ, nhân theo từng tọa độ"), ("📐", "rgba(34,211,238,.2)", "Tích vô hướng, độ dài và góc", "Xét vuông góc, tính độ dài, tính góc"),
+                          ("🚁", "rgba(244,114,182,.22)", "Bài toán thực tế", "Đường bay của drone, hợp lực, camera an ninh")])),
+       dict(module="toan12_bai9", so=9, ten="Khoảng biến thiên và khoảng tứ phân vị", **T12,
+            PANEL=struct([("↔️", "rgba(139,92,246,.25)", "Khoảng biến thiên", "Bỏ qua nhóm có tần số 0 ở hai đầu"), ("📊", "rgba(34,211,238,.2)", "Khoảng tứ phân vị", "Tìm nhóm chứa Q₁, Q₃ bằng tần số tích lũy"),
+                          ("⚖️", "rgba(244,114,182,.22)", "So sánh độ phân tán", "Mẫu số liệu nào đồng đều hơn?")])),
+       dict(module="toan12_bai11", so=11, ten="Nguyên hàm", **T12,
+            PANEL=struct([("∫", "rgba(139,92,246,.25)", "Nguyên hàm cơ bản", "Lũy thừa, lượng giác, hàm số mũ"), ("🧩", "rgba(34,211,238,.2)", "Biến đổi rồi tìm nguyên hàm", "Khai triển, tách phân thức, công thức lượng giác"),
+                          ("🚗", "rgba(244,114,182,.22)", "Bài toán thực tế", "Quãng đường, vận tốc, tốc độ thay đổi")])),
+       dict(module="toan12_bai12", so=12, ten="Tích phân", **T12,
+            PANEL=struct([("📏", "rgba(139,92,246,.25)", "Định nghĩa tích phân", "Tính hiệu F(b) − F(a)"), ("🧮", "rgba(34,211,238,.2)", "Tính chất của tích phân", "Tách cận, dấu giá trị tuyệt đối"),
+                          ("🛵", "rgba(244,114,182,.22)", "Bài toán thực tế", "Quãng đường phanh, nhiệt độ trung bình")]))]
 for b in BAI:
     m = importlib.import_module(b["module"]); SETS += m.BAI_TAP; n = f"Bài {b['so']}"
     from mach import mach  # chi dung cho phieu co muc "thu" (bam cong tac de dong, mo mach)
     thu = [mach(tren=[("den", 170, "")], duoi=[("pin", 110, ""), (k, 230, "")]) for k in ("ctmo", "ctdong")]
     thu[1] = thu[1].replace('</svg>', '<circle cx="170" cy="45" r="30" fill="#facc15" opacity=".4"/></svg>').replace('<circle r="14" ', '<circle r="14" style="fill:#fde047" ')
     data = json.dumps(dict(key=m.KEY, muc=m.PHIEU, thu=thu if any(x.get("thu") for x in m.PHIEU) else []), ensure_ascii=False).replace("<", "\\u003c")
-    PAGES.append(dict(b, dot=f"bai{b['so']}", DOT=(b["ten"], n), sets=[s["id"] for s in m.BAI_TAP], TITLE=f"{n}. {b['ten']} – {b['MON_SHORT']}", TITLE_FOOT=f"{n}. {b['ten']} · {b['MON_NAME']}",
+    trang = dict(b, dot=f"bai{b['so']}", DOT=(b["ten"], n), sets=[s["id"] for s in m.BAI_TAP], TITLE=f"{n}. {b['ten']} – {b['MON_SHORT']}", TITLE_FOOT=f"{n}. {b['ten']} · {b['MON_NAME']}",
         DESC=f"{n}. {b['ten']} – {b['MON_NAME']} (Kết nối tri thức): phiếu học tập và bài tập có lời giải.", H1=f'{n}. <span class="gt">{b["ten"]}</span>',
         LEAD="Làm phiếu học tập trước để nắm kiến thức, rồi luyện bài tập có lời giải.", TAB_DE="Bài tập", TEN_BO="bộ bài tập", MENU_FOOT="chọn bài khác",
         CTA_DE='        <button class="btn pri" data-go="phieu">📝 Làm phiếu học tập</button>\n        <button class="btn" data-go="khtn">📚 Làm bài tập</button>',
         TAB_PHIEU='    <button class="tab" data-v="phieu">📝 Phiếu học tập</button>\n', CSS_THEM=open(W + "phieu.css", encoding="utf-8").read(),
         PHIEU=f'<section class="view" id="v-phieu">\n  <div class="sec-h"><div><h2>📝 Phiếu học tập {n}</h2><p>Bài làm tự lưu trên máy này. Em làm xong mỗi phần rồi mới mở đáp án, cuối cùng bấm <b>Nộp cho cô</b> ở cuối phiếu.</p></div></div>\n  <div data-video="{b["lop"]}-{b["mon"]}-bai{b["so"]}"></div><div id="phieuRoot"></div>\n  <div class="cta"><button class="btn pri" data-go="khtn">Làm xong rồi, sang bài tập →</button></div>\n</section>\n<script type="application/json" id="phieuData">{data}</script>\n\n',
-        JS_PHIEU=open(W + "phieu.js", encoding="utf-8").read() + "\n", HASH_THEM=', "phieu"', MO_DAU=' else go("phieu");'))
+        JS_PHIEU=open(W + "phieu.js", encoding="utf-8").read() + "\n", HASH_THEM=', "phieu"', MO_DAU=' else go("phieu");')
+    if all(not (s["mc"] or s["tf"] or s.get("sa")) for s in m.BAI_TAP): trang["SCORE_NOTE"] = NOTE_TULUAN
+    if not m.PHIEU:  # bai chi co bai tap
+        for x in ("TAB_PHIEU", "PHIEU", "JS_PHIEU", "HASH_THEM", "MO_DAU"): trang[x] = ""
+        trang.update(video=f"bai{b['so']}", DESC=f"{n}. {b['ten']} – {b['MON_NAME']} (Kết nối tri thức): bài tập có lời giải.", LEAD="Em tự làm từng câu ra giấy, rồi mở lời giải để so lại.",
+                     CTA_DE='        <button class="btn pri" data-go="khtn">📚 Làm bài tập</button>')
+    PAGES.append(trang)
+
 
 def w(path, s):
     os.makedirs(os.path.dirname(R + path), exist_ok=True); open(R + path, "w", encoding="utf-8").write(s)
