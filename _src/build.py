@@ -102,6 +102,11 @@ for b in BAI:
         TAB_PHIEU='    <button class="tab" data-v="phieu">📝 Phiếu học tập</button>\n', CSS_THEM=open(W + "phieu.css", encoding="utf-8").read(),
         PHIEU=f'<section class="view" id="v-phieu">\n  <div class="sec-h"><div><h2>📝 Phiếu học tập {n}</h2><p>Bài làm tự lưu trên máy này. Em làm xong mỗi phần rồi mới mở đáp án, cuối cùng bấm <b>Nộp cho cô</b> ở cuối phiếu.</p></div></div>\n  <div data-video="{b["lop"]}-{b["mon"]}-bai{b["so"]}"></div><div id="phieuRoot"></div>\n  <div class="cta"><button class="btn pri" data-go="khtn">Làm xong rồi, sang bài tập →</button></div>\n</section>\n<script type="application/json" id="phieuData">{data}</script>\n\n',
         JS_PHIEU=open(W + "phieu.js", encoding="utf-8").read() + "\n", HASH_THEM=', "phieu"', MO_DAU=' else go("phieu");'))
+    if not m.PHIEU:  # bai chi co bai tap: bo tab phieu, mo thang vao bai tap
+        PAGES[-1].update(TAB_PHIEU="", CSS_THEM="", JS_PHIEU="", HASH_THEM="", MO_DAU=' else go("khtn");',
+            PHIEU="", video=f"bai{b['so']}", LEAD="Luyện bài tập có lời giải, thi thử có bấm giờ.",
+            DESC=f"{n}. {b['ten']} – {b['MON_NAME']} (Kết nối tri thức): bài tập có lời giải.",
+            CTA_DE='        <button class="btn pri" data-go="khtn">📚 Làm bài tập</button>')
 
 def w(path, s):
     os.makedirs(os.path.dirname(R + path), exist_ok=True); open(R + path, "w", encoding="utf-8").write(s)
