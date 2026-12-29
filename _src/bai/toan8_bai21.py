@@ -73,6 +73,34 @@ BAI_TAP = [
    dict(q=r"Viết điều kiện xác định của mỗi phân thức:<br>a) $\dfrac{4x}{x-9}$; &nbsp; b) $\dfrac{x+1}{5x+10}$; &nbsp; c) $\dfrac{2x-3}{x^2+7}$.", e=r"a) $x-9\ne 0$, tức là $x\ne 9$.<br>b) $5x+10\ne 0$, tức là $x\ne -2$.<br>c) $x^2+7\ge 7$ nên mẫu thức luôn khác 0. Phân thức xác định với mọi giá trị của $x$."),
    dict(q=r"Cho phân thức $A=\dfrac{x^2+2x-3}{x+3}$. Viết điều kiện xác định rồi tính giá trị của $A$ tại $x=0$; $x=1$; $x=2$.", e=r"ĐKXĐ: $x\ne -3$. Cả ba giá trị đã cho đều thỏa mãn.<br>Tại $x=0$: $A=\dfrac{-3}{3}=-1$.<br>Tại $x=1$: $A=\dfrac{1+2-3}{4}=0$.<br>Tại $x=2$: $A=\dfrac{4+4-3}{5}=1$."),
    dict(q=r"Dùng định nghĩa, chứng minh $\dfrac{2x}{x-1}=\dfrac{2x^2+2x}{x^2-1}$.", e=r"$2x(x^2-1)=2x^3-2x$.<br>$(x-1)(2x^2+2x)=2x^3+2x^2-2x^2-2x=2x^3-2x$.<br>Hai tích bằng nhau nên hai phân thức bằng nhau.")]),
+ dict(id="toan8-bai21-lt", subj="toan", title="Bài tập luyện thêm", level="Vừa", time=35, note="10 trắc nghiệm · 3 Đúng/Sai · 4 tự luận, có lời giải từng câu",
+  mc=[
+   C("Phân thức có tử thức là $x+2$ và mẫu thức là $3x-1$ là", [r"$\dfrac{3x-1}{x+2}$", r"$\dfrac{x+2}{3x+1}$", r"$\dfrac{x+2}{3x-1}$", r"$\dfrac{x-2}{3x-1}$"], 2, "Tử thức viết trên dấu gạch, mẫu thức viết dưới dấu gạch."),
+   C(r"Điều kiện xác định của phân thức $\dfrac{x+5}{3x-12}$ là", [r"$x\ne -4$", r"$x\ne 4$", r"$x\ne 12$", r"$x\ne -5$"], 1, r"$3x-12\ne 0$ khi $3x\ne 12$, tức là $x\ne 4$."),
+   C(r"Giá trị của phân thức $\dfrac{x^2+1}{2x-1}$ tại $x=-1$ là", [r"$-\dfrac{2}{3}$", r"$\dfrac{2}{3}$", "$0$", "$-2$"], 0, r"$\dfrac{(-1)^2+1}{2\cdot(-1)-1}=\dfrac{2}{-3}=-\dfrac{2}{3}$."),
+   C(r"Phân thức $\dfrac{x+3}{x^2-1}$ <b>không</b> xác định tại giá trị nào sau đây?", ["$x=0$", "$x=-3$", "$x=3$", "$x=-1$"], 3, "Tại $x=-1$, mẫu thức bằng $(-1)^2-1=0$. Tại ba giá trị còn lại, mẫu thức đều khác 0."),
+   C(r"Điều kiện xác định của phân thức $\dfrac{7}{x(x-5)}$ là", [r"$x\ne 0$", r"$x\ne 5$", r"$x\ne 0$ và $x\ne 5$", r"$x\ne 7$"], 2, r"Tích $x(x-5)$ khác 0 khi cả hai thừa số đều khác 0: $x\ne 0$ và $x\ne 5$."),
+   C(r"Phân thức nào sau đây bằng phân thức $\dfrac{x}{x+1}$?", [r"$\dfrac{2x}{2x+2}$", r"$\dfrac{x+1}{x+2}$", r"$\dfrac{x^2}{x^2+1}$", r"$\dfrac{2x}{x+2}$"], 0, r"$x(2x+2)=2x^2+2x$ và $(x+1)\cdot 2x=2x^2+2x$ nên hai phân thức bằng nhau."),
+   C(r"Phân thức $\dfrac{x^2-3x}{x^2-9}$ có giá trị bằng 0 khi", ["$x=3$", "$x=0$", "$x=0$ hoặc $x=3$", "$x=-3$"], 1, r"$x^2-3x=x(x-3)=0$ khi $x=0$ hoặc $x=3$. ĐKXĐ là $x\ne 3$ và $x\ne -3$ nên chỉ nhận $x=0$."),
+   C(r"Giá trị của phân thức $\dfrac{2x-y}{x+y}$ tại $x=2$, $y=-1$ là", ["$3$", "$-5$", "$1$", "$5$"], 3, r"$\dfrac{2\cdot 2-(-1)}{2+(-1)}=\dfrac{5}{1}=5$."),
+   C("Tam giác có diện tích 24 cm², một cạnh đáy dài $x$ cm. Chiều cao ứng với cạnh đáy đó (cm) là", [r"$\dfrac{24}{x}$", r"$\dfrac{12}{x}$", r"$\dfrac{48}{x}$", r"$\dfrac{x}{48}$"], 2, r"Diện tích bằng nửa tích của đáy và chiều cao, nên chiều cao là $\dfrac{2\cdot 24}{x}=\dfrac{48}{x}$ (cm)."),
+   C("Một nhóm có $x$ bạn cần gấp 120 ngôi sao giấy và chia đều công việc. Nếu có thêm 2 bạn tham gia thì số ngôi sao mỗi bạn phải gấp là", [r"$\dfrac{120}{x}$", r"$\dfrac{120}{x+2}$", r"$\dfrac{122}{x}$", r"$\dfrac{x+2}{120}$"], 1, r"Nhóm có $x+2$ bạn nên mỗi bạn gấp $\dfrac{120}{x+2}$ ngôi sao."),
+  ],
+  tf=[
+   dict(q=r"Cho phân thức $A=\dfrac{x^2-4x+4}{x-2}$.", s=[
+     T(r"Điều kiện xác định của $A$ là $x\ne 2$.", True, r"$x-2\ne 0$ khi $x\ne 2$."), T("Tại $x=0$, giá trị của $A$ là $-2$.", True, r"$A=\dfrac{4}{-2}=-2$."),
+     T("$A$ có giá trị bằng 0 tại $x=2$.", False, "$x=2$ không thỏa mãn ĐKXĐ nên giá trị của $A$ không xác định."), T("Tại $x=5$, giá trị của $A$ là $3$.", True, r"$A=\dfrac{25-20+4}{3}=\dfrac{9}{3}=3$.")]),
+   dict(q=r"Cho phân thức $Q=\dfrac{x-y}{x+y}$.", s=[
+     T(r"Điều kiện xác định của $Q$ là $x+y\ne 0$.", True, "Mẫu thức phải khác 0."), T("Tại $x=3$, $y=2$, giá trị của $Q$ là $5$.", False, r"$Q=\dfrac{3-2}{3+2}=\dfrac{1}{5}$."),
+     T("Tại $x=1$, $y=-1$, giá trị của $Q$ là $0$.", False, "Khi đó $x+y=0$ nên giá trị của $Q$ không xác định."), T("Tại $x=y=1$, giá trị của $Q$ là $0$.", True, r"$Q=\dfrac{0}{2}=0$.")]),
+   dict(q="Một cửa hàng cho thuê xe đạp thu 20 nghìn đồng tiền phí ban đầu và 15 nghìn đồng cho mỗi giờ thuê. Bạn Hà thuê xe $x$ giờ ($x$ là số nguyên dương).", s=[
+     T("Tổng số tiền Hà trả là $15x+20$ (nghìn đồng).", True, "Tiền thuê $x$ giờ là $15x$, cộng thêm phí ban đầu 20."), T(r"Số tiền trung bình cho mỗi giờ thuê là $\dfrac{15x+20}{x}$ (nghìn đồng).", True, "Lấy tổng số tiền chia cho số giờ."),
+     T("Thuê 4 giờ thì trung bình mỗi giờ hết 20 nghìn đồng.", True, r"$\dfrac{15\cdot 4+20}{4}=\dfrac{80}{4}=20$."), T("Thuê càng lâu thì số tiền trung bình mỗi giờ càng tăng.", False, "Số tiền này giảm, vì phí ban đầu được chia cho nhiều giờ hơn. Ví dụ thuê 1 giờ hết 35 nghìn đồng, thuê 4 giờ thì trung bình 20 nghìn đồng một giờ.")])],
+  es=[
+   dict(q=r"Viết điều kiện xác định của mỗi phân thức:<br>a) $\dfrac{x+2}{4x-10}$; &nbsp; b) $\dfrac{3}{x^2+6x+9}$; &nbsp; c) $\dfrac{x-1}{x^2-x}$.", e=r"a) $4x-10\ne 0$, tức là $x\ne \dfrac{5}{2}$.<br>b) $x^2+6x+9=(x+3)^2\ne 0$, tức là $x\ne -3$.<br>c) $x^2-x=x(x-1)\ne 0$, tức là $x\ne 0$ và $x\ne 1$."),
+   dict(q=r"Cho phân thức $C=\dfrac{2x-6}{x+1}$.<br>a) Viết điều kiện xác định và tính giá trị của $C$ tại $x=1$; $x=-3$.<br>b) Tìm $x$ để $C$ có giá trị bằng 0.<br>c) Tìm $x$ để $C$ có giá trị bằng 1.", e=r"a) ĐKXĐ: $x\ne -1$. Tại $x=1$: $C=\dfrac{-4}{2}=-2$. Tại $x=-3$: $C=\dfrac{-12}{-2}=6$.<br>b) $2x-6=0$ khi $x=3$ (thỏa mãn ĐKXĐ).<br>c) $C=1$ khi $2x-6=x+1$, suy ra $x=7$ (thỏa mãn ĐKXĐ)."),
+   dict(q=r"Tìm đa thức $P$ biết $\dfrac{x+1}{x-3}=\dfrac{P}{x^2-3x}$.", e=r"Theo định nghĩa: $P\cdot(x-3)=(x+1)(x^2-3x)=(x+1)\cdot x\cdot(x-3)$.<br>Vậy $P=x(x+1)=x^2+x$."),
+   dict(q="Một mảnh vườn hình chữ nhật có diện tích 200 m², chiều rộng $x$ m.<br>a) Viết phân thức biểu thị chiều dài mảnh vườn.<br>b) Khi $x=10$, tính tiền làm hàng rào quanh vườn, biết mỗi mét hàng rào hết 50 nghìn đồng.", e=r"a) Chiều dài là $\dfrac{200}{x}$ (m).<br>b) Khi $x=10$, chiều dài là $\dfrac{200}{10}=20$ (m). Chu vi là $2(10+20)=60$ (m). Số tiền là $60\cdot 50=3000$ (nghìn đồng), tức là 3 triệu đồng.")]),
  dict(id="toan8-bai21-nc", subj="toan", title="Bài tập vận dụng", level="Nâng cao", time=40, note="8 trắc nghiệm · 3 Đúng/Sai · 4 tự luận, có lời giải từng câu",
   mc=[
    C(r"Điều kiện xác định của phân thức $\dfrac{x+1}{x^2-9}$ là", [r"$x\ne 9$", r"$x\ne 3$ và $x\ne -3$", r"$x\ne 3$", r"$x\ne -1$"], 1, r"$x^2-9=(x-3)(x+3)\ne 0$ khi $x\ne 3$ và $x\ne -3$."),
