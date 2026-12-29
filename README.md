@@ -12,7 +12,10 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 | `/lop8/toan/ck1/` | Toán 8 – Cuối HK1 |
 | `/lop8/toan/bai21/` | Toán 8 – Bài 21 (phiếu học tập + bài tập) |
 | `/lop10/toan/ck1/` | Toán 10 – Cuối HK1 (Đề 1–4) |
-| `/lop11/toan/ck1/` | Toán 11 – Cuối HK1 (Đề 1–4) |
+| `/lop11/toan/ck1/` | Toán 11 – Cuối HK1 (Đề 1–10 và Đề cơ bản) |
+| `/lop11/toan/bai7/` | Toán 11 – Bài 7 (phiếu học tập + bài tập) |
+| `/lop11/toan/bai15/` | Toán 11 – Bài 15 (phiếu học tập + bài tập) |
+| `/lop11/toan/bai18/` | Toán 11 – Bài 18 (phiếu học tập + bài tập) |
 | `/lop12/toan/ck1/` | Toán 12 – Cuối HK1 (luyện theo dạng, làm riêng) |
 | `/lop12/toan/ck1/de/` | Toán 12 – Cuối HK1 (Đề 1–4) |
 
@@ -20,6 +23,7 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 - Thêm trang cho đợt mới: thêm `{ url, mo }` vào mục `trang` của môn trong mảng `LOP` ở `index.html`.
 - Bảng điểm Google Sheet: `config.js`, `apps-script/Code.gs`, hướng dẫn ở `HUONG-DAN-BANG-DIEM.md`.
 - Mã nguồn dựng trang: `_src/` (chạy `python3 _src/build.py` để dựng lại Menu và các trang lớp 8, 10, 11; trang lớp 12 làm riêng). Bộ đề có thể có `sa` (trả lời ngắn: `{q, a: số, e, unit}`) và `w` (thang điểm từng phần, ví dụ `{mc: .25, tf: 1, sa: .5, es: 3}`)..
+- Bộ đề viết bằng Python (thay cho `sets.json`): `_src/bo/<module>.py`, biến `BO`; hình không gian và đồ thị vẽ bằng `_src/hinh.py`.
 - Trang theo bài học: nội dung ở `_src/bai/<module>.py` (`PHIEU`, `BAI_TAP`), khai báo trong `BAI` của `_src/build.py`, thêm link vào `bai` của môn trong `_src/menu_tpl.html`. Hình mạch điện vẽ bằng `_src/mach.py`.
 - Nộp bài gõ chữ: phiếu học tập có nút "Nộp cho cô", câu tự luận trong Thi thử có ô gõ; tất cả trang dùng chung `nopBai()` trong `_src/page_tpl.html`, Apps Script ghi vào trang tính `BaiLam`. Trang chỉ báo "đã nộp" khi script trả về đúng mã nộp; chưa được thì bài nằm trong `localStorage` (`ontap_cho_nop`) và tự gửi lại.
 - Video bài giảng (kênh YouTube "Học cùng cô Lily"): danh sách nằm ở `video.js`, Menu và các trang ôn tập cùng đọc file này. Thêm video chỉ cần thêm một dòng `{ id, ten, luc }`, không phải dựng lại trang. `luc` là giờ lên sóng (giờ Việt Nam); trước giờ đó trang không hiện video. Đổi lịch trên YouTube thì sửa cả `luc`. Trang nào muốn hiện video của một bài thì đặt `<div data-video="lớp-môn-mã bài">`; trang theo bài tự có sẵn theo số bài, trang đợt ôn tập khai báo `video="mã bài"` trong `PAGES`.

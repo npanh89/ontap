@@ -4,7 +4,8 @@ import pathlib
 W = str(pathlib.Path(__file__).parent) + "/"; R = str(pathlib.Path(__file__).parent.parent) + "/"
 css = open(W + "t12.css", encoding="utf-8").read()
 SETS = json.load(open(W + "sets.json", encoding="utf-8"))
-sys.dont_write_bytecode = True; sys.path[:0] = [W, W + "bai"]
+sys.dont_write_bytecode = True; sys.path[:0] = [W, W + "bai", W + "bo"]
+import toan11_ck1; SETS += toan11_ck1.BO  # bo de viet bang Python, xem _src/bo/
 DOT = {"gk1": ("Giữa Học kì I", "Giữa HK1"), "ck1": ("Cuối Học kì I", "Cuối HK1"), "gk2": ("Giữa Học kì II", "Giữa HK2"),
        "ck2": ("Cuối Học kì II", "Cuối HK2"), "thpt": ("Thi tốt nghiệp THPT", "Thi TN THPT")}
 PANEL_KHTN8_CK1 = '''      <h3>📚 Nội dung ôn tập</h3>
@@ -75,7 +76,8 @@ PAGES = [dict(lop="8", mon="khtn", dot="ck1", MON_NAME="Khoa học tự nhiên 8
          dict(lop="10", mon="toan", dot="ck1", MON_NAME="Toán 10", MON_SHORT="Toán 10", MON_EMOJI="📐",
               sets=["toan10-de1-ck1", "toan10-de2-ck1", "toan10-de3-ck1", "toan10-de4-ck1"], video="bai11", PANEL=PANEL_TOAN10_CK1, LN=LN_T10, EXTRA=EXTRA_TOAN10_CK1, SCORE_NOTE=NOTE_4PHAN),
          dict(lop="11", mon="toan", dot="ck1", MON_NAME="Toán 11", MON_SHORT="Toán 11", MON_EMOJI="∞",
-              sets=["toan11-de1-ck1", "toan11-de2-ck1", "toan11-de3-ck1", "toan11-de4-ck1"], video="bai6-7", PANEL=PANEL_TOAN11_CK1, LN=LN_T11, EXTRA=EXTRA_TOAN11_CK1, SCORE_NOTE=NOTE_4PHAN),
+              sets=["toan11-de1-ck1", "toan11-de2-ck1", "toan11-de3-ck1", "toan11-de4-ck1"] + [s["id"] for s in toan11_ck1.BO], video="bai6-7", PANEL=PANEL_TOAN11_CK1, LN=LN_T11, EXTRA=EXTRA_TOAN11_CK1,
+              SCORE_NOTE=NOTE_4PHAN + " Riêng Đề cơ bản chấm theo thang 10, các câu máy chấm có điểm bằng nhau."),
          # Trang bo de lop 12 nam trong thu muc con; lop12/toan/ck1/ la trang luyen theo dang, lam rieng
          dict(lop="12", mon="toan", dot="ck1", path="lop12/toan/ck1/de/", MON_NAME="Toán 12", MON_SHORT="Toán 12", MON_EMOJI="∂",
               sets=["toan12-de1-ck1", "toan12-de2-ck1", "toan12-de3-ck1", "toan12-de4-ck1"], video="bai2", PANEL=PANEL_TOAN12_CK1, LN=LN_T12, EXTRA=EXTRA_TOAN12_CK1, SCORE_NOTE=NOTE_3PHAN)]
@@ -88,7 +90,16 @@ BAI = [dict(module="khtn8_bai22", lop="8", mon="khtn", so=22, ten="Mạch điệ
                           ("🛡️", "rgba(244,114,182,.22)", "Thiết bị trong mạch điện", "Cầu chì, cầu dao tự động, rơle, chuông điện")])),
        dict(module="toan8_bai21", lop="8", mon="toan", so=21, ten="Phân thức đại số", MON_NAME="Toán 8", MON_SHORT="Toán 8", MON_EMOJI="📐", LN=LN_TOAN,
             PANEL=struct([("➗", "rgba(139,92,246,.25)", "Phân thức đại số", "Nhận biết phân thức, tử thức và mẫu thức"), ("⚖️", "rgba(34,211,238,.2)", "Hai phân thức bằng nhau", "Kiểm tra bằng cách so sánh hai tích A·D và B·C"),
-                          ("🔑", "rgba(244,114,182,.22)", "Điều kiện xác định, giá trị", "Mẫu thức khác 0, thay số để tính giá trị")]))]
+                          ("🔑", "rgba(244,114,182,.22)", "Điều kiện xác định, giá trị", "Mẫu thức khác 0, thay số để tính giá trị")])),
+       dict(module="toan11_bai7", lop="11", mon="toan", so=7, ten="Cấp số nhân", MON_NAME="Toán 11", MON_SHORT="Toán 11", MON_EMOJI="∞", LN=LN_T11,
+            PANEL=struct([("✖️", "rgba(139,92,246,.25)", "Cấp số nhân", "Nhận biết, tìm công bội, chứng minh"), ("🔢", "rgba(34,211,238,.2)", "Số hạng tổng quát", "Tính số hạng bất kì từ số hạng đầu và công bội"),
+                          ("➕", "rgba(244,114,182,.22)", "Tổng n số hạng đầu", "Công thức và các bài toán thực tế")])),
+       dict(module="toan11_bai15", lop="11", mon="toan", so=15, ten="Giới hạn của dãy số", MON_NAME="Toán 11", MON_SHORT="Toán 11", MON_EMOJI="∞", LN=LN_T11,
+            PANEL=struct([("🎯", "rgba(139,92,246,.25)", "Giới hạn hữu hạn", "Các giới hạn cơ bản, chia cho lũy thừa cao nhất"), ("♾️", "rgba(34,211,238,.2)", "Cấp số nhân lùi vô hạn", "Tính tổng, đổi số thập phân tuần hoàn ra phân số"),
+                          ("📈", "rgba(244,114,182,.22)", "Giới hạn vô cực", "Dần tới dương vô cực, âm vô cực")])),
+       dict(module="toan11_bai18", lop="11", mon="toan", so=18, ten="Lũy thừa với số mũ thực", MON_NAME="Toán 11", MON_SHORT="Toán 11", MON_EMOJI="∞", LN=LN_T11,
+            PANEL=struct([("🔢", "rgba(139,92,246,.25)", "Số mũ nguyên và căn bậc n", "Định nghĩa, tính giá trị"), ("🧮", "rgba(34,211,238,.2)", "Số mũ hữu tỉ, số mũ thực", "Tính chất, rút gọn biểu thức"),
+                          ("⚖️", "rgba(244,114,182,.22)", "So sánh và ứng dụng", "So sánh hai lũy thừa, lãi kép, định luật Kepler")]))]
 for b in BAI:
     m = importlib.import_module(b["module"]); SETS += m.BAI_TAP; n = f"Bài {b['so']}"
     from mach import mach  # chi dung cho phieu co muc "thu" (bam cong tac de dong, mo mach)
