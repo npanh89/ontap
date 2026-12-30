@@ -27,18 +27,19 @@ def kh(k, w=92):
 def mach(tren=(), duoi=(), phai=(), muiten=(), dut=None, w=340, nhan=(), kin=True):
     """Mach mot vong. tren/duoi: [(ki hieu, x, nhan)], phai: [(ki hieu, y, nhan)].
     ki hieu 'pin' co cuc duong ben trai, 'pin-' co cuc duong ben phai.
+    "led", "diot" cho dong dien di tu trai sang phai; them "-" ("led-") thi nguoc lai.
     muiten: [(x, y, 'r'|'l'|'u'|'d')], dut: (x, y) cho day bi dut."""
     X0, X1, Y0, Y1 = 40, 300, 45, 165
     g = f'<rect x="{X0}" y="{Y0}" width="{X1-X0}" height="{Y1-Y0}" {S}/>'
     txt = lambda x, y, t: f'<text x="{x}" y="{y}" font-size="14" font-weight="600" text-anchor="middle" fill="#0f172a" font-family="Arial">{t}</text>'
     def dat(k, x, y, t, doc=False):
         q = "" if k == "" else f'<rect x="-25" y="-4" width="50" height="8" fill="#fff"/>' + _sym(k.rstrip("-"))
-        r = 90 if doc else 180 if k == "pin-" else 0
+        r = 90 if doc else 180 if k.endswith("-") else 0
         s = f'<g transform="translate({x} {y}) rotate({r})">{q}</g>'
         if k.startswith("pin"):
             a, b = ("+", "−") if k == "pin" else ("−", "+")
             s += txt(x - 15, y - 9, a) + txt(x + 15, y - 9, b)
-        if t: s += txt(x + 32, y + 5, t) if doc else txt(x, y + 33 if y > 100 else y - 21, t)
+        if t: s += txt(x + 32, y + 5, t) if doc else txt(x, y + 33 if y > 100 else y + 27 if k == "led" else y - 21, t)
         return s
     for k, x, t in tren: g += dat(k, x, Y0, t)
     for k, x, t in duoi: g += dat(k, x, Y1, t)

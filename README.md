@@ -9,6 +9,7 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 | `/` | Menu chính |
 | `/lop8/khtn/ck1/` | KHTN 8 – Cuối HK1 |
 | `/lop8/khtn/bai22/` | KHTN 8 – Bài 22 (phiếu học tập + bài tập) |
+| `/lop8/khtn/bai23/` | KHTN 8 – Bài 23 (phiếu học tập + bài tập) |
 | `/lop8/toan/ck1/` | Toán 8 – Cuối HK1 |
 | `/lop8/toan/bai21/` | Toán 8 – Bài 21 (phiếu học tập + bài tập) |
 | `/lop10/toan/ck1/` | Toán 10 – Cuối HK1 (Đề 1–4) |
