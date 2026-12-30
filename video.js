@@ -30,6 +30,10 @@ window.ONTAP_VIDEO = [
     { id: "HJgEu0WqLwc", ten: "Tích phân là gì? Từ diện tích đến F(b) − F(a)", luc: "2027-01-01 19:00" },
     { id: "KenwjopDxKw", ten: "Tính chất tích phân và bẫy trị tuyệt đối", luc: "2027-01-03 19:00" },
     { id: "IRgufh7lZAg", ten: "Tích phân thực tế: quãng đường phanh xe, giá trị trung bình", luc: "2027-01-05 19:00" } ] },
+  { lop: "12", mon: "toan", ma: "bai13", bai: "Bài 13. Ứng dụng hình học của tích phân", v: [
+    { id: "EX7ssbK92zA", ten: "Tính diện tích hình phẳng bằng tích phân", luc: "2027-01-07 19:00" },
+    { id: "EUL_UdoxJaE", ten: "Diện tích giữa hai đồ thị: tìm cận, lấy trên trừ dưới", luc: "2027-01-08 19:00" },
+    { id: "3At9g1UkPOU", ten: "Thể tích khối tròn xoay bằng tích phân", luc: "2027-01-10 19:00" } ] },
   { lop: "12", mon: "hoa", ma: "bai1", bai: "Bài 1. Ester – Lipid", v: [
     { id: "HJBSq9P8yqU", ten: "Ester là gì? Cách gọi tên ester dễ nhớ", luc: "2026-12-21 19:00" },
     { id: "SFz2tzqcLGA", ten: "Tính chất của ester, thủy phân trong acid và kiềm", luc: "2026-12-23 19:00" },
