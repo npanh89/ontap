@@ -16,6 +16,10 @@ window.ONTAP_VIDEO = [
   { lop: "8", mon: "toan", ma: "bai21", bai: "Bài 21. Phân thức đại số", trang: "lop8/toan/bai21/", v: [
     { id: "DtuyWnvIxA8", ten: "Phân thức đại số là gì? Hai phân thức bằng nhau", luc: "2026-12-29 12:00" },
     { id: "4znEgFrHJUY", ten: "Điều kiện xác định và giá trị của phân thức", luc: "2026-12-30 12:00" } ] },
+  { lop: "8", mon: "toan", ma: "bai22", bai: "Bài 22. Tính chất cơ bản của phân thức đại số", trang: "lop8/toan/bai22/", v: [
+    { id: "Au00_nl5Im0", ten: "Tính chất cơ bản của phân thức, quy tắc đổi dấu", luc: "2027-01-04 12:00" },
+    { id: "cnSH5zi-Was", ten: "Rút gọn phân thức: 2 bước và lỗi gạch sai hay gặp", luc: "2027-01-05 12:00" },
+    { id: "gyLYXtcDzpI", ten: "Quy đồng mẫu thức nhiều phân thức: 3 bước", luc: "2027-01-06 12:00" } ] },
   { lop: "10", mon: "toan", ma: "bai11", bai: "Bài 11. Tích vô hướng của hai vectơ", trang: "lop10/toan/ck1/", v: [
     { id: "qcYgYPonTb0", ten: "Tích vô hướng theo tọa độ: tính góc, vuông góc, tìm điểm", luc: "2026-12-18 21:45" } ] },
   { lop: "10", mon: "dia", ma: "bai12", bai: "Bài 12. Nước biển và đại dương", v: [
