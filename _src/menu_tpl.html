@@ -110,9 +110,13 @@ const LOP = [
       bai: [{ url: "lop8/toan/bai21/", ten: "Bài 21. Phân thức đại số", mo: "Phiếu học tập · bài tập có lời giải" },
             { url: "lop8/toan/bai22/", ten: "Bài 22. Tính chất cơ bản của phân thức đại số", mo: "Phiếu học tập · bài tập có lời giải" }] }
   ]},
+  { lop: "9", ten: "Lớp 9", g: "linear-gradient(120deg,#60a5fa,#34d399)", mon: [
+    { id: "toan", ten: "Toán 9", em: "📈", nen: "linear-gradient(135deg,#2563eb,#059669)", trang: {} }
+  ]},
   { lop: "10", ten: "Lớp 10", g: "linear-gradient(120deg,#34d399,#22d3ee)", mon: [
     { id: "toan", ten: "Toán 10", em: "📐", nen: "linear-gradient(135deg,#0d9488,#2563eb)",
       trang: { ck1: { url: "lop10/toan/ck1/", mo: "4 đề · luyện từng câu · thi thử 60 phút" } } },
+    { id: "li", ten: "Vật lí 10", em: "⚙️", nen: "linear-gradient(135deg,#b45309,#0d9488)", trang: {} },
     { id: "dia", ten: "Địa lí 10", em: "🌊", nen: "linear-gradient(135deg,#0369a1,#0d9488)", trang: {} }
   ]},
   { lop: "11", ten: "Lớp 11", g: "linear-gradient(120deg,#fbbf24,#f472b6)", mon: [
@@ -152,8 +156,8 @@ function save() { try { localStorage.setItem("menu_lop", lop); localStorage.setI
 
 function draw() {
   $("#grades").innerHTML = LOP.map(l => {
-    const n = l.mon.reduce((s, m) => s + nOpen(m), 0);
-    return `<button class="grade${l.lop && l.lop === lop ? " on" : ""}${n ? "" : " soon"}" data-lop="${esc(l.lop)}" style="--g1:${l.g}" ${n ? "" : "disabled"}><b>${l.lop || "…"}</b><span>${esc(l.ten)}</span><small>${n ? l.mon.length + " môn · " + n + " đợt đang mở" : "Sắp có"}</small></button>`;
+    const n = l.mon.reduce((s, m) => s + nOpen(m), 0), co = l.mon.length, nv = l.mon.reduce((s, m) => s + nVideo(l.lop, m), 0); /* lop chi co video van bam duoc */
+    return `<button class="grade${l.lop && l.lop === lop ? " on" : ""}${co ? "" : " soon"}" data-lop="${esc(l.lop)}" style="--g1:${l.g}" ${co ? "" : "disabled"}><b>${l.lop || "…"}</b><span>${esc(l.ten)}</span><small>${!co ? "Sắp có" : co + " môn · " + (n ? n + " đợt đang mở" : nv ? nv + " video bài giảng" : "bài luyện tập")}</small></button>`;
   }).join("");
   const l = L();
   $("#subjTitle").textContent = l ? `Chọn môn — ${l.ten}` : "Chọn môn";
