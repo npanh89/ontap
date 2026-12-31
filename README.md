@@ -14,7 +14,7 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 | `/lop8/toan/bai21/` | Toán 8 – Bài 21 (phiếu học tập + bài tập) |
 | `/lop8/toan/bai22/` | Toán 8 – Bài 22 (phiếu học tập + bài tập) |
 | `/lop10/toan/ck1/` | Toán 10 – Cuối HK1 (Đề 1–4) |
-| `/lop11/toan/ck1/` | Toán 11 – Cuối HK1 (Đề 1–10 và Đề cơ bản) |
+| `/lop11/toan/ck1/` | Toán 11 – Cuối HK1 (Đề 1–11 và Đề cơ bản) |
 | `/lop11/toan/bai7/` | Toán 11 – Bài 7 (phiếu học tập + bài tập) |
 | `/lop11/toan/bai15/` | Toán 11 – Bài 15 (phiếu học tập + bài tập) |
 | `/lop11/toan/bai18/` | Toán 11 – Bài 18 (phiếu học tập + bài tập) |

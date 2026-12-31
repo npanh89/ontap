@@ -1,4 +1,4 @@
-# Toan 11 - Cuoi HK1: De 5-10 (de on so 1-6 soan 26/11 - 20/12/2026) va De co ban (13/12/2026)
+# Toan 11 - Cuoi HK1: De 5-10 (de on so 1-6 soan 26/11 - 20/12/2026), De 11 (de kiem tra soan 06/12/2026, dang sau 20 ngay) va De co ban (13/12/2026)
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from hinh import khoi, tr, do_thi, lang_tru, hop
@@ -39,6 +39,10 @@ G10 = do_thi([dict(duong=[(lambda x: .5 + .6 * x, -.4, 3.6)], rong=[(1, 1.1)], d
               dict(duong=[(lambda x: .2 + .4 / (1 - x), -.4, .83), (lambda x: .2 + .4 / (x - 1), 1.15, 3.8)], tc=1),
               dict(duong=[(lambda x: 1.7 - .45 * (x - 1), -.4, 1), (lambda x: .6 + .4 * (x - 1), 1, 3.8)], dac=[(1, 1.7)], rong=[(1, .6)], dong=1.7),
               dict(duong=[(lambda x: .6 - .6 * (x - 1), -.4, 1), (lambda x: .6 + .65 * (x - 1), 1, 3.8)], dong=.6)], 1)
+Z = dict(S=(1.6, 3.2), A=(0, 0), B=(1.2, -1), C=(4.2, -1), D=(3, 0)); Z.update(M=tr(Z["S"], Z["A"]), N=tr(Z["S"], Z["D"]), O=tr(Z["A"], Z["C"]))
+H11 = khoi(Z, "S-A A-B B-C C-S S-B", "A-D D-C S-D A-C B-D M-N O-M O-N", dict(S="t", A="l", B="b", C="r", D="tr", M="l", N="tr", O="b"))
+G11 = do_thi([dict(duong=[(lambda x: .7 + .7 * (x - 1) ** 2, -.4, 2.8)], dong=.7), dict(duong=[(lambda x: 1.4 - .7 * (x - 1), -.4, 1), (lambda x: 1.4 + .7 * (x - 1), 1, 3.2)], dong=1.4),
+              dict(duong=[(lambda x: 1 + .35 * (x - 1), -.4, 1), (lambda x: 2 + .6 * (x - 1), 1, 2.7)], dac=[(1, 1)], rong=[(1, 2)], dong=2), dict(duong=[(lambda x: 2.1 - .7 * x, -.4, 3.4)], dong=1.4)], 1)
 HINH4 = ["Hình A", "Hình B", "Hình C", "Hình D"]
 MOT_DT = "Hai mặt phẳng phân biệt cùng song song với một đường thẳng thì song song với nhau."
 
@@ -241,6 +245,39 @@ BO = [
   dict(q=C1 + rf"Tính các giới hạn sau:<br>a) $L_1={LX('4')}\dfrac{{-2x^2+9x-4}}{{x-4}}$;<br>b) $L_2={LX('2')}\dfrac{{3x^2-7x+2}}{{x-2}}$.", e=rf"a) $L_1={LX('4')}\dfrac{{-(x-4)(2x-1)}}{{x-4}}={LX('4')}(-2x+1)=-7$.<br>b) $L_2={LX('2')}\dfrac{{(x-2)(3x-1)}}{{x-2}}={LX('2')}(3x-1)=5$."),
   dict(q=C2 + HBH + r" Gọi $N$, $Q$ lần lượt là trung điểm của $SC$, $CD$.<br>a) Chứng minh $ON\parallel(SAB)$.<br>b) Chứng minh $(ONQ)\parallel(SAD)$.", e=r"a) $ON$ là đường trung bình của tam giác $SAC$ nên $ON\parallel SA$. Mà $SA\subset(SAB)$, $ON\not\subset(SAB)$ nên $ON\parallel(SAB)$.<br>b) $ON\parallel SA$, $NQ\parallel SD$ (đường trung bình của tam giác $SCD$). $ON$, $NQ$ cắt nhau tại $N$ và cùng nằm trong $(ONQ)$; $SA$, $SD$ nằm trong $(SAD)$. Vậy $(ONQ)\parallel(SAD)$."),
  ]),
+ dict(de(11, "Vừa", [
+  C("Trong các dãy số sau, dãy số nào là một cấp số nhân?", [r"$1;\,2;\,4;\,7;\,11$", r"$3;\,-6;\,12;\,-24;\,48$", r"$5;\,10;\,15;\,20;\,25$", r"$1;\,\dfrac12;\,\dfrac14;\,\dfrac16;\,\dfrac18$"], "B", "Mỗi số hạng bằng số hạng đứng trước nhân với $-2$."),
+  C(r"Cho cấp số nhân $(u_n)$ có $u_1=2$, $q=-\dfrac32$. Tính $u_4$.", [r"$u_4=-\dfrac{27}4$", r"$u_4=\dfrac{27}4$", r"$u_4=-\dfrac{81}8$", r"$u_4=\dfrac{81}8$"], "A", r"$u_4=u_1q^3=2\cdot\left(-\dfrac{27}8\right)=-\dfrac{27}4$."),
+  C("Thời gian (phút) mà 30 học sinh dùng để hoàn thành một bài kiểm tra trực tuyến:" + bang("Nhóm", "[40;50) [50;60) [60;70) [70;80) [80;90) [90;100)", "Tần số", "4 7 10 6 2 1") + "Khoảng biến thiên của mẫu số liệu ghép nhóm đó là", ["$60$", "$50$", "$10$", "$100$"], "A", "$R=100-40=60$."),
+  C("Số giờ tự học trong một tuần của 40 học sinh lớp 11B:" + bang("Số giờ", "[5;10) [10;15) [15;20) [20;25) [25;30)", "Số học sinh", "4 9 15 8 4") + "Nhóm chứa tứ phân vị thứ ba của mẫu số liệu là", ["$[10;15)$", "$[15;20)$", "$[20;25)$", "$[25;30)$"], "C", r"$\dfrac{3n}4=30$; tần số tích lũy $4;13;28;36;40$ nên $Q_3$ thuộc nhóm $[20;25)$."),
+  C("Chiều cao tăng thêm (mm) trong một năm của 40 cây giống:" + bang("Nhóm", "[40;50) [50;60) [60;70) [70;80) [80;90)", "Tần số", "3 9 15 10 3") + "Giá trị đại diện của nhóm $[60;70)$ là", ["$60$", "$65$", "$70$", "$15$"], "B", r"$\dfrac{60+70}2=65$."),
+  C(rf"Trong các khẳng định dưới đây có bao nhiêu khẳng định đúng?<br>(I) ${LN}\dfrac{{1}}{{n^k}}=0$ với $k$ nguyên dương.<br>(II) ${LN}q^n=0$ nếu $|q|\lt1$.<br>(III) Nếu ${LN}u_n=+\infty$ và ${LN}v_n=-\infty$ thì ${LN}(u_n+v_n)=0$.", ["$0$", "$1$", "$2$", "$3$"], "C", r"(I), (II) đúng. (III) sai, ví dụ $u_n=2n$, $v_n=-n$ thì $u_n+v_n=n\to+\infty$."),
+  C(r"Tổng $S=3+1+\dfrac13+\dfrac19+\ldots$ bằng", [r"$\dfrac92$", "$4$", "$6$", r"$\dfrac32$"], "A", r"Cấp số nhân lùi vô hạn $u_1=3$, $q=\dfrac13$: $S=\dfrac{3}{1-\frac13}=\dfrac92$."),
+  C(rf"Cho ${LX('1')}g(x)=3$. Giá trị của ${LX('1')}\left[3g(x)-2x^2+1\right]$ bằng", ["$8$", "$6$", "$10$", "$7$"], "A", r"$3\cdot3-2+1=8$."),
+  C(rf"Nếu ${LX('1')}\dfrac{{x^3-4x+5}}{{x+2}}=a$ thì giá trị của $S=3a-1$ bằng", ["$1$", "$-1$", "$2$", "$3$"], "A", r"$a=\dfrac{1-4+5}3=\dfrac23$ nên $S=3\cdot\dfrac23-1=1$."),
+  C("Hình nào dưới đây là đồ thị của hàm số <b>không liên tục</b> tại $x=1$?" + G11, HINH4, "C", "Ở Hình C, đồ thị bị đứt tại $x=1$: giới hạn trái khác giới hạn phải. Ba đồ thị còn lại là đường liền nét."),
+  C("Trong không gian, khẳng định nào sau đây đúng?", ["Nếu đường thẳng $a$ song song với mặt phẳng $(P)$ thì $a$ song song với mọi đường thẳng nằm trong $(P)$.", "Nếu đường thẳng $a$ song song với mặt phẳng $(P)$ thì trong $(P)$ có một đường thẳng song song với $a$.", "Hai đường thẳng phân biệt cùng song song với một mặt phẳng thì song song với nhau.", MOT_DT], "B", "Mặt phẳng chứa $a$ và cắt $(P)$ sẽ cắt theo một giao tuyến song song với $a$."),
+  C("Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M,N,P,Q$ lần lượt là trung điểm của $SA$, $SB$, $SC$, $SD$. Đường thẳng nào sau đây <b>không</b> song song với $MN$?", ["$PQ$", "$CD$", "$BC$", "$AB$"], "C", r"$MN\parallel AB\parallel CD\parallel PQ$, còn $BC$ cắt $AB$ nên không song song với $MN$."),
+ ], [
+  dict(q=ham("x-2", r"\sqrt{x+2}-2", 2, "2m+1", r"[-2;+\infty)"), s=[
+   T("Giá trị của hàm số tại $x=2$ là $f(2)=2m+1$.", True, "Theo định nghĩa hàm số."),
+   T(rf"${LX('2')}f(x)=2$.", False, r"Với $x\ne2$: $f(x)=\sqrt{x+2}+2$ nên giới hạn bằng $4$."),
+   T(rf"Hàm số $f(x)$ liên tục tại $x=2$ khi và chỉ khi ${LX('2')}f(x)=f(2)$.", True, "Định nghĩa hàm số liên tục tại một điểm."),
+   T(r"Hàm số $f(x)$ liên tục tại $x=2$ khi $m=\dfrac32$.", True, r"$2m+1=4\iff m=\dfrac32$.")]),
+  dict(q=HBH + " Gọi $M$, $N$ lần lượt là trung điểm của $SA$ và $SD$." + H11, s=[
+   T(r"$MN\parallel(ABCD)$.", True, r"$MN\parallel AD\subset(ABCD)$ và $MN\not\subset(ABCD)$."),
+   T("Đường thẳng $MN$ cắt đường thẳng $BC$.", False, r"$MN\parallel AD\parallel BC$."),
+   T(r"$(OMN)\parallel(SBC)$.", True, r"$OM\parallel SC$, $ON\parallel SB$ (đường trung bình); $OM$, $ON$ cắt nhau tại $O$."),
+   T("Giao tuyến của hai mặt phẳng $(SAB)$ và $(SCD)$ là đường thẳng đi qua $S$ và song song với $AD$.", False, r"$AB\parallel CD$ nên giao tuyến đi qua $S$ và song song với $AB$.")]),
+ ], [
+  S(r"Một bệnh nhân uống liều 200 mg thuốc mỗi ngày vào cùng một giờ. Trước lần uống tiếp theo, cơ thể đào thải $80\%$ lượng thuốc, tức chỉ còn lại $20\%$. Tính lượng thuốc (mg) trong cơ thể bệnh nhân ngay sau khi uống liều của ngày thứ 4 (làm tròn đến hàng đơn vị).", 250, r"$S_4=200\left(1+0{,}2+0{,}2^2+0{,}2^3\right)=249{,}6\approx250$.", "mg"),
+  S(rf"Cho ${LN}\dfrac{{6n^3-n}}{{an^3+2n^2}}=2$ với $a$ là số thực khác 0. Tính $T=a^2+2a$.", 15, r"Giới hạn bằng $\dfrac6a=2\Rightarrow a=3$; $T=9+6=15$."),
+  S("Một cửa hàng khảo sát số tiền mỗi khách hàng chi tiêu trong một lần mua sắm:" + bang("Số tiền (nghìn đồng)", "[10;20) [20;30) [30;40) [40;50) [50;60)", "Số khách hàng", "8 20 35 25 12") + "Tìm tứ phân vị thứ nhất của mẫu số liệu (làm tròn đến hàng phần mười).", 28.5, r"$n=100$, $\dfrac n4=25$ nên $Q_1$ thuộc $[20;30)$: $Q_1=20+\dfrac{25-8}{20}\cdot10=28{,}5$.", "nghìn đồng"),
+  S(r"Giả sử một thành phố có dân số năm 2023 khoảng 1,5 triệu người và tốc độ gia tăng dân số trung bình mỗi năm là $1{,}2\%$. Dự đoán dân số (triệu người) của thành phố năm 2027 (làm tròn đến hàng phần trăm).", 1.57, r"$1{,}5\cdot1{,}012^4\approx1{,}5733\approx1{,}57$.", "triệu người"),
+ ], [
+  dict(q=C1 + rf"Tính giới hạn ${LX('0')}\dfrac{{(x+3)^2-9}}{{x}}$.", e=rf"${LX('0')}\dfrac{{x^2+6x}}{{x}}={LX('0')}(x+6)=6$."),
+  dict(q=C2 + r"Cho hình chóp $S.ABCD$ có đáy $ABCD$ là hình bình hành. Gọi $M,N,P,K$ lần lượt là trung điểm của các cạnh $CD$, $AD$, $SD$, $SC$.<br>a) Chứng minh $PK\parallel(SAB)$.<br>b) Chứng minh $(MNP)\parallel(SAC)$.", e=r"a) $PK$ là đường trung bình của tam giác $SCD$ nên $PK\parallel CD\parallel AB$. Mà $AB\subset(SAB)$, $PK\not\subset(SAB)$ nên $PK\parallel(SAB)$.<br>b) $PN\parallel SA$ (đường trung bình của tam giác $SAD$), $MN\parallel AC$ (đường trung bình của tam giác $ACD$). $PN$, $MN$ cắt nhau tại $N$ và cùng nằm trong $(MNP)$; $SA$, $AC$ nằm trong $(SAC)$. Vậy $(MNP)\parallel(SAC)$."),
+ ]), time=90),
  dict(id="toan11-cb-ck1", subj="toan", title="Đề cơ bản", level="Cơ bản", time=45, note="6 trắc nghiệm · 1 Đúng/Sai · 2 trả lời ngắn · 2 câu tự luận — các dạng cơ bản, có lời giải từng câu", mc=[
   C(CSN, [r"$2;\,5;\,8;\,11;\,14$", r"$1;\,3;\,6;\,10;\,15$", r"$3;\,6;\,12;\,24;\,48$", r"$1;\,8;\,27;\,64;\,125$"], "C", "Mỗi số hạng gấp 2 lần số hạng đứng trước ($q=2$)."),
   C("Cho cấp số nhân $(u_n)$ với $u_1=4$ và công bội $q=3$. Tính $u_2$.", ["$u_2=7$", "$u_2=12$", "$u_2=1$", "$u_2=64$"], "B", r"$u_2=u_1\cdot q=4\cdot3=12$."),
