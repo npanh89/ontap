@@ -27,7 +27,7 @@ c) Các cơ quan như thận, gan, phổi, da hoạt động dưới sự điề
 de: Lượng đường glucose trong máu của một người khỏe mạnh.{{dh}}
 a) Sau khi ăn, đường huyết [[tăng|giảm]] vì glucose từ [[ruột non|phổi|da]] được hấp thụ vào máu.
 b) Sau khoảng 2 giờ, đường huyết [[trở về gần mức ban đầu|tiếp tục tăng|giảm về 0]].
-c) Nhờ tuyến tụy tiết hormone [[insulin|testosterone|tyroxin]] giúp tế bào lấy glucose và gan dự trữ dưới dạng [[glycogen|protein|urea]].
+c) Nhờ tuyến tụy tiết hormone [[insulin|testosterone|thyroxine]] giúp tế bào lấy glucose và gan dự trữ dưới dạng [[glycogen|protein|urea]].
 @ ua | Hoạt động 4. Uric acid và bệnh gout
 de: Chọn cụm từ thích hợp.
 a) Uric acid là chất thải sinh ra khi cơ thể phân giải purine, có nhiều trong [[nội tạng động vật, hải sản|rau xanh|gạo]].

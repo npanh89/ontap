@@ -15,7 +15,7 @@ IC 📐 | Ba phép đo | Khối hộp, chất lỏng, vật có hình dạng b�
 IC 📊 | Xử lí số liệu | Đo nhiều lần, lấy trung bình
 PHAN I. Hình thành kiến thức
 @ h | Hoạt động 1. Khối hộp chữ nhật
-de: Xác định khối lượng riêng của một khối gỗ hình hộp chữ nhật. Sắp xếp các bước.
+de: Xác định khối lượng riêng của một khối gỗ hình hộp chữ nhật. Nhóm em đo thể tích trước, đo khối lượng sau. Sắp xếp các bước.
 = Dùng thước đo chiều dài a, chiều rộng b, chiều cao c => Bước 1
 = Tính thể tích V = a · b · c => Bước 2
 = Dùng cân đo khối lượng m => Bước 3
