@@ -1,11 +1,14 @@
 # Cong cu soan nhanh cho cac bai Toan 12 (KNTT). Viet dap an dung o VI TRI DAU, may tu xao va chia deu A-B-C-D.
 # k="..." la bieu thuc kiem tra dap an (sympy), chi kiem12.py dung, khong dua len web.
+# \\TS{x}{y}{z}: phuong trinh tham so; \\CT{x-1}{2}{y}{3}{z+1}{-1}: chinh tac.
 # Viet tat trong cong thuc: \I -> \displaystyle\int, \dx -> dx (d dung), \V{AB} -> mui ten AB; " < ", " > " -> \lt, \gt.
 import random, re
 KT = []  # (loai, cau hoi, gia tri dap an, phuong an con lai, k)
 def v(s):
     s = re.sub(r"\\I(?![a-zA-Z])", lambda m: r"\displaystyle\int", s)
     s = re.sub(r"\\d([xt])(?![a-zA-Z])", lambda m: r"\,\mathrm{d}" + m[1], s)
+    s = re.sub(r"\\TS\{([^{}]*)\}\{([^{}]*)\}\{([^{}]*)\}", r"\\begin{cases}x=\1\\\\y=\2\\\\z=\3\\end{cases}", s)
+    s = re.sub(r"\\CT" + r"\{([^{}]*)\}\{([^{}]*)\}" * 3, r"\\dfrac{\1}{\2}=\\dfrac{\3}{\4}=\\dfrac{\5}{\6}", s)
     s = s.replace(r"\V{", r"\overrightarrow{").replace(" < ", r"\lt ").replace(" > ", r"\gt ")
     return s
 def C(q, o, e, k=None):
