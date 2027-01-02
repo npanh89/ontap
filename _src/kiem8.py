@@ -75,6 +75,7 @@ def soat(s, ten):
                 except (ValueError, IndexError): continue
                 so = "V[" not in A + B
                 if not so and (LE.match(A) or LE.match(B)): continue
+                if re.search(r"V\['([A-Z]_*[A-Z]|g|S_)", A + B): continue  # dai luong hinh hoc (AB, goc, dien tich)
                 r = bang(A, B, 1e-7 if d == "=" else .02)
                 if r is False and not (len(p) == 3 and ("V[" not in B or nghiem(A, B) is not None)): print(f"  {'SAI SO' if so else 'kiem ' + str(len(p) // 2 + 1)} {ten}: {a.strip()} {d} {b.strip()}")
 trong = lambda s: re.sub(r"[\s$]|\\[,;]", "", s)

@@ -18,7 +18,7 @@ def hinh(diem, canh, dut="", vuong="", goc="", ghi="", bang="", w=230, an="", vt
     s = min(w / (max(xs) - min(xs) or 1), 200 / (max(ys) - min(ys) or 1)); m = 36
     T = {k: ((x - min(xs)) * s + m, (max(ys) - y) * s + m) for k, (x, y) in P.items()}
     cx, cy = sum(p[0] for p in T.values()) / len(T), sum(p[1] for p in T.values()) / len(T)
-    b = ""
+    b = ""; L, R = [0], [(max(xs) - min(xs)) * s + 2 * m]  # mep trai, phai: noi rong khi so do dai lot ra ngoai
     u = lambda p, q: ((q[0] - p[0]) / (math.dist(p, q) or 1), (q[1] - p[1]) / (math.dist(p, q) or 1))
     for g in filter(None, vuong.split()):
         a, o, c = (T[t] for t in _ten(g)); p, q = u(o, a), u(o, c); r = 11
@@ -40,7 +40,7 @@ def hinh(diem, canh, dut="", vuong="", goc="", ghi="", bang="", w=230, an="", vt
     for e in filter(None, ghi.split(";")):
         e, t = e.split(":"); tr = "-" in e; p, q = (T[x] for x in _ten(e.strip("-"))); d = u(p, q); n = (-d[1], d[0]); mx, my = (p[0] + q[0]) / 2, (p[1] + q[1]) / 2
         if (n[0] * (mx - cx) + n[1] * (my - cy) < 0) != tr: n = (-n[0], -n[1])
-        rong = len(t) * 3.6; k = 11 + abs(n[0]) * rong; b += _chu(mx + n[0] * k, my + n[1] * k + 5, t, sz=14)
+        rong = len(t) * 3.6; k = 11 + abs(n[0]) * rong; b += _chu(mx + n[0] * k, my + n[1] * k + 5, t, sz=14); L.append(mx + n[0] * k - rong - 8); R.append(mx + n[0] * k + rong + 8)
     vtd = dict(x.split(":") for x in vt.split(";") if x)
     for k, (x, y) in T.items():
         if k in an.split(): continue
@@ -48,7 +48,8 @@ def hinh(diem, canh, dut="", vuong="", goc="", ghi="", bang="", w=230, an="", vt
         v = vtd.get(k); dx, dy = (x - cx, y - cy)
         if v: dx, dy = {"t": (0, -1), "b": (0, 1), "l": (-1, 0), "r": (1, 0), "tl": (-1, -1), "tr": (1, -1), "bl": (-1, 1), "br": (1, 1)}[v]
         l = math.hypot(dx, dy) or 1; b += _chu(x + dx / l * 15, y + dy / l * 15 + 5, k.replace("1", "₁").replace("2", "₂"), it=True)
-    return _svg(round((max(xs) - min(xs)) * s + 2 * m), round((max(ys) - min(ys)) * s + 2 * m), b)
+    if min(L) < 0: b = f'<g transform="translate({-min(L):.1f} 0)">{b}</g>'
+    return _svg(round(max(R) - min(L)), round((max(ys) - min(ys)) * s + 2 * m), b)
 def oxy(x0=-4, x1=4, y0=-4, y1=4, dt=(), diem=(), s=30, luoi=True, giong=True, so=None):
     """dt: [(a, b, "ten")] duong y=ax+b, hoac ("x", c, ten); diem: [(x, y, "A")]. so: False de an so tren truc."""
     m = 18; X, Y = lambda x: (x - x0) * s + m, lambda y: (y1 - y) * s + m; W, H = (x1 - x0) * s + 2 * m, (y1 - y0) * s + 2 * m; b = ""
@@ -113,6 +114,6 @@ def bang(*hang):
     """Bang so lieu: moi hang la chuoi cac o cach nhau boi '|'."""
     return '<div class="tkwrap"><table class="tk">' + "".join("<tr>" + "".join(f"<{'th' if j == 0 or i == 0 else 'td'}>{c.strip()}</{'th' if j == 0 or i == 0 else 'td'}>" for j, c in enumerate(h.split("|"))) + "</tr>" for i, h in enumerate(hang)) + "</table></div>"
 def chop3(ghi="", them=""):
-    return hinh("S 2.1 3.6;A 0 0.6;B 1.7 -0.7;C 4.6 0.6;G 2.1 0.17;M 3.15 -0.05", "SA SB SC AB BC" + (" SM" if "M" in them else ""), "AC SG" + (" AM" if "M" in them else ""), vuong="SGM" if "M" in them else "", ghi=ghi, an="" if "M" in them else "M", vt="G:l;M:br;S:t", w=250)
+    return hinh("S 2 3.6;A 0 0.6;B 1.4 -0.7;C 4.6 0.6;G 2 0.17;M 3 -0.05", "SA SB SC AB BC" + (" SM" if "M" in them else ""), "AC SG" + (" AM" if "M" in them else ""), vuong="SGM" if "M" in them else "", ghi=ghi, an="" if "M" in them else "M", vt="G:b;M:br;S:t", w=250)
 def chop4(ghi="", them=""):
     return hinh("S 2.5 3.6;A 0 -0.6;B 3.4 -0.6;C 5 0.6;D 1.6 0.6;O 2.5 0;M 4.2 0", "SA SB SC AB BC" + (" SM" if "M" in them else ""), "SD AD DC AC BD SO" + (" OM" if "M" in them else ""), vuong="SOM" if "M" in them else "", ghi=ghi, an="" if "M" in them else "M", vt="O:b;M:r;S:t;D:l", w=260)

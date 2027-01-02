@@ -9,6 +9,14 @@ DS = [
  (27, "Khái niệm hàm số và đồ thị của hàm số", ("🔁", "Khái niệm hàm số", "Mỗi giá trị của x cho một giá trị của y"), ("🗺️", "Mặt phẳng tọa độ", "Hoành độ viết trước, tung độ viết sau"), ("📍", "Đồ thị của hàm số", "Tập hợp các điểm (x; f(x))")),
  (28, "Hàm số bậc nhất và đồ thị của hàm số bậc nhất", ("📐", "Hàm số bậc nhất", "Dạng y = ax + b với a khác 0"), ("📈", "Vẽ đồ thị", "Đường thẳng qua hai điểm trên hai trục"), ("💧", "Bài toán thực tế", "Tiền cước, bể nước, chiều cao cây")),
  (29, "Hệ số góc của đường thẳng", ("⛰️", "Hệ số góc", "Dấu của a và góc tạo với trục Ox"), ("🛤️", "Vị trí hai đường thẳng", "Song song, cắt nhau, trùng nhau"), ("✏️", "Viết phương trình", "Biết hệ số góc và một điểm")),
+ (30, "Kết quả có thể và kết quả thuận lợi", ("🎲", "Kết quả có thể", "Liệt kê mọi kết quả của hành động, thực nghiệm"), ("🎯", "Kết quả thuận lợi", "Những kết quả làm cho biến cố xảy ra"), ("🧺", "Liệt kê đủ, không trùng", "Dùng bảng, sơ đồ để đếm")),
+ (31, "Cách tính xác suất của biến cố bằng tỉ số", ("⚖️", "Kết quả đồng khả năng", "Khi nào được dùng công thức"), ("➗", "Công thức xác suất", "Số kết quả thuận lợi chia cho số kết quả có thể"), ("🃏", "Vận dụng", "Gieo xúc xắc, rút thẻ, chọn người")),
+ (32, "Mối liên hệ giữa xác suất thực nghiệm với xác suất và ứng dụng", ("🧪", "Xác suất thực nghiệm", "Số lần xảy ra chia cho số lần thực hiện"), ("🔗", "Mối liên hệ", "Thực nghiệm càng nhiều càng gần xác suất"), ("📊", "Ứng dụng", "Ước lượng xác suất và dự đoán số lần")),
+ (33, "Hai tam giác đồng dạng", ("🔺", "Định nghĩa", "Góc bằng nhau, cạnh tương ứng tỉ lệ"), ("🔤", "Viết đúng thứ tự đỉnh", "Tỉ số đồng dạng và các cặp tương ứng"), ("📏", "Định lí", "Đường thẳng song song với một cạnh")),
+ (34, "Ba trường hợp đồng dạng của hai tam giác", ("3️⃣", "Cạnh – cạnh – cạnh", "Ba cặp cạnh tỉ lệ"), ("📐", "Cạnh – góc – cạnh", "Hai cạnh tỉ lệ và góc xen giữa bằng nhau"), ("🔺", "Góc – góc", "Hai góc lần lượt bằng nhau")),
+ (35, "Định lí Pythagore và ứng dụng", ("📐", "Định lí Pythagore", "Tính cạnh của tam giác vuông"), ("🔄", "Định lí đảo", "Nhận biết tam giác vuông từ ba cạnh"), ("🪜", "Ứng dụng", "Thang, đường chéo, khoảng cách ngắn nhất")),
+ (36, "Các trường hợp đồng dạng của hai tam giác vuông", ("📐", "Một góc nhọn bằng nhau", "Dấu hiệu dùng nhiều nhất"), ("📏", "Các cặp cạnh tỉ lệ", "Hai cạnh góc vuông, cạnh huyền – cạnh góc vuông"), ("🌳", "Ứng dụng", "Đường cao ứng với cạnh huyền, đo chiều cao")),
+ (37, "Hình đồng dạng", ("🔦", "Đồng dạng phối cảnh", "Tâm phối cảnh và tỉ số đồng dạng"), ("🔍", "Phóng to, thu nhỏ", "Độ dài, chu vi, diện tích thay đổi thế nào"), ("🗺️", "Trong thực tế", "Bản đồ, bản vẽ, ảnh")),
 ]
 def BAI(struct, **chung):
     mau = ["rgba(139,92,246,.25)", "rgba(34,211,238,.2)", "rgba(244,114,182,.22)"]
