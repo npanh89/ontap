@@ -7,6 +7,8 @@ MUC = {
  22: ("Bảng tần số và biểu đồ tần số", "📊", [("🔢", "Tần số", "Đếm số lần xuất hiện của mỗi giá trị"), ("📋", "Bảng tần số", "Lập bảng, kiểm tra bằng cỡ mẫu"), ("📊", "Biểu đồ tần số", "Dạng cột và dạng đoạn thẳng")]),
  23: ("Bảng tần số tương đối và biểu đồ tần số tương đối", "🥧", [("％", "Tần số tương đối", "Tính tỉ số phần trăm của mỗi giá trị"), ("🥧", "Biểu đồ hình quạt tròn", "Tính số đo cung, đọc tỉ lệ"), ("⚖️", "So sánh công bằng", "Khi nào so sánh tỉ lệ thay cho số lượng?")]),
  24: ("Bảng tần số, tần số tương đối ghép nhóm và biểu đồ", "🗂️", [("🗂️", "Ghép nhóm dữ liệu", "Nhóm [a; b), tần số của nhóm"), ("📋", "Bảng ghép nhóm", "Tần số và tần số tương đối ghép nhóm"), ("📊", "Biểu đồ ghép nhóm", "Dạng cột và dạng đoạn thẳng")]),
+ 25: ("Phép thử ngẫu nhiên và không gian mẫu", "🎲", [("🎲", "Phép thử ngẫu nhiên", "Nhận biết phép thử và kết quả có thể"), ("🗃️", "Không gian mẫu", "Liệt kê, lập bảng, vẽ sơ đồ hình cây"), ("🔁", "Có hoàn lại, không hoàn lại", "Phân biệt hai cách lấy mẫu")]),
+ 26: ("Xác suất của biến cố liên quan tới phép thử", "🎯", [("✅", "Kết quả thuận lợi", "Đếm kết quả làm cho biến cố xảy ra"), ("🎯", "Tính xác suất", "Số kết quả thuận lợi chia cho số kết quả có thể"), ("⚖️", "Trò chơi công bằng", "Dùng xác suất để nhận xét trò chơi")]),
 }
 MAU = ["rgba(139,92,246,.25)", "rgba(34,211,238,.2)", "rgba(244,114,182,.22)", "rgba(251,191,36,.2)"]
 LN = ["Tân binh", "Thợ giải hệ phương trình", "Cao thủ căn thức", "Người đo bóng nắng", "Hiệp sĩ đường tròn", "Bậc thầy parabol", "Thám tử số liệu", "Chuyên gia Toán 9", "Nhà toán học nhí", "Huyền thoại lớp 9"]
