@@ -44,6 +44,8 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 | `/lop12/toan/bai15/` | Toán 12 – Bài 15 (phiếu học tập + bài tập) |
 | `/lop12/toan/bai16/` | Toán 12 – Bài 16 (phiếu học tập + bài tập) |
 | `/lop12/toan/bai17/` | Toán 12 – Bài 17 (phiếu học tập + bài tập) |
+| `/lop12/toan/bai18/` | Toán 12 – Bài 18 (phiếu học tập + bài tập) |
+| `/lop12/toan/bai19/` | Toán 12 – Bài 19 (phiếu học tập + bài tập) |
 
 - `/lop8/`, `/lop12/toan/` và repo `ontap-toan12` giữ lại để chuyển hướng các link cũ.
 - Thêm trang cho đợt mới: thêm `{ url, mo }` vào mục `trang` của môn trong mảng `LOP` ở `index.html`.

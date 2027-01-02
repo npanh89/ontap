@@ -8,4 +8,6 @@ DS = [
  _b(15, "Phương trình đường thẳng trong không gian", ("➡️", "Phương trình tham số, chính tắc", "Xác định điểm đi qua và vectơ chỉ phương"), ("🔀", "Vị trí tương đối", "Song song, trùng nhau, cắt nhau, chéo nhau"), ("🎯", "Hình chiếu và bài toán thực tế", "Đường bay, tia sáng, dây cáp")),
  _b(16, "Công thức tính góc trong không gian", ("📐", "Góc giữa hai đường thẳng", "Dùng côsin, có dấu giá trị tuyệt đối"), ("🛝", "Góc giữa đường thẳng và mặt phẳng", "Công thức dùng sin"), ("🏠", "Góc giữa hai mặt phẳng", "Mái nhà, tấm pin, hình chóp")),
  _b(17, "Phương trình mặt cầu", ("🌐", "Tâm và bán kính", "Đọc từ dạng chính tắc và dạng khai triển"), ("✍️", "Lập phương trình mặt cầu", "Đường kính, tiếp xúc, qua bốn điểm"), ("📡", "Bài toán thực tế", "Vùng phủ sóng, định vị, quả bóng")),
+ _b(18, "Xác suất có điều kiện", ("🎲", "Xác suất có điều kiện", "Định nghĩa, tính bằng bảng số liệu"), ("✖️", "Công thức nhân xác suất", "Lấy lần lượt không hoàn lại"), ("🔗", "Biến cố độc lập", "Nhận biết bằng xác suất có điều kiện")),
+ _b(19, "Công thức xác suất toàn phần và công thức Bayes", ("🌳", "Xác suất toàn phần", "Sơ đồ hình cây: nhân dọc nhánh, cộng các nhánh"), ("🔍", "Công thức Bayes", "Biết kết quả, tìm ngược nguyên nhân"), ("🧪", "Bài toán thực tế", "Xét nghiệm, phế phẩm, lọc thư rác")),
 ]
