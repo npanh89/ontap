@@ -220,8 +220,8 @@ Khi trao đổi chất rối loạn, cơ thể có thể mắc bệnh gì? Nêu 
 + Ở người, trao đổi chất diễn ra ở cấp cơ thể và cấp tế bào. > Cần các hệ cơ quan trung gian.
 - Tế bào của người không cần đào thải chất. > Mỗi tế bào đều thải `CO2` và chất thải khác vào dịch mô.
 - Trùng biến hình không có dị hóa. > Mọi tế bào sống đều có đồng hóa và dị hóa.
-?so Một người cần 2 400 kcal mỗi ngày, trong đó 60% từ carbohydrate. Biết 1 g carbohydrate cho 4 kcal. Cần bao nhiêu gam carbohydrate? | 360 | g
-> 2 400 · 60% = 1 440 (kcal); 1 440 : 4 = 360 (g).
+?so Một người cần 2 460 kcal mỗi ngày, trong đó 60% từ carbohydrate. Biết 1 g carbohydrate cho 4,1 kcal. Cần bao nhiêu gam carbohydrate? | 360 | g
+> 2 460 · 60% = 1 476 (kcal); 1 476 : 4,1 = 360 (g).
 ?so Cỏ tích lũy 10 000 kcal, thỏ chỉ tích lũy được 10% năng lượng từ cỏ, cáo tích lũy được 10% năng lượng từ thỏ. Cáo tích lũy bao nhiêu kcal? | 100 | kcal
 > 10 000 · 10% · 10% = 100 (kcal).
 ?so Một người có chuyển hóa cơ bản 1 kcal cho mỗi kg khối lượng mỗi giờ. Người nặng 55 kg cần bao nhiêu kcal cho chuyển hóa cơ bản trong một ngày? | 1320 | kcal
