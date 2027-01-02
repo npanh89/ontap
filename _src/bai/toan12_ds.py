@@ -3,6 +3,11 @@ def _b(so, ten, *rows):
     mau = ("rgba(139,92,246,.25)", "rgba(34,211,238,.2)", "rgba(244,114,182,.22)", "rgba(251,191,36,.2)")
     return dict(module=f"toan12_bai{so}", so=so, ten=ten, rows=[(i, c, t, d) for (i, t, d), c in zip(rows, mau)])
 DS = [
+ _b(1, "Tính đơn điệu và cực trị của hàm số", ("📈", "Tính đơn điệu", "Xét dấu đạo hàm, lập bảng biến thiên"), ("⛰️", "Cực trị của hàm số", "Cực đại, cực tiểu, đọc đồ thị"), ("🚗", "Bài toán thực tế", "Chuyển động, doanh thu, nhiệt độ")),
+ _b(2, "Giá trị lớn nhất và giá trị nhỏ nhất của hàm số", ("🏔️", "Khái niệm", "Phân biệt với cực đại, cực tiểu"), ("📋", "Cách tìm trên một đoạn", "So sánh giá trị tại điểm tới hạn và hai đầu mút"), ("📦", "Bài toán thực tế", "Thể tích lớn nhất, chi phí nhỏ nhất")),
+ _b(3, "Đường tiệm cận của đồ thị hàm số", ("➖", "Tiệm cận đứng, tiệm cận ngang", "Tính giới hạn, đọc bảng biến thiên"), ("↗️", "Tiệm cận xiên", "Chia đa thức để tìm nhanh"), ("🏭", "Bài toán thực tế", "Chi phí trung bình, nồng độ")),
+ _b(4, "Khảo sát sự biến thiên và vẽ đồ thị của hàm số", ("〰️", "Hàm số bậc ba", "Cực trị, tâm đối xứng, dáng đồ thị"), ("🔀", "Hàm số phân thức", "Bậc nhất trên bậc nhất, bậc hai trên bậc nhất"), ("🔎", "Đọc và dùng đồ thị", "Nhận dạng, biện luận số nghiệm")),
+ _b(5, "Ứng dụng đạo hàm để giải quyết một số vấn đề liên quan đến thực tiễn", ("⏱️", "Tốc độ thay đổi", "Vận tốc, gia tốc, chi phí biên"), ("📐", "Bài toán tối ưu", "Hộp, lon nước, hàng rào, quãng đường"), ("💰", "Bài toán kinh tế", "Doanh thu, chi phí, lợi nhuận")),
  _b(13, "Ứng dụng hình học của tích phân", ("📐", "Diện tích hình phẳng", "Giới hạn bởi trục hoành hoặc bởi hai đồ thị"), ("🧊", "Thể tích vật thể", "Tính từ diện tích mặt cắt S(x)"), ("🏺", "Khối tròn xoay", "Quay hình phẳng quanh trục Ox")),
  _b(14, "Phương trình mặt phẳng", ("⬆️", "Vectơ pháp tuyến", "Cặp vectơ chỉ phương, tích có hướng"), ("📄", "Lập phương trình mặt phẳng", "Qua điểm và vectơ pháp tuyến, qua ba điểm, đoạn chắn"), ("📏", "Song song, vuông góc, khoảng cách", "Khoảng cách từ một điểm đến mặt phẳng")),
  _b(15, "Phương trình đường thẳng trong không gian", ("➡️", "Phương trình tham số, chính tắc", "Xác định điểm đi qua và vectơ chỉ phương"), ("🔀", "Vị trí tương đối", "Song song, trùng nhau, cắt nhau, chéo nhau"), ("🎯", "Hình chiếu và bài toán thực tế", "Đường bay, tia sáng, dây cáp")),

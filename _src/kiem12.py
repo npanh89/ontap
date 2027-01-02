@@ -38,6 +38,18 @@ def the(f, M): return sympify(f).subs(dict(zip((x, y, z), M)))
 def goc(c): return float(acos(Abs(c)) * 180 / pi)
 def duong(e):                                     # 3 bieu thuc theo t
     return dg([i.subs(t, 0) for i in e], [expand(i).coeff(t, 1) for i in e])
+def dh(f): return simplify(diff(f, x))
+def ct(f):                                        # diem cuc tri: [(x, 'CD' / 'CT')]
+    g = diff(f, x); o = []
+    for r in sorted(r for r in solveset(numer(together(g)), x, S.Reals)):
+        l, p = [N(g.subs(x, r + e)) for e in (-R(1, 1000), R(1, 1000))]
+        if l * p < 0: o.append((r, "CD" if l > 0 else "CT"))
+    return o
+def gt(f, p): return simplify(f.subs(x, p))
+def _u(f, p, q): return [gt(f, r) for r in [p, q] + [r for r in solveset(numer(together(diff(f, x))), x, Interval.open(p, q))]]
+def mx(f, p, q): return Max(*_u(f, p, q))
+def mn(f, p, q): return Min(*_u(f, p, q))
+def tcx(f): a_ = limit(f / x, x, oo); return a_ * x + limit(f - a_ * x, x, oo)   # tiem can xien
 def doc(s):
     s = soan12.v(s)
     g = re.findall(r"\$([^$]*)\$", s)

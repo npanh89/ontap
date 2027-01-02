@@ -43,8 +43,10 @@ def dothi(duong, xr, yr, s=34, sx=None, dut=(), nhanx=(), nhany=(), diem=(), to=
             if yr[0] - .05 <= y <= yr[1] + .05: doan.append((x, y))
             elif doan: b += _pl(doan, X, Y); doan = []
         b += _pl(doan, X, Y)
-    for x, c in nhanx: b += f'<line x1="{X(x):.1f}" y1="{Y(0) - 3:.1f}" x2="{X(x):.1f}" y2="{Y(0) + 3:.1f}" {mt}/>' + _t(X(x), Y(0) + 17, c, m='font-size="14"')
-    for y, c in nhany: b += f'<line x1="{X(0) - 3:.1f}" y1="{Y(y):.1f}" x2="{X(0) + 3:.1f}" y2="{Y(y):.1f}" {mt}/>' + _t(X(0) - 7, Y(y) + 5, c, "end", 'font-size="14"')
+    qx = lambda x: any(abs(p[0] - x) + abs(q[0] - x) < .01 and min(p[1], q[1]) < -.3 for p, q in dut)   # net dut che nhan thi doi nhan sang ben
+    qy = lambda y: any(abs(p[1] - y) + abs(q[1] - y) < .01 and min(p[0], q[0]) < -.3 for p, q in dut)
+    for x, c in nhanx: b += f'<line x1="{X(x):.1f}" y1="{Y(0) - 3:.1f}" x2="{X(x):.1f}" y2="{Y(0) + 3:.1f}" {mt}/>' + _t(X(x) + 8 * qx(x), Y(0) + 17, c, m='font-size="14"')
+    for y, c in nhany: b += f'<line x1="{X(0) - 3:.1f}" y1="{Y(y):.1f}" x2="{X(0) + 3:.1f}" y2="{Y(y):.1f}" {mt}/>' + _t(X(0) - 7, Y(y) + 5 - 10 * qy(y), c, "end", 'font-size="14"')
     for x, y in diem: b += f'<circle cx="{X(x):.1f}" cy="{Y(y):.1f}" r="3.5" fill="{K}"/>'
     for x, y, c in chu: b += _t(X(x), Y(y), c, m=it)
     return _svg(round(W), round(H), b)
