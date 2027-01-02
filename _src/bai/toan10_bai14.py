@@ -60,7 +60,7 @@ BAI_TAP = [
   ]),
  bo("toan10-bai14-vd", "Bài tập vận dụng", "Nâng cao", 45, mc=[
    C("Mẫu gồm 4 số $a\\le b\\le c\\le d$ có khoảng biến thiên 0. Phương sai bằng", "$0$", "$1$", "$4$", "không xác định được", "Mọi giá trị bằng nhau."),
-   C("Mẫu 10 số có $\\bar x=5$, $s^2=2$. Thêm một số bằng 5 vào mẫu. Phương sai mới là", r"$\dfrac{20}{11}$", "$2$", r"$\dfrac{22}{11}$", r"$\dfrac{25}{11}$", r"Số trung bình không đổi, tổng bình phương độ lệch vẫn là 20, chia cho 11."),
+   C("Mẫu 10 số có $\\bar x=5$, $s^2=2$. Thêm một số bằng 5 vào mẫu. Phương sai mới là", r"$\dfrac{20}{11}$", "$2$", r"$\dfrac{18}{11}$", r"$\dfrac{25}{11}$", r"Số trung bình không đổi, tổng bình phương độ lệch vẫn là 20, chia cho 11."),
    C("Hai mẫu cùng cỡ $n$, cùng số trung bình 8, phương sai lần lượt là 3 và 5. Gộp hai mẫu lại thì phương sai là", "$4$", "$8$", "$2$", "$3{,}5$", r"$\dfrac{3n+5n}{2n}=4$."),
    C("Cho mẫu 1; 3; $x$ có phương sai nhỏ nhất. Giá trị $x$ là", "$2$", "$1$", "$3$", "$0$", r"$s^2=\dfrac{10+x^2}3-\left(\dfrac{4+x}3\right)^2=\dfrac{2x^2-8x+14}9$, nhỏ nhất tại $x=2$."),
    C("Mẫu 2 số có số trung bình 10, độ lệch chuẩn 3. Hai số đó là", "$7$ và $13$", "$9$ và $11$", "$4$ và $16$", "$8$ và $12$", "$10\\pm3$: $\\dfrac{9+9}2=9$."),
