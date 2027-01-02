@@ -43,7 +43,7 @@ def phieu(txt, seed):
             if phan: m = dict(phan=phan, **m); phan = None
             m.update(dict(html="", dap=[], ngan=[]) if loai == "c" else dict(o=True)); ds.append(m); continue
         m = ds[-1]
-        if k == "!": m["ghi"] = td(s); continue
+        if k == "!": m["ghi"] = (m["ghi"] + "<br>" if m.get("ghi") else "") + td(s); continue
         if k == ">": m["mau"] = td(s); continue
         def o(g):
             c = [x.strip() for x in g.group(1).split("|")]; assert len(set(c)) == len(c) > 1 and "$" not in g.group(1), c
