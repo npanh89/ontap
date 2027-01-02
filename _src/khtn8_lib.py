@@ -17,6 +17,7 @@ from mach import fig
 MAU = ["rgba(139,92,246,.25)", "rgba(34,211,238,.2)", "rgba(244,114,182,.22)", "rgba(251,191,36,.2)", "rgba(52,211,153,.2)"]
 
 def doc(so, text, hinh=None):
+    text = re.sub(r"(?<![A-Za-z_])([A-Za-z]|Fe)_([A-Z]|[nxy](?=O|\b))", r"\1<sub>\2</sub>", text).replace("O_y", "O<sub>y</sub>")
     hinh = hinh or {}; rng = random.Random(f"khtn8-{so}")
     tach = lambda s, n=-1: [x.strip() for x in s.split("|", n)]
     for k, v in hinh.items(): text = text.replace("{{%s}}" % k, fig(v).replace("\n", ""))
