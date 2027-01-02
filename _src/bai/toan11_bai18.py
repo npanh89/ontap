@@ -81,7 +81,7 @@ BAI_TAP += [
   C(r"Cho $a^{x}=3$ ($a>0$). Giá trị của $a^{2x}+a^{-x}$ là", r"$\dfrac{28}3$", ["$6$", r"$\dfrac{19}3$", "$12$"], r"$9+\dfrac13=\dfrac{28}3$."),
   C(r"Sắp xếp $a=2^{1,2}$, $b=4^{0,5}$, $c=\left(\dfrac12\right)^{-1,5}$ theo thứ tự tăng dần:", "$b<a<c$", ["$a<b<c$", "$c<a<b$", "$b<c<a$"], r"$b=2^1$; $a=2^{1,2}$; $c=2^{1,5}$."),
  ], tf=[
-  F(r"Cho biểu thức $P=\left(\sqrt5+2\right)^{x}\cdot\left(\sqrt5-2\right)^{x}$.", (r"$P=1$ với mọi $x$.", 1, r"$(\sqrt5+2)(\sqrt5-2)=1$."), (r"$\sqrt5-2=\left(\sqrt5+2\right)^{-1}$.", 1, r"Tích của chúng bằng 1."), (r"$\left(\sqrt5-2\right)^3>\left(\sqrt5-2\right)^2$.", 0, r"$0<\sqrt5-2<1$."), (r"$\left(\sqrt5+2\right)^{2026}\left(\sqrt5-2\right)^{2027}=\sqrt5-2$.", 1, r"Tách một thừa số $\sqrt5-2$, phần còn lại bằng 1.")),
+  F(r"Cho biểu thức $P=\left(\sqrt5+2\right)^{x}\cdot\left(\sqrt5-2\right)^{x}$.", (r"$P=1$ với mọi $x$.", 1, r"$(\sqrt5+2)(\sqrt5-2)=1$."), (r"$\sqrt5-2=\left(\sqrt5+2\right)^{-1}$.", 1, r"Tích của chúng bằng 1."), (r"$\left(\sqrt5-2\right)^3>\left(\sqrt5-2\right)^2$.", 0, r"$0<\sqrt5-2<1$."), (r"$\left(\sqrt5+2\right)^{2026}$ $\cdot\left(\sqrt5-2\right)^{2027}$ $=\sqrt5-2$.", 1, r"Tách một thừa số $\sqrt5-2$, phần còn lại bằng 1.")),
   F(r"Gửi 100 triệu đồng, lãi kép 6%/năm.", (r"Kì hạn 1 năm, sau 2 năm được $100\cdot1,06^2$ triệu đồng.", 1, r"Công thức lãi kép."), (r"Kì hạn 1 tháng, lãi suất mỗi kì là 6%.", 0, r"Mỗi kì là $\dfrac{6\%}{12}=0,5\%$."), (r"Kì hạn 6 tháng, sau 2 năm có 4 kì tính lãi.", 1, r"Mỗi năm 2 kì."), (r"Sau 2 năm, kì hạn 6 tháng cho ít tiền hơn kì hạn 1 năm.", 0, r"$1,03^4\approx1,1255>1,06^2=1,1236$.")),
  ], sa=[
   S(r"Với $a>0$, $\sqrt[3]{a^2\sqrt a}=a^{k}$. Tính $6k$.", 5, r"$a^{\frac52\cdot\frac13}=a^{\frac56}$ nên $6k=5$."),
