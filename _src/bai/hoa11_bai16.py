@@ -149,12 +149,12 @@ Vì sao để quả chín cạnh quả xanh thì quả xanh mau chín hơn? Vì 
 - propene
 - nitrogen
 > Acetylene cháy trong oxygen tạo ngọn lửa có nhiệt độ tới khoảng 3 000 °C.
-? Trong phòng thí nghiệm, ethylene được điều chế bằng cách đun nóng `H2SO4` đặc (khoảng 170 °C) với
+? Trong phòng thí nghiệm, ethylene được điều chế bằng cách đun nóng `H2SO4` đặc (khoảng 180 °C) với
 = ethanol
 - methanol
 - ethane
 - acetic acid
-> `C2H5OH ->[H2SO4 đặc, 170 °C] CH2=CH2 + H2O`.
+> `C2H5OH ->[H2SO4 đặc, 180 °C] CH2=CH2 + H2O`.
 ?ds Xét cấu tạo của alkene và alkyne.
 + Liên kết π kém bền hơn liên kết σ. > Vì vậy phản ứng cộng xảy ra ở liên kết π.
 - Phân tử acetylene có 2 liên kết σ và 3 liên kết π. > Có 3 liên kết σ (2 C–H, 1 C–C) và 2 liên kết π.
@@ -276,12 +276,12 @@ Vì sao để quả chín cạnh quả xanh thì quả xanh mau chín hơn? Vì 
 - 60%
 - 80%
 > M trung bình của X = 15: gọi 1 mol X có a mol `C2H4`: 28a + 2(1 − a) = 15 nên a = 0,5. Bảo toàn khối lượng: n(Y) = 15 : 24 = 0,625 (mol). Số mol giảm 0,375 mol = số mol `H2` phản ứng. H = 0,375 : 0,5 = 75%.
-? Cho sơ đồ: `CaC2` → X → Y → PE. X, Y lần lượt là
+? Cho sơ đồ: `CH4` → X (1 500 °C, làm lạnh nhanh) → Y → PE. X, Y lần lượt là
 = `C2H2`, `C2H4`
 - `C2H4`, `C2H6`
-- `CH4`, `C2H4`
+- `CO2`, `C2H4`
 - `C2H2`, `C2H6`
-> `CaC2` tác dụng với nước cho `C2H2`; cộng `H2` (xúc tác Lindlar) cho `C2H4`; trùng hợp cho PE.
+> `2CH4 ->[1500 °C, làm lạnh nhanh] C2H2 + 3H2`; `C2H2` cộng `H2` (xúc tác Lindlar) cho `C2H4`; trùng hợp cho PE.
 ? Hydrocarbon X mạch hở, 0,1 mol X làm mất màu tối đa 0,2 mol `Br2` và tạo kết tủa với `AgNO3`/`NH3`. Biết M(X) = 54. X là
 = but-1-yne
 - but-2-yne

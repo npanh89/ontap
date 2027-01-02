@@ -280,12 +280,12 @@ Giải thích vì sao dùng giấm có thể tẩy lớp cặn trắng trong ấ
 - 12,0 g
 - 6,0 g
 > x + y = 0,3; 46x + 60y = 16,6 nên x = 0,1; y = 0,2. m(HCOOH) = 4,6 g.
-? Khi bị ong đốt (nọc có tính acid), người ta thường bôi chất nào để giảm đau?
-= Dung dịch `NaHCO3` loãng
-- Giấm ăn
-- Dung dịch HCl loãng
-- Nước chanh
-> `NaHCO3` có tính base yếu, trung hòa acid mà không gây hại da.
+? Ở 25 °C, hằng số phân li acid $K_a$ của HCOOH là 1,8 · 10⁻⁴, của `CH3COOH` là 1,8 · 10⁻⁵. So sánh hai dung dịch cùng nồng độ 0,1 M, phát biểu đúng là
+= Dung dịch HCOOH có pH nhỏ hơn
+- Dung dịch `CH3COOH` có pH nhỏ hơn
+- Hai dung dịch có pH bằng nhau
+- Cả hai dung dịch đều có pH bằng 1
+> $K_a$ càng lớn thì tính acid càng mạnh, `[H^+]` càng lớn, pH càng nhỏ. Cả hai là acid yếu nên pH lớn hơn 1.
 ? Acid X mạch hở, 1 mol X phản ứng với tối đa 2 mol NaOH; đốt cháy 1 mol X thu được 2 mol `CO2`. X là
 = oxalic acid
 - acetic acid

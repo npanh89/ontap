@@ -235,12 +235,12 @@ Bình gas gia đình chứa chủ yếu propane và butane. Khi ngửi thấy m�
 - 5% khối lượng octane
 - 92% thể tích ethanol
 > E5 nghĩa là chứa khoảng 5% thể tích ethanol (bio-ethanol).
-? Chất được quy ước có chỉ số octane bằng 100 là
-= 2,2,4-trimethylpentane
-- heptane
-- octane
-- hexane
-> Isooctane (2,2,4-trimethylpentane) có chỉ số octane 100, heptane có chỉ số octane 0.
+? Oxi hóa không hoàn toàn các alkane mạch dài (khoảng C25 – C35, có xúc tác, đun nóng) để sản xuất
+= carboxylic acid dùng làm xà phòng, chất giặt rửa
+- alkane có mạch carbon dài hơn
+- khí chlorine
+- nhựa PVC
+> Mạch carbon bị cắt và oxi hóa, tạo các carboxylic acid mạch dài. Ví dụ: `2RCH2-CH2R' + 5O2 -> 2RCOOH + 2R'COOH + 2H2O`.
 ?ds Cho methane và chlorine vào ống nghiệm úp ngược trong chậu nước muối bão hòa, chiếu sáng.
 + Màu vàng lục của chlorine nhạt dần. > Chlorine phản ứng với methane nên nồng độ giảm.
 + Mực nước trong ống nghiệm dâng lên. > HCl sinh ra tan vào nước, thể tích khí giảm.

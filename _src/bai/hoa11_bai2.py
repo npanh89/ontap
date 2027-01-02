@@ -24,7 +24,7 @@ B = bai(2, "Cân bằng trong dung dịch nước", "💧", """
 : c) Dung dịch có pH nhỏ hơn 7 có môi trường [[acid|base|trung tính]]; pH lớn hơn 7 có môi trường [[base|acid|trung tính]].
 : d) Dung dịch HCl 0,01 M có pH bằng [[2|1|12]]; dung dịch NaOH 0,01 M có pH bằng [[12|2|10]].
 : e) Phenolphthalein không màu khi pH nhỏ hơn 8, chuyển sang màu [[hồng|xanh|vàng]] trong dung dịch base.
-! $pH = -\lg[H^+]$ và ở 25 °C thì pH + pOH = 14.
+! $pH = -\lg[H^+]$, từ đó $[H^+] = 10^{-pH}$. Ở 25 °C, $[H^+]\cdot[OH^-] = 10^{-14}$.
 @ Hoạt động 4. Chuẩn độ acid – base
 Chuẩn độ dung dịch HCl bằng dung dịch NaOH đã biết nồng độ, chỉ thị phenolphthalein.
 : a) Dung dịch NaOH được cho vào [[burette|pipette|ống đong]], dung dịch HCl cùng chỉ thị đựng trong [[bình tam giác|burette|phễu chiết]].
@@ -164,10 +164,10 @@ Giải thích vì sao phèn chua `KAl(SO4)2·12H2O` làm trong nước đục.
 + Ở chiều nghịch, `NH4^+` là acid. > `NH4^+` cho proton.
 - `H2O` là base trong phản ứng này. > `H2O` cho proton nên là acid.
 - Thêm NaOH vào làm cân bằng chuyển dịch theo chiều thuận. > Tăng `[OH^-]`, cân bằng chuyển dịch theo chiều nghịch.
-?ds Xét ý nghĩa của pH trong thực tiễn.
+?ds Xét ý nghĩa của pH trong thực tiễn. Biết nước nuôi tôm, cá thích hợp có pH khoảng 7,5 – 8,5; đất trồng chè thích hợp có pH khoảng 4,5 – 5,5.
 + Máu người khỏe mạnh có pH khoảng 7,35 – 7,45. > Lệch khỏi khoảng này gây rối loạn.
-- Đất có pH = 4 là đất kiềm. > Là đất chua, có thể bón vôi để khử chua.
-+ Nước mưa có pH nhỏ hơn 5,6 được coi là mưa acid. > Do hòa tan `SO2`, `NO_{x}`.
+- Cây chè thích hợp với đất kiềm. > pH 4,5 – 5,5 nhỏ hơn 7 là đất chua.
++ Ao nuôi tôm có pH = 6 thì cần rắc thêm vôi để nâng pH. > Vôi có tính base, làm pH tăng về khoảng thích hợp.
 - pH càng lớn thì nồng độ `H^+` càng lớn. > pH càng lớn thì `[H^+]` càng nhỏ.
 ?tl Viết phương trình điện li của: `H2SO4`, `Ba(OH)2`, `Fe2(SO4)3`, `CH3COOH`, `HClO`.
 > `H2SO4 -> 2H^+ + SO4^2-`<br>`Ba(OH)2 -> Ba^2+ + 2OH^-`<br>`Fe2(SO4)3 -> 2Fe^3+ + 3SO4^2-`<br>`CH3COOH <=> CH3COO^- + H^+`<br>`HClO <=> H^+ + ClO^-`
@@ -240,12 +240,12 @@ Giải thích vì sao phèn chua `KAl(SO4)2·12H2O` làm trong nước đục.
 - dung dịch NaCl
 - dung dịch `KNO3`
 > NaCl không đổi màu, `Na2CO3` hóa xanh, `AlCl3` hóa đỏ.
-? Khi thêm HCl vào dung dịch `CH3COOH`, độ phân li của `CH3COOH`
-= giảm
-- tăng
+? Khi thêm HCl vào dung dịch `CH3COOH`, phần `CH3COOH` phân li thành ion
+= giảm đi
+- tăng lên
 - không đổi
-- bằng 100%
-> Tăng `[H^+]` làm cân bằng điện li chuyển dịch theo chiều nghịch.
+- đạt 100%
+> Tăng `[H^+]` làm cân bằng `CH3COOH <=> CH3COO^- + H^+` chuyển dịch theo chiều nghịch.
 ?ds Dung dịch X chứa 0,1 mol `Na^+`; 0,2 mol `Mg^2+`; 0,3 mol `Cl^-` và a mol `SO4^2-`.
 + Giá trị của a là 0,1. > Bảo toàn điện tích: 0,1 + 0,4 = 0,3 + 2a.
 + Khối lượng muối khan khi cô cạn X là 27,35 g. > 2,3 + 4,8 + 10,65 + 9,6 = 27,35 (g).
@@ -300,8 +300,8 @@ Giải thích vì sao phèn chua `KAl(SO4)2·12H2O` làm trong nước đục.
 - Thực tế lượng HCl cần dùng đúng bằng con số tính trên. > Nước hồ có `HCO3^-`, `CO3^2-`... cũng phản ứng với acid nên cần nhiều hơn.
 ?so Trộn dung dịch HCl có pH = 1 với thể tích bằng nó dung dịch HCl có pH = 3. Nồng độ `H^+` sau trộn là bao nhiêu mol/L? (làm tròn đến hàng phần trăm) | 0.05 | mol/L
 > (0,1 + 0,001) : 2 = 0,0505 ≈ 0,05 (M).
-?so Cho 100 mL dung dịch X gồm HCl 0,1 M và `H2SO4` 0,05 M. Cần bao nhiêu mL dung dịch `Ba(OH)2` 0,1 M để trung hòa? | 100 | mL
-> n(`H^+`) = 0,1 · (0,1 + 0,1) = 0,02 (mol); n(`Ba(OH)2`) = 0,01 mol; V = 0,1 (L) = 100 (mL).
+?so Chuẩn độ 10 mL dung dịch NaOH (có phenolphthalein) bằng dung dịch HCl 0,1 M đến khi vừa mất màu hồng. Ba lần đo hết 11,9 mL; 12,0 mL; 12,1 mL dung dịch HCl. Nồng độ dung dịch NaOH là bao nhiêu mol/L? | 0.12 | mol/L
+> Thể tích HCl trung bình là 12,0 mL. C(NaOH) = 12,0 · 0,1 : 10 = 0,12 (mol/L).
 ?tl Dung dịch X gồm HCl 0,03 M và `HNO3` 0,02 M; dung dịch Y gồm NaOH 0,02 M và `Ba(OH)2` 0,005 M. Trộn 100 mL X với 100 mL Y. Tính pH dung dịch thu được.
 > n(`H^+`) = 0,1 · 0,05 = 0,005 (mol).<br>n(`OH^-`) = 0,1 · (0,02 + 2 · 0,005) = 0,003 (mol).<br>`H^+` dư 0,002 mol trong 0,2 L: `[H^+]` = 0,01 M, pH = 2.
 ?tl Vì sao khi bảo quản dung dịch `FeCl3` trong phòng thí nghiệm, người ta nhỏ thêm vài giọt HCl?

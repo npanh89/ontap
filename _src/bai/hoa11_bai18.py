@@ -153,7 +153,7 @@ Em hãy tóm tắt chương Hydrocarbon bằng một sơ đồ hoặc bảng g�
 - Dầu tràn trên biển chìm ngay xuống đáy. > Dầu nhẹ hơn nước, nổi và loang rộng trên mặt biển.
 + Dùng xăng E5 giúp giảm một phần lượng nhiên liệu hóa thạch sử dụng. > Một phần xăng được thay bằng ethanol sinh học.
 ?tl Viết phương trình hóa học theo sơ đồ: ethanol → ethylene → 1,2-dibromoethane.
-> `C2H5OH ->[H2SO4 đặc, 170 °C] CH2=CH2 + H2O`<br>`CH2=CH2 + Br2 -> CH2Br-CH2Br`
+> `C2H5OH ->[H2SO4 đặc, 180 °C] CH2=CH2 + H2O`<br>`CH2=CH2 + Br2 -> CH2Br-CH2Br`
 ?tl Viết công thức cấu tạo của: 3-methylpent-2-ene, 4,4-dimethylpent-2-yne, 1,3,5-trimethylbenzene, 2-chloro-2-methylpropane.
 > `CH3-CH=C(CH3)-CH2-CH3`; `CH3-C≡C-C(CH3)3`; {{benz("1:CH3;3:CH3;5:CH3")}} `(CH3)3CCl`.
 # lt | Luyện tập tổng hợp | Trung bình | 45
@@ -173,7 +173,7 @@ Em hãy tóm tắt chương Hydrocarbon bằng một sơ đồ hoặc bảng g�
 = 2-bromo-2-methylbutane
 - 2-bromo-3-methylbutane
 - 1-bromo-2-methylbutane
-- 3-bromo-2-methylbutane
+- 1-bromo-3-methylbutane
 > Br cộng vào carbon bậc cao hơn (ít H hơn), tức C2.
 ? Dãy chất nào sau đây đều cộng hydrogen (Ni, t°) tạo thành butane?
 = But-1-ene, but-2-ene, but-1-yne
@@ -219,7 +219,7 @@ Em hãy tóm tắt chương Hydrocarbon bằng một sơ đồ hoặc bảng g�
 > `C3H8 + 5O2 -> 3CO2 + 4H2O`: cần 5 L `O2`, tức 25 L không khí.
 ? Chất X mạch hở có công thức `C5H8`, tác dụng với `H2` (Ni) tạo 2-methylbutane và tạo kết tủa với `AgNO3`/`NH3`. X là
 = 3-methylbut-1-yne
-- 2-methylbut-1-yne
+- pent-2-yne
 - pent-1-yne
 - 2-methylbuta-1,3-diene
 > Mạch nhánh và có C≡C đầu mạch: `CH≡C-CH(CH3)2`.
@@ -247,8 +247,8 @@ Em hãy tóm tắt chương Hydrocarbon bằng một sơ đồ hoặc bảng g�
 > n(`C3H3Ag`) = 14,7 : 147 = 0,1 (mol); %V = 0,1 : 0,2 = 50%.
 ?so Số đồng phân cấu tạo của alkane `C5H12` là bao nhiêu? | 3 |
 > Pentane, 2-methylbutane, 2,2-dimethylpropane: 3 chất.
-?tl Viết phương trình hóa học thực hiện chuỗi: methane → acetylene → benzene → nitrobenzene.
-> `2CH4 ->[1500 °C, làm lạnh nhanh] C2H2 + 3H2`<br>`3C2H2 ->[C, 600 °C] C6H6`<br>`C6H6 + HNO3 ->[H2SO4 đặc, t°] C6H5NO2 + H2O`
+?tl Viết phương trình hóa học thực hiện chuỗi: hexane → benzene → ethylbenzene → styrene → polystyrene.
+> `CH3[CH2]4CH3 ->[xt, t°] C6H6 + 4H2` (reforming)<br>`C6H6 + CH2=CH2 ->[xt, t°] C6H5-CH2-CH3`<br>`C6H5-CH2-CH3 ->[xt, t°] C6H5-CH=CH2 + H2`<br>n`C6H5-CH=CH2` → `(-CH(C6H5)-CH2-)_{n}` (xúc tác, t°, p)
 ?tl Hỗn hợp X gồm một alkane và một alkene có cùng số nguyên tử C. Đốt cháy hoàn toàn 0,3 mol X thu được 0,9 mol `CO2` và 1,0 mol `H2O`. Xác định công thức và số mol mỗi chất.
 > Số C = 0,9 : 0,3 = 3, vậy hai chất là `C3H8` và `C3H6`.<br>n(`C3H8`) = n(`H2O`) − n(`CO2`) = 0,1 (mol); n(`C3H6`) = 0,3 − 0,1 = 0,2 (mol).
 # nc | Bài tập vận dụng | Nâng cao | 35

@@ -13,7 +13,7 @@ B = bai(1, "Khái niệm về cân bằng hóa học", "⚖️", """
 : d) Trong phản ứng thuận nghịch, chất đầu [[không thể|luôn]] chuyển hóa hoàn toàn thành sản phẩm.
 ! chiều từ trái sang phải là chiều thuận, từ phải sang trái là chiều nghịch.
 @ Hoạt động 2. Trạng thái cân bằng
-Xét phản ứng `H2(g) + I2(g) <=> 2HI(g)` bắt đầu từ `H2` và `I2` trong bình kín. {{duong("[H₂],#b91c1c,0.9,0.25,5;[HI],#1d4ed8,0,0.65,5",ty="Nồng độ",vach="0.8")}}
+Xét phản ứng `H2(g) + I2(g) <=> 2HI(g)` bắt đầu từ `H2` và `I2` trong bình kín. {{duong("[H₂],#b91c1c,0.6,0.2,5;[HI],#1d4ed8,0,0.8,5",ty="Nồng độ",vach="0.8")}}
 : a) Theo thời gian, tốc độ phản ứng thuận [[giảm dần|tăng dần]], tốc độ phản ứng nghịch [[tăng dần|giảm dần]].
 : b) Từ thời điểm `t1`, nồng độ các chất [[không đổi|tiếp tục thay đổi|bằng không]].
 : c) Trạng thái cân bằng là trạng thái tại đó tốc độ phản ứng thuận [[bằng|lớn hơn|nhỏ hơn]] tốc độ phản ứng nghịch.
@@ -205,24 +205,24 @@ Trong lon nước ngọt có cân bằng: `CO2(g) <=> CO2(aq)`, chiều thuận 
 - Thêm xúc tác
 - Giảm áp suất
 > Tăng áp suất làm tăng nồng độ các khí và cân bằng chuyển về phía ít mol khí.
-? Cho cân bằng `Fe^3+ + SCN^- <=> [FeSCN]^2+` (ion phức màu đỏ máu). Nhỏ thêm dung dịch `FeCl3` đặc vào thì màu dung dịch
-= đậm hơn
-- nhạt hơn
-- không đổi
-- mất hẳn
-> Tăng nồng độ `Fe^3+`, cân bằng chuyển dịch theo chiều thuận.
+? Trong nước chlorine có cân bằng `Cl2 + H2O <=> HCl + HClO`. Khi nhỏ thêm dung dịch NaOH vào nước chlorine thì cân bằng chuyển dịch theo chiều
+= thuận
+- nghịch
+- không chuyển dịch
+- làm tăng nồng độ `Cl2`
+> NaOH phản ứng với HCl và HClO, làm giảm nồng độ sản phẩm nên cân bằng chuyển dịch theo chiều thuận.
 ? Cân bằng `CO2(g) + H2(g) <=> CO(g) + H2O(g)`, $\Delta_rH^o_{298} \gt 0$. Biện pháp làm tăng lượng CO là
 = tăng nhiệt độ
 - tăng áp suất
 - thêm hơi nước
 - giảm nồng độ `H2`
 > Chiều thuận thu nhiệt. Áp suất không ảnh hưởng vì số mol khí hai vế bằng nhau.
-? Cho phản ứng `2A(g) + B(g) <=> 2C(g)`. Khi tăng nhiệt độ, tỉ khối của hỗn hợp khí so với `H2` giảm. Phản ứng thuận
-= tỏa nhiệt
-- thu nhiệt
-- không tỏa, không thu nhiệt
-- có $K_C$ tăng khi tăng nhiệt độ
-> Tỉ khối giảm nghĩa là số mol khí tăng, cân bằng chuyển theo chiều nghịch khi tăng nhiệt độ, nên chiều nghịch thu nhiệt và chiều thuận tỏa nhiệt.
+? Cân bằng `C(s) + H2O(g) <=> CO(g) + H2(g)` có $\Delta_rH^o_{298} \gt 0$. Biện pháp làm cân bằng chuyển dịch theo chiều thuận là
+= tăng nhiệt độ
+- tăng áp suất chung
+- thêm khí CO
+- thêm chất xúc tác
+> Chiều thuận thu nhiệt. Chiều thuận làm tăng số mol khí (1 lên 2) nên tăng áp suất làm cân bằng chuyển dịch theo chiều nghịch.
 ? Khi cân bằng `PCl5(g) <=> PCl3(g) + Cl2(g)` đã thiết lập, thêm `Cl2` vào bình (giữ nguyên nhiệt độ, thể tích) thì
 = nồng độ `PCl5` tăng
 - nồng độ `PCl3` tăng
@@ -270,12 +270,12 @@ Trong lon nước ngọt có cân bằng: `CO2(g) <=> CO2(aq)`, chiều thuận 
 - 0,60 M
 - 0,15 M
 > `[NO2]`² = 0,36 · 0,25 = 0,09 nên `[NO2]` = 0,3 (M).
-? Cho phản ứng (1) `SO2 + 1/2O2 <=> SO3` có hằng số cân bằng K₁ = 20. Hằng số cân bằng của (2) `2SO2 + O2 <=> 2SO3` ở cùng nhiệt độ là
-= 400
-- 40
-- 20
-- 10
-> Nhân hệ số với 2 thì hằng số bình phương: 20² = 400.
+? Thực hiện phản ứng `H2(g) + I2(g) <=> 2HI(g)` ở 445 °C nhiều lần với nồng độ ban đầu khác nhau. Khi đạt cân bằng, đại lượng nào gần như giống nhau ở các lần thí nghiệm?
+= $\dfrac{[HI]^2}{[H_2][I_2]}$
+- `[HI]`
+- `[H2]`
+- $\dfrac{[HI]}{[H_2][I_2]}$
+> Ở nhiệt độ xác định, tỉ số này là hằng số cân bằng $K_C$, không phụ thuộc nồng độ ban đầu.
 ? Trong máu có cân bằng: `Hb + O2 <=> HbO2`. Khi lên vùng núi cao, nồng độ `O2` trong không khí thấp thì
 = cân bằng chuyển dịch theo chiều nghịch, lượng `HbO2` giảm
 - cân bằng chuyển dịch theo chiều thuận, lượng `HbO2` tăng
@@ -293,12 +293,12 @@ Trong lon nước ngọt có cân bằng: `CO2(g) <=> CO2(aq)`, chiều thuận 
 + Số liệu cho thấy phản ứng tổng hợp `NH3` tỏa nhiệt. > Ở cùng áp suất, nhiệt độ tăng thì phần trăm `NH3` giảm.
 - Điều kiện 600 °C, 600 bar cho hiệu suất cao nhất trong bảng. > Cao nhất là 400 °C, 600 bar (65%).
 - Nhà máy nên chọn áp suất càng cao càng tốt, không cần cân nhắc gì. > Áp suất quá cao đòi hỏi thiết bị đắt tiền, khó đảm bảo an toàn.
-?so Ở T (K), phản ứng `A(g) <=> 2B(g)` có $K_C = 0{,}8$. Cho 1 mol A vào bình 1 L. Nồng độ B khi cân bằng là bao nhiêu mol/L? (làm tròn đến hàng phần trăm) | 0.72 | mol/L
-> 4x² = 0,8(1 − x), tức 5x² + x − 1 = 0 nên x ≈ 0,358; `[B]` = 2x ≈ 0,72 (mol/L).
+?so Cho 1 mol A vào bình kín 1 L ở nhiệt độ T: `A(g) <=> 2B(g)`. Khi cân bằng có 0,6 mol B. Tính $K_C$ (làm tròn đến hàng phần trăm). | 0.51 |
+> n(A) phản ứng = 0,6 : 2 = 0,3 (mol), còn 0,7 mol. $K_C = 0{,}6^2 : 0{,}7 \approx 0{,}51$.
 ?so Nung 1 mol `CaCO3` trong bình kín 10 L ở nhiệt độ có $K_C = [CO_2] = 0{,}02$. Số mol `CaCO3` còn lại khi cân bằng là bao nhiêu? | 0.8 | mol
 > n(`CO2`) = 0,02 · 10 = 0,2 (mol); `CaCO3` còn 1 − 0,2 = 0,8 (mol).
 ?tl Nhũ đá hình thành trong hang động nhờ cân bằng: `CaCO3(s) + CO2(aq) + H2O(l) <=> Ca(HCO3)2(aq)`. Giải thích quá trình hòa tan đá vôi và tạo nhũ đá.
 > Nước mưa hòa tan `CO2` trong không khí và trong đất, thấm qua đá vôi. Nồng độ `CO2` lớn làm cân bằng chuyển dịch theo chiều thuận, đá vôi tan thành `Ca(HCO3)2`.<br>Khi nước nhỏ giọt từ trần hang, `CO2` thoát ra và nước bay hơi, cân bằng chuyển dịch theo chiều nghịch, `CaCO3` kết tinh lại tạo nhũ đá, măng đá.
-?tl Ở một nhiệt độ, $K_C$ của phản ứng `CO(g) + H2O(g) <=> CO2(g) + H2(g)` bằng 4. Cho 1 mol CO và 2 mol `H2O` vào bình 1 L. Tính phần trăm CO đã chuyển hóa.
-> Gọi số mol CO phản ứng là x: x² = 4(1 − x)(2 − x).<br>3x² − 12x + 8 = 0, chọn nghiệm x ≈ 0,845 (nhỏ hơn 1).<br>CO chuyển hóa khoảng 84,5%.
+?tl Ở một nhiệt độ, $K_C$ của phản ứng `CO(g) + H2O(g) <=> CO2(g) + H2(g)` bằng 4. Cho 1 mol CO và 1 mol `H2O` vào bình 1 L. Tính phần trăm CO đã chuyển hóa.
+> Gọi số mol CO phản ứng là x. Khi cân bằng: `[CO2]` = `[H2]` = x; `[CO]` = `[H2O]` = 1 − x.<br>$\dfrac{x^2}{(1-x)^2}=4$ nên $\dfrac{x}{1-x}=2$, x = 2 : 3 ≈ 0,667.<br>CO chuyển hóa khoảng 66,7%.
 """)

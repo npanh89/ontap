@@ -25,7 +25,7 @@ Xét bốn chất: {{benz("1:CH3","(1)")}} {{benz("1:CH3;2:CH3","(2)")}} {{benz(
 : a) Benzene phản ứng với bromine khi có xúc tác [[`FeBr3`, đun nóng|nước|NaOH]], tạo bromobenzene và [[HBr|`H2`|`H2O`]].
 : b) Nitro hóa benzene dùng hỗn hợp [[`HNO3` đặc và `H2SO4` đặc|`HNO3` loãng|`NaNO3` và NaOH]], tạo [[nitrobenzene|aniline|phenol]] là chất lỏng màu vàng nhạt, mùi hạnh nhân đắng.
 : c) Toluene tham gia phản ứng thế ở vòng [[dễ hơn|khó hơn]] benzene, ưu tiên thế ở vị trí [[ortho và para|meta]] so với nhóm methyl.
-: d) Nitrobenzene tham gia phản ứng thế [[khó hơn|dễ hơn]] benzene, ưu tiên thế ở vị trí [[meta|ortho và para]].
+: d) Ethylbenzene tác dụng với `Br2` (`FeBr3`, t°) tạo sản phẩm chính là o-bromoethylbenzene và [[p-bromoethylbenzene|m-bromoethylbenzene]].
 ! nếu chiếu sáng hoặc đun nóng mà không có xúc tác `FeCl3`, chlorine thế H ở nhóm `CH3` của toluene, không thế ở vòng.
 @ Hoạt động 4. Phản ứng cộng và oxi hóa
 : a) Benzene cộng chlorine khi chiếu tia tử ngoại tạo [[`C6H6Cl6`|`C6H5Cl`|`C6Cl6`]].
@@ -163,9 +163,9 @@ Trước đây benzene được dùng làm dung môi pha sơn, keo dán; nay đ�
 - Lớp benzene nằm ở dưới. > Benzene nhẹ hơn nước (D khoảng 0,88 g/mL).
 ?ds Xét quy tắc thế vào vòng benzene.
 + Nhóm `CH3` làm phản ứng thế ở vòng dễ hơn so với benzene. > Nhóm alkyl đẩy electron vào vòng.
-- Nhóm `NO2` định hướng thế vào vị trí ortho, para. > Nhóm `NO2` định hướng thế vào vị trí meta.
+- Toluene ưu tiên thế ở vị trí meta. > Ưu tiên thế ở vị trí ortho và para so với nhóm `CH3`.
 + Bromine hóa toluene (`FeBr3`, t°, tỉ lệ 1 : 1) cho chủ yếu o- và p-bromotoluene. > Theo định hướng của nhóm methyl.
-+ Nitro hóa nitrobenzene cho sản phẩm chính là m-dinitrobenzene. > Theo định hướng của nhóm nitro.
++ Nitro hóa toluene (tỉ lệ 1 : 1) cho chủ yếu o- và p-nitrotoluene. > Cũng theo quy tắc thế ở vòng của alkylbenzene.
 ?tl Viết công thức cấu tạo và gọi tên các arene có công thức phân tử `C8H10`.
 > Có 4 chất: ethylbenzene `C6H5-C2H5`; o-xylene (1,2-dimethylbenzene); m-xylene (1,3-dimethylbenzene); p-xylene (1,4-dimethylbenzene).<br>{{benz("1:C2H5","ethylbenzene")}} {{benz("1:CH3;2:CH3","o-xylene")}} {{benz("1:CH3;3:CH3","m-xylene")}} {{benz("1:CH3;4:CH3","p-xylene")}}
 ?tl Viết phương trình hóa học khi cho benzene tác dụng với: (a) `Cl2` (`FeCl3`, t°); (b) `Cl2` (tia tử ngoại, t°); (c) oxygen (cháy hoàn toàn).
@@ -207,12 +207,12 @@ Trước đây benzene được dùng làm dung môi pha sơn, keo dán; nay đ�
 - 85,71%
 - 90,57%
 > %C = 72 : 78 ≈ 92,31%. Hàm lượng C cao nên benzene cháy sinh nhiều muội than.
-? Để điều chế m-bromonitrobenzene từ benzene, cần thực hiện theo thứ tự
-= nitro hóa rồi bromine hóa
-- bromine hóa rồi nitro hóa
-- bromine hóa hai lần
-- cộng hydrogen rồi bromine hóa
-> Nhóm `NO2` định hướng meta nên phải gắn trước. Nếu gắn Br trước thì thu được sản phẩm o- và p-.
+? Trong công nghiệp, oxi hóa hai nhóm `CH3` của p-xylene thành hai nhóm COOH thu được
+= terephthalic acid, nguyên liệu sản xuất tơ polyester
+- benzoic acid, chất bảo quản thực phẩm
+- polystyrene, nguyên liệu làm hộp xốp
+- TNT, dùng làm thuốc nổ
+> Vòng benzene bền, chỉ hai nhóm `CH3` ở vị trí para bị oxi hóa, tạo `HOOC-C6H4-COOH`.
 ? Đun nóng toluene với dung dịch `KMnO4`, sau đó acid hóa bằng HCl thì thu được acid nào?
 = Benzoic acid
 - Acetic acid
@@ -231,12 +231,12 @@ Trước đây benzene được dùng làm dung môi pha sơn, keo dán; nay đ�
 - 0,4 mol
 - 1,0 mol
 > n = 8: X là `C8H10` nên n(`H2O`) = 0,1 · 5 = 0,5 (mol).
-? Chất nào sau đây tham gia phản ứng nitro hóa dễ nhất?
+? Khi chlorine hóa, nitro hóa ở vòng, chất nào sau đây phản ứng dễ nhất?
 = Toluene
 - Benzene
-- Nitrobenzene
-- m-dinitrobenzene
-> Nhóm methyl làm tăng mật độ electron của vòng, nhóm nitro làm giảm.
+- Cả hai như nhau
+- Cả hai đều không phản ứng
+> Nhóm alkyl làm phản ứng thế ở vòng dễ hơn so với benzene.
 ? Hóa chất hỏng chứa benzene cần được xử lí bằng cách
 = thu gom vào bình chứa chất thải hữu cơ
 - đổ xuống bồn rửa

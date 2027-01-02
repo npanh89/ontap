@@ -22,7 +22,7 @@ Nhiệt độ sôi của ba chất có phân tử khối gần nhau: {{bang("Ch�
 ! rượu 40° có 40 mL ethanol nguyên chất trong 100 mL rượu.
 @ Hoạt động 3. Tính chất hóa học
 : a) Ethanol tác dụng với sodium giải phóng khí [[`H2`|`O2`|`CO2`]], tạo [[`C2H5ONa`|`CH3COONa`|NaOH]].
-: b) Đun ethanol với `H2SO4` đặc ở 140 °C tạo [[diethyl ether `C2H5OC2H5`|ethylene|acetic acid]]; ở khoảng 170 °C tạo [[ethylene|diethyl ether|ethane]].
+: b) Đun ethanol với `H2SO4` đặc ở 140 °C tạo [[diethyl ether `C2H5OC2H5`|ethylene|acetic acid]]; ở khoảng 180 °C tạo [[ethylene|diethyl ether|ethane]].
 : c) Alcohol bậc I bị CuO (t°) oxi hóa thành [[aldehyde|ketone|alkane]], alcohol bậc II bị oxi hóa thành [[ketone|aldehyde|carboxylic acid]], alcohol bậc III [[không bị oxi hóa|bị oxi hóa thành ketone]] trong điều kiện này.
 : d) Khi nhúng dây đồng nung nóng vào ethanol, dây từ màu đen chuyển sang màu [[đỏ|trắng|xanh]].
 ! `CH3CH2OH + CuO ->[t°] CH3CHO + Cu + H2O`
@@ -43,7 +43,7 @@ Cho glycerol vào ống nghiệm chứa kết tủa `Cu(OH)2`, lắc nhẹ.
 @ Bài 2. Ghép phản ứng với sản phẩm
 % acetaldehyde | acetone | ethylene | diethyl ether
 * Ethanol, `H2SO4` đặc, 140 °C :: diethyl ether
-* Ethanol, `H2SO4` đặc, 170 °C :: ethylene
+* Ethanol, `H2SO4` đặc, 180 °C :: ethylene
 * Ethanol, CuO, t° :: acetaldehyde
 * Propan-2-ol, CuO, t° :: acetone
 @w Bài 3. Nhận biết
@@ -278,7 +278,7 @@ Vì sao uống rượu bia rồi lái xe rất nguy hiểm? Vì sao uống phả
 - propan-1-ol
 - butane-1,2-diol
 > Số nhóm OH = 2 · 0,15 : 0,1 = 3; M = 92 là `C3H5(OH)3`.
-? Đun nóng 13,8 g ethanol với `H2SO4` đặc ở 170 °C thu được 5,5778 L ethylene (đkc). Hiệu suất phản ứng là
+? Đun nóng 13,8 g ethanol với `H2SO4` đặc ở 180 °C thu được 5,5778 L ethylene (đkc). Hiệu suất phản ứng là
 = 75%
 - 60%
 - 80%

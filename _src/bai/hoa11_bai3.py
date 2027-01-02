@@ -195,12 +195,12 @@ Khi nồng độ `CO2` trong khí quyển tăng, pH của nước biển thay đ
 - 0,016
 - 0,2
 > `[N2O4]` = 0,1 − 0,02 = 0,08; $K_C$ = 0,0016 : 0,08 = 0,02.
-? Cho dung dịch `Na2CO3` vào dung dịch `FeCl3`, hiện tượng là
-= có kết tủa nâu đỏ và sủi bọt khí
-- chỉ có kết tủa trắng
-- chỉ có khí thoát ra
-- dung dịch chuyển màu xanh
-> `2Fe^3+ + 3CO3^2- + 3H2O -> 2Fe(OH)3↓ + 3CO2↑`.
+? Cho cân bằng `Fe2O3(s) + 3CO(g) <=> 2Fe(s) + 3CO2(g)`. Khi tăng áp suất chung của hệ, cân bằng
+= không chuyển dịch
+- chuyển dịch theo chiều thuận
+- chuyển dịch theo chiều nghịch
+- chuyển dịch theo chiều tạo thêm Fe
+> Chỉ tính số mol khí: hai vế đều có 3 mol khí.
 ? Dung dịch HCl và dung dịch `CH3COOH` có cùng nồng độ mol, pH lần lượt là x và y. Ta có
 = x nhỏ hơn y
 - x lớn hơn y
@@ -260,18 +260,18 @@ Khi nồng độ `CO2` trong khí quyển tăng, pH của nước biển thay đ
 - 0,05
 - 0,12
 > n(`H^+`) = 0,25 · 0,1 = 0,025; `OH^-` dư 0,005; n(`OH^-`) = 0,03 nên n(`Ba(OH)2`) = 0,015; a = 0,06.
-? Cho phản ứng (1) `N2 + 3H2 <=> 2NH3` có hằng số K₁ = 4. Hằng số cân bằng của phản ứng `NH3 <=> 1/2N2 + 3/2H2` ở cùng nhiệt độ là
-= 0,5
-- 2
-- 0,25
-- 0,125
-> Phản ứng ngược: 1/4; chia hệ số cho 2 nên lấy căn: 0,5.
-? Ở 25 °C, $K_C$ của `CH3COOH <=> CH3COO^- + H^+` là 1,75 · 10⁻⁵. pH của dung dịch `CH3COOH` 0,1 M khoảng
-= 2,88
-- 1,00
-- 4,76
-- 3,88
-> `[H^+]` ≈ √(1,75 · 10⁻⁵ · 0,1) ≈ 1,32 · 10⁻³ (M); pH ≈ 2,88.
+? Phản ứng (1) `N2(g) + 3H2(g) <=> 2NH3(g)` có hằng số cân bằng bằng 4. Ở cùng nhiệt độ, hằng số cân bằng của phản ứng (2) `2NH3(g) <=> N2(g) + 3H2(g)` là
+= 0,25
+- 4
+- −4
+- 0,5
+> Biểu thức của (2) là nghịch đảo biểu thức của (1): 1 : 4 = 0,25.
+? Dung dịch acid yếu HX có nồng độ 0,1 M và pH = 3. Phần trăm số phân tử HX phân li thành ion là
+= 1%
+- 10%
+- 3%
+- 0,1%
+> `[H^+]` = 10⁻³ M; 10⁻³ : 0,1 = 0,01 = 1%.
 ? Nếu tổng hợp `NH3` từ 1 mol `N2` và 3 mol `H2`, hỗn hợp cân bằng có 20% `NH3` về số mol. Hiệu suất phản ứng là
 = 33,3%
 - 20,0%
@@ -287,8 +287,8 @@ Khi nồng độ `CO2` trong khí quyển tăng, pH của nước biển thay đ
 > n(`N2`) = 0,2; n(`NH3`) = 1 − 0,4 = 0,6. $K_C$ = 0,2 · 0,6³ : 0,6² = 0,2 · 0,6 = 0,12.
 ?so Trộn 40 mL dung dịch HCl 0,5 M với 60 mL dung dịch NaOH 0,5 M được dung dịch X. Nồng độ `OH^-` trong X là bao nhiêu mol/L? | 0.1 | mol/L
 > Dư: 0,03 − 0,02 = 0,01 (mol); 0,01 : 0,1 = 0,1 (M).
-?tl Ở một nhiệt độ, phản ứng `H2(g) + I2(g) <=> 2HI(g)` có $K_C = 64$. Cho 2 mol `H2` và 1 mol `I2` vào bình 1 L. Tính số mol HI ở trạng thái cân bằng.
-> Gọi số mol `I2` phản ứng là x: 4x² = 64(2 − x)(1 − x).<br>x² = 16(x² − 3x + 2), tức 15x² − 48x + 32 = 0.<br>x = (48 − √(2304 − 1920)) : 30 ≈ 0,947 (nhỏ hơn 1).<br>n(HI) = 2x ≈ 1,89 (mol).
+?tl Ở 700 °C, phản ứng `CO(g) + H2O(g) <=> CO2(g) + H2(g)` có $K_C = 8{,}3$. Cho 1 mol CO và 1 mol `H2O` vào bình kín 10 L. Tính nồng độ các chất ở trạng thái cân bằng.
+> Nồng độ đầu của CO và `H2O` đều bằng 0,1 M. Gọi nồng độ CO phản ứng là x.<br>$\dfrac{x^2}{(0{,}1-x)^2}=8{,}3$ nên $\dfrac{x}{0{,}1-x}\approx 2{,}88$, x ≈ 0,0742.<br>`[CO2]` = `[H2]` ≈ 0,0742 M; `[CO]` = `[H2O]` ≈ 0,0258 M.
 ?tl Đề xuất cách dùng bắp cải tím (chất chỉ thị tự nhiên) để nhận biết nước chanh, nước xà phòng, nước muối.
 > Thái nhỏ bắp cải tím, ngâm với nước nóng, lọc lấy nước màu tím.<br>Nhỏ nước bắp cải vào từng mẫu: nước chanh (acid) chuyển sang màu đỏ, hồng; nước xà phòng (base) chuyển sang màu xanh lam, xanh lục; nước muối (trung tính) giữ màu tím.
 """)

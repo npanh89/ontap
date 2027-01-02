@@ -118,12 +118,12 @@ Trình bày ngắn gọn quy trình làm giấm từ chuối hoặc dứa, giả
 - 2 200 – 2 300 cm⁻¹
 - 600 – 800 cm⁻¹
 > Vùng 3 200 – 3 600 cm⁻¹ là tín hiệu O–H của alcohol.
-? Chất dùng để sản xuất thủy tinh hữu cơ, có nhóm C=C và là ester của methacrylic acid được tổng hợp từ nguyên liệu đầu là
-= acetone
-- benzene
-- glycerol
-- ethanol
-> Acetone cộng HCN, sau đó chuyển hóa thành methyl methacrylate, monomer của thủy tinh hữu cơ.
+? Cặn trắng trong ấm đun nước chủ yếu là `CaCO3`. Có thể tẩy cặn bằng dung dịch chất nào sau đây?
+= Citric acid
+- Ethanol
+- Acetone
+- Formaldehyde
+> Citric acid mạnh hơn carbonic acid nên hòa tan được `CaCO3`, giải phóng `CO2`.
 ? Acetic acid phản ứng được với tất cả các chất trong dãy
 = Mg, CuO, NaOH, `CaCO3`
 - Cu, CuO, NaOH, `CaCO3`

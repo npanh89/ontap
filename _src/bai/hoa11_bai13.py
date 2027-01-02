@@ -211,7 +211,7 @@ Công thức `C10H22` có tới 75 đồng phân cấu tạo. Dùng thuyết c�
 = `CH3COOH`
 - `HCOOCH3`
 - `HOCH2CHO`
-- `CH3OCHO`
+- `HOCH=CHOH`
 > Chỉ acid tác dụng với `NaHCO3` tạo `CO2`.
 ? Dãy nào gồm các chất thuộc cùng một dãy đồng đẳng?
 = `HCOOH`, `CH3COOH`, `C2H5COOH`

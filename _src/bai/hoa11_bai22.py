@@ -118,7 +118,7 @@ Vì sao cồn 70° sát khuẩn tốt hơn cồn 96°? Vì sao không pha nướ
 - methane và nước
 - glucose
 > Hai chất này gây tổn thương thần kinh thị giác, có thể gây mù và tử vong.
-? Phản ứng `C2H5OH ->[H2SO4 đặc, 170 °C] C2H4 + H2O` thuộc loại phản ứng
+? Phản ứng `C2H5OH ->[H2SO4 đặc, 180 °C] C2H4 + H2O` thuộc loại phản ứng
 = tách
 - thế
 - cộng
@@ -174,7 +174,7 @@ Vì sao cồn 70° sát khuẩn tốt hơn cồn 96°? Vì sao không pha nướ
 - 4
 - 1
 > Propan-1-ol, propan-2-ol, ethyl methyl ether.
-? Đun hỗn hợp propan-1-ol và propan-2-ol với `H2SO4` đặc ở 170 °C, số alkene thu được là
+? Đun hỗn hợp propan-1-ol và propan-2-ol với `H2SO4` đặc ở 180 °C, số alkene thu được là
 = 1
 - 2
 - 3
