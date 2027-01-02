@@ -2,7 +2,7 @@ from hoa11 import bai
 B = bai(1, "Khái niệm về cân bằng hóa học", "⚖️", """
 🔁 | Phản ứng một chiều, thuận nghịch | Chiều thuận, chiều nghịch
 ⚖️ | Trạng thái cân bằng | Cân bằng động, tốc độ hai chiều bằng nhau
-🧮 | Hằng số cân bằng | Biểu thức và ý nghĩa của K_C
+🧮 | Hằng số cân bằng | Biểu thức và ý nghĩa
 🎛️ | Chuyển dịch cân bằng | Nhiệt độ, nồng độ, áp suất; nguyên lí Le Chatelier
 """, r"""
 @@ I. Hình thành kiến thức
