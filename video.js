@@ -20,7 +20,7 @@ window.ONTAP_VIDEO = [
     { id: "Au00_nl5Im0", ten: "Tính chất cơ bản của phân thức, quy tắc đổi dấu", luc: "2027-01-04 12:00" },
     { id: "cnSH5zi-Was", ten: "Rút gọn phân thức: 2 bước và lỗi gạch sai hay gặp", luc: "2027-01-05 12:00" },
     { id: "gyLYXtcDzpI", ten: "Quy đồng mẫu thức nhiều phân thức: 3 bước", luc: "2027-01-06 12:00" } ] },
-  { lop: "9", mon: "toan", ma: "bai18", bai: "Bài 18. Hàm số y = ax² (a ≠ 0)", v: [
+  { lop: "9", mon: "toan", ma: "bai18", bai: "Bài 18. Hàm số y = ax² (a ≠ 0)", trang: "lop9/toan/bai18/", v: [
     { id: "5IotRAgxZdo", ten: "Hàm số y = ax² là gì? Cách lập bảng giá trị", luc: "2027-01-07 12:00" },
     { id: "f7tA0ysqxi8", ten: "Cách vẽ đồ thị hàm số y = ax² (parabol)", luc: "2027-01-08 12:00" },
     { id: "HdRpA9kMHfI", ten: "Parabol thực tế: xe tải qua cổng vòm, cầu treo", luc: "2027-01-09 12:00" } ] },

@@ -1,0 +1,9 @@
+# Danh muc cac bai Toan 9 da co trang: so bai -> (ten, bieu tuong, [(bieu tuong, muc, mo ta) x 3-4])
+MUC = {
+ 18: ("Hàm số y = ax² (a ≠ 0)", "📈", [("🧮", "Hàm số y = ax²", "Lập bảng giá trị, tính giá trị của hàm số"), ("📈", "Đồ thị hàm số y = ax²", "Vẽ parabol, trục đối xứng, bề lõm"), ("🌉", "Bài toán thực tế", "Cổng vòm, vật rơi tự do, diện tích")]),
+}
+MAU = ["rgba(139,92,246,.25)", "rgba(34,211,238,.2)", "rgba(244,114,182,.22)", "rgba(251,191,36,.2)"]
+LN = ["Tân binh", "Thợ giải hệ phương trình", "Cao thủ căn thức", "Người đo bóng nắng", "Hiệp sĩ đường tròn", "Bậc thầy parabol", "Thám tử số liệu", "Chuyên gia Toán 9", "Nhà toán học nhí", "Huyền thoại lớp 9"]
+def BAI(struct):  # cho build.py
+    return [dict(module=f"toan9_bai{k}", lop="9", mon="toan", so=k, ten=t, MON_NAME="Toán 9", MON_SHORT="Toán 9", MON_EMOJI=em, LN=LN, PANEL=struct([(i, MAU[j], a, b) for j, (i, a, b) in enumerate(r)])) for k, (t, em, r) in sorted(MUC.items())]
+def MENU(): return ",\n            ".join(f'{{ url: "lop9/toan/bai{k}/", ten: "Bài {k}. {t}", mo: "Phiếu học tập · bài tập có lời giải" }}' for k, (t, _, _) in sorted(MUC.items()))

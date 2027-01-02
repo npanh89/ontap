@@ -14,6 +14,7 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 | `/lop8/toan/ck1/` | Toán 8 – Cuối HK1 |
 | `/lop8/toan/bai21/` | Toán 8 – Bài 21 (phiếu học tập + bài tập) |
 | `/lop8/toan/bai22/` | Toán 8 – Bài 22 (phiếu học tập + bài tập) |
+| `/lop9/toan/baiN/` | Toán 9 – từng bài (phiếu học tập + bài tập) |
 | `/lop10/toan/ck1/` | Toán 10 – Cuối HK1 (Đề 1–4) |
 | `/lop11/toan/ck1/` | Toán 11 – Cuối HK1 (Đề 1–11 và Đề cơ bản) |
 | `/lop11/toan/bai7/` | Toán 11 – Bài 7 (phiếu học tập + bài tập) |
@@ -37,6 +38,7 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 - Bộ đề viết bằng Python (thay cho `sets.json`): `_src/bo/<module>.py`, biến `BO`; hình không gian và đồ thị vẽ bằng `_src/hinh.py`.
 - Trang theo bài học: nội dung ở `_src/bai/<module>.py` (`PHIEU`, `BAI_TAP`), khai báo trong `BAI` của `_src/build.py`, thêm link vào `bai` của môn trong `_src/menu_tpl.html`. Bài chỉ có bài tập thì để `PHIEU = []`. Bộ chỉ có câu tự luận thì phần Thi thử không chấm điểm, không ghi vào bảng điểm; câu nào học sinh gõ thì vẫn nộp cho cô. Hình mạch điện vẽ bằng `_src/mach.py`.
 - KHTN 8: bài mới chỉ cần tạo `_src/bai/khtn8_bai<N>.py` gọi `doc()` trong `_src/khtn8_lib.py` (cú pháp ghi ở đầu file đó); `BAI` và Menu tự nhận, không phải khai báo thêm.
+- Toán 9: thêm một bài thì viết `_src/bai/toan9_baiN.py` (dùng hàm chung ở `toan9_chung.py`, hình ở `_src/hinh_toan9.py`) và thêm một mục vào `MUC` của `_src/bai/toan9_muc.py`; Menu và trang tự có, không phải sửa `build.py` hay `menu_tpl.html`.
 - Nộp bài gõ chữ: phiếu học tập có nút "Nộp cho cô", câu tự luận trong Thi thử có ô gõ; tất cả trang dùng chung `nopBai()` trong `_src/page_tpl.html`, Apps Script ghi vào trang tính `BaiLam`. Trang chỉ báo "đã nộp" khi script trả về đúng mã nộp; chưa được thì bài nằm trong `localStorage` (`ontap_cho_nop`) và tự gửi lại.
 - Video bài giảng (kênh YouTube "Học cùng cô Lily"): danh sách nằm ở `video.js`, Menu và các trang ôn tập cùng đọc file này. Thêm video chỉ cần thêm một dòng `{ id, ten, luc }`, không phải dựng lại trang. `luc` là giờ lên sóng (giờ Việt Nam); trước giờ đó trang không hiện video. Đổi lịch trên YouTube thì sửa cả `luc`. Trang nào muốn hiện video của một bài thì đặt `<div data-video="lớp-môn-mã bài">`; trang theo bài tự có sẵn theo số bài, trang đợt ôn tập khai báo `video="mã bài"` trong `PAGES`.
 - Các bài Toán 11: khai báo trong `_src/bai/toan11_ds.py` (build.py tự đọc), viết gọn bằng hàm trong `_src/bai/t11.py` (tự xáo đáp án, tự đổi dấu `<`, `>` và dấu phẩy thập phân trong công thức).
