@@ -21,7 +21,7 @@ Ghép nơi có carbon với dạng tồn tại chủ yếu.
 * Cơ thể sinh vật, dầu mỏ :: Hợp chất hữu cơ
 ! carbon tồn tại trong khí quyển, vỏ Trái Đất, nước và cơ thể sinh vật.
 @ Hoạt động 3. Chu trình carbon
-Quan sát sơ đồ. Mỗi mũi tên chỉ đường đi của carbon.{{svg(440,250,o(150,10,150,40,"CO₂ trong khí quyển","#dbeafe")+o(20,120,110,40,"Thực vật","#dcfce7")+o(170,120,110,40,"Động vật","#fef9c3")+o(310,120,110,40,"Nhà máy, xe cộ","#fee2e2")+o(110,200,220,40,"Than, dầu mỏ, khí thiên nhiên","#e5e7eb")+mt(165,50,80,118,"#15803d")+mt(55,118,148,42,"#b45309")+mt(132,140,168,140)+mt(225,118,225,52,"#b45309")+mt(365,118,290,52,"#dc2626")+mt(75,162,130,198)+mt(225,162,225,198)+mt(300,198,360,162,"#dc2626")+t(95,82,"(1)","#15803d")+t(62,100,"(2)","#b45309")+t(150,133,"(3)")+t(240,90,"(4)","#b45309")+t(345,82,"(5)","#dc2626"))}}
+Quan sát sơ đồ. Mỗi mũi tên chỉ đường đi của carbon.{{svg(440,250,o(150,10,150,40,"CO₂ trong khí quyển","#dbeafe")+o(20,120,110,40,"Thực vật","#dcfce7")+o(170,120,110,40,"Động vật","#fef9c3")+o(310,120,110,40,"Nhà máy, xe cộ","#fee2e2")+o(110,200,220,40,"Than, dầu mỏ, khí thiên nhiên","#e5e7eb")+mt(165,50,80,118,"#15803d")+mt(55,118,148,42,"#b45309")+mt(132,140,168,140)+mt(225,118,225,52,"#b45309")+mt(365,118,290,52,"#dc2626")+mt(75,162,130,198)+mt(225,162,225,198)+mt(300,198,360,162,"#dc2626")+t(148,92,"(1)","#15803d")+t(78,80,"(2)","#b45309")+t(146,131,"(3)")+t(240,90,"(4)","#b45309")+t(345,82,"(5)","#dc2626"))}}
 : a) Mũi tên (1) là quá trình [[quang hợp|hô hấp|đốt cháy]], lấy `CO2` ra khỏi khí quyển.
 : b) Mũi tên (2) và (4) là quá trình [[hô hấp|quang hợp|nung vôi]], trả `CO2` về khí quyển.
 : c) Mũi tên (3) là khi động vật [[ăn thực vật|thải phân|quang hợp]].

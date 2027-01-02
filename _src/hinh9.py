@@ -32,3 +32,15 @@ def ct(s, k=17):
             elif c not in ". ": b += t(x, y + 6, c, "#1d4ed8" if c == "O" else "#b91c1c" if c == "N" else M, f=17)
             i += 1
     return svg((max(map(len, H)) + 1) * k, (len(H) + 1) * k + 8, b)
+BU, MAUN = dict(A="T", T="A", G="C", C="G"), dict(A="#fca5a5", T="#fde68a", G="#86efac", C="#93c5fd", U="#fdba74")
+def dna(m1, m2=None, nhan=("Mạch 1", "Mạch 2")):
+    """Doan DNA dang bac thang: m1 la mach tren, '?' la cho trong; m2 mac dinh theo nguyen tac bo sung."""
+    m2 = m2 or "".join(BU[x] for x in m1); b = ""; n = max(len(m1), len(m2)); x0 = 78
+    for y, m, nh, s in ((28, m1, nhan[0], 1), (76, m2, nhan[1], -1)):
+        b += t(8, y + 17, nh, a="start", f=13) + ln(x0 - 4, y if s > 0 else y + 26, x0 + n * 30, y if s > 0 else y + 26, "#475569", 4)
+        for i, c in enumerate(m):
+            if c != " ": b += f'<rect x="{x0 + i * 30}" y="{y}" width="26" height="26" rx="4" fill="{MAUN.get(c, "#fff")}" stroke="{M}"/>' + t(x0 + 13 + i * 30, y + 18, c, f=15)
+    for i in range(n):
+        if i < len(m1) and i < len(m2) and " " not in (m1[i], m2[i]):
+            for dx in ((9, 17) if m1[i] + m2[i] in ("AT", "TA", "AU", "UA") else (7, 13, 19)): b += ln(x0 + i * 30 + dx, 56, x0 + i * 30 + dx, 74, "#64748b", 1.5, "3 2")
+    return svg(x0 + n * 30 + 12, 118, b)
