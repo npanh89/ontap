@@ -123,6 +123,12 @@ mau: Kiểm tra: ghi số túi nylon dùng mỗi ngày, cân rác mỗi tối, �
 - Mua chim phóng sinh vào ngày lễ
 - Ăn thịt thú rừng
 > Mua chim phóng sinh làm tăng việc bẫy chim.
+? Công ước CITES mà Việt Nam tham gia quy định về
++ kiểm soát buôn bán quốc tế động vật, thực vật hoang dã nguy cấp
+- cấm sản xuất túi nylon trên toàn thế giới
+- cắt giảm vũ khí hạt nhân của các nước
+- phân chia vùng đánh cá trên biển
+> Nhờ đó hạn chế săn bắt, buôn bán các loài có nguy cơ tuyệt chủng.
 ? Nguồn năng lượng nào ít gây ô nhiễm không khí nhất khi phát điện?
 + Gió và mặt trời
 - Than đá

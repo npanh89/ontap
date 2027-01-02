@@ -53,7 +53,7 @@ de: Ghép đặc điểm với tên bệnh, tật.
 @ b2 | Bài 2. Sơ cứu khi nghi gãy xương cẳng tay
 de: Chọn việc làm theo đúng thứ tự.
 Bước 1: [[Giữ nạn nhân bất động, gọi người lớn hoặc 115|Nắn lại xương ngay|Xoa bóp dầu nóng]].
-Bước 2: [[Đặt hai nẹp dọc hai bên chỗ gãy, lót vải mềm ở đầu xương|Cho nạn nhân cử động tay thử|Chườm nước nóng]].
+Bước 2: [[Đặt hai nẹp (dài khoảng 30–40 cm, rộng 4–5 cm) dọc hai bên chỗ gãy, lót vải mềm ở đầu xương|Cho nạn nhân cử động tay thử|Chườm nước nóng]].
 Bước 3: [[Dùng dây vải buộc cố định nẹp, không quá chặt|Buộc thật chặt để máu ngừng chảy tới tay|Tháo nẹp ngay]].
 Bước 4: [[Dùng khăn treo tay vào cổ, đưa tới cơ sở y tế|Cho nạn nhân về nhà nghỉ|Đắp lá thuốc]].
 @ b3 | Bài 3. Tư thế ngồi học

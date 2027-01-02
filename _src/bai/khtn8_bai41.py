@@ -8,7 +8,7 @@ def ght(a, c, b, ten_="Cá rô phi ở Việt Nam", w=420):
 META, KEY, PHIEU, BAI_TAP = doc(41, r"""
 TEN Môi trường và các nhân tố sinh thái | 🌿
 IC 🌍 | Môi trường sống | Bốn loại môi trường chủ yếu
-IC ☀️ | Nhân tố sinh thái | Vô sinh, hữu sinh, con người
+IC ☀️ | Nhân tố sinh thái | Vô sinh và hữu sinh (có cả con người)
 IC 📈 | Giới hạn sinh thái | Khoảng chịu đựng và khoảng thuận lợi
 PHAN I. Hình thành kiến thức
 @ mt | Hoạt động 1. Môi trường sống
@@ -27,8 +27,8 @@ de: Xếp mỗi nhân tố tác động lên cây lúa vào nhóm thích hợp.
 = Sâu đục thân => Nhân tố hữu sinh
 = Cỏ dại => Nhân tố hữu sinh
 = Chất khoáng trong đất => Nhân tố vô sinh
-= Người nông dân bón phân => Nhân tố con người
-ghi: Lưu ý: con người cũng là sinh vật nhưng được xếp thành nhóm riêng vì tác động của con người có ý thức và quy mô lớn.
+= Người nông dân bón phân => Nhân tố hữu sinh
+ghi: Lưu ý: nhân tố sinh thái gồm hai nhóm là vô sinh và hữu sinh. Con người thuộc nhóm hữu sinh và có tác động rất mạnh tới các sinh vật khác.
 @ gh | Hoạt động 3. Giới hạn sinh thái
 de: Đồ thị biểu diễn mức độ sinh trưởng của cá rô phi ở Việt Nam theo nhiệt độ.{{g}}
 a) Cá rô phi sống được trong khoảng từ [[5,6 đến 42|0 đến 30|30 đến 42]] °C. Khoảng này gọi là [[giới hạn sinh thái|môi trường sống|quần thể]] về nhiệt độ.
@@ -54,8 +54,8 @@ mau: Các loài cây có nhu cầu ánh sáng, chiều cao, độ sâu của r�
 mau: Lợi ích: tăng thu nhập trên cùng diện tích, hạn chế cỏ dại, giữ ẩm, chống xói mòn. Cây họ đậu còn làm đất giàu đạm hơn.
 PHAN III. Vận dụng
 @ vd | Bài 3. Nhân tố sinh thái quanh em
-de: Chọn một cây hoặc con vật nuôi ở nhà em. Kể các nhân tố vô sinh, hữu sinh, con người tác động lên nó và đề xuất một cách chăm sóc tốt hơn.
-mau: Ví dụ cây hoa hồng trồng ban công. Vô sinh: ánh sáng, nhiệt độ, nước, đất, gió. Hữu sinh: rệp, kiến, cỏ dại, giun đất. Con người: tưới nước, bón phân, tỉa cành.
+de: Chọn một cây hoặc con vật nuôi ở nhà em. Kể các nhân tố vô sinh, hữu sinh (gồm cả con người) tác động lên nó và đề xuất một cách chăm sóc tốt hơn.
+mau: Ví dụ cây hoa hồng trồng ban công. Vô sinh: ánh sáng, nhiệt độ, nước, đất, gió. Hữu sinh: rệp, kiến, cỏ dại, giun đất và con người: tưới nước, bón phân, tỉa cành.
 mau: Cách chăm sóc: đặt nơi có nắng ít nhất 5 giờ mỗi ngày, tưới sáng sớm hoặc chiều mát, bắt rệp bằng nước xà phòng loãng, bón phân hữu cơ định kì.
 === cb | Bài tập cơ bản | Cơ bản | 35
 ? Môi trường sống của sinh vật là
@@ -118,12 +118,12 @@ mau: Cách chăm sóc: đặt nơi có nắng ít nhất 5 giờ mỗi ngày, t�
 - Chim sẻ
 - Bướm ngày
 > Cú mèo có mắt và tai thích nghi săn mồi ban đêm.
-? Con người được tách thành một nhóm nhân tố riêng vì
-+ hoạt động có ý thức, tác động mạnh đến môi trường
-- số lượng người ít hơn các loài khác
-- con người không phải là sinh vật
-- con người không cần môi trường sống
-> Con người có thể cải tạo hoặc tàn phá môi trường ở quy mô lớn.
+? Việc con người trồng rừng, săn bắt, bón phân tác động lên sinh vật thuộc nhóm nhân tố
++ hữu sinh
+- vô sinh
+- ánh sáng
+- khí hậu
+> Con người là sinh vật nên thuộc nhân tố hữu sinh, có tác động rất mạnh tới các sinh vật khác.
 ? Gấu trắng có bộ lông dày và lớp mỡ dày để thích nghi với
 + nhiệt độ thấp
 - ánh sáng mạnh
@@ -173,7 +173,7 @@ E Kể tên các loại môi trường sống, mỗi loại cho hai ví dụ sin
 > Trên cạn: mèo, cây mít. Nước: cá rô, rong đuôi chó. Trong đất: giun đất, ấu trùng ve sầu. Sinh vật: giun đũa, cây tơ hồng.
 E Nhân tố sinh thái là gì? Phân loại và cho ví dụ.
 > Là các yếu tố của môi trường ảnh hưởng đến sự tồn tại và phát triển của sinh vật.
-> Nhân tố vô sinh: ánh sáng, nhiệt độ, độ ẩm, gió. Nhân tố hữu sinh: vật ăn thịt, cỏ dại, vi khuẩn. Nhân tố con người: trồng rừng, săn bắt, gây ô nhiễm.
+> Nhân tố vô sinh: ánh sáng, nhiệt độ, độ ẩm, gió. Nhân tố hữu sinh: vật ăn thịt, cỏ dại, vi khuẩn, con người: trồng rừng, săn bắt, gây ô nhiễm.
 E Giới hạn sinh thái là gì? Hiểu biết này giúp ích gì cho chăn nuôi?
 > Là khoảng giá trị của một nhân tố sinh thái mà trong đó sinh vật tồn tại và phát triển được.
 > Giúp chọn giống phù hợp khí hậu từng vùng; điều chỉnh nhiệt độ, độ ẩm chuồng trại gần điểm cực thuận để vật nuôi lớn nhanh, ít bệnh.

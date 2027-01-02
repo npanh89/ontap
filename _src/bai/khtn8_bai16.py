@@ -12,7 +12,7 @@ def _ep(w=420):
 META, KEY, PHIEU, BAI_TAP = doc(16, r"""
 TEN Áp suất chất lỏng. Áp suất khí quyển | 🌊
 IC 🌊 | Áp suất chất lỏng | Theo mọi phương, tăng theo độ sâu
-IC 🔧 | Truyền áp suất | Máy ép thủy lực
+IC 🔧 | Truyền áp suất | Chất lỏng truyền áp suất nguyên vẹn theo mọi hướng
 IC 🌬️ | Áp suất khí quyển | Lớp không khí bao quanh Trái Đất
 PHAN I. Hình thành kiến thức
 @ cl | Hoạt động 1. Áp suất trong lòng chất lỏng
@@ -21,13 +21,14 @@ a) Nước phun ra ngang từ các lỗ ở thành chai chứng tỏ chất lỏ
 b) Tia nước phun mạnh nhất ở lỗ [[C|A|B]] vì ở đó độ sâu [[lớn nhất|nhỏ nhất]].
 c) Chất lỏng gây áp suất theo [[mọi phương|một phương thẳng đứng]] lên đáy bình, thành bình và các vật trong lòng nó.
 d) Càng xuống sâu, áp suất chất lỏng càng [[lớn|nhỏ]].
-@ ct | Hoạt động 2. Tính áp suất chất lỏng
-de: Áp suất do cột chất lỏng gây ra: p = d · h, với d là trọng lượng riêng (N/m³), h là độ sâu tính từ mặt thoáng (m). Nước có d = 10 000 N/m³.
-a) Ở độ sâu 2 m trong nước, p = 10 000 · 2 = [[20 000|5 000|2 000]] Pa.
-b) Ở độ sâu 0,5 m, p = [[5 000|20 000|500]] Pa.
-c) Hai điểm cùng độ sâu trong cùng một chất lỏng đứng yên có áp suất [[bằng nhau|khác nhau]].
-@ tt | Hoạt động 3. Sự truyền áp suất
-de: Áp suất tác dụng vào chất lỏng đựng trong bình kín được truyền nguyên vẹn theo mọi hướng. Máy ép thủy lực:{{ep}}
+@ ct | Hoạt động 2. Chất lỏng truyền áp suất
+de: Hai xilanh nối với nhau, chứa đầy nước, có pit tông 1 và pit tông 2. Diện tích pit tông 2 gấp đôi pit tông 1. Lúc đầu hai pit tông cân bằng.
+a) Đặt thêm quả nặng lên pit tông 1 thì pit tông 2 [[bị đẩy lên|bị hút xuống|đứng yên]], chứng tỏ áp suất đã được chất lỏng [[truyền đi|giữ lại tại chỗ]].
+b) Đặt 2 quả nặng lên pit tông 1, muốn hai pit tông trở lại vị trí cân bằng phải đặt lên pit tông 2 [[4|2|1]] quả nặng như vậy.
+c) Diện tích gấp đôi thì lực gấp [[2|4|1]] lần, vì vậy áp suất tác dụng lên chất lỏng ở hai bên [[bằng nhau|khác nhau]].
+ghi: Ghi nhớ: áp suất tác dụng vào chất lỏng sẽ được chất lỏng truyền đi nguyên vẹn theo mọi hướng.
+@ tt | Hoạt động 3. Ứng dụng: máy thủy lực
+de: Máy thủy lực dùng sự truyền áp suất của chất lỏng để nâng, ép vật nặng:{{ep}}
 a) Áp suất ở pit tông nhỏ và pit tông lớn [[bằng nhau|khác nhau]] nên F₁ : S₁ = F₂ : S₂.
 b) S₂ gấp 20 lần S₁ thì F₂ gấp [[20|400|10]] lần F₁.
 c) Với F₁ = 100 N thì F₂ = [[2 000|5|120]] N.
@@ -36,21 +37,22 @@ d) Ứng dụng: [[phanh dầu, kích thủy lực|đòn bẩy, ròng rọc|nhi�
 de: Úp tờ bìa lên miệng cốc đầy nước, giữ bìa rồi lật ngược cốc, buông tay.
 a) Nước không chảy ra vì [[áp suất khí quyển đẩy tờ bìa lên|tờ bìa dính keo|nước không có trọng lượng]].
 b) Áp suất khí quyển tác dụng theo [[mọi phương|chỉ phương thẳng đứng]].
-c) Ở mực nước biển, áp suất khí quyển khoảng [[101 300|1 000|10 130 000]] Pa, tương đương cột thủy ngân cao [[760|76|1 000]] mm.
-d) Càng lên cao, áp suất khí quyển càng [[giảm|tăng]].
+c) Nhúng ống thủy tinh ngập trong nước, bịt kín đầu trên rồi nhấc lên, nước [[không chảy ra|chảy hết ra]] khỏi ống. Bỏ tay bịt đầu trên thì nước [[chảy ra|vẫn đứng yên]].
+d) Trái Đất được bao bọc bởi lớp không khí dày, mọi vật trên Trái Đất đều chịu tác dụng của [[áp suất khí quyển|lực ma sát|lực đẩy của nước]].
 @ ud | Hoạt động 5. Ứng dụng
 de: Ghép hiện tượng với nguyên nhân chính.
 = Giác mút bám chặt vào kính => Áp suất khí quyển
 = Bình xịt phun tia khi bóp cò nén khí => Áp suất không khí bị nén
+= Tàu đệm khí nâng lên khỏi mặt nước, mặt đường => Áp suất không khí bị nén
 = Thợ lặn phải mặc áo lặn chịu áp => Áp suất chất lỏng lớn
 = Hút sữa bằng ống hút => Áp suất khí quyển
-= Đau tai khi máy bay lên xuống => Áp suất thay đổi đột ngột
+= Tai nghe tiếng động khi máy bay lên xuống => Áp suất thay đổi đột ngột
 PHAN II. Luyện tập
-@ b1 | Bài 1. Hồ bơi
-de: Hồ bơi sâu 1,8 m, d nước 10 000 N/m³.
-a) Áp suất của nước lên đáy hồ là [[18 000|1 800|5 556]] Pa.
-b) Một điểm cách đáy 0,6 m có độ sâu [[1,2|0,6|2,4]] m, áp suất [[12 000|6 000|24 000]] Pa.
-c) Kể cả áp suất khí quyển 101 300 Pa, áp suất ở đáy hồ là [[119 300|83 300|18 000]] Pa.
+@ b1 | Bài 1. Kích thủy lực
+de: Một kích thủy lực có diện tích pit tông nhỏ 10 cm², pit tông lớn 300 cm².
+a) S₂ gấp S₁ số lần là 300 : 10 = [[30|290|3]] lần.
+b) Muốn nâng vật nặng 9 000 N đặt trên pit tông lớn, cần ấn pit tông nhỏ một lực 9 000 : 30 = [[300|30|270 000]] N.
+c) Nếu chỉ ấn lực 200 N thì nâng được vật nặng tối đa [[6 000|230|600]] N.
 @ b2 | Bài 2. Giải thích
 de: Vì sao đập nước được xây chân dày hơn đỉnh? Vì sao nắp bình nước 20 L thường có một lỗ nhỏ hoặc van khí?
 mau: Áp suất nước tăng theo độ sâu, ở chân đập lớn nhất nên phải xây dày để chịu lực.
@@ -67,18 +69,18 @@ mau: Khi cây hút nước, mực nước khay hạ thấp hơn miệng chai, kh
 - chỉ theo phương ngang
 - chỉ lên đáy bình
 > Lên đáy, thành bình và vật trong lòng nó.
-? Áp suất chất lỏng tại một điểm càng lớn khi
-+ điểm đó càng sâu
-- điểm đó càng gần mặt thoáng
-- bình chứa càng rộng
-- chất lỏng càng nhẹ
-> p = d · h.
-? Áp suất nước ở độ sâu 3 m (d = 10 000 N/m³) là
-+ 30 000 Pa
-- 3 333 Pa
-- 3 000 Pa
-- 10 003 Pa
-> 10 000 · 3 = 30 000 (Pa).
+? Một bình có các lỗ A, B, C ở thành và đáy được bịt bằng màng cao su mỏng. Đổ nước vào bình, các màng cao su
++ đều bị phồng ra ngoài
+- chỉ màng ở đáy bị phồng ra
+- đều bị lõm vào trong
+- không thay đổi hình dạng
+> Chất lỏng gây áp suất lên cả đáy và thành bình.
+? Nhúng một vật sâu dần trong nước, áp suất của nước tác dụng lên vật
++ tăng dần
+- giảm dần
+- không đổi
+- bằng 0
+> Càng xuống sâu, áp suất chất lỏng càng lớn.
 ? Máy ép thủy lực hoạt động dựa trên
 + sự truyền nguyên vẹn áp suất của chất lỏng
 - sự bay hơi của chất lỏng
@@ -103,54 +105,54 @@ mau: Khi cây hút nước, mực nước khay hạ thấp hơn miệng chai, kh
 - không đổi
 - tăng rồi giảm
 > Lớp không khí phía trên mỏng và loãng hơn.
-? Áp suất khí quyển ở mực nước biển khoảng
-+ 760 mmHg
-- 76 mmHg
-- 7 600 mmHg
-- 100 mmHg
-> Tương đương khoảng 101 300 Pa.
+? Đục một lỗ nhỏ trên nắp bình nước khoáng lớn để
++ không khí vào bình, nước chảy ra dễ hơn
+- nước bay hơi nhanh hơn
+- bình nhẹ hơn khi khiêng
+- nước trong bình sạch hơn
+> Áp suất khí quyển tác dụng lên mặt nước trong bình giúp nước chảy ra.
 ? Hiện tượng nào do áp suất khí quyển gây ra?
 + Hút nước bằng ống hút
 - Nước chảy từ cao xuống thấp
 - Đinh đóng ngập vào gỗ
 - Quả bóng nảy lên
 > Khi hút, áp suất trong ống giảm, áp suất khí quyển đẩy nước lên.
-? Trong bình thông nhau chứa cùng một chất lỏng đứng yên, mực chất lỏng ở các nhánh
-+ ngang nhau
-- cao hơn ở nhánh to
-- cao hơn ở nhánh nhỏ
-- cao thấp tùy ý
-> Ứng dụng: ống đo mực nước, vòi ấm trà.
+? Phanh dầu của ô tô hoạt động dựa vào
++ sự truyền áp suất nguyên vẹn của chất lỏng
+- áp suất khí quyển đẩy dầu đi
+- lực đẩy của dầu lên bánh xe
+- sự bay hơi của dầu khi nóng
+> Áp suất từ bàn đạp truyền qua dầu tới các bánh xe.
 ? Vì sao vỏ tàu ngầm phải làm bằng thép dày?
 + Chịu áp suất rất lớn của nước ở độ sâu
 - Để tàu nhẹ hơn
 - Để tránh bị gỉ
 - Để tàu chạy nhanh hơn
-> Ở 300 m, áp suất nước khoảng 3 000 000 Pa.
+> Càng xuống sâu, áp suất của nước càng lớn.
 ? Giác mút cao su bám vào tường kính vì
 + áp suất khí quyển lớn hơn áp suất bên trong giác
 - có lớp keo dính
 - kính hút cao su
 - áp suất bên trong lớn hơn bên ngoài
 > Ấn giác làm không khí bị đẩy ra.
-? Dụng cụ đo áp suất khí quyển là
-+ áp kế (khí áp kế)
-- lực kế
-- nhiệt kế
-- ẩm kế
-> Thường có vạch chia mmHg hoặc hPa.
-? Hai bình A, B cùng chứa nước, mực nước cao bằng nhau, đáy bình A rộng hơn. Áp suất nước lên đáy
-+ bằng nhau
-- ở A lớn hơn
-- ở B lớn hơn
-- không so sánh được
-> Áp suất chỉ phụ thuộc d và h.
-? Hai bình có cùng độ cao chất lỏng, bình 1 chứa nước, bình 2 chứa dầu (d = 8 000 N/m³). Áp suất lên đáy
-+ bình 1 lớn hơn
-- bình 2 lớn hơn
-- bằng nhau
-- đều bằng 0
-> Trọng lượng riêng của nước lớn hơn.
+? Khi máy bay cất cánh hoặc hạ cánh, ta thường nghe tiếng động trong tai vì
++ áp suất không khí thay đổi đột ngột, vòi tai chưa kịp cân bằng
+- tiếng động cơ máy bay làm rách màng nhĩ
+- không khí trong tai bị đông đặc lại
+- nước trong tai bị sôi lên
+> Vòi tai giúp cân bằng áp suất hai bên màng nhĩ. Nuốt nước bọt, ngáp giúp vòi tai mở ra.
+? Nhúng quả bóng cao su nhỏ bơm hơi vào nước, xuống càng sâu quả bóng càng bị ép nhỏ lại đều từ mọi phía. Điều này chứng tỏ
++ nước gây áp suất theo mọi phương và tăng theo độ sâu
+- nước chỉ gây áp suất từ trên xuống dưới
+- áp suất của nước giảm theo độ sâu
+- nước không gây áp suất lên bóng
+> Bóng bị ép từ mọi phía và bị ép mạnh hơn khi xuống sâu.
+? Tàu đệm khí di chuyển được trên mặt nước, bùn lầy nhờ
++ quạt thổi khí nén xuống dưới tạo lớp đệm khí nâng tàu
+- bánh xe rất lớn lăn trên mặt nước
+- áp suất khí quyển hút tàu lên cao
+- thân tàu chứa đầy nước
+> Áp suất của lớp khí dưới tàu lớn hơn áp suất khí quyển nên nâng được tàu.
 ? Khi uống sữa hộp bằng ống hút, hộp bị móp vào vì
 + áp suất trong hộp nhỏ hơn áp suất khí quyển
 - áp suất trong hộp lớn hơn áp suất khí quyển
@@ -161,7 +163,7 @@ T Xét chai nước có ba lỗ.{{lo}}
 + Áp suất nước ở C lớn hơn ở A. | C sâu hơn.
 + Khi nước chảy bớt, các tia nước yếu dần. | Độ sâu giảm nên áp suất giảm.
 - Vặn chặt nắp chai thì nước phun mạnh hơn. | Không khí không vào được, nước ngừng chảy.
-- Thay nước bằng dầu thì áp suất ở các lỗ không đổi. | Dầu có trọng lượng riêng nhỏ hơn nên áp suất nhỏ hơn.
+- Nước chỉ gây áp suất lên đáy chai. | Nước phun ra ở thành chai nên nước gây áp suất cả lên thành.
 T Xét máy ép thủy lực.{{ep}}
 + Áp suất truyền nguyên vẹn từ pit tông nhỏ sang pit tông lớn. | Tính chất của chất lỏng trong bình kín.
 + F₂ lớn hơn F₁ vì S₂ lớn hơn S₁. | F₂ = F₁ · S₂ : S₁.
@@ -175,8 +177,9 @@ T Xét áp suất khí quyển.
 E Nêu đặc điểm áp suất chất lỏng và một ví dụ chứng tỏ.
 > Chất lỏng gây áp suất theo mọi phương; càng sâu áp suất càng lớn; áp suất tác dụng vào chất lỏng được truyền đi theo mọi hướng.
 > Ví dụ: lặn sâu thấy tức ngực, đau tai.
-E Tính áp suất nước biển (d = 10 300 N/m³) ở độ sâu 20 m.
-> p = 10 300 · 20 = 206 000 (Pa).
+E Máy thủy lực có diện tích pit tông lớn gấp 25 lần pit tông nhỏ. Tác dụng lên pit tông nhỏ lực 120 N. a) So sánh áp suất ở hai pit tông. b) Tính lực ở pit tông lớn.
+> a) Áp suất được chất lỏng truyền đi nguyên vẹn nên ở hai pit tông bằng nhau.
+> b) Diện tích lớn gấp 25 lần nên lực lớn gấp 25 lần: F₂ = 120 · 25 = 3 000 (N).
 E Nêu ba hiện tượng chứng tỏ sự tồn tại của áp suất khí quyển.
 > Úp cốc nước có bìa không rơi; giác mút bám tường; bẻ một đầu ống thuốc nước không chảy, bẻ hai đầu thì chảy.
 === vd | Bài tập vận dụng | Nâng cao | 40
@@ -186,30 +189,30 @@ E Nêu ba hiện tượng chứng tỏ sự tồn tại của áp suất khí qu
 - 15 000 N
 - 30 N
 > 15 000 · 5 : 250 = 300 (N).
-? Một thợ lặn ở độ sâu 15 m (d nước biển 10 300 N/m³). Áp lực của nước lên kính mặt nạ 0,015 m² là
-+ 2 317,5 N
-- 154 500 N
-- 231,75 N
-- 10 300 N
-> p = 154 500 (Pa); F = 154 500 · 0,015 = 2 317,5 (N).
-? Một bình cao 1 m đổ đầy nước, phía dưới là lớp thủy ngân dày 0,1 m, nước dày 0,9 m (d: 10 000 và 136 000 N/m³). Áp suất lên đáy là
-+ 22 600 Pa
-- 13 600 Pa
-- 146 000 Pa
-- 9 000 Pa
-> 0,9 · 10 000 + 0,1 · 136 000 = 22 600 (Pa).
-? Dùng nước thay thủy ngân làm khí áp kế thì cột nước ứng với 101 300 Pa cao khoảng
-+ 10,13 m
-- 0,76 m
-- 1,013 m
-- 101,3 m
-> 101 300 : 10 000 = 10,13 (m).
-? Lên cao mỗi 12 m, áp suất khí quyển giảm khoảng 1 mmHg (ở độ cao thấp). Chân tháp 760 mmHg, đỉnh tháp 750 mmHg. Tháp cao khoảng
-+ 120 m
-- 10 m
-- 750 m
-- 12 m
-> Giảm 10 mmHg ứng với 10 · 12 = 120 (m).
+? Máy ép dùng nước có pit tông nhỏ 20 cm², pit tông lớn 500 cm². Tác dụng lực 80 N lên pit tông nhỏ thì pit tông lớn ép với lực
++ 2 000 N
+- 3,2 N
+- 1 600 N
+- 40 000 N
+> 80 · 500 : 20 = 2 000 (N).
+? Hai pit tông có S₂ = 2 · S₁ đang cân bằng. Đặt lên pit tông 2 sáu quả nặng giống nhau. Cần đặt lên pit tông 1 bao nhiêu quả như vậy để cân bằng?
++ 3 quả
+- 6 quả
+- 12 quả
+- 2 quả
+> Áp suất hai bên bằng nhau nên lực ở pit tông 1 bằng một nửa: 6 : 2 = 3.
+? Trải tấm nylon mỏng kín miệng cốc thủy tinh rỗng rồi dùng bơm hút bớt không khí trong cốc ra. Tấm nylon sẽ
++ bị lõm vào trong cốc
+- bị phồng lên trên
+- vẫn phẳng như cũ
+- bay ra khỏi cốc
+> Áp suất trong cốc giảm, áp suất khí quyển ở ngoài lớn hơn, đẩy tấm nylon vào.
+? Giác mút diện tích 20 cm² = 0,002 m² dán trên kính, áp suất không khí bên ngoài lớn hơn bên trong 60 000 Pa. Lực ép giác vào kính là
++ 120 N
+- 1 200 N
+- 30 N
+- 60 000 N
+> F = p · S = 60 000 · 0,002 = 120 (N).
 ? Áp lực của khí quyển (100 000 Pa) lên mặt bàn 1,2 m² là
 + 120 000 N
 - 83 333 N
@@ -221,38 +224,39 @@ E Nêu ba hiện tượng chứng tỏ sự tồn tại của áp suất khí qu
 - đường ống dưới ngắn hơn
 - nước tầng dưới lạnh hơn
 - áp suất khí quyển bằng 0
-> p = d · h.
-? Một ống chữ U chứa nước. Đổ thêm dầu (d = 8 000 N/m³) vào một nhánh, cột dầu cao 10 cm. Mực nước nhánh kia cao hơn mặt phân cách
-+ 8 cm
-- 10 cm
-- 12,5 cm
-- 2 cm
-> 8 000 · 0,1 = 10 000 · h, h = 0,08 (m).
+> Nước ở vòi dưới sâu hơn so với mặt nước trong bình nên áp suất lớn hơn.
+? Hai lỗ thủng giống nhau ở vỏ một con thuyền, lỗ 1 cách mặt nước 20 cm, lỗ 2 cách mặt nước 60 cm. Nước phun vào
++ mạnh hơn ở lỗ 2
+- mạnh hơn ở lỗ 1
+- mạnh như nhau ở hai lỗ
+- chỉ ở lỗ 1, không có ở lỗ 2
+> Lỗ 2 sâu hơn nên áp suất của nước lớn hơn.
 ? Truyền dịch cho bệnh nhân, chai dịch phải treo cao hơn tay để
 + áp suất dịch lớn hơn áp suất máu trong tĩnh mạch
 - dịch lạnh hơn
 - không khí vào máu dễ hơn
 - áp suất khí quyển tăng lên
 > Nếu để thấp, máu có thể chảy ngược vào ống.
-T Một thùng hình trụ cao 1,2 m chứa nước cao 0,8 m.
-+ Áp suất nước lên đáy thùng là 8 000 Pa. | 10 000 · 0,8 = 8 000.
-- Áp suất tại điểm cách đáy 0,3 m là 3 000 Pa. | Độ sâu 0,5 m nên là 5 000 Pa.
-+ Đổ thêm nước cho đầy thì áp suất ở đáy tăng thêm 4 000 Pa. | Thêm 0,4 m nước.
-- Thay thùng rộng gấp đôi, vẫn cao 0,8 m nước thì áp suất gấp đôi. | Áp suất không phụ thuộc diện tích đáy.
+T Một kích thủy lực có S₁ = 8 cm², S₂ = 160 cm².
++ Lực ở pit tông lớn gấp 20 lần lực ở pit tông nhỏ. | 160 : 8 = 20.
+- Áp suất ở pit tông lớn gấp 20 lần ở pit tông nhỏ. | Áp suất ở hai pit tông bằng nhau.
++ Muốn nâng vật nặng 5 000 N cần lực ít nhất 250 N. | 5 000 : 20 = 250.
+- Thay pit tông nhỏ bằng pit tông 16 cm² thì nâng vật nhẹ nhàng hơn. | Tỉ số diện tích chỉ còn 10 nên cần lực lớn hơn.
 T Một người đau tai khi đi xe lên đèo cao.
 + Áp suất khí quyển bên ngoài giảm khi lên cao. | Không khí loãng dần.
 + Màng nhĩ bị đẩy ra phía ngoài. | Áp suất trong tai giữa lớn hơn bên ngoài.
 + Nuốt nước bọt hoặc ngáp giúp đỡ đau. | Vòi nhĩ mở, cân bằng áp suất hai bên màng nhĩ.
-- Càng lên cao, nước sôi ở nhiệt độ càng cao. | Áp suất giảm nên nhiệt độ sôi giảm.
+- Chỉ tai bị tác dụng, các bộ phận khác không chịu áp suất khí quyển. | Áp suất khí quyển tác dụng lên toàn bộ cơ thể theo mọi phương.
 S Máy ép thủy lực có S₁ = 4 cm², S₂ = 200 cm². Muốn có lực nâng 10 000 N cần tác dụng lực bao nhiêu niutơn?
 = 200 | N | 10000*4/200
 > 10 000 · 4 : 200 = 200 (N).
-S Áp suất nước ở đáy giếng là 65 000 Pa (d = 10 000 N/m³, không kể khí quyển). Độ sâu của nước là bao nhiêu mét?
-= 6,5 | m | 65000/10000
-> h = 65 000 : 10 000 = 6,5 (m).
-E Một tàu ngầm ở độ sâu 180 m trong nước biển (d = 10 300 N/m³). a) Tính áp suất nước lên vỏ tàu. b) Tàu nổi lên đến khi áp suất còn 1 030 000 Pa, tính độ sâu lúc này và quãng đường tàu đã nổi lên.
-> a) p = 10 300 · 180 = 1 854 000 (Pa).
-> b) h = 1 030 000 : 10 300 = 100 (m). Tàu đã nổi lên 180 − 100 = 80 (m).
+S Máy thủy lực có S₂ = 30 · S₁. Muốn pit tông lớn nâng được ô tô nặng 12 000 N thì lực tác dụng lên pit tông nhỏ là bao nhiêu niutơn?
+= 400 | N | 12000/30
+> 12 000 : 30 = 400 (N).
+E Dùng chai nhựa, đinh và nước, hãy thiết kế thí nghiệm chứng tỏ: a) chất lỏng gây áp suất lên thành bình; b) áp suất chất lỏng tăng theo độ sâu.
+> a) Đục một lỗ nhỏ ở thành chai, đổ đầy nước, mở nắp: nước phun ra ngang qua lỗ, chứng tỏ nước ép lên thành chai.
+> b) Đục ba lỗ giống nhau ở ba độ cao khác nhau, đổ đầy nước, mở nắp và quan sát cùng lúc: lỗ càng thấp (càng sâu) nước phun ra càng mạnh, chứng tỏ áp suất càng lớn.
+> Lưu ý: các lỗ phải to bằng nhau, đặt chai trong khay hứng nước, cẩn thận khi dùng đinh.
 E Giải thích hoạt động của phanh dầu ô tô và vì sao có bọt khí trong ống dầu thì phanh kém hiệu quả.
 > Đạp phanh tác dụng lực lên pit tông nhỏ, tạo áp suất trong dầu. Áp suất truyền nguyên vẹn đến các pit tông lớn hơn ở bánh xe, ép má phanh vào đĩa phanh với lực lớn.
 > Bọt khí bị nén lại nên áp suất truyền đi chậm và yếu, phanh không ăn. Cần xả hết khí khi bảo dưỡng.

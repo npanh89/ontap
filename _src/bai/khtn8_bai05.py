@@ -206,12 +206,12 @@ E Cho 10,6 g Na₂CO₃ tác dụng vừa đủ với 11,1 g CaCl₂ thu đượ
 - C₂H₆O + 2O₂ → 2CO₂ + 3H₂O
 - 2C₂H₆O + 3O₂ → 4CO₂ + 3H₂O
 > Mỗi vế có 2 C, 6 H, 7 O.
-? Hệ số tối giản của các chất trong phản ứng FeS₂ + O₂ → Fe₂O₃ + SO₂ lần lượt là
-+ 4, 11, 2, 8
-- 2, 5, 1, 4
-- 4, 7, 2, 8
-- 1, 3, 1, 2
-> Mỗi vế: 4 Fe, 8 S, 22 O.
+? Hệ số tối giản của các chất trong phản ứng Al(OH)₃ → Al₂O₃ + H₂O lần lượt là
++ 2, 1, 3
+- 1, 1, 3
+- 2, 1, 2
+- 3, 2, 1
+> 2Al(OH)₃ → Al₂O₃ + 3H₂O. Mỗi vế: 2 Al, 6 O, 6 H.
 ? Ngâm 11,2 g Fe vào dung dịch CuSO₄ dư. Cu sinh ra bám hết vào đinh. Biết cứ 56 g Fe tạo 64 g Cu, khối lượng chất rắn thu được là
 + 12,8 g
 - 11,2 g
@@ -241,11 +241,11 @@ T Nung nóng 31,6 g KMnO₄, sau một thời gian chất rắn còn lại nặn
 + Phương trình đã cân bằng. | Mỗi vế: 2 K, 2 Mn, 8 O.
 - Chất rắn còn lại chỉ có K₂MnO₄. | Có K₂MnO₄, MnO₂ và có thể còn KMnO₄ dư.
 + Số mol O₂ thoát ra là 0,05 mol. | 1,6 : 32 = 0,05.
-T Trong bình kín có 6 g carbon và 32 g oxygen, đốt cho phản ứng C + O₂ → CO₂ xảy ra hoàn toàn. Biết cứ 12 g C phản ứng với 32 g O₂.
-+ Khối lượng các chất trong bình sau phản ứng là 38 g. | 6 + 32 = 38, bình kín.
-+ Oxygen còn dư 16 g. | 6 g C chỉ cần 16 g O₂.
-- Khối lượng CO₂ là 38 g. | 6 + 16 = 22 (g).
-- Carbon còn dư. | Carbon phản ứng hết.
+T Đốt cháy hết 6 g carbon trong khí oxygen, thu được 22 g khí carbon dioxide: C + O₂ → CO₂.
++ Khối lượng oxygen đã phản ứng là 16 g. | 22 − 6 = 16.
++ Tổng khối lượng carbon và oxygen phản ứng bằng 22 g. | Định luật bảo toàn khối lượng.
+- Carbon bị mất đi sau phản ứng. | Nguyên tử carbon nằm trong phân tử CO₂.
+- Tỉ lệ số nguyên tử C và số phân tử O₂ phản ứng là 1 : 2. | Theo phương trình, tỉ lệ là 1 : 1.
 S Đốt hoàn toàn 3,2 g CH₄ cần 12,8 g O₂, thu được 7,2 g nước. Khối lượng CO₂ là bao nhiêu?
 = 8,8 | g | 3.2+12.8-7.2
 > 3,2 + 12,8 − 7,2 = 8,8 (g).

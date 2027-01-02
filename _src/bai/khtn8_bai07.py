@@ -32,8 +32,8 @@ c) Than cháy trong khí oxygen nguyên chất [[mạnh hơn|yếu hơn]] trong 
 de: Phân hủy hydrogen peroxide: 2H₂O₂ → 2H₂O + O₂. Đồ thị thể tích khí O₂ theo thời gian: đường liền là khi có MnO₂, đường đứt là khi không có.{{xt}}
 a) Khi có MnO₂, khí thoát ra [[nhanh hơn|chậm hơn]].
 b) Sau phản ứng, khối lượng MnO₂ [[không đổi|giảm một nửa|tăng gấp đôi]].
-c) Chất làm tăng tốc độ phản ứng nhưng sau phản ứng vẫn giữ nguyên khối lượng và tính chất hóa học là [[chất xúc tác|chất ức chế|sản phẩm]].
-d) Chất làm giảm tốc độ phản ứng gọi là [[chất ức chế|chất xúc tác|dung môi]].
+c) Chất làm tăng tốc độ phản ứng nhưng sau phản ứng vẫn giữ nguyên khối lượng và tính chất hóa học là [[chất xúc tác|dung môi|sản phẩm]].
+d) Trong cơ thể người, các [[enzyme|vitamin|muối khoáng]] đóng vai trò chất xúc tác, giúp thức ăn được tiêu hóa nhanh.
 PHAN II. Luyện tập
 @ b1 | Bài 1. Yếu tố nào được vận dụng?
 de: Xác định yếu tố ảnh hưởng đến tốc độ phản ứng trong mỗi tình huống.
@@ -53,7 +53,7 @@ PHAN III. Vận dụng
 @ vd | Bài 3. Thực phẩm tươi lâu
 de: Đề xuất bốn cách làm chậm quá trình ôi thiu của thực phẩm và cho biết mỗi cách tác động vào yếu tố nào.
 mau: Để tủ lạnh hoặc cấp đông: giảm nhiệt độ. Hút chân không: giảm nồng độ oxygen. Để nguyên miếng, không xay nhỏ sớm: giảm diện tích tiếp xúc.
-mau: Ướp muối, sấy khô: giảm lượng nước, kìm hãm vi sinh vật. Dùng chất chống oxi hóa cho phép như vitamin C: chất ức chế.
+mau: Ướp muối, sấy khô: giảm lượng nước, kìm hãm vi sinh vật nên phản ứng gây hỏng xảy ra chậm.
 === cb | Bài tập cơ bản | Cơ bản | 35
 ? Tốc độ phản ứng đặc trưng cho
 + sự nhanh, chậm của phản ứng
@@ -87,7 +87,7 @@ mau: Ướp muối, sấy khô: giảm lượng nước, kìm hãm vi sinh vật
 > Tăng diện tích tiếp xúc.
 ? Enzyme trong cơ thể người có vai trò là
 + chất xúc tác sinh học
-- chất ức chế
+- chất thải
 - chất dự trữ năng lượng
 - dung môi
 > Enzyme giúp các phản ứng xảy ra nhanh ở 37 °C.
@@ -115,12 +115,12 @@ mau: Ướp muối, sấy khô: giảm lượng nước, kìm hãm vi sinh vật
 - sản phẩm
 - dung môi
 > MnO₂ không bị tiêu hao.
-? Chất bảo quản trong thực phẩm có vai trò như
-+ chất ức chế
-- chất xúc tác
+? Trong sản xuất sulfuric acid, người ta dùng V₂O₅ khi cho SO₂ tác dụng với O₂. V₂O₅ không bị tiêu hao sau phản ứng nên V₂O₅ là
++ chất xúc tác
 - chất phản ứng
-- chất tạo màu
-> Chúng làm chậm phản ứng gây hỏng thực phẩm.
+- sản phẩm
+- dung môi
+> Chất xúc tác làm phản ứng nhanh hơn mà không bị mất đi.
 ? Đốt than tổ ong dễ cháy hơn than cục lớn vì
 + nhiều lỗ làm tăng diện tích tiếp xúc với oxygen
 - chứa chất xúc tác
@@ -176,12 +176,12 @@ E Mô tả thí nghiệm chứng minh nồng độ ảnh hưởng đến tốc �
 > Cho hai đinh sắt giống nhau vào hai ống nghiệm. Ống 1 chứa 5 mL HCl 0,1 mol/L; ống 2 chứa 5 mL HCl 1 mol/L, cùng nhiệt độ.
 > Quan sát bọt khí: ống 2 thoát khí nhanh và nhiều hơn trong cùng thời gian. Kết luận: nồng độ càng lớn, tốc độ càng lớn.
 === vd | Bài tập vận dụng | Nâng cao | 35
-? Một phản ứng cứ tăng 10 °C thì tốc độ tăng gấp 2. Tăng từ 20 °C lên 50 °C, tốc độ tăng
-+ 8 lần
-- 6 lần
-- 3 lần
-- 30 lần
-> Tăng 3 lần 10 °C: 2 · 2 · 2 = 8.
+? Hòa tan cùng một lượng đá vôi bột như nhau trong cùng lượng dung dịch HCl 1 mol/L. Ở 25 °C mất 80 s, ở 45 °C mất 20 s. Kết luận đúng là
++ nhiệt độ tăng làm phản ứng nhanh hơn
+- nhiệt độ tăng làm phản ứng chậm hơn
+- nhiệt độ không ảnh hưởng đến phản ứng
+- ở 45 °C thu được nhiều khí hơn 4 lần
+> Thời gian ngắn hơn nghĩa là tốc độ lớn hơn. Lượng khí như nhau vì lượng đá vôi bằng nhau.
 ? Trong 20 s thu được 30 mL khí. Tốc độ sinh khí trung bình là
 + 1,5 mL/s
 - 0,67 mL/s

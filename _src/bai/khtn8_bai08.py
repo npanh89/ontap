@@ -28,9 +28,9 @@ d) 2Al + 3H₂SO₄ (loãng) → [[Al₂(SO₄)₃|AlSO₄|Al₃(SO₄)₂]] + [
 e) Cho khí thoát ra cháy trong không khí có tiếng nổ nhỏ. Khí đó là [[hydrogen|oxygen|carbon dioxide]].
 @ ud | Hoạt động 4. Một số acid thông dụng
 de: Ghép ứng dụng với acid thích hợp.
-= Có trong dịch vị dạ dày, dùng tẩy gỉ thép => HCl
+= Có trong dạ dày giúp tiêu hóa thức ăn, dùng tẩy gỉ thép => HCl
 = Sản xuất phân bón, làm dung dịch ắc quy => H₂SO₄
-= Có trong giấm ăn => CH₃COOH
+= Có trong giấm ăn với nồng độ khoảng 2% đến 5% => CH₃COOH
 = Có trong nước chanh, cam => Citric acid
 PHAN II. Luyện tập
 @ b1 | Bài 1. An toàn với sulfuric acid đặc
@@ -38,7 +38,8 @@ de: Chọn phương án đúng.
 a) Pha loãng H₂SO₄ đặc: rót từ từ [[acid vào nước|nước vào acid]], khuấy đều bằng đũa thủy tinh.
 b) Làm ngược lại thì [[nước sôi, bắn acid gây bỏng|acid bị đóng băng]].
 c) H₂SO₄ đặc làm đường hóa đen vì có tính [[háo nước|dễ bay hơi|tẩy màu]].
-d) Khi acid dính vào da phải [[rửa ngay bằng nhiều nước|bôi NaOH đặc]].
+d) H₂SO₄ đặc là chất lỏng sánh như dầu, [[không bay hơi|rất dễ bay hơi]], nặng gần gấp đôi nước. Học sinh tuyệt đối không tự pha loãng acid này.
+e) Khi acid dính vào da phải [[rửa ngay bằng nhiều nước|bôi NaOH đặc]].
 @ b2 | Bài 2. Tính toán
 de: Cho 4,8 g Mg (M = 24) tác dụng hết với dung dịch HCl 2 mol/L vừa đủ.
 a) n(Mg) = [[0,2|0,1|2]] mol.
@@ -183,12 +184,12 @@ E Nêu ứng dụng của HCl, H₂SO₄, CH₃COOH.
 - 0,1 mol
 - 0,6 mol
 > n(Al) = 0,2; n(H₂SO₄) = 0,2 · 3 : 2 = 0,3 (mol).
-? Cho 10 g hỗn hợp Cu và Fe vào HCl dư, thu được 2,479 L H₂ (đkc). Phần trăm khối lượng Cu là
-+ 44%
-- 56%
-- 50%
-- 36%
-> n(Fe) = 0,1 (mol), m = 5,6 (g); Cu: 4,4 g, tức 44%.
+? Cho 5,6 g Fe (M = 56) tác dụng hết với dung dịch H₂SO₄ loãng. Khối lượng H₂SO₄ (M = 98) đã phản ứng là
++ 9,8 g
+- 4,9 g
+- 19,6 g
+- 5,6 g
+> Fe + H₂SO₄ → FeSO₄ + H₂. n = 0,1 (mol); m = 0,1 · 98 = 9,8 (g).
 ? Cho cùng khối lượng Mg (24), Al (27), Fe (56), Zn (65) vào HCl dư. Kim loại cho nhiều H₂ nhất là
 + Al
 - Mg
@@ -225,12 +226,12 @@ E Nêu ứng dụng của HCl, H₂SO₄, CH₃COOH.
 - xanh lam
 - vàng
 > H₂ + CuO → Cu + H₂O, đồng có màu đỏ.
-? Cho 0,2 mol Zn vào 100 mL dung dịch H₂SO₄ 1 mol/L. Khi phản ứng xong
-+ Zn còn dư 0,1 mol
-- H₂SO₄ còn dư 0,1 mol
-- cả hai chất đều hết
-- Zn còn dư 0,2 mol
-> n(H₂SO₄) = 0,1 (mol), phản ứng với 0,1 mol Zn.
+? Cho 13 g Zn (M = 65) tác dụng hết với dung dịch H₂SO₄ 1 mol/L. Thể tích dung dịch H₂SO₄ cần dùng ít nhất là
++ 0,2 L
+- 0,1 L
+- 0,4 L
+- 2 L
+> Zn + H₂SO₄ → ZnSO₄ + H₂. n(Zn) = 13 : 65 = 0,2 (mol) = n(H₂SO₄); V = 0,2 : 1 = 0,2 (L).
 T Hai ống nghiệm: ống 1 cho 2,4 g Mg, ống 2 cho 5,6 g Fe vào HCl dư (Mg = 24, Fe = 56).
 + Thể tích H₂ ở hai ống bằng nhau. | Đều 0,1 mol kim loại hóa trị II tạo 0,1 mol H₂.
 + Ống 1 sủi bọt mạnh hơn. | Mg hoạt động hóa học mạnh hơn Fe.
@@ -247,10 +248,10 @@ S Cho 11,2 g Fe (M = 56) tác dụng hết với H₂SO₄ loãng. Thể tích H
 S Giấm ăn chứa 4% acetic acid. Trong 250 g giấm có bao nhiêu gam acetic acid?
 = 10 | g | 250*4/100
 > 250 · 4 : 100 = 10 (g).
-E Cho 15,6 g hỗn hợp Al và Mg (Al = 27, Mg = 24) tan hết trong HCl thu được 19,832 L H₂ (đkc). Tính khối lượng mỗi kim loại.
-> n(H₂) = 19,832 : 24,79 = 0,8 (mol). Gọi số mol Al là x, Mg là y.
-> 27x + 24y = 15,6 và 1,5x + y = 0,8. Từ đó y = 0,8 − 1,5x; 27x + 19,2 − 36x = 15,6, suy ra 9x = 3,6.
-> x = 0,4; y = 0,2. m(Al) = 10,8 (g); m(Mg) = 4,8 (g).
+E Cho 5,4 g Al (M = 27) tác dụng hết với dung dịch HCl. Viết phương trình, tính thể tích H₂ ở đkc và khối lượng AlCl₃ (M = 133,5) thu được.
+> 2Al + 6HCl → 2AlCl₃ + 3H₂. n(Al) = 5,4 : 27 = 0,2 (mol).
+> n(H₂) = 0,2 · 3 : 2 = 0,3 (mol); V = 0,3 · 24,79 = 7,437 (L).
+> n(AlCl₃) = 0,2 (mol); m = 0,2 · 133,5 = 26,7 (g).
 E Nêu cách điều chế và thu khí hydrogen trong phòng thí nghiệm, cách thử độ tinh khiết.
 > Cho Zn hạt tác dụng với dung dịch HCl hoặc H₂SO₄ loãng: Zn + 2HCl → ZnCl₂ + H₂.
 > Thu bằng cách đẩy nước hoặc đẩy không khí với ống nghiệm úp ngược vì H₂ nhẹ, ít tan.

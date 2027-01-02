@@ -18,8 +18,7 @@ de: Ghép đặc điểm khí hậu, sinh vật với khu sinh học.
 = Mùa đông dài, lạnh; cây lá kim như thông, tuyết tùng => Rừng lá kim phương bắc
 = Bốn mùa rõ rệt; cây rụng lá vào mùa đông => Rừng ôn đới
 = Nóng, ẩm, mưa nhiều; cây nhiều tầng, động vật rất phong phú => Rừng mưa nhiệt đới
-= Nóng, mùa khô dài; cỏ cao, cây bụi, ngựa vằn, sư tử => Savan
-= Rất khô, ngày nóng đêm lạnh; xương rồng, lạc đà => Sa mạc
+ghi: Mở rộng: ở những vùng nóng, ít mưa còn có savan (cỏ cao, cây gỗ thưa) và sa mạc (rất khô, xương rồng, lạc đà).
 @ nn | Hoạt động 3. Khu sinh học dưới nước
 de: Xếp mỗi ví dụ vào nhóm phù hợp.
 = Hồ Ba Bể => Nước đứng
@@ -35,17 +34,17 @@ b) Ở tầng đáy sâu, sinh vật lấy thức ăn chủ yếu từ [[xác si
 c) Vùng ven bờ có độ đa dạng [[cao hơn|thấp hơn]] vùng khơi vì nhiều ánh sáng và chất [[dinh dưỡng|độc|phóng xạ]] từ đất liền.
 PHAN II. Luyện tập
 @ b1 | Bài 1. Khí hậu và khu sinh học
-de: Bảng số liệu trung bình năm của ba nơi.<div class="tkwrap"><table class="tk"><tr><th>Nơi</th><th>Nhiệt độ</th><th>Lượng mưa</th></tr><tr><td>X</td><td>26 °C</td><td>2 400 mm</td></tr><tr><td>Y</td><td>25 °C</td><td>90 mm</td></tr><tr><td>Z</td><td>−12 °C</td><td>200 mm</td></tr></table></div>
+de: Bảng số liệu trung bình năm của ba nơi.<div class="tkwrap"><table class="tk"><tr><th>Nơi</th><th>Nhiệt độ</th><th>Lượng mưa</th></tr><tr><td>X</td><td>26 °C</td><td>2 400 mm</td></tr><tr><td>Y</td><td>11 °C</td><td>1 000 mm</td></tr><tr><td>Z</td><td>−12 °C</td><td>200 mm</td></tr></table></div>
 a) Nơi X thuộc khu sinh học [[rừng mưa nhiệt đới|sa mạc|đồng rêu hàn đới]].
-b) Nơi Y thuộc khu sinh học [[sa mạc|rừng lá kim|rừng mưa nhiệt đới]].
-c) Nơi Z thuộc khu sinh học [[đồng rêu hàn đới|savan|sa mạc]].
-d) X và Y có nhiệt độ gần bằng nhau nhưng sinh vật rất khác nhau do khác [[lượng mưa|loại gió|độ cao của Mặt Trời]].
+b) Nơi Y có bốn mùa rõ rệt, thuộc khu sinh học [[rừng ôn đới|đồng rêu hàn đới|rừng mưa nhiệt đới]].
+c) Nơi Z thuộc khu sinh học [[đồng rêu hàn đới|rừng ôn đới|rừng mưa nhiệt đới]].
+d) Ba nơi có sinh vật rất khác nhau chủ yếu do khác nhau về [[khí hậu|màu đất|số dân cư]].
 @ b2 | Bài 2. Thích nghi của sinh vật
 de: Ghép đặc điểm thích nghi với khu sinh học.
-= Lạc đà có bướu mỡ, chịu khát tốt => Sa mạc
+= Gấu ngủ đông ở nơi có bốn mùa rõ rệt => Rừng ôn đới
 = Cáo Bắc Cực có lông trắng, dày => Đồng rêu hàn đới
 = Cây lá kim, phủ sáp, tán hình nón ít đọng tuyết => Rừng lá kim
-= Ngựa vằn chạy nhanh, sống thành đàn trên đồng cỏ => Savan
+= Cây rụng hết lá khi mùa đông tới => Rừng ôn đới
 = Cây leo, cây sống bám trên thân cây gỗ cao => Rừng mưa nhiệt đới
 @ b3 | Bài 3. Khu sinh học ở Việt Nam
 de: Việt Nam có khu sinh học chủ yếu nào? Kể một số khu rừng, vùng nước tiêu biểu và sinh vật ở đó.
@@ -68,12 +67,12 @@ mau: Mất rừng làm CO₂ trong khí quyển tăng, Trái Đất nóng lên, 
 - một quần thể động vật lớn sống ở một khu rừng
 - khu vực con người nuôi trồng sinh vật để nghiên cứu
 - một chuỗi thức ăn có rất nhiều mắt xích
-> Ví dụ: savan, sa mạc, rừng lá kim.
+> Ví dụ: rừng lá kim phương Bắc, rừng mưa nhiệt đới.
 ? Khu sinh học nào có độ đa dạng sinh vật cao nhất trên cạn?
 + Rừng mưa nhiệt đới
 - Rừng lá kim
 - Đồng rêu hàn đới
-- Sa mạc
+- Rừng ôn đới
 > Nhiệt độ cao, mưa nhiều quanh năm thuận lợi cho sinh vật phát triển.
 ? Thực vật chủ yếu ở đồng rêu hàn đới là
 + rêu, địa y
@@ -83,22 +82,22 @@ mau: Mất rừng làm CO₂ trong khí quyển tăng, Trái Đất nóng lên, 
 > Nhiệt độ rất thấp, cây gỗ lớn không mọc được.
 ? Gấu trắng sống ở
 + vùng Bắc Cực lạnh giá
-- savan châu Phi
+- rừng ôn đới châu Âu
 - rừng mưa nhiệt đới
-- sa mạc
+- khu sinh học nước ngọt
 > Lông và mỡ dày giúp gấu chịu lạnh.
 ? Cây lá kim chiếm ưu thế ở
 + rừng phương bắc có mùa đông dài, lạnh
 - vùng xích đạo nóng ẩm
-- sa mạc nhiệt đới
+- rừng ngập mặn nhiệt đới
 - đáy biển
 > Lá kim ít mất nước, ít đọng tuyết.
-? Lạc đà thích nghi với
-+ sa mạc khô nóng
-- rừng ngập mặn
-- đồng rêu
-- rừng mưa
-> Lạc đà dự trữ mỡ ở bướu, mất ít nước qua nước tiểu.
+? Khu sinh học có khí hậu bốn mùa rõ rệt, cây thường rụng lá vào mùa đông là
++ rừng ôn đới
+- rừng mưa nhiệt đới
+- đồng rêu hàn đới
+- khu sinh học biển
+> Ví dụ rừng ở nhiều nước châu Âu, Nhật Bản.
 ? Khu sinh học nước ngọt được chia thành
 + nước đứng và nước chảy
 - ven bờ và ngoài khơi
@@ -129,12 +128,12 @@ mau: Mất rừng làm CO₂ trong khí quyển tăng, Trái Đất nóng lên, 
 - rừng ôn đới rụng lá
 - đồng rêu
 > Nước ta ở vùng nhiệt đới, nóng ẩm.
-? Savan là khu sinh học có
-+ cỏ chiếm ưu thế, cây gỗ thưa thớt
-- cây gỗ nhiều tầng rậm rạp
-- băng tuyết quanh năm
-- chỉ toàn cát, không có sinh vật
-> Mùa khô kéo dài nên cây gỗ ít.
+? Khu sinh học biển theo chiều sâu được chia thành
++ tầng mặt, tầng giữa, tầng đáy
+- nước đứng, nước chảy
+- vùng nóng, vùng lạnh, vùng ôn đới
+- lớp đất, lớp nước, lớp không khí
+> Theo chiều ngang thì chia thành vùng ven bờ và vùng khơi.
 ? Cây rừng ôn đới rụng lá vào mùa đông để
 + giảm mất nước, hạn chế hại do lạnh
 - lấy thêm ánh sáng
@@ -163,16 +162,16 @@ T Xét các khu sinh học dưới nước.
 - Mọi loài cá sống được cả ở sông và biển. | Đa số loài chỉ thích nghi một mức độ mặn.
 + Vùng ven bờ có nhiều tôm, cua, cá, san hô. | Nhiều ánh sáng và chất dinh dưỡng.
 - Cây xanh mọc nhiều ở đáy biển sâu 4 000 m. | Ở đó không có ánh sáng để quang hợp.
-T Xét khu sinh học sa mạc.
-+ Lượng mưa rất thấp. | Thường dưới 250 mm mỗi năm.
-+ Nhiều động vật hoạt động về đêm. | Ban đêm mát, đỡ mất nước.
-- Hoàn toàn không có sinh vật. | Có xương rồng, lạc đà, thằn lằn, bọ cạp.
-- Nhiệt độ ban đêm cao hơn ban ngày. | Ban đêm sa mạc rất lạnh.
+T Xét khu sinh học đồng rêu hàn đới.
++ Khí hậu rất lạnh, băng tuyết gần quanh năm. | Vùng này ở gần cực.
++ Thực vật chủ yếu là rêu, địa y, cây bụi thấp. | Cây gỗ lớn không mọc được vì đất đóng băng, mùa hè rất ngắn.
+- Hoàn toàn không có động vật. | Có tuần lộc, gấu trắng, cáo Bắc Cực.
+- Độ đa dạng sinh vật cao hơn rừng mưa nhiệt đới. | Ít loài hơn nhiều do khí hậu khắc nghiệt.
 E Sinh quyển là gì? Gồm những thành phần nào?
 > Sinh quyển là toàn bộ sinh vật sống trên Trái Đất cùng với các nhân tố vô sinh của môi trường.
 > Gồm sinh vật, lớp đất (thuộc thạch quyển), lớp không khí (thuộc khí quyển), lớp nước (thuộc thủy quyển) có sinh vật sống.
 E Kể tên các khu sinh học chủ yếu trên Trái Đất.
-> Trên cạn: đồng rêu hàn đới, rừng lá kim phương bắc, rừng ôn đới, thảo nguyên, savan, sa mạc, rừng nhiệt đới.
+> Trên cạn: đồng rêu hàn đới, rừng lá kim phương bắc, rừng ôn đới, rừng mưa nhiệt đới (ngoài ra còn có savan, sa mạc).
 > Dưới nước: nước ngọt (nước đứng, nước chảy) và biển (ven bờ, khơi; phân tầng theo độ sâu).
 E So sánh đồng rêu hàn đới và rừng mưa nhiệt đới về khí hậu, thực vật, động vật.
 > Đồng rêu: rất lạnh, ít mưa; rêu, địa y, cây bụi thấp; ít loài động vật như tuần lộc, gấu trắng, cáo Bắc Cực.
@@ -202,12 +201,12 @@ E So sánh đồng rêu hàn đới và rừng mưa nhiệt đới về khí h�
 - Để giữ tuyết trên mặt lá
 - Để xua đuổi côn trùng thụ phấn
 > Lá đọng nước dễ bị rêu, nấm bám, cản ánh sáng.
-? Một nơi có nhiệt độ trung bình 24 °C, mưa 900 mm tập trung trong 4 tháng, 8 tháng khô. Khu sinh học phù hợp là
-+ savan
-- rừng mưa nhiệt đới
-- rừng lá kim
+? Một nơi có nhiệt độ trung bình 26 °C, mưa nhiều quanh năm, khoảng 2 500 mm mỗi năm. Khu sinh học phù hợp là
++ rừng mưa nhiệt đới
+- rừng ôn đới
+- rừng lá kim phương Bắc
 - đồng rêu hàn đới
-> Nóng và có mùa khô dài là đặc điểm của savan.
+> Nóng, ẩm, mưa nhiều là đặc điểm của rừng mưa nhiệt đới.
 ? San hô bị tẩy trắng hàng loạt chủ yếu do
 + nước biển nóng lên bất thường
 - cá ăn hết màu của san hô

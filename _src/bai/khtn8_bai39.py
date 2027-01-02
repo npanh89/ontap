@@ -154,6 +154,12 @@ mau: 5. Mang oresol, khăn ướt, số điện thoại cấp cứu để xử l
 - uống đủ nước
 - mặc quần áo sạch
 > Mĩ phẩm dày bít lỗ chân lông, nặn mụn gây viêm nhiễm.
+? Da sạch có khả năng diệt khoảng 85% vi khuẩn bám trên da, da bẩn chỉ diệt được khoảng 5%. Số liệu này cho thấy
++ giữ da sạch giúp cơ thể chống vi khuẩn tốt hơn
+- da bẩn bảo vệ cơ thể tốt hơn da sạch
+- vi khuẩn không thể sống trên da
+- không cần tắm rửa thường xuyên
+> 85 : 5 = 17, da sạch diệt vi khuẩn tốt hơn nhiều lần.
 ? Chườm cho người sốt cao nên dùng
 + khăn ấm vừa phải ở trán, nách, bẹn
 - nước đá đặt khắp người

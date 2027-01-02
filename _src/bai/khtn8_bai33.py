@@ -29,7 +29,7 @@ b) Protein do cơ thể tạo ra để chống lại chất lạ tương ứng g
 c) Tiêm vaccine là đưa vào cơ thể [[mầm bệnh đã chết, làm suy yếu hoặc một phần của mầm bệnh|mầm bệnh còn mạnh|thuốc kháng sinh]].
 d) Nhờ đó cơ thể tạo ra kháng thể và các tế bào [[ghi nhớ|hồng cầu|mỡ]], khi gặp lại mầm bệnh sẽ phản ứng nhanh và mạnh hơn.
 @ nm | Hoạt động 3. Nhóm máu ABO
-de: Dựa vào bảng nhóm máu, chọn đáp án đúng.<div class="tkwrap"><table class="tk"><tr><th>Nhóm máu</th><th>Kháng nguyên trên hồng cầu</th><th>Kháng thể trong huyết tương</th></tr><tr><td>A</td><td>A</td><td>anti-B</td></tr><tr><td>B</td><td>B</td><td>anti-A</td></tr><tr><td>AB</td><td>A và B</td><td>không có</td></tr><tr><td>O</td><td>không có</td><td>anti-A và anti-B</td></tr></table></div>
+de: Dựa vào bảng nhóm máu, chọn đáp án đúng.<div class="tkwrap"><table class="tk"><tr><th>Nhóm máu</th><th>Kháng nguyên trên hồng cầu</th><th>Kháng thể trong huyết tương (anti-A còn kí hiệu α, anti-B là β)</th></tr><tr><td>A</td><td>A</td><td>anti-B</td></tr><tr><td>B</td><td>B</td><td>anti-A</td></tr><tr><td>AB</td><td>A và B</td><td>không có</td></tr><tr><td>O</td><td>không có</td><td>anti-A và anti-B</td></tr></table></div>
 a) Truyền hồng cầu nhóm A cho người nhóm B thì kháng thể [[anti-A|anti-B]] của người nhận làm hồng cầu [[kết dính|lớn lên|tan đều]], rất nguy hiểm.
 b) Người nhóm [[O|AB|A]] có thể cho hồng cầu cho mọi nhóm vì hồng cầu không có kháng nguyên A, B.
 c) Người nhóm [[AB|O|B]] có thể nhận hồng cầu từ mọi nhóm vì huyết tương không có kháng thể anti-A, anti-B.
@@ -56,8 +56,14 @@ c) Garo chỉ dùng cho vết thương ở [[tay, chân|cổ, đầu|bụng, ng�
 de: Ông của Nam đo huyết áp được 150/95 mmHg. Bình thường huyết áp người lớn khoảng 120/80 mmHg, từ 140/90 mmHg trở lên là huyết áp cao. Em hiểu hai con số trên thế nào và sẽ khuyên ông điều gì?
 mau: 150 là huyết áp tối đa (khi tim co), 95 là huyết áp tối thiểu (khi tim dãn). Cả hai đều vượt 140/90 mmHg nên ông có dấu hiệu huyết áp cao.
 mau: Khuyên ông: nghỉ ngơi, đo lại và đi khám bác sĩ; ăn nhạt, ít mỡ động vật, nhiều rau; không hút thuốc, hạn chế rượu bia; tập nhẹ nhàng đều đặn; uống thuốc đúng đơn, theo dõi huyết áp hằng ngày.
+@ b4 | Bài 4. Cách đo huyết áp
+de: Chọn cụm từ thích hợp khi thực hành đo huyết áp ở cánh tay bằng huyết áp kế đồng hồ.
+a) Người được đo phải [[nghỉ ngơi, ngồi hoặc nằm thoải mái|vừa chạy bộ xong|vừa đi vừa đo]].
+b) Quấn bao cao su quanh [[cánh tay|cổ tay áo khoác|cẳng chân]], đặt ống nghe lên động mạch cánh tay.
+c) Bơm khí vào bao đến khoảng 160–180 mmHg rồi [[xả từ từ|xả thật nhanh|giữ nguyên]].
+d) Khi nghe tiếng đập đầu tiên, đọc được huyết áp [[tối đa|tối thiểu]]; khi tiếng đập mất hẳn, đọc được huyết áp [[tối thiểu|tối đa]].
 PHAN III. Vận dụng
-@ vd | Bài 4. Hiến máu nhân đạo
+@ vd | Bài 5. Hiến máu nhân đạo
 de: Vì sao người khỏe mạnh đủ 18 tuổi hiến máu đúng quy định không bị hại sức khỏe? Hiến máu có ý nghĩa gì?
 mau: Mỗi lần chỉ hiến một lượng nhỏ (250–450 ml trong tổng số khoảng 4–5 lít). Tuỷ xương liên tục tạo tế bào máu mới nên cơ thể bù lại được. Khoảng cách giữa hai lần hiến máu ít nhất là 12 tuần.
 mau: Hiến máu cứu sống người bị tai nạn, người mổ, người mắc bệnh về máu vì hiện chưa có chất nào thay thế được hoàn toàn máu người. Người hiến còn được kiểm tra sức khỏe.
@@ -158,6 +164,12 @@ mau: Hiến máu cứu sống người bị tai nạn, người mổ, người m
 - Tập thể dục đều đặn
 - Ngủ đủ giấc
 > Khói thuốc làm hẹp mạch máu, tăng huyết áp và nguy cơ xơ vữa động mạch.
+? Một người đột ngột méo miệng, yếu nửa người, nói khó. Việc cần làm ngay là
++ gọi 115, cho nằm nghiêng nơi thoáng, không cho ăn uống
+- cho uống nhiều nước và thuốc hạ sốt
+- để người đó ngủ rồi theo dõi đến hôm sau
+- cạo gió và xoa dầu cho tỉnh lại
+> Đây là dấu hiệu của đột quỵ, cần cấp cứu càng sớm càng tốt.
 T Xét sơ đồ hai vòng tuần hoàn.{{th}}
 + Máu trong mạch (2) giàu oxygen. | Mạch (2) là tĩnh mạch phổi, đưa máu từ phổi về tim.
 - Mọi động mạch đều chứa máu giàu oxygen. | Động mạch phổi, mạch (1), chứa máu nghèo oxygen.

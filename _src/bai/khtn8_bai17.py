@@ -32,7 +32,7 @@ de: So sánh trọng lực P (mũi tên xuống) và lực đẩy F_A (mũi tên
 = Vật 1: P lớn hơn F_A => Vật chìm xuống
 = Vật 2: P bằng F_A => Vật lơ lửng
 = Vật 3: P nhỏ hơn F_A => Vật nổi lên
-ghi: Với vật đặc, đồng chất: vật chìm khi khối lượng riêng của vật lớn hơn của chất lỏng, nổi khi nhỏ hơn.
+ghi: Với vật đặc, đồng chất: vật chìm khi trọng lượng riêng (hay khối lượng riêng) của vật lớn hơn của chất lỏng, nổi khi nhỏ hơn, lơ lửng khi bằng nhau.
 @ du | Hoạt động 4. Dự đoán
 de: Cho khối lượng riêng (kg/m³): nước 1 000; gỗ 700; sắt 7 800; thủy ngân 13 600; nhựa 950; đá 2 600. Vật đặc sẽ nổi hay chìm?
 = Gỗ trong nước => Nổi
@@ -99,12 +99,12 @@ mau: Nước muối có trọng lượng riêng lớn hơn nước nên với c�
 - nước trong giếng lạnh
 - dây bị co lại
 > Trọng lượng không đổi, lực đẩy đỡ bớt một phần.
-? Vật đặc có khối lượng riêng nhỏ hơn nước, thả vào nước sẽ
+? Vật đặc có trọng lượng riêng nhỏ hơn trọng lượng riêng của nước, thả vào nước sẽ
 + nổi
 - chìm
 - lơ lửng ở đáy
 - tan trong nước
-> Lực đẩy tối đa lớn hơn trọng lượng.
+> Khi chìm hẳn, F_A = d nước · V lớn hơn P = d vật · V nên vật nổi lên.
 ? Hai vật có cùng thể tích, một bằng đồng, một bằng nhôm, nhúng chìm trong nước. Lực đẩy lên hai vật
 + bằng nhau
 - của đồng lớn hơn

@@ -43,6 +43,7 @@ de: Việc làm sau là nên hay không nên?
 = Nấu chín kĩ, ăn ngay sau khi nấu => Nên
 = Đọc hạn sử dụng trên bao bì => Nên
 = Cắt bỏ chỗ mốc trên bánh mì rồi ăn tiếp => Không nên
+ghi: Thực phẩm có thể mất an toàn do vi sinh vật, do hóa chất (thuốc bảo vệ thực vật, kim loại nặng như chì, formaldehyde) hoặc do có sẵn độc tố: solanine trong khoai tây mọc mầm, tetrodotoxin trong cá nóc, histamine trong cá biển ươn.
 PHAN II. Luyện tập
 @ b1 | Bài 1. Tính khẩu phần ăn
 de: Trong 100 g gạo có 75 g carbohydrate; 100 g thịt lợn nạc có 19 g protein. Một bữa trưa của bạn An gồm 80 g gạo và 60 g thịt nạc.
@@ -52,7 +53,7 @@ c) 1 g carbohydrate cung cấp khoảng 4,3 kcal. Lượng gạo trên cung cấ
 d) Bữa ăn này còn thiếu nhóm [[rau, quả|tinh bột|thịt]].
 @ b2 | Bài 2. Bệnh về tiêu hóa
 de: Ghép nguyên nhân chủ yếu với bệnh.
-= Vi khuẩn trong mảng bám phân giải đường, tạo acid ăn mòn men răng => Sâu răng
+= Vi khuẩn (như Streptococcus mutans) trong mảng bám phân giải đường, tạo acid ăn mòn men răng => Sâu răng
 = Vi khuẩn <i>Helicobacter pylori</i>, căng thẳng, ăn uống thất thường => Viêm loét dạ dày
 = Ăn thức ăn ôi thiu, nước bẩn có vi khuẩn gây bệnh => Tiêu chảy, ngộ độc thực phẩm
 = Ăn ít chất xơ, uống ít nước, ngồi nhiều => Táo bón
@@ -161,6 +162,12 @@ mau: Thực đơn cần: đủ các nhóm chất; đủ năng lượng theo lứ
 - quáng gà
 - còi xương
 > Sắt cần để tạo huyết sắc tố trong hồng cầu. Thiếu iodine gây bướu cổ, thiếu vitamin A gây quáng gà, thiếu vitamin D gây còi xương.
+? Ăn phải cá nóc rất nguy hiểm vì trong cá nóc có
++ độc tố tetrodotoxin gây liệt cơ, có thể tử vong
+- quá nhiều protein nên khó tiêu hóa
+- nhiều xương nhỏ gây hóc
+- vi khuẩn gây sâu răng
+> Độc tố này không bị phá hủy khi nấu chín.
 T Xét sơ đồ hệ tiêu hóa.{{ong}}
 + Thức ăn không đi qua gan. | Gan là tuyến tiêu hóa, tiết dịch mật đổ vào ruột non.
 - Dịch tụy đổ vào dạ dày. | Dịch tụy đổ vào đoạn đầu ruột non.

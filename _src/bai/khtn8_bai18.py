@@ -16,7 +16,7 @@ META, KEY, PHIEU, BAI_TAP = doc(18, r"""
 TEN Tác dụng làm quay của lực. Moment lực | 🚪
 IC 🚪 | Lực làm quay vật | Khi giá của lực không đi qua, không song song với trục
 IC 🔧 | Moment lực | Đặc trưng cho tác dụng làm quay
-IC ⚖️ | Cân bằng | Hai tác dụng làm quay ngược chiều bằng nhau
+IC 📏 | Lớn hay nhỏ | Phụ thuộc độ lớn của lực và khoảng cách từ trục quay đến giá của lực
 PHAN I. Hình thành kiến thức
 @ tq | Hoạt động 1. Lực có thể làm quay vật
 de: Hình vẽ cánh cửa nhìn từ trên xuống, trục quay O đi qua bản lề.{{cua}}
@@ -29,8 +29,8 @@ ghi: Ghi nhớ: lực tác dụng lên vật có trục quay cố định, có g
 de: Tác dụng làm quay của lực lên vật quanh một trục được đặc trưng bằng moment lực.
 a) Lực càng lớn, moment lực càng [[lớn|nhỏ]].
 b) Giá của lực càng cách xa trục quay, moment lực càng [[lớn|nhỏ]].
-c) Có thể tính moment lực: M = F · d, với d là [[khoảng cách từ trục quay đến giá của lực|chiều dài của vật|thời gian tác dụng]]. Đơn vị của M là [[N·m|N/m|N]].
-d) Lực 20 N có giá cách trục quay 0,3 m có moment [[6|20,3|66,7]] N·m.
+c) Cùng một lực tay, đẩy cửa ở mép ngoài thì cửa quay [[dễ hơn|khó hơn]] so với đẩy ở gần bản lề.
+d) Cùng đẩy vào tay nắm cửa, người đẩy lực [[lớn hơn|nhỏ hơn]] làm cửa quay nhanh hơn.
 @ vd1 | Hoạt động 3. Nhận biết trong đời sống
 de: Lực có làm quay vật quanh trục không?
 = Tay vặn vòi nước => Có làm quay
@@ -39,35 +39,39 @@ de: Lực có làm quay vật quanh trục không?
 = Kéo ngăn kéo tủ ra => Không làm quay
 = Dùng cờ lê vặn đai ốc => Có làm quay
 = Gió thổi vào cánh chong chóng => Có làm quay
-@ cb | Hoạt động 4. Thanh cân bằng
-de: Thanh nhẹ cân bằng trên trục O, mỗi vạch cách nhau 10 cm.{{b1}}
-a) Khoảng cách từ O đến vật bên trái là [[20|2|40]] cm, đến vật bên phải là [[40|4|20]] cm.
-b) Moment lực bên trái: 6 · 0,2 = [[1,2|12|3]] N·m.
-c) Moment lực bên phải: 3 · 0,4 = [[1,2|12|0,75]] N·m.
-d) Thanh cân bằng vì hai moment làm quay [[ngược chiều|cùng chiều]] và có độ lớn [[bằng nhau|khác nhau]].
+@ cb | Hoạt động 4. Dùng cờ lê vặn ốc
+de: Dùng cờ lê để vặn một con ốc rất chặt.
+a) Con ốc quay quanh [[trục của nó|tay người vặn|đầu cán cờ lê]].
+b) Tay cầm càng [[xa|gần]] con ốc thì càng dễ vặn vì giá của lực càng [[xa|gần]] trục quay, moment lực càng [[lớn|nhỏ]].
+c) Kéo dọc theo cán cờ lê thì ốc [[không quay|quay nhanh nhất]] vì giá của lực [[đi qua|không cắt]] trục quay.
 PHAN II. Luyện tập
-@ b1 | Bài 1. Cờ lê
-de: Cần moment 12 N·m để vặn một đai ốc.
-a) Dùng cờ lê, đặt tay cách trục 0,2 m thì cần lực 12 : 0,2 = [[60|2,4|12,2]] N.
-b) Đặt tay cách trục 0,3 m thì cần lực [[40|3,6|60]] N.
-c) Muốn vặn đỡ tốn lực, nên đặt tay [[xa|gần]] đai ốc.
-d) Người thợ lồng thêm ống sắt vào cán cờ lê để [[tăng khoảng cách từ trục đến giá của lực|tăng khối lượng cờ lê]].
+@ b1 | Bài 1. So sánh moment lực
+de: Ba bạn lần lượt đẩy vuông góc vào cùng một cánh cửa. An đẩy 20 N ở chỗ cách bản lề 80 cm; Bình đẩy 20 N ở chỗ cách bản lề 40 cm; Chi đẩy 30 N ở chỗ cách bản lề 80 cm.
+a) So An với Bình: lực bằng nhau, moment lực của [[An|Bình]] lớn hơn vì giá của lực [[xa|gần]] trục quay hơn.
+b) So An với Chi: khoảng cách bằng nhau, moment lực của [[Chi|An]] lớn hơn vì lực [[lớn hơn|nhỏ hơn]].
+c) Bạn làm cửa quay dễ nhất là [[Chi|An|Bình]].
 @ b2 | Bài 2. Giải thích
 de: Vì sao vô lăng ô tô tải thường to hơn vô lăng ô tô con? Vì sao khó đẩy cửa khi đẩy vào chỗ gần bản lề?
 mau: Vô lăng to có khoảng cách từ trục đến giá của lực lớn, với cùng lực tay thì moment lực lớn hơn nên dễ xoay bánh xe nặng.
 mau: Gần bản lề, khoảng cách từ trục quay đến giá của lực nhỏ nên moment lực nhỏ. Muốn mở cửa phải dùng lực lớn hơn nhiều.
 PHAN III. Vận dụng
 @ vd | Bài 3. Bập bênh
-de: Bố nặng 60 kg, con nặng 20 kg cùng chơi bập bênh dài 4 m, trục ở giữa. Con ngồi sát đầu. Bố phải ngồi ở đâu để bập bênh thăng bằng?
-mau: Con ngồi cách trục 2 m, moment: 200 · 2 = 400 (N·m).
-mau: Bố: 600 · d = 400, d ≈ 0,67 (m). Bố ngồi cách trục khoảng 0,67 m ở phía bên kia.
+de: Bố nặng hơn con nhiều cùng chơi bập bênh có trục ở giữa. Nếu hai bố con cùng ngồi sát hai đầu thì chuyện gì xảy ra? Bố nên ngồi lại thế nào để chơi được? Giải thích bằng moment lực.
+mau: Hai người cách trục như nhau nhưng bố nặng hơn nên lực của bố có moment lớn hơn, đầu phía bố hạ xuống, con bị nâng lên.
+mau: Bố nên ngồi lại gần trục quay hơn. Khoảng cách từ trục quay đến giá của lực giảm nên moment lực của bố giảm, đến khi tác dụng làm quay của hai người gần bằng nhau thì bập bênh chơi được.
 === cb | Bài tập cơ bản | Cơ bản | 35
+? Cánh cửa quay được khi ta đẩy vì lực đẩy có giá
++ không cắt và không song song với trục bản lề
+- đi qua bản lề của cửa
+- song song với trục bản lề
+- trùng với trục bản lề
+> Lực như vậy làm vật quay quanh trục.
 ? Lực tác dụng lên vật có trục quay cố định sẽ làm vật quay khi giá của lực
 + không song song và không cắt trục quay
 - đi qua trục quay
 - song song với trục quay
 - có phương bất kì
-> Khi giá đi qua trục, khoảng cách bằng 0 nên không có tác dụng làm quay.
+> Giá đi qua hoặc song song với trục quay thì lực không làm vật quay.
 ? Moment lực đặc trưng cho
 + tác dụng làm quay của lực
 - tác dụng nén của lực
@@ -79,25 +83,25 @@ mau: Bố: 600 · d = 400, d ≈ 0,67 (m). Bố ngồi cách trục khoảng 0,6
 - độ lớn của lực và khối lượng của vật
 - khối lượng và thể tích của vật
 - thời gian lực tác dụng và màu của vật
-> M = F · d.
-? Đơn vị của moment lực là
-+ N·m
-- N/m
-- N/m²
-- kg·m
-> Newton nhân mét.
+> Lực càng lớn, giá của lực càng xa trục quay thì moment lực càng lớn.
+? Khi đạp xe, lực của chân lên pê-đan làm đùi đĩa quay mạnh nhất khi
++ đùi đĩa nằm ngang, chân ấn thẳng đứng xuống
+- đùi đĩa thẳng đứng, chân ấn thẳng đứng xuống
+- chân đặt ngay trục giữa
+- chân kéo dọc theo đùi đĩa
+> Khi đùi đĩa nằm ngang, giá của lực xa trục quay nhất.
 ? Tay nắm cửa lắp xa bản lề để
 + mở cửa với lực nhỏ hơn
 - cửa đẹp hơn
 - cửa nặng hơn
 - cửa khó bị gió thổi
 > Khoảng cách lớn thì cần lực nhỏ.
-? Lực 50 N có giá cách trục quay 0,4 m. Moment lực là
-+ 20 N·m
-- 125 N·m
-- 50,4 N·m
-- 200 N·m
-> 50 · 0,4 = 20 (N·m).
+? Hai lực bằng nhau cùng làm quay một cái cửa, lực 1 đặt ở mép ngoài, lực 2 đặt gần bản lề. So sánh moment lực
++ của lực 1 lớn hơn
+- của lực 2 lớn hơn
+- của hai lực bằng nhau
+- của hai lực đều bằng 0
+> Giá của lực 1 xa trục quay hơn.
 ? Trường hợp nào lực làm vật quay?
 + Dùng tay vặn nắp chai
 - Nâng thùng hàng lên cao
@@ -109,19 +113,19 @@ mau: Bố: 600 · d = 400, d ≈ 0,67 (m). Bố ngồi cách trục khoảng 0,6
 - lực đặt xa trục quay
 - lực vuông góc với cánh cửa
 - lực có độ lớn lớn
-> d = 0 nên M = 0.
-? Giữ nguyên lực, tăng khoảng cách từ trục đến giá của lực lên gấp đôi thì moment
-+ tăng gấp đôi
-- giảm một nửa
+> Khi đó lực chỉ ép vào trục, không làm vật quay.
+? Giữ nguyên độ lớn của lực, đưa giá của lực ra xa trục quay hơn thì moment lực
++ tăng
+- giảm
 - không đổi
-- tăng gấp bốn
-> M tỉ lệ thuận với d.
-? Cần moment 30 N·m, khoảng cách 0,5 m. Lực cần là
-+ 60 N
-- 15 N
-- 30 N
-- 30,5 N
-> 30 : 0,5 = 60 (N).
+- bằng 0
+> Giá của lực càng xa trục, tác dụng làm quay càng lớn.
+? Hai lực cùng đặt ở tay nắm cửa, vuông góc với cánh cửa: lực 1 là 15 N, lực 2 là 25 N. Nhận xét đúng là
++ moment của lực 2 lớn hơn
+- moment của lực 1 lớn hơn
+- hai moment bằng nhau vì cùng chỗ đặt
+- cả hai lực không làm cửa quay
+> Khoảng cách như nhau, lực lớn hơn thì moment lớn hơn.
 ? Khi tháo ốc bánh xe bị chặt, người thợ thường
 + dùng cần dài hơn
 - dùng cần ngắn hơn
@@ -134,97 +138,97 @@ mau: Bố: 600 · d = 400, d ≈ 0,67 (m). Bố ngồi cách trục khoảng 0,6
 - Khung xe
 - Chắn bùn
 > Lực chân, tay tạo moment.
-? Bập bênh thăng bằng khi
-+ hai moment làm quay ngược chiều bằng nhau
-- hai bên có cùng khối lượng dù ngồi ở đâu
-- hai bên ngồi cách đều trục dù khác khối lượng
-- bên nặng ngồi xa trục hơn
-> F₁ · d₁ = F₂ · d₂.
+? Hai bạn nặng bằng nhau ngồi hai bên bập bênh, bạn A ngồi xa trục hơn bạn B. Khi đó
++ bập bênh quay, phía bạn A hạ xuống
+- bập bênh quay, phía bạn B hạ xuống
+- bập bênh luôn nằm ngang
+- bập bênh không thể quay
+> Hai lực bằng nhau nhưng giá của lực bên A xa trục hơn nên moment lớn hơn.
 ? Khi vặn vòi nước loại tay gạt, nên đặt tay ở
 + đầu tay gạt
 - giữa tay gạt
 - sát trục
 - thân vòi
 > Xa trục nhất nên nhẹ nhất.
-? Hai lực bằng nhau cùng làm quay cửa, lực 1 cách bản lề 80 cm, lực 2 cách 20 cm. Moment lực 1 gấp moment lực 2
-+ 4 lần
-- 60 lần
-- 2 lần
-- 16 lần
-> 80 : 20 = 4.
-? Đơn vị N·m còn dùng cho đại lượng khác, nhưng khi nói về moment lực thì d là
-+ khoảng cách từ trục quay đến giá của lực
-- quãng đường vật đi được
-- độ dày của vật
-- chiều cao của người
-> Khoảng cách này vuông góc với giá của lực.
+? Dùng tua vít vặn ốc, lực của các ngón tay làm tua vít
++ quay quanh trục của nó
+- chuyển động thẳng ra xa ốc
+- bị uốn cong ở giữa
+- đứng yên trong lỗ ốc
+> Giá của lực ngón tay không cắt trục của tua vít.
+? Tay nắm của van vòi nước thường có dạng dài hoặc to bản nhằm
++ đưa giá của lực ra xa trục quay, vặn nhẹ hơn
+- làm vòi nước nặng và chắc hơn
+- làm nước chảy qua vòi nhanh hơn
+- giảm áp suất của nước trong ống
+> Khoảng cách từ trục quay tới giá của lực tăng nên moment lực tăng.
 T Xét cánh cửa trong hình, F₁ = F₂ = F₃.{{cua}}
 + F₂ có moment lớn nhất. | d₂ lớn nhất.
 - F₃ làm cửa quay. | Giá của F₃ đi qua trục quay.
 + Muốn F₁ làm quay như F₂ thì F₁ phải lớn hơn F₂. | Vì d₁ nhỏ hơn d₂.
 - Nếu đổi chiều F₁ thì cửa vẫn quay theo chiều cũ. | Cửa quay theo chiều ngược lại.
-T Xét thanh cân bằng, mỗi vạch cách nhau 10 cm.{{b1}}
-+ Hai moment có độ lớn bằng nhau 1,2 N·m. | 6 · 0,2 = 3 · 0,4.
-- Dịch vật bên phải ra xa thêm 1 vạch thì thanh vẫn cân bằng. | Moment bên phải lớn hơn, thanh quay sang phải.
-+ Bỏ vật bên phải thì thanh quay về phía trái. | Chỉ còn moment bên trái.
-- Hai vật phải nặng như nhau thì thanh mới cân bằng. | Chỉ cần moment bằng nhau.
+T Xét một chiếc cờ lê đang vặn ốc, lực vuông góc với cán.
++ Dời tay ra đầu cán thì moment lực tăng. | Giá của lực xa trục quay hơn.
++ Giữ nguyên chỗ đặt tay, tăng lực thì moment lực tăng. | Lực càng lớn moment lực càng lớn.
+- Dời tay lại gần con ốc và giảm lực thì ốc quay dễ hơn. | Cả hai việc đều làm moment lực giảm.
+- Moment lực chỉ phụ thuộc độ lớn của lực. | Còn phụ thuộc khoảng cách từ trục quay đến giá của lực.
 T Xét việc dùng cờ lê.
 + Cờ lê dài giúp vặn nhẹ hơn cờ lê ngắn. | Khoảng cách lớn hơn.
 + Lực nên vuông góc với cán cờ lê. | Khi đó khoảng cách từ trục đến giá của lực lớn nhất.
 - Kéo dọc theo cán cờ lê sẽ vặn chặt nhất. | Giá của lực đi qua trục nên không làm quay.
-- Với cùng moment, khoảng cách tăng thì lực cần dùng tăng. | Lực giảm.
+- Để vặn cùng một con ốc, cờ lê càng dài thì lực cần dùng càng lớn. | Giá của lực xa trục hơn nên lực cần dùng nhỏ hơn.
 E Khi nào lực làm quay vật có trục cố định? Cho ba ví dụ.
 > Khi giá của lực không song song và không cắt trục quay.
 > Ví dụ: mở cửa, vặn vòi nước, đạp bàn đạp xe.
 E Moment lực phụ thuộc yếu tố nào? Nêu hai cách làm tăng moment lực.
 > Phụ thuộc độ lớn của lực và khoảng cách từ trục quay đến giá của lực.
 > Tăng lực tác dụng; tăng khoảng cách (dùng cán dài hơn).
-E Một lực 80 N vuông góc với cán cờ lê, cách trục ốc 25 cm. Tính moment lực. Nếu lồng ống để khoảng cách là 50 cm thì cần lực bao nhiêu để có moment như vậy?
-> M = 80 · 0,25 = 20 (N·m).
-> F = 20 : 0,5 = 40 (N).
+E Nêu hai cách vặn được một con ốc quá chặt bằng cờ lê khi lực tay của em chưa đủ. Giải thích từng cách.
+> Cách 1: cầm ở đầu cán, dùng cờ lê dài hơn hoặc lồng thêm ống thép vào cán. Giá của lực xa trục quay hơn nên moment lực tăng.
+> Cách 2: tăng độ lớn của lực, ví dụ nhờ thêm người cùng đẩy, luôn đẩy vuông góc với cán cờ lê.
 === vd | Bài tập vận dụng | Nâng cao | 35
-? An nặng 40 kg ngồi cách trục bập bênh 1,5 m. Bình nặng 50 kg phải ngồi cách trục bao nhiêu để cân bằng?
-+ 1,2 m
-- 1,5 m
-- 1,875 m
-- 1,0 m
-> 400 · 1,5 = 600; 600 : 500 = 1,2 (m).
-? Thanh nhẹ có trục O, bên trái treo 8 N cách O 30 cm. Bên phải treo vật 6 N cách O bao nhiêu để cân bằng?
-+ 40 cm
-- 30 cm
-- 22,5 cm
-- 24 cm
-> 8 · 30 = 240; 240 : 6 = 40 (cm).
-? Cửa rộng 0,9 m, lực đẩy 10 N ở mép cửa vừa đủ mở. Nếu đẩy ở điểm cách bản lề 0,3 m thì cần lực
-+ 30 N
-- 10 N
-- 3,3 N
-- 9 N
-> 10 · 0,9 = 9 (N·m); 9 : 0,3 = 30 (N).
+? Ba lực bằng nhau tác dụng vuông góc vào cánh cửa tại các điểm cách bản lề 20 cm, 50 cm, 80 cm. Sắp xếp moment lực tăng dần theo khoảng cách
++ 20 cm, 50 cm, 80 cm
+- 80 cm, 50 cm, 20 cm
+- 50 cm, 20 cm, 80 cm
+- ba moment bằng nhau
+> Giá của lực càng xa trục quay, moment lực càng lớn.
+? Chặn một cánh cửa đang bị gió đẩy, ta nên đặt cục chặn cửa ở
++ gần mép ngoài của cửa
+- sát bản lề
+- ở giữa cửa
+- bất kì chỗ nào cũng như nhau
+> Xa bản lề thì chỉ cần lực nhỏ cũng cản được cửa quay.
+? Kim đồng hồ treo tường, cánh quạt trần, bánh xe ô tô khi hoạt động đều
++ quay quanh một trục cố định trên vật
+- chuyển động thẳng đều
+- đứng yên so với trục
+- quay khi giá của lực đi qua trục
+> Lực làm chúng quay có giá không đi qua trục.
 ? Cần cẩu tháp có khối đối trọng phía sau để
-+ tạo moment cân bằng với moment của hàng
++ chống lại tác dụng làm quay của trọng lượng hàng
 - làm cần cẩu nhẹ hơn
 - tăng tốc độ nâng hàng
 - giữ hàng không rơi
 > Nếu không, cần cẩu bị lật về phía hàng.
-? Thước dài 1 m nhẹ, trục ở vạch 50 cm. Treo 2 N ở vạch 10 cm và 1 N ở vạch 30 cm. Cần treo lực bao nhiêu ở vạch 90 cm để cân bằng?
-+ 2,5 N
-- 3 N
-- 1 N
-- 2 N
-> Trái: 2 · 40 + 1 · 20 = 100; phải: F · 40 nên F = 2,5 (N).
-? Ốc lắp máy ghi “siết 100 N·m”. Cờ lê dài 40 cm, lực cần đặt ở đầu cán là
-+ 250 N
-- 40 N
-- 400 N
-- 25 N
-> 100 : 0,4 = 250 (N).
+? Một người không đẩy nổi cửa sắt nặng khi đặt tay ở giữa cửa. Muốn mở được cửa mà không cần thêm lực, người đó nên
++ đẩy ở mép cửa xa bản lề nhất
+- đẩy ở sát bản lề
+- đẩy dọc theo cánh cửa hướng vào bản lề
+- đẩy cửa từ trên xuống dưới
+> Giá của lực xa trục quay hơn nên moment lực lớn hơn.
+? Dùng tay vặn nắp chai bị chặt, ta quấn thêm khăn để tăng ma sát và nắm vào vành ngoài của nắp. Nắm vành ngoài có lợi vì
++ giá của lực xa trục quay của nắp nhất
+- làm nắp chai nở ra vì nhiệt
+- giảm trọng lượng của nắp chai
+- giá của lực đi qua trục quay
+> Nhờ vậy moment lực lớn nhất với cùng lực tay.
 ? Khi bê cùng một vật nặng, gập khuỷu tay sát người đỡ mỏi hơn duỗi thẳng tay vì
 + khoảng cách từ khớp đến giá của trọng lực nhỏ hơn
 - trọng lượng vật giảm
 - cơ tay dài ra
 - vật gần Trái Đất hơn
-> Moment của trọng lượng vật quanh khớp nhỏ hơn.
+> Tác dụng làm quay của trọng lượng vật quanh khớp nhỏ hơn.
 ? Đẩy tủ cao, tủ dễ đổ khi
 + đẩy mạnh ở phần trên cao của tủ
 - đẩy ở sát chân tủ
@@ -237,30 +241,31 @@ E Một lực 80 N vuông góc với cán cờ lê, cách trục ốc 25 cm. Tí
 - cán to làm tăng ma sát ở ốc
 - cán to dẫn nhiệt tốt
 > Cùng lực tay, moment lớn hơn.
-T Thanh nhẹ dài 1,2 m, trục ở chính giữa. Bên trái treo 5 N ở đầu thanh. Bên phải treo vật 10 N.
-+ Moment của vật bên trái là 3 N·m. | 5 · 0,6 = 3.
-+ Để cân bằng, vật 10 N đặt cách trục 0,3 m. | 3 : 10 = 0,3.
-- Nếu vật 10 N đặt ở đầu thanh bên phải thì thanh cân bằng. | 10 · 0,6 = 6, lớn hơn 3.
-- Nếu hai vật cùng nhúng chìm trong nước thì thanh chắc chắn vẫn cân bằng. | Lực đẩy lên hai vật phụ thuộc thể tích nên có thể mất cân bằng.
-T Xe đẩy một bánh chở cát nặng 400 N cách trục bánh 0,5 m, tay cầm cách trục 1,25 m.
-+ Moment của cát là 200 N·m. | 400 · 0,5 = 200.
-+ Lực nâng ở tay cầm cần 160 N. | 200 : 1,25 = 160.
-- Xếp cát gần tay cầm hơn thì nhẹ hơn. | Khoảng cách của cát đến trục tăng nên nặng tay hơn.
-+ Kéo dài tay cầm thì lực nâng giảm. | Khoảng cách lớn hơn.
-S Một người tác dụng lực 120 N vào đầu cờ lê dài 0,35 m, vuông góc với cán. Moment lực là bao nhiêu?
-= 42 | N·m | 120*0.35
-> 120 · 0,35 = 42 (N·m).
-S Bập bênh cân bằng khi bạn A (36 kg) ngồi cách trục 1,4 m, bạn B (42 kg) ngồi cách trục bao nhiêu mét?
-= 1,2 | m | 36*1.4/42
-> 36 · 1,4 : 42 = 1,2 (m).
-E Một tấm bảng hiệu nặng 60 N treo ở đầu thanh ngang dài 1 m gắn vào tường tại O. Một sợi dây thẳng đứng nâng thanh tại điểm cách O 0,8 m. Bỏ qua trọng lượng thanh, tính lực kéo của dây.
-> Moment của bảng hiệu: 60 · 1 = 60 (N·m).
-> Lực dây F: F · 0,8 = 60, F = 75 (N), hướng lên.
-E Làm một cái cân đòn từ thước gỗ 50 cm, dây, kẹp giấy và vài đồng xu 5 g. Nêu cách cân một cục tẩy.
-> Buộc dây treo thước ở chính giữa, chỉnh cho thăng bằng. Treo cục tẩy cách trục 10 cm một bên.
-> Bên kia treo một số đồng xu, di chuyển đến khi thăng bằng, đo khoảng cách d. Khối lượng tẩy = khối lượng xu · d : 10.
-> Ví dụ 4 xu (20 g) ở cách 9 cm: m = 20 · 9 : 10 = 18 (g).
+T Một thước gỗ quay được quanh đinh O ở chính giữa. Dùng lực kế kéo vuông góc với thước ở các vị trí khác nhau.
++ Kéo cùng lực ở vị trí càng xa O, thước càng dễ quay. | Moment lực lớn hơn.
+- Móc lực kế đúng tại O thì thước quay nhanh nhất. | Giá của lực đi qua trục quay nên thước không quay.
++ Kéo ở hai bên O cùng hướng xuống thì hai lực làm thước quay theo hai chiều ngược nhau. | Hai lực ở hai phía của trục quay.
+- Kéo dọc theo thước ở đầu thước cũng làm thước quay. | Giá của lực đi qua O nên thước không quay.
+T Xe đẩy một bánh chở cát, người nâng hai tay cầm làm xe quay quanh trục bánh xe.
++ Trục quay của xe là trục bánh xe. | Khi nâng, xe quay quanh trục bánh.
+- Xếp cát gần tay cầm hơn thì nâng nhẹ hơn. | Cát xa trục bánh hơn nên tác dụng làm quay của trọng lượng cát lớn hơn.
++ Kéo dài tay cầm thì nâng nhẹ hơn. | Giá của lực tay xa trục quay hơn.
+- Trọng lượng của cát làm xe quay cùng chiều với lực nâng của tay. | Hai lực làm xe quay theo hai chiều ngược nhau.
+S Vẽ trục quay O và lực F trên giấy theo tỉ lệ 1 cm ứng với 10 cm. Đo được khoảng cách từ O đến giá của lực là 3,5 cm. Khoảng cách thật là bao nhiêu xentimét?
+= 35 | cm | 3.5*10
+> 3,5 · 10 = 35 (cm).
+S Tay nắm cửa thứ nhất cách bản lề 75 cm, tay nắm cửa thứ hai cách bản lề 60 cm. Khoảng cách của tay nắm thứ nhất lớn hơn bao nhiêu xentimét?
+= 15 | cm | 75-60
+> 75 − 60 = 15 (cm). Với cùng lực, đẩy ở tay nắm thứ nhất cửa dễ quay hơn.
+E Hãy chỉ ra các lực làm quay vật, trục quay và cách làm tăng moment lực trong ba tình huống: mở cửa, đạp xe, vặn vòi nước.
+> Mở cửa: lực tay đẩy cửa, trục quay là bản lề; đẩy ở tay nắm xa bản lề.
+> Đạp xe: lực chân ấn pê-đan, trục quay là trục giữa; ấn mạnh khi đùi đĩa nằm ngang.
+> Vặn vòi nước: lực các ngón tay, trục quay là trục van; cầm ở đầu tay vặn hoặc dùng tay vặn dài.
+E Thiết kế thí nghiệm chứng tỏ tác dụng làm quay của lực phụ thuộc khoảng cách từ trục quay đến giá của lực. Dụng cụ: thanh gỗ có lỗ ở một đầu, đinh làm trục, lực kế, quả nặng.
+> Lắp thanh vào đinh để quay được, treo một quả nặng cố định trên thanh.
+> Móc lực kế vuông góc với thanh ở vị trí gần trục, kéo cho thanh nằm ngang, đọc số chỉ. Dời lực kế ra xa trục dần và làm lại.
+> Kết quả: càng xa trục, số chỉ lực kế càng nhỏ, tức là cùng tác dụng làm quay thì chỉ cần lực nhỏ hơn.
 E Giải thích vì sao khi đóng mở nắp hố ga nặng, công nhân dùng thanh sắt dài có móc. Nêu lưu ý an toàn.
 > Nắp quay quanh mép hố. Móc vào mép xa trục quay, dùng thanh dài nên khoảng cách đến giá của lực lớn, lực cần nhỏ.
 > Đứng vững, đi giày bảo hộ, không để tay chân dưới nắp, đặt biển cảnh báo, đậy kín sau khi làm xong.
-""", hinh=dict(cua=_cua(), b1=bap(2, 4, "6 N", "3 N")))
+""", hinh=dict(cua=_cua()))

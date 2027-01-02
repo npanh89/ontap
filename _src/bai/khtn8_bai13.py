@@ -24,7 +24,7 @@ a) Nhôm: 2,7 g/cm³ = [[2 700|270|27]] kg/m³.
 b) Thủy ngân: 13 600 kg/m³ = [[13,6|136|1,36]] g/cm³.
 c) Xăng: 0,7 g/mL = [[700|70|7]] kg/m³.
 d) Gỗ thông: 400 kg/m³ = [[0,4|4|40]] g/cm³.
-@ td | Hoạt động 4. Trọng lượng riêng
+@ td | Hoạt động 4. Mở rộng: trọng lượng riêng
 de: Trọng lượng của một mét khối một chất gọi là trọng lượng riêng d = P : V, đơn vị N/m³. Lấy P = 10 · m.
 a) Liên hệ: d = [[10 · D|D : 10|D + 10]].
 b) Trọng lượng riêng của nước là [[10 000|1 000|100]] N/m³.

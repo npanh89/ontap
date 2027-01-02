@@ -16,7 +16,7 @@ d) Ở một nhiệt độ xác định, dung dịch không thể hòa tan thêm
 de: Độ tan (S) của một chất trong nước là số gam chất đó hòa tan trong 100 g nước để tạo thành dung dịch bão hòa ở nhiệt độ, áp suất xác định. Công thức: S = m chất tan · 100 : m nước.
 a) Ở 25 °C, 50 g nước hòa tan tối đa 18 g muối ăn. Độ tan của muối ăn là 18 · 100 : 50 = [[36|18|9]] g/100 g nước.
 b) Ở 25 °C, 200 g nước hòa tan tối đa [[72|36|18]] g muối ăn.
-c) Khi nhiệt độ tăng, độ tan của đa số chất rắn [[tăng|giảm]], độ tan của chất khí [[giảm|tăng]].
+c) Khi nhiệt độ tăng, độ tan của đa số chất rắn [[tăng|giảm]]. Vì vậy muốn hòa tan nhiều đường hơn, ta dùng nước [[nóng|lạnh]].
 @ do | Hoạt động 3. Đọc đồ thị độ tan
 de: Đồ thị độ tan của KNO₃ và NaCl theo nhiệt độ (số liệu làm tròn). Đường liền: KNO₃; đường đứt: NaCl.{{dt}}
 a) Ở 40 °C, độ tan của KNO₃ khoảng [[64|36|110]] g/100 g nước.
@@ -115,12 +115,12 @@ mau: Chia nhỏ gói khó đảm bảo đúng tỉ lệ các chất, dung dịch
 - 0,25 mol
 - 2,5 mol
 > 0,5 · 2 = 1 (mol).
-? Khi nhiệt độ tăng, độ tan của khí oxygen trong nước
-+ giảm
-- tăng
+? Khi nhiệt độ tăng, độ tan trong nước của đa số chất rắn
++ tăng
+- giảm
 - không đổi
-- tăng rồi giảm
-> Vì thế cá dễ ngạt khi nước nóng.
+- bằng 0
+> Ví dụ độ tan của đường, KNO₃ tăng rõ rệt khi đun nóng.
 ? Chất nào hầu như không tan trong nước?
 + Cát
 - Đường
@@ -194,18 +194,18 @@ E Tính nồng độ mol của 250 mL dung dịch chứa 5,85 g NaCl (M = 58,5).
 - 1,5 mol/L
 - 3 mol/L
 > n = 1 + 3 = 4 (mol); 4 : 2 = 2 (mol/L).
-? Người ta sục không khí vào bể cá ngày nắng nóng vì
-+ nước nóng hòa tan ít oxygen hơn
-- nước nóng hòa tan nhiều oxygen hơn
-- cá cần nhiều nitrogen
-- bọt khí làm nước lạnh đi ngay
-> Độ tan của khí giảm khi nhiệt độ tăng.
-? Mở nắp chai nước ngọt thấy sủi bọt vì
-+ áp suất giảm làm khí CO₂ tan ít đi
-- nước ngọt đang sôi
-- đường bị phân hủy
-- nhiệt độ tăng đột ngột
-> Trong chai CO₂ được nén ở áp suất cao nên tan nhiều.
+? Ở 20 °C, 100 g nước hòa tan tối đa 204 g đường. Độ tan của đường ở 80 °C là 362 g. Cùng 100 g nước, ở 80 °C hòa tan được nhiều hơn ở 20 °C
++ 158 g đường
+- 566 g đường
+- 362 g đường
+- 60 g đường
+> 362 − 204 = 158 (g).
+? Ở 25 °C, độ tan của muối ăn là 36 g. Khối lượng dung dịch muối ăn bão hòa tạo từ 50 g nước là
++ 68 g
+- 86 g
+- 136 g
+- 50 g
+> 50 g nước hòa tan tối đa 18 g muối; 50 + 18 = 68 (g).
 ? Để có 100 mL dung dịch NaCl 1 mol/L (M = 58,5), cách làm đúng là
 + hòa 5,85 g NaCl, thêm nước đến đủ 100 mL dung dịch
 - hòa 5,85 g NaCl vào đúng 1 L nước

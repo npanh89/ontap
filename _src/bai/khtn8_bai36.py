@@ -1,22 +1,22 @@
 # KHTN 8 (KNTT) - Bai 36
 from khtn8_lib import *
 def sd():
-    g = hcn(20, 60, 90, 60, "#fecaca", r=10) + chu(65, 95, "Máu", s=16) + hcn(165, 60, 120, 60, "#dbeafe", r=10) + chu(225, 95, "Dịch mô", s=16) + hcn(345, 60, 90, 60, "#dcfce7", r=10) + chu(390, 95, "Tế bào", s=16)
+    g = hcn(20, 60, 90, 60, "#fecaca", r=10) + chu(65, 95, "Máu", s=16) + hcn(165, 60, 120, 60, "#dbeafe", r=10) + chu(225, 95, "Nước mô", s=16) + hcn(345, 60, 90, 60, "#dcfce7", r=10) + chu(390, 95, "Tế bào", s=16)
     R, B = "#dc2626", "#2563eb"
     g += ten(112, 78, 163, 78, R, 2.5) + ten(287, 78, 343, 78, R, 2.5) + ten(343, 104, 287, 104, B, 2.5) + ten(163, 104, 112, 104, B, 2.5)
     g += hcn(165, 160, 120, 40, "#fef3c7", r=10) + chu(225, 185, "Bạch huyết") + ten(225, 122, 225, 158, "#a16207", 2.5) + duong("M165 180H65V130", "#a16207", 2.5) + ten(65, 140, 65, 122, "#a16207", 2.5)
     return svg(455, 212, g + chu(225, 30, "O₂, chất dinh dưỡng →", R, 14) + chu(225, 50, "← CO₂, chất thải", B, 14))
 META, KEY, PHIEU, BAI_TAP = doc(36, r"""
 TEN Điều hòa môi trường trong của cơ thể người | ⚖️
-IC 💧 | Môi trường trong | Máu, dịch mô, dịch bạch huyết
+IC 💧 | Môi trường trong | Máu, nước mô, dịch bạch huyết
 IC ⚖️ | Cân bằng môi trường trong | Duy trì các chỉ số ổn định
 IC 📋 | Đọc kết quả xét nghiệm | Đường huyết, uric acid
 PHAN I. Hình thành kiến thức
 @ mt | Hoạt động 1. Môi trường trong của cơ thể
 de: Quan sát sơ đồ.{{sd}}
-a) Môi trường trong của cơ thể gồm máu, [[dịch mô|nước tiểu|dịch vị]] và dịch [[bạch huyết|mật|tụy]].
-b) Dịch mô nằm ở [[khe giữa các tế bào|trong dạ dày|trong tế bào]].
-c) Oxygen và chất dinh dưỡng đi từ máu qua [[dịch mô|nước tiểu|không khí]] vào tế bào; carbon dioxide và chất thải đi theo chiều [[ngược lại|giống như vậy]].
+a) Môi trường trong của cơ thể gồm máu, [[nước mô|nước tiểu|dịch vị]] và dịch [[bạch huyết|mật|tụy]].
+b) Nước mô nằm ở [[khe giữa các tế bào|trong dạ dày|trong tế bào]].
+c) Oxygen và chất dinh dưỡng đi từ máu qua [[nước mô|nước tiểu|không khí]] vào tế bào; carbon dioxide và chất thải đi theo chiều [[ngược lại|giống như vậy]].
 d) Dịch bạch huyết cuối cùng đổ vào [[máu|ruột già|phổi]].
 @ cb | Hoạt động 2. Cân bằng môi trường trong
 de: Chọn cụm từ thích hợp.
@@ -56,7 +56,7 @@ mau: Phòng đái tháo đường: hạn chế đường, nước ngọt, tinh b
 mau: Phòng gout: hạn chế nội tạng, hải sản, thịt đỏ, không uống rượu bia; uống đủ nước để thận thải uric acid; khám định kì.
 === cb | Bài tập cơ bản | Cơ bản | 30
 ? Môi trường trong của cơ thể gồm
-+ máu, dịch mô, dịch bạch huyết
++ máu, nước mô, dịch bạch huyết
 - máu, nước tiểu, mồ hôi
 - dịch vị, dịch mật, dịch ruột
 - nước bọt, nước mắt, máu
@@ -66,13 +66,13 @@ mau: Phòng gout: hạn chế nội tạng, hải sản, thịt đỏ, không u�
 - lớp da
 - lớp mỡ
 - bộ xương
-> Chất dinh dưỡng, oxygen vào máu, qua dịch mô rồi mới tới tế bào.
-? Dịch mô được hình thành từ
+> Chất dinh dưỡng, oxygen vào máu, qua nước mô rồi mới tới tế bào.
+? Nước mô được hình thành từ
 + huyết tương thấm qua thành mao mạch
 - nước tiểu thấm qua bóng đái
 - dịch vị của dạ dày
 - mồ hôi
-> Một phần huyết tương thấm qua thành mao mạch vào khe giữa các tế bào tạo thành dịch mô.
+> Một phần huyết tương thấm qua thành mao mạch vào khe giữa các tế bào tạo thành nước mô.
 ? Cân bằng môi trường trong là
 + duy trì sự ổn định các chỉ số của môi trường trong
 - giữ cơ thể không chuyển động
@@ -140,9 +140,9 @@ mau: Phòng gout: hạn chế nội tạng, hải sản, thịt đỏ, không u�
 - chạy bộ
 > Nếu ăn trước đó, glucose từ thức ăn làm kết quả tăng cao.
 T Xét sơ đồ quan hệ giữa các thành phần của môi trường trong.{{sd}}
-+ Máu không tiếp xúc trực tiếp với phần lớn tế bào. | Giữa máu và tế bào có dịch mô.
++ Máu không tiếp xúc trực tiếp với phần lớn tế bào. | Giữa máu và tế bào có nước mô.
 - Dịch bạch huyết không quay về máu. | Dịch bạch huyết đổ vào tĩnh mạch rồi về tim.
-+ CO₂ từ tế bào vào dịch mô rồi vào máu. | Chiều mũi tên xanh trong sơ đồ.
++ CO₂ từ tế bào vào nước mô rồi vào máu. | Chiều mũi tên xanh trong sơ đồ.
 - Nước tiểu là một phần của môi trường trong. | Nước tiểu được thải ra ngoài, không thuộc môi trường trong.
 T Xét sự cân bằng đường huyết.
 + Sau bữa ăn đường huyết tăng rồi trở về bình thường. | Nhờ insulin và hoạt động của gan, tế bào.
@@ -155,7 +155,7 @@ T Xét phiếu xét nghiệm của một người đàn ông: glucose 5,4 mmol/L
 - Người này chắc chắn đã mắc bệnh đái tháo đường. | Glucose bình thường nên không có dấu hiệu này.
 - Người này nên ăn nhiều tim, gan, lòng lợn. | Các món này làm uric acid tăng thêm.
 E Môi trường trong gồm những thành phần nào? Nêu vai trò của môi trường trong.
-> Gồm máu, dịch mô và dịch bạch huyết.
+> Gồm máu, nước mô và dịch bạch huyết.
 > Vai trò: là nơi trung gian giúp tế bào trao đổi chất với môi trường ngoài và tạo điều kiện ổn định cho tế bào hoạt động.
 E Cân bằng môi trường trong là gì? Lấy hai ví dụ.
 > Là sự duy trì ổn định các điều kiện, thành phần của môi trường trong.

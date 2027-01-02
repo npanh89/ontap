@@ -52,11 +52,18 @@ a) Cây lấy khí CO₂ từ không khí nhờ quá trình [[quang hợp|hô h�
 b) Động vật nhận carbon từ [[thức ăn|ánh sáng|nước]] và trả lại CO₂ qua [[hô hấp|quang hợp]].
 c) Xác sinh vật được [[vi khuẩn, nấm|động vật ăn thịt|cây xanh]] phân giải, trả carbon về môi trường.
 d) Đốt than, dầu làm lượng CO₂ trong không khí [[tăng|giảm]].
-@ b3 | Bài 3. Vì sao chuỗi thức ăn không quá dài?
+@ bv | Bài 3. Bảo vệ hệ sinh thái
+de: Ghép biện pháp với hệ sinh thái được bảo vệ chủ yếu.
+= Phòng chống cháy rừng, cấm chặt phá, lập khu bảo tồn => Hệ sinh thái rừng
+= Không xả rác nhựa ra biển, cấm đánh cá bằng chất nổ => Hệ sinh thái biển
+= Trồng và giữ rừng ngập mặn ven bờ => Hệ sinh thái biển
+= Bón phân hợp lí, luân canh, chống xói mòn đất trồng => Hệ sinh thái nông nghiệp
+= Trồng cây gây rừng, phủ xanh đồi trọc => Hệ sinh thái rừng
+@ b3 | Bài 4. Vì sao chuỗi thức ăn không quá dài?
 de: Trong tự nhiên, chuỗi thức ăn trên cạn thường chỉ có 3–5 mắt xích. Hãy giải thích.
 mau: Qua mỗi bậc dinh dưỡng chỉ còn khoảng 10% năng lượng, phần lớn mất do hô hấp, tỏa nhiệt, chất thải. Sau vài bậc, năng lượng còn lại quá ít, không đủ nuôi thêm một quần thể ở bậc cao hơn.
 PHAN III. Vận dụng
-@ vd | Bài 4. Mô hình vườn – ao – chuồng
+@ vd | Bài 5. Mô hình vườn – ao – chuồng
 de: Hãy mô tả các mối liên hệ vật chất trong mô hình VAC và lợi ích với môi trường.
 mau: Vườn cung cấp rau, cỏ cho vật nuôi và cá. Chuồng cung cấp phân (ủ hoai) bón cho vườn, làm thức ăn cho cá. Ao cung cấp nước tưới, bùn bón vườn và cá làm thực phẩm.
 mau: Lợi ích: chất thải của phần này là nguyên liệu cho phần kia nên tuần hoàn vật chất khép kín hơn, giảm ô nhiễm, giảm chi phí phân bón, thức ăn, tăng thu nhập.
@@ -181,6 +188,10 @@ E Viết ba chuỗi thức ăn, mỗi chuỗi có ít nhất bốn mắt xích.
 > Tảo → tôm → cá rô → cò. Em viết chuỗi khác đúng quan hệ thức ăn là được.
 E Nêu vai trò của sinh vật phân giải.
 > Phân giải xác sinh vật, chất thải thành chất vô cơ (chất khoáng, CO₂, nước), trả lại cho môi trường để cây hấp thụ. Nhờ đó vật chất được tuần hoàn và môi trường được làm sạch.
+E Lớp em điều tra thành phần quần xã trong một khu vườn. Nêu dụng cụ và các bước làm, cách tính độ nhiều của một loài cây.
+> Dụng cụ: dây và cọc để tạo ô vuông 1 m × 1 m, vợt bắt côn trùng, kính lúp, sổ ghi chép, máy ảnh.
+> Các bước: chọn khu vực; đặt ngẫu nhiên nhiều ô vuông; đếm và ghi số loài, số cá thể mỗi loài trong từng ô; quan sát thêm động vật; lập bảng, nhận xét loài ưu thế và độ đa dạng.
+> Số cá thể trung bình của loài trong một ô = tổng số cá thể đếm được chia cho số ô. Xong việc trả sinh vật và khu vườn về như cũ.
 === vd | Bài tập vận dụng | Nâng cao | 40
 ? Sinh vật sản xuất có năng lượng 10 000 kcal, mỗi bậc chỉ nhận 10% của bậc dưới. Sinh vật tiêu thụ bậc 2 nhận
 + 100 kcal

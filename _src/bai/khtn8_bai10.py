@@ -16,7 +16,7 @@ de: Chất nào sau đây là oxide?
 = O₂ => Không phải oxide
 ghi: Ghi nhớ: oxide là hợp chất của hai nguyên tố, trong đó có một nguyên tố là oxygen.
 @ ten | Hoạt động 2. Gọi tên oxide
-de: Ghép công thức với tên gọi.
+de: Oxide của kim loại nhiều hóa trị gọi kèm hóa trị. Oxide của phi kim có thể dùng tiền tố chỉ số nguyên tử (mono: 1, di: 2, tri: 3, tetra: 4, penta: 5) hoặc gọi kèm hóa trị, ví dụ CO là carbon monoxide hay carbon(II) oxide. Ghép công thức với tên gọi.
 = MgO => Magnesium oxide
 = Fe₂O₃ => Iron(III) oxide
 = SO₂ => Sulfur dioxide
@@ -49,10 +49,10 @@ a) n(CuO) = [[0,1|1|0,01]] mol.
 b) Phương trình: CuO + H₂SO₄ → CuSO₄ + [[H₂O|H₂|O₂]].
 c) n(H₂SO₄) cần dùng là [[0,1|0,2|0,05]] mol.
 d) Khối lượng CuSO₄ (M = 160) là [[16|8|32]] g.
-@ b3 | Bài 3. Nhận biết
-de: Có hai lọ bột trắng mất nhãn: CaO và P₂O₅. Nêu cách nhận biết chỉ dùng nước và quỳ tím.
-mau: Lấy mỗi lọ một ít cho vào nước, khuấy. CaO + H₂O → Ca(OH)₂; P₂O₅ + 3H₂O → 2H₃PO₄.
-mau: Nhúng quỳ tím: dung dịch làm quỳ hóa xanh là Ca(OH)₂, chất ban đầu là CaO; dung dịch làm quỳ hóa đỏ là H₃PO₄, chất ban đầu là P₂O₅.
+@ b3 | Bài 3. Giữ lại khí độc
+de: Khí thải của một lò đốt có CO₂, SO₂ và CO. Người ta dẫn khí thải qua dung dịch Ca(OH)₂ dư. Khí nào bị giữ lại, khí nào thoát ra? Giải thích và viết phương trình.
+mau: CO₂, SO₂ là oxide acid nên tác dụng với dung dịch base và bị giữ lại: CO₂ + Ca(OH)₂ → CaCO₃ + H₂O; SO₂ + Ca(OH)₂ → CaSO₃ + H₂O.
+mau: CO là oxide trung tính, không tác dụng với dung dịch base nên thoát ra ngoài. Vì vậy còn phải xử lí khí CO bằng cách khác.
 PHAN III. Vận dụng
 @ vd | Bài 4. Khí CO trong nhà
 de: Vì sao không được đốt than tổ ong, chạy máy phát điện trong phòng kín? Nếu gặp người bị ngạt khí CO em làm gì?
@@ -142,13 +142,13 @@ mau: Mở hết cửa, nín thở hoặc dùng khăn che rồi nhanh chóng đư
 - thuỷ triều
 - cầu vồng
 - nhật thực
-> SO₂ bị oxi hóa và hòa tan tạo H₂SO₄ trong nước mưa.
-? Để khử chua đất trồng, người ta dùng
-+ CaO
-- SO₂
-- P₂O₅
-- CO₂
-> CaO tác dụng với nước tạo Ca(OH)₂ trung hòa acid.
+> SO₂ trong khí thải hòa vào nước mưa làm nước mưa có tính acid.
+? Oxide nào tác dụng được với dung dịch NaOH tạo muối và nước?
++ SO₂
+- CuO
+- CO
+- MgO
+> SO₂ là oxide acid: SO₂ + 2NaOH → Na₂SO₃ + H₂O.
 ? Sản phẩm khi đốt Mg trong oxygen là
 + MgO
 - Mg(OH)₂
@@ -223,22 +223,22 @@ E Lập công thức oxide của Al (III), Na (I), S (VI), Fe (II) và gọi tê
 - 6,4 g
 - 0,8 g
 > 8 − 6,4 = 1,6 (g), đúng bằng khối lượng O trong 0,1 mol CuO.
-? Vì sao để vôi sống lâu trong không khí sẽ kém chất lượng?
-+ CaO tác dụng với hơi nước và CO₂ trong không khí
-- CaO bị bay hơi dần
-- CaO tác dụng với nitrogen
-- CaO bị nóng chảy
-> Tạo Ca(OH)₂, CaCO₃.
+? Cho 4 g MgO (M = 40) tác dụng hết với dung dịch HCl. Khối lượng MgCl₂ (M = 95) thu được là
++ 9,5 g
+- 4,75 g
+- 19 g
+- 4 g
+> MgO + 2HCl → MgCl₂ + H₂O. n = 4 : 40 = 0,1 (mol); m = 9,5 (g).
 ? Thiết bị bình cứu hỏa CO₂ <b>không</b> dùng để chữa đám cháy
 + kim loại magnesium
 - xăng dầu
 - thiết bị điện
 - giấy trong phòng
 > Mg cháy được cả trong CO₂: 2Mg + CO₂ → 2MgO + C.
-T Cho 12 g hỗn hợp CuO và MgO (Cu = 64, Mg = 24, O = 16) có số mol bằng nhau vào dung dịch HCl dư.
-+ Số mol mỗi oxide là 0,1 mol. | 80x + 40x = 12 nên x = 0,1.
-+ Số mol HCl phản ứng là 0,4 mol. | Mỗi mol oxide cần 2 mol HCl.
-- Khối lượng CuO là 4 g. | CuO 8 g, MgO 4 g.
+T Cho 16 g CuO (M = 80) tác dụng hết với dung dịch HCl.
++ Số mol CuO là 0,2 mol. | 16 : 80 = 0,2.
++ Số mol HCl phản ứng là 0,4 mol. | Mỗi mol CuO cần 2 mol HCl.
+- Khối lượng CuCl₂ (M = 135) là 13,5 g. | 0,2 · 135 = 27 (g).
 - Có 0,2 mol khí H₂ thoát ra. | Chỉ tạo muối và nước.
 T Một người đốt 2,4 kg than (coi là carbon, C = 12) trong phòng kín.
 + Nếu cháy hoàn toàn cần 200 mol O₂. | 2 400 : 12 = 200.
@@ -251,15 +251,15 @@ S Đốt 6,2 g phosphorus (M = 31) trong oxygen dư thu được bao nhiêu gam 
 S Phần trăm khối lượng kim loại trong MgO (Mg = 24, O = 16) là bao nhiêu?
 = 60 | % | 24/40*100
 > 24 : 40 = 0,6, tức 60%.
-E Hòa tan 20 g hỗn hợp CuO và Fe₂O₃ vào vừa đủ 200 mL dung dịch HCl 3,5 mol/L. Tính khối lượng mỗi oxide (CuO = 80, Fe₂O₃ = 160).
-> n(HCl) = 0,7 (mol). Gọi số mol CuO, Fe₂O₃ là x, y.
-> 80x + 160y = 20 và 2x + 6y = 0,7. Từ phương trình đầu: x = 0,25 − 2y.
-> 0,5 − 4y + 6y = 0,7 nên y = 0,1; x = 0,05. m(CuO) = 4 (g); m(Fe₂O₃) = 16 (g).
+E Hòa tan hết 16 g Fe₂O₃ (M = 160) bằng dung dịch HCl 2 mol/L. Tính thể tích dung dịch HCl cần dùng và khối lượng FeCl₃ (M = 162,5) thu được.
+> Fe₂O₃ + 6HCl → 2FeCl₃ + 3H₂O. n(Fe₂O₃) = 16 : 160 = 0,1 (mol).
+> n(HCl) = 0,6 (mol); V = 0,6 : 2 = 0,3 (L).
+> n(FeCl₃) = 0,2 (mol); m = 0,2 · 162,5 = 32,5 (g).
 E Một nhà máy nhiệt điện mỗi ngày đốt 100 tấn than chứa 1% sulfur. Tính khối lượng SO₂ thải ra (S = 32, SO₂ = 64), nêu tác hại và cách xử lí.
 > m(S) = 1 tấn. S + O₂ → SO₂: m(SO₂) = 1 · 64 : 32 = 2 (tấn mỗi ngày).
 > Tác hại: gây viêm đường hô hấp, mưa acid làm hại cây trồng, công trình.
 > Xử lí: dẫn khói qua sữa vôi Ca(OH)₂ hoặc bột CaCO₃ để giữ SO₂; dùng than ít sulfur, thay bằng năng lượng sạch.
-E Vì sao khi tôi vôi phải rất cẩn thận? Viết phương trình và nêu biện pháp an toàn.
-> CaO + H₂O → Ca(OH)₂, phản ứng tỏa nhiệt rất mạnh làm nước sôi, vôi bắn ra gây bỏng cả do nhiệt và do base.
-> Hố tôi vôi phải có rào, biển báo, xa trẻ em; đeo kính, găng, ủng; cho vôi vào nước từ từ; khi bị bỏng rửa ngay bằng nhiều nước sạch và đến cơ sở y tế.
+E Có ba chất bột: CuO (đen), MgO (trắng), NaCl (trắng). Nêu cách nhận biết bằng cách quan sát, dùng nước và dung dịch HCl loãng.
+> Cho từng chất vào nước: NaCl tan, CuO và MgO không tan. CuO màu đen nên phân biệt ngay với MgO màu trắng.
+> Kiểm tra lại bằng dung dịch HCl: CuO tan cho dung dịch màu xanh: CuO + 2HCl → CuCl₂ + H₂O; MgO tan cho dung dịch không màu: MgO + 2HCl → MgCl₂ + H₂O.
 """)

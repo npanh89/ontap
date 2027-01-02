@@ -30,10 +30,11 @@ b) Số mol H₂ là [[0,1|0,2|0,05]] mol, thể tích ở đkc là [[2,479|4,95
 c) Số mol HCl đã phản ứng là [[0,2|0,1|0,05]] mol.
 d) Khối lượng ZnCl₂ (M = 136) là [[13,6|27,2|6,8]] g.
 @ hs | Hoạt động 4. Hiệu suất phản ứng
-de: Trong thực tế, lượng sản phẩm thu được (m') thường ít hơn lượng tính theo phương trình (m). Hiệu suất: H = m' · 100% : m.
+de: Trong thực tế, lượng sản phẩm thu được (m') thường ít hơn lượng tính theo phương trình (m). Hiệu suất: H = m' · 100% : m. Cũng có thể tính theo số mol: H = n' · 100% : n.
 a) Nung 10 g CaCO₃, theo phương trình thu được 5,6 g CaO nhưng thực tế được 4,48 g. Hiệu suất là [[80|125|44,8]] %.
-b) Nếu hiệu suất là 100% thì khối lượng CaO thu được là [[5,6|4,48|10]] g.
-c) Nếu hiệu suất nhỏ hơn 100% thì lượng chất tham gia cần dùng trong thực tế [[nhiều hơn|ít hơn]] lí thuyết.
+b) Cho 0,2 mol Fe₂O₃ tác dụng với khí H₂ (Fe₂O₃ + 3H₂ → 2Fe + 3H₂O). Theo phương trình thu được [[0,4|0,2|0,6]] mol Fe. Thực tế thu được 0,3 mol Fe thì hiệu suất là [[75|133|60]] %.
+c) Nếu hiệu suất là 100% thì khối lượng CaO thu được ở câu a là [[5,6|4,48|10]] g.
+d) Nếu hiệu suất nhỏ hơn 100% thì lượng chất tham gia cần dùng trong thực tế [[nhiều hơn|ít hơn]] lí thuyết.
 PHAN II. Luyện tập
 @ b1 | Bài 1. Đốt cháy magnesium
 de: Đốt 4,8 g Mg (M = 24) trong oxygen: 2Mg + O₂ → 2MgO.
@@ -175,19 +176,19 @@ E Nung 50 g CaCO₃ thu được 21 g CaO. Tính hiệu suất phản ứng (CaC
 > n(CaCO₃) = 0,5 (mol); theo phương trình m(CaO) = 0,5 · 56 = 28 (g).
 > H = 21 · 100% : 28 = 75%.
 === vd | Bài tập vận dụng | Nâng cao | 45
-? Cho 8 g hỗn hợp Mg và Fe có số mol bằng nhau tác dụng hết với HCl. Thể tích H₂ ở đkc là (Mg = 24, Fe = 56)
-+ 4,958 L
-- 2,479 L
-- 7,437 L
-- 9,916 L
-> Mỗi kim loại x mol: 24x + 56x = 8 nên x = 0,1. Tổng H₂: 0,2 (mol), V = 4,958 (L).
-? Cho 0,3 mol Zn vào dung dịch chứa 0,4 mol HCl: Zn + 2HCl → ZnCl₂ + H₂. Số mol H₂ thu được là
-+ 0,2 mol
-- 0,3 mol
-- 0,4 mol
-- 0,1 mol
-> 0,4 mol HCl chỉ phản ứng với 0,2 mol Zn. Zn dư, tính theo HCl: 0,4 : 2 = 0,2 (mol).
-? Khử 24 g Fe₂O₃ (M = 160) bằng CO dư: Fe₂O₃ + 3CO → 2Fe + 3CO₂, hiệu suất 80%. Khối lượng Fe thu được là
+? Cho 11,2 g Fe (M = 56) tác dụng hết với dung dịch H₂SO₄ loãng: Fe + H₂SO₄ → FeSO₄ + H₂. Khối lượng FeSO₄ (M = 152) thu được là
++ 30,4 g
+- 15,2 g
+- 60,8 g
+- 11,2 g
+> n(Fe) = 0,2 (mol) = n(FeSO₄); m = 0,2 · 152 = 30,4 (g).
+? Theo phương trình, một phản ứng tạo ra tối đa 0,5 mol sản phẩm nhưng thực tế chỉ thu được 0,4 mol. Hiệu suất phản ứng là
++ 80%
+- 125%
+- 20%
+- 90%
+> H = 0,4 · 100% : 0,5 = 80%.
+? Khử 24 g Fe₂O₃ (M = 160) bằng khí CO: Fe₂O₃ + 3CO → 2Fe + 3CO₂, hiệu suất 80%. Khối lượng Fe thu được là
 + 13,44 g
 - 16,8 g
 - 21 g
@@ -199,12 +200,12 @@ E Nung 50 g CaCO₃ thu được 21 g CaO. Tính hiệu suất phản ứng (CaC
 - 8 g
 - 7 g
 > Lí thuyết cần 10 g; thực tế: 10 : 0,8 = 12,5 (g).
-? Đốt 4,958 L khí H₂ với 4,958 L khí O₂ (đkc) đến khi phản ứng xong. Chất còn dư là
-+ O₂, dư 0,1 mol
-- H₂, dư 0,1 mol
-- O₂, dư 0,2 mol
-- không chất nào dư
-> Mỗi khí 0,2 mol. 0,2 mol H₂ cần 0,1 mol O₂, dư 0,1 mol O₂.
+? Khí H₂ cháy trong khí O₂: 2H₂ + O₂ → 2H₂O. Để đốt cháy hết 4,958 L khí H₂ (đkc) cần thể tích khí O₂ (đkc) là
++ 2,479 L
+- 4,958 L
+- 9,916 L
+- 1,2395 L
+> n(H₂) = 0,2 (mol); n(O₂) = 0,1 (mol); V = 2,479 (L).
 ? Kim loại R hóa trị II. Cho 3,6 g R tác dụng hết với HCl thu được 3,7185 L H₂ ở đkc. R là
 + Mg (24)
 - Zn (65)
@@ -229,11 +230,11 @@ E Nung 50 g CaCO₃ thu được 21 g CaO. Tính hiệu suất phản ứng (CaC
 - 0,3 mol/L
 - 6 mol/L
 > n(Al) = 0,1; n(HCl) = 0,3 (mol); 0,3 : 0,1 = 3 (mol/L).
-T Cho 11,2 g Fe (M = 56) vào 200 mL dung dịch HCl 1 mol/L: Fe + 2HCl → FeCl₂ + H₂.
-+ Số mol HCl là 0,2 mol. | 0,2 · 1 = 0,2.
-+ Fe còn dư sau phản ứng. | 0,2 mol HCl chỉ phản ứng với 0,1 mol Fe.
-- Thể tích H₂ ở đkc là 4,958 L. | 0,1 · 24,79 = 2,479 L.
-+ Khối lượng Fe dư là 5,6 g. | Dư 0,1 mol.
+T Cho 5,6 g Fe (M = 56) tác dụng hết với dung dịch HCl 1 mol/L: Fe + 2HCl → FeCl₂ + H₂.
++ Số mol HCl phản ứng là 0,2 mol. | 0,1 · 2 = 0,2.
++ Cần ít nhất 200 mL dung dịch HCl. | 0,2 : 1 = 0,2 (L).
+- Thể tích H₂ ở đkc là 4,958 L. | 0,1 · 24,79 = 2,479 (L).
++ Khối lượng FeCl₂ (M = 127) là 12,7 g. | 0,1 · 127 = 12,7.
 T Một nhà máy nung 10 tấn CaCO₃ nguyên chất, thu được 4,76 tấn CaO.
 + Theo lí thuyết thu được 5,6 tấn CaO. | 10 · 56 : 100 = 5,6.
 + Hiệu suất là 85%. | 4,76 : 5,6 = 0,85.
@@ -245,14 +246,14 @@ S Đốt hết 7,437 L khí CH₄ (đkc): CH₄ + 2O₂ → CO₂ + 2H₂O. Kh�
 S Cần bao nhiêu gam KClO₃ (M = 122,5) để điều chế 4,8 g O₂ (2KClO₃ → 2KCl + 3O₂)?
 = 12,25 | g | 4.8/32*2/3*122.5
 > n(O₂) = 0,15 (mol); n(KClO₃) = 0,1 (mol); m = 12,25 (g).
-E Cho 5,4 g Al (M = 27) tác dụng với 14,874 L khí Cl₂ ở đkc: 2Al + 3Cl₂ → 2AlCl₃ (M = 133,5). Chất nào dư, dư bao nhiêu mol? Tính khối lượng AlCl₃.
-> n(Al) = 0,2 (mol); n(Cl₂) = 14,874 : 24,79 = 0,6 (mol).
-> 0,2 mol Al cần 0,3 mol Cl₂ nên Cl₂ dư 0,6 − 0,3 = 0,3 (mol).
+E Cho 5,4 g Al (M = 27) tác dụng hết với khí chlorine: 2Al + 3Cl₂ → 2AlCl₃ (M = 133,5). Tính thể tích khí Cl₂ cần dùng ở đkc và khối lượng AlCl₃ thu được.
+> n(Al) = 5,4 : 27 = 0,2 (mol).
+> n(Cl₂) = 0,2 · 3 : 2 = 0,3 (mol); V = 0,3 · 24,79 = 7,437 (L).
 > n(AlCl₃) = 0,2 (mol); m = 0,2 · 133,5 = 26,7 (g).
-E Hòa tan 12,1 g hỗn hợp Zn và Fe vào HCl dư thu được 4,958 L H₂ (đkc). Tính khối lượng mỗi kim loại (Zn = 65, Fe = 56).
-> Gọi số mol Zn, Fe là x, y. Ta có x + y = 0,2 và 65x + 56y = 12,1.
-> Thay y = 0,2 − x: 65x + 11,2 − 56x = 12,1 nên 9x = 0,9, x = 0,1; y = 0,1.
-> m(Zn) = 6,5 (g); m(Fe) = 5,6 (g).
+E Cho 24 g Fe₂O₃ (M = 160) tác dụng với khí H₂ dư ở nhiệt độ cao: Fe₂O₃ + 3H₂ → 2Fe + 3H₂O. Thực tế thu được 12,6 g Fe (M = 56). Tính hiệu suất phản ứng theo hai cách: theo khối lượng và theo số mol.
+> n(Fe₂O₃) = 24 : 160 = 0,15 (mol). Theo phương trình: n(Fe) = 0,3 (mol), m(Fe) = 0,3 · 56 = 16,8 (g).
+> Theo khối lượng: H = 12,6 · 100% : 16,8 = 75%.
+> Theo số mol: n'(Fe) = 12,6 : 56 = 0,225 (mol); H = 0,225 · 100% : 0,3 = 75%.
 E Một bình gas chứa 12 kg butane C₄H₁₀ (M = 58). Tính khối lượng CO₂ (M = 44) thải ra khi dùng hết bình và cho nhận xét.
 > 2C₄H₁₀ + 13O₂ → 8CO₂ + 10H₂O.
 > n(C₄H₁₀) = 12 000 : 58 ≈ 206,9 (mol); n(CO₂) ≈ 206,9 · 4 = 827,6 (mol); m ≈ 827,6 · 44 ≈ 36 414 (g), khoảng 36,4 kg.

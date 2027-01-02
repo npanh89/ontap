@@ -16,7 +16,7 @@ de: Mol là lượng chất chứa 6,022 · 10²³ nguyên tử hoặc phân t�
 a) 1 mol nguyên tử carbon chứa [[6,022 · 10²³|12|1]] nguyên tử carbon.
 b) 2 mol phân tử nước chứa [[12,044 · 10²³|6,022 · 10²³|3,011 · 10²³]] phân tử nước.
 c) 0,5 mol phân tử O₂ chứa [[3,011 · 10²³|6,022 · 10²³|0,5]] phân tử O₂.
-d) Số 6,022 · 10²³ gọi là số [[Avogadro|Pascal|Archimedes]], kí hiệu N.
+d) Số 6,022 · 10²³ gọi là số [[Avogadro|Pascal|Archimedes]], kí hiệu N_A.
 @ km | Hoạt động 2. Khối lượng mol
 de: Khối lượng mol (M) là khối lượng của 1 mol chất, tính bằng g/mol, có trị số bằng khối lượng nguyên tử hoặc phân tử tính theo amu. Ghép chất với khối lượng mol (H = 1, C = 12, O = 16, Na = 23, Cl = 35,5, Ca = 40).
 = H₂O => 18 g/mol
@@ -36,7 +36,7 @@ a) Số mol của 36 g nước là 36 : 18 = [[2|0,5|648]] mol.
 b) Khối lượng của 0,25 mol CaCO₃ là [[25|400|100,25]] g.
 c) Số mol của 8 g khí O₂ là [[0,25|0,5|4]] mol; thể tích ở đkc là [[6,1975|12,395|24,79]] L.
 @ tk | Hoạt động 5. Tỉ khối của chất khí
-de: Tỉ khối của khí A so với khí B: d = M_A : M_B. Không khí có khối lượng mol trung bình khoảng 28,8 g/mol.
+de: Tỉ khối của khí A so với khí B: d(A/B) = M_A : M_B. Coi không khí gồm 20% O₂ và 80% N₂ về thể tích thì 1 mol không khí nặng 0,2 · 32 + 0,8 · 28 = 28,8 (g), nên khối lượng mol trung bình là 28,8 g/mol (có thể làm tròn 29 g/mol).
 a) Tỉ khối của CO₂ so với H₂ là 44 : 2 = [[22|88|42]].
 b) Khí CO₂ [[nặng hơn|nhẹ hơn]] không khí khoảng 44 : 28,8 ≈ [[1,53|0,65|15,2]] lần.
 c) Khí H₂ [[nhẹ hơn|nặng hơn]] không khí nên bóng bơm hydrogen sẽ [[bay lên|rơi xuống]].
@@ -209,12 +209,12 @@ E Tính tỉ khối của khí CH₄ và khí SO₂ so với không khí. Kết 
 - 12,044 · 10²³
 - 9 · 10²³
 > n nước = 9 : 18 = 0,5 (mol); H là 0,5 · 2 = 1 (mol) nguyên tử.
-? Khối lượng mol trung bình của hỗn hợp chứa 1 mol O₂ và 3 mol N₂ là
-+ 29 g/mol
-- 30 g/mol
-- 60 g/mol
-- 28 g/mol
-> (1 · 32 + 3 · 28) : 4 = 116 : 4 = 29 (g/mol).
+? Coi không khí gồm 20% O₂ và 80% N₂ về thể tích. Trong 1 mol không khí, khối lượng N₂ (M = 28) là
++ 22,4 g
+- 28 g
+- 6,4 g
+- 80 g
+> n(N₂) = 0,8 (mol); m = 0,8 · 28 = 22,4 (g).
 ? 4,8 g một kim loại có số mol 0,2 mol. Kim loại đó là
 + Mg (24)
 - Fe (56)
@@ -249,10 +249,10 @@ S Cần bao nhiêu gam khí N₂ (M = 28) để có thể tích bằng thể tí
 S Khí Y có tỉ khối so với không khí bằng 1,25. Khối lượng mol của Y là bao nhiêu (lấy không khí 28,8 g/mol)?
 = 36 | g/mol | 1.25*28.8
 > 1,25 · 28,8 = 36 (g/mol).
-E Hỗn hợp khí X gồm 4,8 g O₂ và 8,8 g CO₂. Tính thể tích của X ở đkc và tỉ khối của X so với H₂.
-> n(O₂) = 4,8 : 32 = 0,15 (mol); n(CO₂) = 8,8 : 44 = 0,2 (mol). Tổng 0,15 + 0,2 = 0,35 (mol).
-> V = 0,35 · 24,79 = 8,6765 (L).
-> M trung bình = (4,8 + 8,8) : 0,35 ≈ 38,86 (g/mol). Tỉ khối so với H₂ ≈ 38,86 : 2 = 19,43.
+E Một quả bóng chứa 0,5 mol khí helium (M = 4), quả bóng khác chứa 0,5 mol khí CO₂ (M = 44), hai quả cùng điều kiện. So sánh thể tích khí, khối lượng khí và cho biết quả nào có thể bay lên, giải thích bằng tỉ khối so với không khí.
+> Thể tích hai khí bằng nhau vì cùng số mol, cùng điều kiện.
+> Khối lượng helium: 0,5 · 4 = 2 (g); khối lượng CO₂: 0,5 · 44 = 22 (g).
+> Tỉ khối so với không khí: helium 4 : 28,8 ≈ 0,14; CO₂ 44 : 28,8 ≈ 1,53. Chỉ quả chứa helium có thể bay lên vì helium nhẹ hơn không khí.
 E Có ba bình khí mất nhãn: H₂, O₂, CO₂, cùng thể tích, cùng điều kiện, vỏ bình giống nhau. Nêu cách nhận biết chỉ bằng cân và giải thích.
 > Cùng thể tích, cùng điều kiện nên số mol bằng nhau. Khối lượng khí tỉ lệ với khối lượng mol: H₂ (2), O₂ (32), CO₂ (44).
 > Bình nhẹ nhất chứa H₂, bình nặng nhất chứa CO₂, bình còn lại chứa O₂.

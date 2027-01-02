@@ -14,6 +14,9 @@ de: Muối là hợp chất được tạo thành khi thay thế ion H⁺ trong 
 = Fe(NO₃)₃ => Iron(III) nitrate
 = NH₄Cl => Ammonium chloride
 = NaHCO₃ => Sodium hydrogencarbonate
+= NaHSO₄ => Sodium hydrogensulfate
+= K₂HPO₄ => Potassium hydrogenphosphate
+= CH₃COONa => Sodium acetate
 @ tt | Hoạt động 2. Tính tan của muối
 de: Dựa vào bảng tính tan: muối nitrate đều tan; đa số muối chloride tan (trừ AgCl…); đa số muối sulfate tan (trừ BaSO₄…); đa số muối carbonate không tan (trừ Na₂CO₃, K₂CO₃, (NH₄)₂CO₃).
 = AgCl => Không tan
@@ -202,12 +205,12 @@ E Nêu ba phương pháp điều chế muối NaCl trong phòng thí nghiệm, v
 - BaCl₂ và Na₂SO₄
 - CuSO₄ và NaOH
 > Không tạo chất khí, kết tủa hay nước nên không phản ứng.
-? Trộn dung dịch chứa 0,1 mol CuCl₂ với dung dịch chứa 0,3 mol NaOH. Khối lượng kết tủa (Cu(OH)₂ = 98) là
+? Cho dung dịch chứa 0,1 mol CuCl₂ tác dụng hết với dung dịch NaOH. Khối lượng kết tủa Cu(OH)₂ (M = 98) là
 + 9,8 g
 - 14,7 g
-- 29,4 g
+- 19,6 g
 - 4,9 g
-> 0,1 mol CuCl₂ cần 0,2 mol NaOH nên NaOH dư; kết tủa 0,1 mol.
+> CuCl₂ + 2NaOH → Cu(OH)₂ + 2NaCl. n = 0,1 (mol); m = 9,8 (g).
 ? Nung kết tủa Cu(OH)₂ thu được chất rắn màu đen là
 + CuO
 - Cu
@@ -226,23 +229,23 @@ E Nêu ba phương pháp điều chế muối NaCl trong phòng thí nghiệm, v
 - Ag₂O
 - AgNO₃
 > Bạc tác dụng với hợp chất của sulfur tạo Ag₂S màu đen.
-? Hòa tan 20 g hỗn hợp CaCO₃ và CaO vào HCl dư thu được 2,479 L CO₂ (đkc). Phần trăm CaCO₃ (M = 100) là
-+ 50%
-- 25%
-- 44%
-- 75%
-> n(CO₂) = 0,1 (mol), m(CaCO₃) = 10 (g); 10 : 20 = 0,5.
+? Muốn điều chế CuSO₄ từ CuO, ta cho CuO tác dụng với
++ dung dịch H₂SO₄
+- dung dịch Na₂SO₄
+- khí SO₂
+- dung dịch NaOH
+> Oxide base tác dụng với acid: CuO + H₂SO₄ → CuSO₄ + H₂O.
 ? Thạch nhũ trong hang động hình thành do
 + Ca(HCO₃)₂ trong nước phân hủy tạo CaCO₃
 - muối ăn kết tinh
 - cát bị nóng chảy
 - CaO bay hơi rồi ngưng tụ
 > Ca(HCO₃)₂ → CaCO₃ + CO₂ + H₂O, diễn ra rất chậm.
-T Cho 5,6 g Fe (M = 56) vào 100 mL dung dịch CuSO₄ 0,5 mol/L.
+T Ngâm đinh sắt vào 100 mL dung dịch CuSO₄ 0,5 mol/L đến khi CuSO₄ phản ứng hết.
 + Số mol CuSO₄ là 0,05 mol. | 0,1 · 0,5 = 0,05.
-+ Fe còn dư 2,8 g. | Dư 0,05 mol, bằng 2,8 g.
-- Khối lượng Cu tạo thành là 6,4 g. | 0,05 · 64 = 3,2 g.
-+ Dung dịch sau phản ứng mất màu xanh của CuSO₄. | CuSO₄ hết, còn FeSO₄ gần như không màu.
++ Khối lượng Fe (M = 56) đã phản ứng là 2,8 g. | 0,05 · 56 = 2,8.
+- Khối lượng Cu (M = 64) tạo thành là 6,4 g. | 0,05 · 64 = 3,2 (g).
++ Màu xanh của dung dịch mất dần. | CuSO₄ hết, còn FeSO₄ gần như không màu.
 T Trong phòng thí nghiệm có dung dịch Na₂CO₃, HCl, CaCl₂, quỳ tím.
 + Trộn Na₂CO₃ với CaCl₂ tạo kết tủa trắng. | CaCO₃.
 + Nhỏ HCl vào kết tủa đó thì kết tủa tan, có khí. | CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O.
@@ -254,10 +257,10 @@ S Cho 50 g CaCO₃ (M = 100) tác dụng hết với HCl. Thể tích CO₂ ở 
 S Cho dung dịch chứa 0,2 mol AgNO₃ tác dụng với NaCl dư. Khối lượng AgCl (M = 143,5) là bao nhiêu?
 = 28,7 | g | 0.2*143.5
 > 0,2 · 143,5 = 28,7 (g).
-E Trộn 100 mL dung dịch Na₂SO₄ 1 mol/L với 200 mL dung dịch BaCl₂ 0,4 mol/L. Tính khối lượng kết tủa (BaSO₄ = 233) và nồng độ mol các chất trong dung dịch sau phản ứng (coi thể tích là 300 mL).
-> n(Na₂SO₄) = 0,1; n(BaCl₂) = 0,08 (mol). BaCl₂ hết, Na₂SO₄ dư 0,02 (mol).
-> m(BaSO₄) = 0,08 · 233 = 18,64 (g).
-> n(NaCl) = 0,16 (mol): 0,16 : 0,3 ≈ 0,53 (mol/L). Na₂SO₄ dư: 0,02 : 0,3 ≈ 0,07 (mol/L).
+E Cho 100 mL dung dịch Na₂SO₄ 1 mol/L tác dụng vừa đủ với dung dịch BaCl₂ 0,5 mol/L. Viết phương trình, tính thể tích dung dịch BaCl₂ và khối lượng kết tủa BaSO₄ (M = 233).
+> Na₂SO₄ + BaCl₂ → BaSO₄ + 2NaCl. n(Na₂SO₄) = 0,1 · 1 = 0,1 (mol) = n(BaCl₂).
+> V = 0,1 : 0,5 = 0,2 (L), tức 200 mL.
+> m(BaSO₄) = 0,1 · 233 = 23,3 (g).
 E Viết các phương trình thực hiện dãy chuyển hóa: Ca → CaO → Ca(OH)₂ → CaCO₃ → CaCl₂.
 > 2Ca + O₂ → 2CaO.
 > CaO + H₂O → Ca(OH)₂.

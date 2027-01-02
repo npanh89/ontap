@@ -30,7 +30,7 @@ e) Nếu đặt thêm một viên gạch lên trên, áp lực [[tăng|giảm]],
 de: Áp suất được tính bằng áp lực chia cho diện tích mặt bị ép: p = F : S.
 a) Đơn vị áp suất là pascal (Pa). 1 Pa = 1 [[N/m²|N·m²|kg/m³]].
 b) Áp lực 600 N tác dụng lên diện tích 0,03 m² gây áp suất 600 : 0,03 = [[20 000|18|2 000]] Pa.
-c) 1 kPa = [[1 000|100|10]] Pa; 1 bar = [[100 000|10 000|1 000]] Pa.
+c) Trong thực tế còn dùng: 1 kPa = [[1 000|100|10]] Pa; 1 bar = [[100 000|10 000|1 000]] Pa; 1 atm ≈ 101 300 Pa; 1 mmHg ≈ 133,3 Pa.
 d) Muốn tính áp lực: F = [[p · S|p : S|S : p]].
 @ tg | Hoạt động 4. Tăng, giảm áp suất
 de: Mỗi cách làm nhằm tăng hay giảm áp suất?
@@ -215,18 +215,18 @@ E Nêu hai ví dụ cần tăng, hai ví dụ cần giảm áp suất trong đ�
 - p_A gấp 8 lần p_B
 - p_A bằng p_B
 > 2 : 4 = 0,5.
-? Trên một mặt bàn nghiêng, áp lực của cuốn sách lên mặt bàn so với trọng lượng sách
-+ nhỏ hơn
-- lớn hơn
-- bằng nhau
-- luôn bằng 0
-> Chỉ một phần của trọng lực ép vuông góc lên mặt nghiêng.
-? Bánh xe máy bơm căng hơn thì
-+ diện tích tiếp xúc với mặt đường giảm
-- trọng lượng xe giảm đi một nửa
-- áp lực lên mặt đường tăng gấp đôi
-- áp suất lên mặt đường giảm
-> Áp suất lên mặt đường tăng, xe lăn nhẹ hơn nhưng bám kém hơn nếu quá căng.
+? Người ta vót nhọn đầu cọc trước khi đóng xuống đất để
++ giảm diện tích bị ép, tăng áp suất lên đất
+- tăng diện tích bị ép, giảm áp suất lên đất
+- làm cọc nhẹ hơn nhiều
+- làm cọc khó bị gãy hơn
+> Cùng lực đóng, diện tích càng nhỏ áp suất càng lớn nên cọc dễ xuyên vào đất.
+? Một xe tăng nặng 350 000 N, diện tích tiếp xúc của hai bản xích với mặt đường là 1,5 m². Áp suất của xe lên mặt đường khoảng
++ 233 333 Pa
+- 525 000 Pa
+- 350 000 Pa
+- 23 333 Pa
+> p = 350 000 : 1,5 ≈ 233 333 (Pa). Bản xích rộng giúp xe không bị lún.
 ? Một máy kéo nặng 5 tấn có áp suất lên ruộng 40 000 Pa. Diện tích tiếp xúc là
 + 1,25 m²
 - 0,8 m²

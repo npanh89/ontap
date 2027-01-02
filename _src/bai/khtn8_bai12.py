@@ -23,8 +23,9 @@ de: Ghép phân bón với nhóm phân.
 @ td | Hoạt động 3. Tác dụng của từng nguyên tố
 de: Chọn vai trò chính.
 = Đạm (N) => Kích thích cây, lá phát triển nhanh, xanh tốt
-= Lân (P) => Kích thích phát triển rễ, đẻ nhánh, ra hoa
+= Lân (P) => Kích thích phát triển rễ, đẻ nhánh, ra hoa, quả sớm
 = Kali (K) => Tăng chống chịu, tăng lượng đường, tinh bột
+ghi: Phân superphosphate đơn và kép có Ca(H₂PO₄)₂ tan được trong nước nên cây dễ hấp thụ. Phân lân nung chảy không tan trong nước nhưng tan dần trong đất chua, vì vậy thích hợp với đất chua.
 @ np | Hoạt động 4. Đọc nhãn phân NPK
 de: Trên bao phân ghi NPK 20-10-15, khối lượng 50 kg. Các số lần lượt là phần trăm khối lượng của N, P₂O₅, K₂O.
 a) Khối lượng N trong bao là 50 · 20 : 100 = [[10|20|5]] kg.
@@ -32,7 +33,7 @@ b) Khối lượng P₂O₅ là [[5|10|15]] kg, K₂O là [[7,5|15|5]] kg.
 c) Cây cần ra nhiều lá, nên chọn loại phân có số [[đầu tiên|thứ hai|thứ ba]] lớn.
 @ sd | Hoạt động 5. Bón phân đúng cách
 de: Nên hay không nên?
-= Bón đúng loại, đúng lượng, đúng lúc, đúng cách => Nên làm
+= Bón đúng liều, đúng loại, đúng lúc, đúng nơi => Nên làm
 = Bón thật nhiều đạm ngay trước khi thu hoạch rau => Không nên làm
 = Bón phân rồi lấp đất, tưới nước => Nên làm
 = Bón phân đạm ammonium trộn cùng vôi => Không nên làm
@@ -52,7 +53,7 @@ mau: Nên bón vôi trước để khử chua, ít nhất sau 1–2 tuần mới
 PHAN III. Vận dụng
 @ vd | Bài 3. Phân bón và môi trường
 de: Bón dư phân hóa học gây tác hại gì cho đất, nước, người? Đề xuất bốn biện pháp giảm thiểu.
-mau: Tác hại: đất chua, chai cứng; phân trôi xuống sông hồ làm tảo nở hoa, cá chết; rau dư nitrate có hại cho sức khỏe; khí thải gây hiệu ứng nhà kính.
+mau: Tác hại: đất chua, chai cứng; phân trôi xuống sông hồ làm tảo nở hoa, cá chết; rau dư nitrate có hại cho sức khỏe; phân bón phân hủy sinh ra khí ammonia, các oxide của nitrogen làm ô nhiễm không khí.
 mau: Biện pháp: bón theo bốn đúng; tăng phân hữu cơ, vi sinh; luân canh, trồng cây họ đậu; phân tích đất trước khi bón; dùng phân tan chậm; để dải cây bên bờ nước.
 === cb | Bài tập cơ bản | Cơ bản | 35
 ? Phân bón hóa học được dùng để
@@ -115,14 +116,14 @@ mau: Biện pháp: bón theo bốn đúng; tăng phân hữu cơ, vi sinh; luân
 - vôi
 - muối ăn
 > Kali tăng tổng hợp và vận chuyển đường.
-? Phân NPK 15-15-15 chứa bao nhiêu phần trăm khối lượng N?
-+ 15%
-- 45%
-- 30%
-- 5%
-> Số đầu tiên là phần trăm khối lượng N.
+? Phân lân nung chảy thích hợp nhất với loại đất nào?
++ Đất chua
+- Đất mặn có pH cao
+- Đất kiềm
+- Cát khô không có nước
+> Phân này không tan trong nước nhưng tan dần trong đất chua.
 ? “Bốn đúng” khi bón phân là
-+ đúng loại, đúng lượng, đúng lúc, đúng cách
++ đúng liều, đúng loại, đúng lúc, đúng nơi
 - đúng người, đúng chỗ, đúng giá, đúng màu
 - đúng loại, đúng giá, đúng nơi bán, đúng bao
 - đúng giờ, đúng ngày, đúng tháng, đúng năm
@@ -219,12 +220,12 @@ E Trình bày cách làm phân hữu cơ từ rác nhà bếp.
 - không có hiện tượng
 - dung dịch hóa xanh lam
 > 2NH₄NO₃ + Ca(OH)₂ → Ca(NO₃)₂ + 2NH₃ + 2H₂O. Superphosphate cho kết tủa trắng; KCl không hiện tượng.
-? Câu ca dao: “Lúa chiêm lấp ló đầu bờ, hễ nghe tiếng sấm phất cờ mà lên” liên quan đến
-+ sấm sét tạo hợp chất nitrogen theo mưa xuống đất
-- tiếng sấm làm cây thức giấc
-- mưa mang theo phân kali
-- sét làm đất nóng lên
-> N₂ tác dụng với O₂ khi có tia lửa điện, cuối cùng tạo muối nitrate cho cây.
+? Phân superphosphate được dùng phổ biến vì chứa Ca(H₂PO₄)₂ là chất
++ tan được trong nước nên cây dễ hấp thụ
+- không tan trong nước và trong đất
+- chứa nhiều đạm nhất trong các loại phân
+- làm tăng mạnh pH của đất
+> Rễ cây hấp thụ chất dinh dưỡng dưới dạng hòa tan.
 ? Bón 200 kg phân lân chứa 16% P₂O₅ cung cấp cho đất bao nhiêu P₂O₅?
 + 32 kg
 - 16 kg

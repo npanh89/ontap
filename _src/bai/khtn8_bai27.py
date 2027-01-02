@@ -34,9 +34,9 @@ Bước 3: [[Khuấy nhẹ, theo dõi nhiệt kế và joulemeter|Để yên, kh
 Bước 4: [[Khi nhiệt độ tăng đủ, tắt nguồn, ghi số jun và nhiệt độ|Rút nhiệt kế ra trước khi đọc|Nhấc dây nung ra khi đang có điện]].
 PHAN II. Xử lí số liệu
 @ sl | Hoạt động 4. Bảng kết quả
-de: Một nhóm đun 100 g nước và ghi được:<div class="tkwrap"><table class="tk"><tr><th>Độ tăng nhiệt độ (°C)</th><th>Số chỉ joulemeter (J)</th></tr><tr><td>1</td><td>420</td></tr><tr><td>2</td><td>840</td></tr><tr><td>3</td><td>1 260</td></tr><tr><td>5</td><td>2 100</td></tr></table></div>
+de: Một nhóm đun 100 g nước và ghi được:<div class="tkwrap"><table class="tk"><tr><th>Độ tăng nhiệt độ (°C)</th><th>Số chỉ joulemeter (J)</th></tr><tr><td>3</td><td>1 260</td></tr><tr><td>6</td><td>2 520</td></tr><tr><td>9</td><td>3 780</td></tr></table></div>Làm lại với 200 g nước, khi nhiệt độ tăng 3 °C, joulemeter chỉ 2 520 J.
 a) Nhiệt độ tăng gấp đôi thì năng lượng nước nhận được tăng [[gấp đôi|gấp bốn|một nửa]].
-b) Để 100 g nước nóng thêm 1 °C cần [[420|840|4 200]] J.
+b) Cùng tăng 3 °C, lượng nước nhiều hơn cần năng lượng [[lớn hơn|nhỏ hơn|như nhau]]. Để 100 g nước nóng thêm 1 °C cần 1 260 : 3 = [[420|840|4 200]] J.
 c) 1 kg nước gấp [[10|100|1 000]] lần 100 g nước.
 d) Vậy để 1 kg nước nóng thêm 1 °C cần khoảng [[4 200|420|42 000]] J.
 ghi: Ghi nhớ: năng lượng nhiệt nước nhận được tỉ lệ với khối lượng nước và với độ tăng nhiệt độ. Mỗi kilôgam nước nóng thêm 1 °C cần khoảng 4 200 J.

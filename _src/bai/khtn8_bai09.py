@@ -189,12 +189,12 @@ E Thang pH dùng để làm gì? Nêu ý nghĩa của pH đối với cơ thể 
 - 200 mL
 - 50 mL
 > n = 0,2 (mol); V = 0,2 : 0,5 = 0,4 (L).
-? Trộn 0,1 mol NaOH với 0,1 mol H₂SO₄ trong nước. Dung dịch thu được làm quỳ tím
-+ hóa đỏ
-- hóa xanh
-- không đổi màu
-- mất màu
-> 0,1 mol NaOH chỉ cần 0,05 mol H₂SO₄ để trung hòa nên acid dư.
+? Dung dịch HCl 0,1 mol/L có pH = 1, dung dịch CH₃COOH 0,1 mol/L có pH khoảng 3. Kết luận đúng là
++ dung dịch HCl có độ acid cao hơn
+- dung dịch CH₃COOH có độ acid cao hơn
+- hai dung dịch có độ acid bằng nhau
+- cả hai dung dịch là môi trường base
+> pH càng nhỏ thì độ acid càng cao.
 ? Để pH của dung dịch NaOH giảm, ta có thể
 + thêm nước cất
 - thêm NaOH rắn
@@ -219,12 +219,12 @@ E Thang pH dùng để làm gì? Nêu ý nghĩa của pH đối với cơ thể 
 - phèn chua
 - bã chanh
 > Vôi làm tăng pH của đất.
-? Dẫn khí CO₂ vào nước vôi trong, hiện tượng quan sát được là
-+ nước vôi vẩn đục trắng
-- nước vôi chuyển màu đỏ
-- có khí thoát ra
-- nước vôi đông đặc
-> Ca(OH)₂ + CO₂ → CaCO₃ + H₂O.
+? Nhỏ dung dịch HCl vào ống nghiệm chứa Mg(OH)₂ màu trắng, không tan trong nước. Hiện tượng quan sát được là
++ chất rắn tan dần, thu được dung dịch không màu
+- chất rắn chuyển sang màu đen
+- có khí thoát ra rất mạnh
+- không có hiện tượng gì
+> Mg(OH)₂ + 2HCl → MgCl₂ + 2H₂O.
 ? Một mẫu nước có pH = 5 và một mẫu có pH = 9. Trộn hai mẫu, pH của hỗn hợp
 + nằm trong khoảng từ 5 đến 9
 - chắc chắn bằng 14
@@ -253,10 +253,10 @@ S Cần bao nhiêu gam NaOH (M = 40) để trung hòa hết 300 mL dung dịch H
 S Trung hòa 50 mL dung dịch Ca(OH)₂ 0,02 mol/L cần bao nhiêu mililít dung dịch HCl 0,04 mol/L?
 = 50 | mL | 0.05*0.02*2/0.04*1000
 > n(Ca(OH)₂) = 0,001 (mol); n(HCl) = 0,002 (mol); V = 0,002 : 0,04 = 0,05 (L) = 50 (mL).
-E Cho 200 g dung dịch NaOH 8% tác dụng với 200 mL dung dịch H₂SO₄ 1,5 mol/L. Dung dịch sau phản ứng làm quỳ tím chuyển màu gì? Tính khối lượng Na₂SO₄ (M = 142).
-> m(NaOH) = 16 (g), n = 0,4 (mol); n(H₂SO₄) = 0,3 (mol).
-> 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O. 0,4 mol NaOH phản ứng với 0,2 mol H₂SO₄, acid dư 0,1 mol nên quỳ tím hóa đỏ.
-> n(Na₂SO₄) = 0,2 (mol); m = 28,4 (g).
+E Trung hòa hết 200 g dung dịch NaOH 8% (M = 40) bằng dung dịch H₂SO₄ 1 mol/L. Tính thể tích dung dịch H₂SO₄ cần dùng và khối lượng Na₂SO₄ (M = 142) thu được.
+> m(NaOH) = 200 · 8 : 100 = 16 (g); n(NaOH) = 16 : 40 = 0,4 (mol).
+> 2NaOH + H₂SO₄ → Na₂SO₄ + 2H₂O. n(H₂SO₄) = 0,2 (mol); V = 0,2 : 1 = 0,2 (L).
+> n(Na₂SO₄) = 0,2 (mol); m = 0,2 · 142 = 28,4 (g).
 E Hướng dẫn cách tự làm giấy chỉ thị từ bắp cải tím tại nhà.
 > Cắt nhỏ bắp cải tím, đun với ít nước 5–10 phút, lọc lấy nước tím.
 > Ngâm giấy lọc hoặc giấy thấm vào nước này, phơi khô trong bóng râm, cắt thành dải, cất trong lọ kín.
