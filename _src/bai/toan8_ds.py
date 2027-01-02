@@ -17,6 +17,8 @@ DS = [
  (35, "Định lí Pythagore và ứng dụng", ("📐", "Định lí Pythagore", "Tính cạnh của tam giác vuông"), ("🔄", "Định lí đảo", "Nhận biết tam giác vuông từ ba cạnh"), ("🪜", "Ứng dụng", "Thang, đường chéo, khoảng cách ngắn nhất")),
  (36, "Các trường hợp đồng dạng của hai tam giác vuông", ("📐", "Một góc nhọn bằng nhau", "Dấu hiệu dùng nhiều nhất"), ("📏", "Các cặp cạnh tỉ lệ", "Hai cạnh góc vuông, cạnh huyền – cạnh góc vuông"), ("🌳", "Ứng dụng", "Đường cao ứng với cạnh huyền, đo chiều cao")),
  (37, "Hình đồng dạng", ("🔦", "Đồng dạng phối cảnh", "Tâm phối cảnh và tỉ số đồng dạng"), ("🔍", "Phóng to, thu nhỏ", "Độ dài, chu vi, diện tích thay đổi thế nào"), ("🗺️", "Trong thực tế", "Bản đồ, bản vẽ, ảnh")),
+ (38, "Hình chóp tam giác đều", ("🔺", "Nhận biết", "Đỉnh, đường cao, trung đoạn, mặt bên"), ("🎁", "Diện tích xung quanh", "Nửa chu vi đáy nhân trung đoạn"), ("💧", "Thể tích", "Một phần ba diện tích đáy nhân chiều cao")),
+ (39, "Hình chóp tứ giác đều", ("⛺", "Nhận biết", "Đáy hình vuông, bốn mặt bên bằng nhau"), ("🏠", "Diện tích", "Xung quanh và toàn phần"), ("🧊", "Thể tích", "Chiều cao, trung đoạn và định lí Pythagore")),
 ]
 def BAI(struct, **chung):
     mau = ["rgba(139,92,246,.25)", "rgba(34,211,238,.2)", "rgba(244,114,182,.22)"]
