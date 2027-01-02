@@ -1,7 +1,7 @@
 # Bang tan so ghep nhom cho Toan 11 Bai 8, 9
 def bang(ten, dau, h, ts, ts_ten="Tần số"):
     nh = [f"$[{dau + i * h};{dau + (i + 1) * h})$" for i in range(len(ts))]
-    return ('<div class="tkwrap"><table class="tk">' + f"<tr><th>{ten}</th>" + "".join(f"<td>{x}</td>" for x in nh) + "</tr>"
+    return ('<div class="tkwrap" style="position:relative"><table class="tk">' + f"<tr><th>{ten}</th>" + "".join(f"<td>{x}</td>" for x in nh) + "</tr>"
             + f"<tr><th>{ts_ten}</th>" + "".join(f"<td>{x}</td>" for x in ts) + "</tr></table></div>")
 A = bang("Thời gian (phút)", 0, 20, [4, 8, 14, 10, 4], "Số học sinh")       # tb 51, mot 52, Q1 35, Q3 68
 B = bang("Chiều cao (cm)", 150, 5, [4, 10, 16, 8, 2], "Số học sinh")       # tb 161,75; Q1 158; Me 161,875; Q3 165

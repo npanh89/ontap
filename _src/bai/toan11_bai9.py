@@ -5,7 +5,7 @@ KEY = "toan11-bai9"
 PHIEU = [
  chon("tb", "Hoạt động 1. Số trung bình", r"Cho bảng thời gian tự học." + A + r"Mỗi nhóm được đại diện bởi trung điểm của nhóm.", r"""
   a) Giá trị đại diện của nhóm $[20;40)$ là [[30|20|40]], của nhóm $[80;100)$ là [[90|80|100]].
-  b) $\overline x=\dfrac{4\cdot10+8\cdot30+14\cdot50+10\cdot70+4\cdot90}{40}=$ [[51|50|52]] (phút).
+  b) $\overline x=\dfrac1{40}(4\cdot10+8\cdot30+14\cdot50+10\cdot70+4\cdot90)=$ [[51|50|52]] (phút).
   c) Số trung bình của mẫu ghép nhóm là giá trị [[gần đúng|chính xác]] cho số trung bình của mẫu số liệu gốc.""", phan=I),
  chon("tv", "Hoạt động 2. Trung vị và tứ phân vị", r"Vẫn với bảng trên, $n=40$. Nhóm chứa trung vị $[a_p;a_{p+1})$: $M_e=a_p+\dfrac{\dfrac n2-(m_1+\ldots+m_{p-1})}{m_p}\cdot(a_{p+1}-a_p)$.", r"""
   a) $\dfrac n2=20$. Hai nhóm đầu có tổng tần số [[12|8|26]], ba nhóm đầu có tổng tần số [[26|14|22]], nên trung vị thuộc nhóm [[[40; 60)|[20; 40)|[60; 80)]].
@@ -17,11 +17,11 @@ PHIEU = [
   b) $m_j-m_{j-1}=$ [[6|4|8]], $m_j-m_{j+1}=$ [[4|6|10]].
   c) $M_o=40+\dfrac6{6+4}\cdot20=$ [[52|50|48]] (phút)."""),
  viet("b1", "Bài 1. Tính các số đặc trưng", r"Cho bảng chiều cao của 40 học sinh." + B + r"Tính số trung bình, trung vị, mốt (làm tròn đến hàng phần trăm nếu cần).",
-      r"$\overline x=\dfrac{4\cdot152,5+10\cdot157,5+16\cdot162,5+8\cdot167,5+2\cdot172,5}{40}=161,75$ (cm).<br>$M_e=160+\dfrac{20-14}{16}\cdot5=161,875$ (cm).<br>$M_o=160+\dfrac6{6+8}\cdot5\approx162,14$ (cm).", phan=II),
+      r"$\overline x=\dfrac1{40}(4\cdot152,5+10\cdot157,5+16\cdot162,5+8\cdot167,5+2\cdot172,5)=161,75$ (cm).<br>$M_e=160+\dfrac{20-14}{16}\cdot5=161,875$ (cm).<br>$M_o=160+\dfrac6{6+8}\cdot5\approx162,14$ (cm).", phan=II),
  viet("b2", "Bài 2. Tứ phân vị", r"Với bảng chiều cao ở Bài 1, tính $Q_1$, $Q_3$ và nêu ý nghĩa.",
       r"$Q_1=155+\dfrac{10-4}{10}\cdot5=158$ (cm); $Q_3=160+\dfrac{30-14}{16}\cdot5=165$ (cm).<br>Khoảng 25% số học sinh cao dưới 158 cm và khoảng 25% số học sinh cao từ 165 cm."),
  viet("vd", "Bài 3. Giá tiền điện", r"Bảng lượng điện tiêu thụ trong một tháng của 50 hộ." + D + r"a) Trung bình mỗi hộ dùng bao nhiêu kWh?<br>b) Công ty muốn khen 25% số hộ dùng ít điện nhất. Nên lấy mốc khoảng bao nhiêu kWh?",
-      r"a) $\overline x=\dfrac{6\cdot75+12\cdot125+20\cdot175+8\cdot225+4\cdot275}{50}=167$ (kWh).<br>b) Mốc là $Q_1=100+\dfrac{12,5-6}{12}\cdot50\approx127$ (kWh).", phan=III),
+      r"a) $\overline x=\dfrac1{50}(6\cdot75+12\cdot125+20\cdot175+8\cdot225+4\cdot275)=167$ (kWh).<br>b) Mốc là $Q_1=100+\dfrac{12,5-6}{12}\cdot50\approx127$ (kWh).", phan=III),
 ]
 BAI_TAP = [
  bo(KEY, "cb", "Bài tập cơ bản", "Cơ bản", 40, mc=[
@@ -45,7 +45,7 @@ BAI_TAP = [
   S(r"Với bảng thời gian tự học sau, tứ phân vị thứ ba là bao nhiêu phút?" + A, 68, r"$60+\dfrac{30-26}{10}\cdot20$.", "phút"),
   S(r"Với bảng chiều cao sau, tứ phân vị thứ nhất là bao nhiêu?" + B, 158, r"$155+\dfrac{10-4}{10}\cdot5$.", "cm"),
  ], es=[
-  E(r"Cho bảng khối lượng của 40 quả xoài." + bang("Khối lượng (g)", 250, 50, [5, 9, 14, 8, 4], "Số quả") + r"Tính số trung bình, trung vị và mốt (làm tròn đến hàng phần mười).", r"$\overline x=\dfrac{5\cdot275+9\cdot325+14\cdot375+8\cdot425+4\cdot475}{40}=371,25\approx371,3$ (g).<br>$M_e=350+\dfrac{20-14}{14}\cdot50\approx371,4$ (g).<br>$M_o=350+\dfrac5{5+6}\cdot50\approx372,7$ (g)."),
+  E(r"Cho bảng khối lượng của 40 quả xoài." + bang("Khối lượng (g)", 250, 50, [5, 9, 14, 8, 4], "Số quả") + r"Tính số trung bình, trung vị và mốt (làm tròn đến hàng phần mười).", r"$\overline x=\dfrac1{40}(5\cdot275+9\cdot325+14\cdot375+8\cdot425+4\cdot475)=371,25\approx371,3$ (g).<br>$M_e=350+\dfrac{20-14}{14}\cdot50\approx371,4$ (g).<br>$M_o=350+\dfrac5{5+6}\cdot50\approx372,7$ (g)."),
   E(r"Với bảng ở câu trên, tính $Q_1$ và $Q_3$." + bang("Khối lượng (g)", 250, 50, [5, 9, 14, 8, 4], "Số quả"), r"$Q_1=300+\dfrac{10-5}9\cdot50\approx327,8$ (g).<br>$Q_3=400+\dfrac{30-28}8\cdot50=412,5$ (g)."),
  ]),
  bo(KEY, "lt", "Bài tập luyện thêm", "Vừa", 45, mc=[
@@ -65,7 +65,7 @@ BAI_TAP = [
   S(r"Với bảng sau, mốt bằng bao nhiêu (làm tròn đến hàng phần mười)?" + bang("Thời gian (phút)", 5, 5, [3, 9, 15, 11, 2], "Số khách"), 18.0, r"$15+\dfrac6{6+4}\cdot5$.", "phút"),
   S(r"Với bảng sau, số trung bình bằng bao nhiêu phút?" + bang("Thời gian (phút)", 5, 5, [3, 9, 15, 11, 2], "Số khách"), 17.5, r"Bảng có tổng lệch: $17,5+5\cdot\dfrac{-6-9+11+4}{40}=17,5$.", "phút"),
  ], es=[
-  E(r"Lương tháng (triệu đồng) của nhân viên một công ty." + bang("Lương", 5, 5, [20, 15, 8, 4, 3], "Số nhân viên") + r"a) Tính số trung bình và trung vị.<br>b) Số nào phản ánh tốt hơn mức lương của đa số nhân viên? Vì sao?", r"a) $\overline x=\dfrac{20\cdot7,5+15\cdot12,5+8\cdot17,5+4\cdot22,5+3\cdot27,5}{50}=13$.<br>$M_e=10+\dfrac{25-20}{15}\cdot5\approx11,67$.<br>b) Trung vị, vì số trung bình bị kéo lên bởi một số ít người lương cao."),
+  E(r"Lương tháng (triệu đồng) của nhân viên một công ty." + bang("Lương", 5, 5, [20, 15, 8, 4, 3], "Số nhân viên") + r"a) Tính số trung bình và trung vị.<br>b) Số nào phản ánh tốt hơn mức lương của đa số nhân viên? Vì sao?", r"a) $\overline x=\dfrac1{50}(20\cdot7,5+15\cdot12,5+8\cdot17,5+4\cdot22,5+3\cdot27,5)=13$.<br>$M_e=10+\dfrac{25-20}{15}\cdot5\approx11,67$.<br>b) Trung vị, vì số trung bình bị kéo lên bởi một số ít người lương cao."),
   E(r"Với bảng lương ở trên, 25% nhân viên có lương cao nhất nhận từ khoảng bao nhiêu triệu đồng?" + bang("Lương", 5, 5, [20, 15, 8, 4, 3], "Số nhân viên"), r"$Q_3=15+\dfrac{37,5-35}8\cdot5\approx16,56$.<br>Khoảng từ 16,6 triệu đồng trở lên."),
  ]),
  bo(KEY, "vd", "Bài tập vận dụng", "Nâng cao", 40, mc=[

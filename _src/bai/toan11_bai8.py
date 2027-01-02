@@ -2,7 +2,7 @@
 from t11 import *
 from tk11 import bang, A, B, D, V
 KEY = "toan11-bai8"
-DL = r"$12;25;31;18;22;35;28;16;24;39;21;27;33;19;26;14;23;29;37;20$"
+DL = r"12; 25; 31; 18; 22; 35; 28; 16; 24; 39; 21; 27; 33; 19; 26; 14; 23; 29; 37; 20"
 PHIEU = [
  chon("dn", "Hoạt động 1. Mẫu số liệu ghép nhóm", r"Khảo sát thời gian tự học mỗi ngày của các học sinh một lớp, ta được bảng sau." + A, r"""
   a) Mẫu số liệu được chia thành [[5|4|40]] nhóm, cỡ mẫu là [[40|5|100]].
@@ -21,7 +21,7 @@ PHIEU = [
   Số anh chị em của 30 học sinh => [[không cần ghép nhóm|nên ghép nhóm]]
   a) Từ bảng ghép nhóm, ta [[không biết|biết]] chính xác từng giá trị trong mỗi nhóm.
   b) Khi ghép nhóm, người ta thường chia thành các nhóm có độ dài [[bằng nhau|khác nhau]], các nhóm [[không giao nhau|có thể chồng lên nhau]]."""),
- viet("b1", "Bài 1. Lập bảng tần số ghép nhóm", r"Điểm kiểm tra (thang 100) của 24 học sinh:<br>$45;62;78;55;81;67;73;90;58;64;71;85;49;76;69;53;88;74;60;66;79;95;57;70$.<br>Lập bảng tần số ghép nhóm với các nhóm $[40;50)$, $[50;60)$, …, $[90;100)$. Nhóm nào có nhiều học sinh nhất?",
+ viet("b1", "Bài 1. Lập bảng tần số ghép nhóm", r"Điểm kiểm tra (thang 100) của 24 học sinh:<br>45; 62; 78; 55; 81; 67; 73; 90; 58; 64; 71; 85; 49; 76; 69; 53; 88; 74; 60; 66; 79; 95; 57; 70.<br>Lập bảng tần số ghép nhóm với các nhóm $[40;50)$, $[50;60)$, …, $[90;100)$. Nhóm nào có nhiều học sinh nhất?",
       r"$[40;50)$: 2; $[50;60)$: 4; $[60;70)$: 6; $[70;80)$: 7; $[80;90)$: 3; $[90;100)$: 2. Tổng 24.<br>Nhóm $[70;80)$ có nhiều học sinh nhất.", phan=II),
  viet("b2", "Bài 2. Đọc bảng ghép nhóm", r"Cho bảng tốc độ của 100 xe trên một đoạn đường." + V + r"a) Có bao nhiêu xe chạy từ 60 km/h trở lên?<br>b) Đường giới hạn tốc độ dưới 80 km/h. Bao nhiêu phần trăm số xe vi phạm?",
       r"a) $35+25+10=70$ (xe).<br>b) Có 10 xe từ 80 km/h trở lên, chiếm 10%."),
@@ -44,11 +44,11 @@ BAI_TAP = [
   F(r"Cho bảng thời gian tự học của các học sinh." + A, (r"Có 12 học sinh tự học dưới 40 phút.", 1, r"$4+8$."), (r"Nhóm $[60;80)$ có tần số 14.", 0, r"Tần số 10."), (r"Chắc chắn có học sinh tự học đúng 50 phút.", 0, r"Bảng ghép nhóm không cho biết từng giá trị."), (r"$35\%$ số học sinh tự học từ 40 đến dưới 60 phút.", 1, r"$\dfrac{14}{40}$.")),
   F(r"Xét mẫu số liệu ghép nhóm nói chung.", (r"Tổng tần số các nhóm bằng cỡ mẫu.", 1, r"Mỗi số liệu thuộc đúng một nhóm."), (r"Các nhóm có thể chồng lên nhau.", 0, r"Các nhóm không giao nhau."), (r"Ghép nhóm làm mất một phần thông tin.", 1, r"Không còn biết chính xác từng giá trị."), (r"Có nhiều cách ghép nhóm cho cùng một mẫu số liệu.", 1, r"Tùy cách chọn đầu mút và độ dài.")),
  ], sa=[
-  S(r"Cân nặng (kg) của 12 học sinh: $48;52;55;61;47;58;50;63;54;59;49;56$. Tần số của nhóm $[50;55)$ là bao nhiêu?", 3, r"$52;50;54$."),
+  S(r"Cân nặng (kg) của 12 học sinh: 48; 52; 55; 61; 47; 58; 50; 63; 54; 59; 49; 56. Tần số của nhóm $[50;55)$ là bao nhiêu?", 3, r"$52;50;54$."),
   S(r"Một mẫu cỡ 60 được chia 4 nhóm có tần số $12;x;21;9$. Tìm $x$.", 18, r"$60-42$."),
   S(r"Trong bảng tốc độ sau, bao nhiêu phần trăm số xe chạy dưới 60 km/h?" + V, 30, r"$\dfrac{10+20}{100}$.", "%"),
  ], es=[
-  E(r"Thời gian (giây) chạy 100 m của 20 học sinh:<br>$13,2;14,5;15,1;14,8;13,9;16,2;15,6;14,1;15,0;13,5$<br>$14,9;15,8;16,7;14,3;15,3;14,0;13,8;15,5;16,0;14,6$.<br>Lập bảng tần số ghép nhóm với bốn nhóm $[13;14)$, $[14;15)$, $[15;16)$, $[16;17)$.", r"$[13;14)$: 4 $(13,2;13,9;13,5;13,8)$.<br>$[14;15)$: 7 $(14,5;14,8;14,1;14,9;14,3;14,0;14,6)$.<br>$[15;16)$: 6 $(15,1;15,6;15,0;15,8;15,3;15,5)$.<br>$[16;17)$: 3 $(16,2;16,7;16,0)$."),
+  E(r"Thời gian (giây) chạy 100 m của 20 học sinh:<br>13,2; 14,5; 15,1; 14,8; 13,9; 16,2; 15,6; 14,1; 15,0; 13,5<br>14,9; 15,8; 16,7; 14,3; 15,3; 14,0; 13,8; 15,5; 16,0; 14,6.<br>Lập bảng tần số ghép nhóm với bốn nhóm $[13;14)$, $[14;15)$, $[15;16)$, $[16;17)$.", r"$[13;14)$: 4 $(13,2;13,9;13,5;13,8)$.<br>$[14;15)$: 7 $(14,5;14,8;14,1;14,9;14,3;14,0;14,6)$.<br>$[15;16)$: 6 $(15,1;15,6;15,0;15,8;15,3;15,5)$.<br>$[16;17)$: 3 $(16,2;16,7;16,0)$."),
   E(r"Dùng bảng chiều cao sau, hãy tính tỉ lệ phần trăm học sinh ở mỗi nhóm." + B, r"$10\%;25\%;40\%;20\%;5\%$."),
  ]),
  bo(KEY, "lt", "Bài tập luyện thêm", "Vừa", 35, mc=[
@@ -58,7 +58,7 @@ BAI_TAP = [
   C(r"Một bảng ghép nhóm có các nhóm độ dài bằng nhau, nhóm đầu $[5;12)$. Nhóm thứ tư là", "$[26;33)$", ["$[19;26)$", "$[33;40)$", "$[25;32)$"], r"$5+3\cdot7=26$."),
   C(r"Số sản phẩm đạt yêu cầu khi đường kính từ 9,8 mm đến dưới 10,2 mm. Các nhóm $[9,6;9,8)$, $[9,8;10)$, $[10;10,2)$, $[10,2;10,4)$ có tần số $5;42;46;7$. Tỉ lệ đạt là", r"$88\%$", [r"$46\%$", r"$95\%$", r"$93\%$"], r"$\dfrac{88}{100}$."),
   C(r"Một bảng ghép nhóm có cỡ mẫu 80, nhóm $[30;40)$ chiếm 15%. Tần số của nhóm đó là", "$12$", ["$15$", "$10$", "$24$"], r"$80\cdot0,15$."),
-  C(r"Mẫu số liệu: $3;8;12;15;19;22;24;24;27;30$. Chia nhóm độ dài 10 từ $[0;10)$. Tần số nhóm $[20;30)$ là", "$4$", ["$5$", "$3$", "$2$"], r"$22;24;24;27$; số 30 thuộc nhóm sau."),
+  C(r"Mẫu số liệu: 3; 8; 12; 15; 19; 22; 24; 24; 27; 30. Chia nhóm độ dài 10 từ $[0;10)$. Tần số nhóm $[20;30)$ là", "$4$", ["$5$", "$3$", "$2$"], r"$22;24;24;27$; số 30 thuộc nhóm sau."),
   C(r"Khẳng định nào đúng khi tăng số nhóm (giảm độ dài nhóm)?", "Bảng giữ được nhiều thông tin chi tiết hơn", ["Cỡ mẫu tăng lên", "Tổng tần số giảm đi", "Bảng luôn dễ đọc hơn"], r"Nhóm càng ngắn càng gần với số liệu gốc."),
  ], tf=[
   F(r"Độ tuổi (tính theo số nguyên) của khách hàng được chia thành các nhóm 20–29, 30–39, 40–49, 50–59 với tần số $15;24;16;5$.", (r"Cỡ mẫu là 60.", 1, r"$15+24+16+5$."), (r"Hiệu chỉnh nhóm 30–39 được $[29,5;39,5)$.", 1, r"Lấy chính giữa 29 và 30; 39 và 40."), (r"Độ dài các nhóm sau hiệu chỉnh là 9.", 0, r"$39,5-29,5=10$."), (r"Khách dưới 40 tuổi chiếm 65%.", 1, r"$\dfrac{39}{60}$.")),
@@ -68,7 +68,7 @@ BAI_TAP = [
   S(r"Một mẫu cỡ 50 chia 5 nhóm có tần số $a;2a;15;a+3;4$. Tìm $a$.", 7, r"$4a+22=50$."),
   S(r"Trong bảng sau, có bao nhiêu phần trăm số hộ dùng dưới 150 kWh?" + D, 36, r"$\dfrac{6+12}{50}$.", "%"),
  ], es=[
-  E(r"Số cuộc gọi mỗi ngày của một tổng đài trong 20 ngày: $35;42;51;47;38;60;55;49;44;53;58;41;46;50;62;39;48;57;45;52$.<br>a) Chia thành 5 nhóm độ dài 6, nhóm đầu $[34;40)$.<br>b) Nhận xét.", r"a) $[34;40)$: 3; $[40;46)$: 4; $[46;52)$: 6; $[52;58)$: 4; $[58;64)$: 3.<br>b) Nhiều ngày có từ 46 đến dưới 52 cuộc gọi nhất (6 ngày, 30%); số ngày giảm dần về hai phía."),
+  E(r"Số cuộc gọi mỗi ngày của một tổng đài trong 20 ngày: 35; 42; 51; 47; 38; 60; 55; 49; 44; 53; 58; 41; 46; 50; 62; 39; 48; 57; 45; 52.<br>a) Chia thành 5 nhóm độ dài 6, nhóm đầu $[34;40)$.<br>b) Nhận xét.", r"a) $[34;40)$: 3; $[40;46)$: 4; $[46;52)$: 6; $[52;58)$: 4; $[58;64)$: 3.<br>b) Nhiều ngày có từ 46 đến dưới 52 cuộc gọi nhất (6 ngày, 30%); số ngày giảm dần về hai phía."),
   E(r"Bảng sau ghi số lượt khách theo tuổi.<br>" + bang("Tuổi", 10, 10, [12, 30, 25, 13], "Số khách") + r"Rạp giảm giá cho khách dưới 20 tuổi và khách từ 40 tuổi trở lên. Bao nhiêu phần trăm số khách được giảm giá?", r"$\dfrac{12+13}{80}=31,25\%$."),
  ]),
  bo(KEY, "vd", "Bài tập vận dụng", "Nâng cao", 35, mc=[
@@ -81,7 +81,7 @@ BAI_TAP = [
   S(r"Một cuộc thi có 120 thí sinh, điểm được chia thành 4 nhóm. Tỉ lệ ba nhóm đầu là 15%, 30%, 35%. Nhóm cuối có bao nhiêu thí sinh?", 24, r"$120\cdot20\%$.", "thí sinh"),
   S(r"Một mẫu số liệu gồm các số nguyên từ 50 đến 99, mỗi số xuất hiện đúng một lần, chia nhóm độ dài 8 bắt đầu từ 50. Nhóm cuối cùng có tần số bao nhiêu?", 2, r"Nhóm cuối $[98;106)$ chứa 98 và 99."),
  ], es=[
-  E(r"Hai bạn cùng ghép nhóm mẫu số liệu: $21;22;24;25;25;26;29;30;31;33;34;38$. Bạn An chia $[20;30)$, $[30;40)$; bạn Bình chia $[20;25)$, $[25;30)$, $[30;35)$, $[35;40)$.<br>a) Lập bảng của mỗi bạn.<br>b) Bảng của bạn nào cho nhiều thông tin hơn?", r"a) An: $7;5$. Bình: $3;4;4;1$.<br>b) Bảng của Bình chi tiết hơn: thấy được chỉ có 1 số liệu từ 35 trở lên. Bảng của An gọn hơn nhưng mất nhiều thông tin hơn."),
-  E(r"Một nhà máy đo đường kính của 200 trục (mm). Trục đạt chuẩn khi đường kính thuộc $[24,9;25,1)$." + '<div class="tkwrap"><table class="tk"><tr><th>Đường kính</th><td>$[24,8;24,9)$</td><td>$[24,9;25)$</td><td>$[25;25,1)$</td><td>$[25,1;25,2)$</td></tr><tr><th>Số trục</th><td>9</td><td>88</td><td>94</td><td>9</td></tr></table></div>' + r"a) Tính tỉ lệ trục đạt chuẩn.<br>b) Nhà máy đặt mục tiêu tỉ lệ đạt chuẩn từ 95%. Cần thêm ít nhất bao nhiêu trục đạt chuẩn trong 200 trục này?", r"a) $\dfrac{88+94}{200}=91\%$.<br>b) $95\%\cdot200=190$ nên cần thêm $190-182=8$ trục."),
+  E(r"Hai bạn cùng ghép nhóm mẫu số liệu: 21; 22; 24; 25; 25; 26; 29; 30; 31; 33; 34; 38. Bạn An chia $[20;30)$, $[30;40)$; bạn Bình chia $[20;25)$, $[25;30)$, $[30;35)$, $[35;40)$.<br>a) Lập bảng của mỗi bạn.<br>b) Bảng của bạn nào cho nhiều thông tin hơn?", r"a) An: $7;5$. Bình: $3;4;4;1$.<br>b) Bảng của Bình chi tiết hơn: thấy được chỉ có 1 số liệu từ 35 trở lên. Bảng của An gọn hơn nhưng mất nhiều thông tin hơn."),
+  E(r"Một nhà máy đo đường kính của 200 trục (mm). Trục đạt chuẩn khi đường kính thuộc $[24,9;25,1)$." + '<div class="tkwrap" style="position:relative"><table class="tk"><tr><th>Đường kính</th><td>$[24,8;24,9)$</td><td>$[24,9;25)$</td><td>$[25;25,1)$</td><td>$[25,1;25,2)$</td></tr><tr><th>Số trục</th><td>9</td><td>88</td><td>94</td><td>9</td></tr></table></div>' + r"a) Tính tỉ lệ trục đạt chuẩn.<br>b) Nhà máy đặt mục tiêu tỉ lệ đạt chuẩn từ 95%. Cần thêm ít nhất bao nhiêu trục đạt chuẩn trong 200 trục này?", r"a) $\dfrac{88+94}{200}=91\%$.<br>b) $95\%\cdot200=190$ nên cần thêm $190-182=8$ trục."),
  ]),
 ]
