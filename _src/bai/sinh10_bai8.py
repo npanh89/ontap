@@ -21,13 +21,14 @@ B = bai("sinh10", 8, "Tế bào nhân thực", "🏭", """
 * Số 6 :: Màng sinh chất
 * Số 7 :: Trung thể
 @ Hoạt động 3. Ghép bào quan với chức năng
-% Nhân | Ti thể | Lục lạp | Ribosome | Lưới nội chất hạt | Lưới nội chất trơn | Bộ máy Golgi | Lysosome
+% Nhân | Ti thể | Lục lạp | Ribosome | Lưới nội chất hạt | Lưới nội chất trơn | Peroxisome | Bộ máy Golgi | Lysosome
 * Chứa DNA, điều khiển mọi hoạt động của tế bào :: Nhân
 * Hô hấp tế bào, tạo phần lớn ATP :: Ti thể
 * Quang hợp :: Lục lạp
 * Nơi tổng hợp protein, không có màng bao bọc :: Ribosome
 * Tổng hợp protein tiết ra ngoài và protein của màng :: Lưới nội chất hạt
 * Tổng hợp lipid, chuyển hóa đường, khử độc :: Lưới nội chất trơn
+* Phân giải `H2O2`, chất độc, chuyển hóa lipid :: Peroxisome
 * Biến đổi, đóng gói, phân phối sản phẩm :: Bộ máy Golgi
 * Phân hủy chất, bào quan già nhờ enzyme thủy phân :: Lysosome
 @ Hoạt động 4. Màng sinh chất theo mô hình khảm động
@@ -44,6 +45,11 @@ B = bai("sinh10", 8, "Tế bào nhân thực", "🏭", """
 * Cellulose ở thực vật, chitin ở nấm :: Thành tế bào
 * Collagen, proteoglycan: liên kết các tế bào động vật thành mô :: Chất nền ngoại bào
 * Chứa nước, ion, sắc tố ở tế bào thực vật :: Không bào trung tâm
+@ Hoạt động 6. Các tế bào kết nối với nhau
+% Mối nối kín | Mối nối hở | Cầu sinh chất
+* Các tế bào động vật ép sát nhau, chất không lọt qua khe giữa chúng :: Mối nối kín
+* Kênh nhỏ cho ion, phân tử nhỏ đi qua giữa hai tế bào động vật :: Mối nối hở
+* Kênh xuyên qua thành, nối tế bào chất của hai tế bào thực vật :: Cầu sinh chất
 @@ II. Luyện tập
 @ Bài 1. Tế bào thực vật hay tế bào động vật?
 % Chỉ có ở tế bào thực vật | Chỉ có ở tế bào động vật | Có ở cả hai
@@ -256,6 +262,20 @@ Ví tế bào như một nhà máy. Hãy tìm bộ phận tương ứng với: b
 > 5 000 · 20% = 1 000; 1 000 : 1 600 = 0,625 ≈ 0,6.
 ?so Ảnh chụp một lục lạp dài 30 mm ở độ phóng đại 6 000 lần. Chiều dài thật của lục lạp là bao nhiêu µm? | 5 | µm
 > 30 mm = 30 000 µm; 30 000 : 6 000 = 5 µm.
+? Ti thể và lục lạp mới trong tế bào được tạo ra bằng cách
+= phân đôi từ ti thể, lục lạp có trước
+- bộ máy Golgi đóng gói tạo thành
+- lưới nội chất trơn tách ra
+- tổng hợp trực tiếp từ amino acid trong nhân
+> Chúng có DNA và ribosome riêng nên tự nhân đôi được.
+? Các tế bào lót mặt trong ruột liên kết bằng mối nối kín. Ý nghĩa là
+= các chất phải đi qua tế bào, không lọt qua khe giữa các tế bào
+- các tế bào trao đổi ion nhanh với nhau
+- các tế bào dễ tách rời để di chuyển
+- các tế bào có chung một nhân
+> Nhờ đó ruột kiểm soát được chất đi vào máu.
+?tl Nếu bộ khung xương tế bào bị hỏng, tế bào động vật sẽ bị ảnh hưởng như thế nào?
+> Tế bào không giữ được hình dạng, bào quan không được neo giữ đúng vị trí; túi vận chuyển, bào quan không di chuyển được; tế bào khó vận động, không hình thành thoi phân bào nên không phân chia bình thường.
 ?tl Trình bày sự phối hợp giữa nhân, ribosome, lưới nội chất hạt, Golgi, màng sinh chất khi tế bào tiết kháng thể.
 > Gene kháng thể trong nhân phiên mã tạo mRNA; mRNA qua lỗ nhân ra tế bào chất, đến ribosome trên lưới nội chất hạt để tổng hợp chuỗi polypeptide; protein vào lòng lưới, cuộn gập; túi vận chuyển đưa sang Golgi để gắn thêm đường, đóng gói; túi tiết di chuyển trên khung xương tế bào đến màng, hòa nhập và giải phóng kháng thể ra ngoài. Ti thể cung cấp ATP.
 ?tl Vì sao hồng cầu người trưởng thành không có nhân và ti thể? Điều này có lợi và bất lợi gì?

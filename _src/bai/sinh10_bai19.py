@@ -239,6 +239,12 @@ Kể tên ít nhất ba sản phẩm nuôi cấy mô ở Việt Nam và nêu l�
 - mọi loại tế bào của cơ thể
 - chỉ duy nhất tế bào hồng cầu
 > Tế bào gốc tạo máu là tế bào gốc trưởng thành đa tiềm năng.
+? Các con lợn Ỉ được tạo ra từ tế bào mô tai của lợn cho nhân giống hệt nhau về kiểu hình. Đây là thành tựu của
+= nhân bản vô tính động vật
+- nuôi cấy hạt phấn
+- dung hợp tế bào trần
+- lai hữu tính
+> Nhân của tế bào sinh dưỡng được chuyển vào trứng đã bỏ nhân, tạo phôi rồi cấy vào lợn mẹ mang thai hộ.
 ?ds Từ một cây dứa quý có kiểu gene dị hợp, người ta tạo 10 000 cây con bằng nuôi cấy mô.
 + Các cây con có kiểu gene giống nhau. > Cùng sinh ra từ nguyên phân.
 - Các cây con là dòng thuần. > Cây mẹ dị hợp nên cây con cũng dị hợp.

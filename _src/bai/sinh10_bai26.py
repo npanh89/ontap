@@ -165,6 +165,12 @@ Viết nội dung tờ rơi phòng chống một bệnh do virus (tên bệnh, n
 - "Virus Dengue lây qua không khí khi hắt hơi."
 - "Virus Dengue không lây dưới bất kì hình thức nào."
 > Sốt xuất huyết không lây qua tiếp xúc thông thường.
+? Bệnh nào sau đây do virus gây ra và đã có vaccine phòng?
+= Ung thư cổ tử cung do HPV
+- Lao phổi
+- Tả
+- Sốt rét
+> Lao, tả do vi khuẩn; sốt rét do kí sinh trùng.
 ?ds Số ca sốt xuất huyết ở một phường trong 6 tháng (số liệu giả định).{{bang("Tháng | 4 | 5 | 6 | 7 | 8 | 9;;Số ca | 5 | 8 | 20 | 45 | 40 | 30")}}
 + Tháng 7 có số ca cao nhất. > 45 ca.
 + Từ tháng 5 đến tháng 6 số ca tăng 2,5 lần. > 20 : 8 = 2,5.

@@ -15,7 +15,7 @@ B = bai("sinh10", 13, "Khái quát về chuyển hóa vật chất và năng lư
 ! dạng năng lượng được tích lũy và sử dụng chủ yếu cho hoạt động sống là hóa năng.
 @ Hoạt động 2. ATP
 : a) Một phân tử ATP gồm: [[adenine|thymine|uracil]], đường [[ribose|deoxyribose|glucose]] và [[ba|hai|một]] gốc phosphate.
-: b) Khi liên kết giữa các gốc phosphate ngoài cùng bị phá vỡ, năng lượng được [[giải phóng|tích lũy]] và tạo ra [[ADP và `P_i`|glucose|nucleic acid]].
+: b) Khi liên kết giữa các gốc phosphate ngoài cùng bị phá vỡ, năng lượng được [[giải phóng|tích lũy]] và tạo ra [[ADP và phosphate|glucose|nucleic acid]].
 : c) ATP được tạo ra và sử dụng [[liên tục|một lần duy nhất]] trong tế bào.
 % Tổng hợp chất | Vận chuyển chủ động | Sinh công cơ học
 * Tạo protein từ amino acid :: Tổng hợp chất

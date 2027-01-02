@@ -245,6 +245,12 @@ Nêu cơ sở khoa học của bệnh ung thư và bốn việc em cùng gia đ�
 - 41,0%
 - 4,5%
 > Kì trung gian 21 giờ trên tổng 22 giờ: 21 : 22 ≈ 95,5%.
+? Các loại ung thư có số ca mắc nhiều ở Việt Nam gồm
+= ung thư gan, phổi, vú, dạ dày, đại trực tràng
+- ung thư tim, lách, cơ, tóc, móng
+- cúm, sởi, thủy đậu, quai bị, dại
+- bướu cổ, còi xương, quáng gà, thiếu máu
+> Theo thống kê ung thư thế giới (GLOBOCAN) những năm gần đây; thứ tự thay đổi theo năm.
 ?ds Một tế bào của loài có 2n = 14 nguyên phân liên tiếp 5 lần.
 + Số tế bào con tạo thành là 32. > 2⁵ = 32.
 + Tổng số NST đơn trong các tế bào con là 448. > 32 · 14 = 448.

@@ -153,7 +153,7 @@ Penicillin ức chế tổng hợp peptidoglycan. Vì sao thuốc diệt đượ
 ?tl Nêu các thành phần cấu tạo của tế bào nhân sơ và chức năng của từng thành phần.
 > Màng sinh chất: trao đổi chất có chọn lọc, nơi hô hấp ở vi khuẩn hiếu khí. Tế bào chất: nơi diễn ra phản ứng chuyển hóa, có ribosome tổng hợp protein, hạt dự trữ. Vùng nhân: DNA vòng mang thông tin di truyền. Ngoài ra thường có thành tế bào (bảo vệ, giữ hình dạng), vỏ nhầy, lông, roi, plasmid.
 ?tl Lập bảng so sánh thành tế bào vi khuẩn Gram dương và Gram âm.
-> Gram dương: peptidoglycan dày, có teichoic acid, không có màng ngoài, nhuộm tím. Gram âm: peptidoglycan mỏng, có màng ngoài chứa lipopolysaccharide, nhuộm đỏ, thường kháng penicillin tốt hơn.
+> Gram dương: peptidoglycan dày, không có màng ngoài, nhuộm tím. Gram âm: peptidoglycan mỏng, có màng ngoài chứa lipopolysaccharide, nhuộm đỏ.
 # lt | Luyện tập tổng hợp | Trung bình | 30
 ? Loại bỏ thành tế bào của vi khuẩn hình que rồi đặt vào dung dịch đẳng trương, tế bào sẽ có dạng
 = hình cầu
@@ -167,8 +167,8 @@ Penicillin ức chế tổng hợp peptidoglycan. Vì sao thuốc diệt đượ
 - tế bào nhân sơ có nhiều bào quan
 - thành tế bào làm tăng thể tích
 > Chia nhỏ làm tăng tổng diện tích bề mặt.
-? Một số kháng sinh ức chế ribosome 70S. Thuốc ít ảnh hưởng tới quá trình tổng hợp protein ở tế bào chất của người vì
-= ribosome ở tế bào chất của người là loại 80S
+? Ribosome của vi khuẩn là loại 70S, ribosome trong tế bào chất của người là loại 80S. Một số kháng sinh ức chế ribosome 70S. Thuốc ít ảnh hưởng tới quá trình tổng hợp protein ở tế bào chất của người vì
+= ribosome trong tế bào chất của người khác loại với ribosome vi khuẩn
 - tế bào người không có ribosome
 - tế bào người có thành tế bào bảo vệ
 - thuốc không đi vào được máu người
@@ -212,7 +212,7 @@ Penicillin ức chế tổng hợp peptidoglycan. Vì sao thuốc diệt đượ
 ?so Quan sát vi khuẩn dài 2 µm ở độ phóng đại 1 000 lần. Ảnh dài bao nhiêu mm? | 2 | mm
 > 2 µm · 1 000 = 2 000 µm = 2 mm.
 ?so Tế bào vi khuẩn phân chia 20 phút một lần. Từ 1 tế bào, sau 3 giờ có bao nhiêu tế bào (điều kiện tối ưu)? | 512 | tế bào
-> 180 : 20 = 9 lần; `2^9` = 512.
+> 180 : 20 = 9 lần; 2⁹ = 512.
 ?tl Vì sao cùng có DNA làm vật chất di truyền nhưng vi khuẩn phân chia 20 phút một lần, tế bào người cần khoảng 24 giờ?
 > Vi khuẩn nhỏ, S/V lớn, trao đổi chất và tổng hợp nhanh; chỉ có một phân tử DNA vòng nhỏ nên nhân đôi nhanh; cấu tạo đơn giản, không phải nhân đôi bào quan, không có nguyên phân phức tạp. Tế bào người lớn, nhiều DNA, nhiều bào quan, chu kì được kiểm soát qua nhiều điểm.
 ?tl Vì sao không nên tự ý mua kháng sinh khi chưa biết loại vi khuẩn gây bệnh?
@@ -237,6 +237,6 @@ Penicillin ức chế tổng hợp peptidoglycan. Vì sao thuốc diệt đượ
 - Môi trường (1) không có ý nghĩa gì. > Là đối chứng, chứng tỏ vi khuẩn sống khỏe.
 ?so Một khối lập phương cạnh 6 µm được chia thành các khối nhỏ cạnh 2 µm. Tổng diện tích bề mặt tăng bao nhiêu lần? | 3 | lần
 > Ban đầu 6 · 36 = 216; có 27 khối, mỗi khối 6 · 4 = 24, tổng 648; 648 : 216 = 3.
-?tl Thuyết nội cộng sinh cho rằng ti thể có nguồn gốc từ vi khuẩn hiếu khí. Nêu ba bằng chứng dựa vào cấu tạo tế bào nhân sơ.
-> (1) Ti thể có DNA dạng vòng, mạch kép như vi khuẩn. (2) Ti thể có ribosome loại 70S. (3) Ti thể tự nhân đôi theo kiểu giống phân đôi; có hai lớp màng, màng trong chứa chuỗi truyền electron như màng sinh chất vi khuẩn.
+?tl Vì sao trong kĩ thuật chuyển gene, người ta thường gắn gene vào plasmid mà không gắn vào DNA vùng nhân?
+> Plasmid là DNA vòng nhỏ, dễ tách ra khỏi tế bào, dễ gắn thêm gene và dễ đưa trở lại tế bào. Plasmid nhân đôi độc lập với DNA vùng nhân, tạo nhiều bản sao nên gene được nhân lên nhiều. Plasmid không bắt buộc với sự sống của vi khuẩn nên thay đổi ít gây hại cho tế bào.
 """)

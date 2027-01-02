@@ -20,20 +20,25 @@ B = bai("sinh10", 5, "Các phân tử sinh học", "🍚", """
 * Tinh bột, glycogen, cellulose, chitin :: Đường đa
 : a) Đường đa dự trữ năng lượng ở thực vật là [[tinh bột|glycogen|cellulose]], ở động vật là [[glycogen|tinh bột|chitin]].
 : b) Đường đa cấu tạo thành tế bào thực vật là [[cellulose|tinh bột|glycogen]], thành tế bào nấm là [[chitin|cellulose|tinh bột]].
-@ Hoạt động 3. Các loại lipid
+@ Hoạt động 3. Nguồn thực phẩm
+% Nhiều carbohydrate | Nhiều lipid | Nhiều protein
+* Gạo, khoai, mía :: Nhiều carbohydrate
+* Dầu thực vật, mỡ, bơ, hạt lạc :: Nhiều lipid
+* Thịt nạc, cá, trứng, đậu :: Nhiều protein
+@ Hoạt động 4. Các loại lipid
 % Dầu, mỡ | Phospholipid | Steroid
 * 1 glycerol liên kết với 3 acid béo, dự trữ năng lượng :: Dầu, mỡ
 * 1 glycerol, 2 acid béo và 1 nhóm phosphate, cấu tạo màng tế bào :: Phospholipid
 * Cholesterol, estrogen, testosterone :: Steroid
 ! phospholipid có một đầu ưa nước và hai đuôi kị nước nên gọi là phân tử lưỡng cực.
-@ Hoạt động 4. Bốn bậc cấu trúc của protein
+@ Hoạt động 5. Bốn bậc cấu trúc của protein
 % Bậc 1 | Bậc 2 | Bậc 3 | Bậc 4
 * Trình tự các amino acid trong chuỗi polypeptide :: Bậc 1
 * Chuỗi polypeptide cuộn xoắn hoặc gấp nếp :: Bậc 2
 * Chuỗi cuộn gập tạo cấu trúc không gian ba chiều đặc trưng :: Bậc 3
 * Hai hay nhiều chuỗi polypeptide liên kết với nhau :: Bậc 4
 ! nhiệt độ cao, pH không phù hợp làm protein mất cấu trúc không gian (biến tính) và mất chức năng.
-@ Hoạt động 5. DNA và RNA
+@ Hoạt động 6. DNA và RNA
 % DNA | RNA
 * Đường deoxyribose; base A, T, G, C :: DNA
 * Đường ribose; base A, U, G, C :: RNA
@@ -247,7 +252,7 @@ Giải thích: (a) lòng trắng trứng đông lại khi luộc; (b) dầu th�
 ?ds Một đoạn DNA mạch kép có 3 000 nucleotide, A = 900.
 + Số nucleotide loại G là 600. > G = 1 500 − 900 = 600.
 + Đoạn DNA có 3 600 liên kết hydrogen. > 2 · 900 + 3 · 600 = 3 600.
-- Chiều dài của đoạn là 1 020 nm. > 1 500 cặp · 0,34 = 510 nm.
+- Số nucleotide loại T là 600. > T = A = 900.
 + Tỉ lệ A : G là 3 : 2. > 900 : 600.
 ?ds Ba mẫu chất X, Y, Z: X chứa C, H, O tỉ lệ H : O = 2 : 1; Y chứa C, H, O, N, S; Z chứa C, H, O, N, P.
 + X có thể là tinh bột. > Carbohydrate có tỉ lệ H : O = 2 : 1.
@@ -260,8 +265,12 @@ Giải thích: (a) lòng trắng trứng đông lại khi luộc; (b) dầu th�
 > 2 · 400 + 3 · 350 = 1850.
 ?so Khẩu phần có 300 g carbohydrate, 60 g protein, 50 g lipid. Biết 1 g tương ứng cho 4, 4, 9 kcal. Tổng năng lượng là bao nhiêu kcal? | 1890 | kcal
 > 300 · 4 + 60 · 4 + 50 · 9 = 1 200 + 240 + 450 = 1890.
-?so Một đoạn DNA mạch kép dài 680 nm. Biết mỗi cặp nucleotide dài 0,34 nm. Tổng số nucleotide của đoạn là bao nhiêu? | 4000 | nucleotide
-> 680 : 0,34 = 2 000 cặp, tức 4000 nucleotide.
+? Yếu tố của DNA đặc trưng cho mỗi loài là
+= số lượng, thành phần và trình tự sắp xếp các nucleotide
+- loại đường trong nucleotide
+- loại base có trong DNA
+- kiểu liên kết giữa hai mạch
+> Đường, bốn loại base và cách liên kết giống nhau ở mọi loài.
 ?tl Vì sao protein có tính đa dạng và đặc thù cao?
 > Có 20 loại amino acid; số lượng, thành phần và trình tự sắp xếp khác nhau tạo vô số chuỗi polypeptide. Mỗi chuỗi lại cuộn gập thành cấu trúc không gian riêng, các chuỗi kết hợp khác nhau ở bậc 4. Vì vậy mỗi loại protein có cấu trúc và chức năng riêng.
 ?tl Một gene có 2 400 nucleotide, A = 20%. Tính số nucleotide từng loại và số liên kết hydrogen.
@@ -279,27 +288,27 @@ Giải thích: (a) lòng trắng trứng đông lại khi luộc; (b) dầu th�
 - đây là RNA mạch đơn chắc chắn
 - đây là DNA mạch đơn
 > Có U nên là RNA; A = U, G = C có thể gặp ở mạch kép hoặc ngẫu nhiên ở mạch đơn.
-? Tóc được uốn nhờ hóa chất phá rồi tạo lại liên kết disulfide. Liên kết này góp phần giữ cấu trúc
-= không gian bậc 3 của keratin
-- bậc 1 của keratin
-- của phospholipid trong tóc
-- xoắn kép của DNA trong tóc
-> Liên kết S – S nối các amino acid cysteine ở xa nhau.
+? Nên nấu cà chua, cà rốt với một ít dầu, mỡ vì
+= carotenoid, vitamin A tan trong dầu, mỡ nên được hấp thụ tốt hơn
+- dầu, mỡ làm tăng lượng cellulose trong cà chua
+- carotenoid chỉ tan trong nước sôi
+- dầu, mỡ biến carotenoid thành protein
+> Carotenoid thuộc nhóm lipid, vào cơ thể được chuyển thành vitamin A.
 ? Bò, mối tiêu hóa được cellulose nhưng người thì không. Sự khác nhau này là do
 = bò, mối có vi sinh vật cộng sinh tạo enzyme cellulase
 - cellulose trong cỏ khác cellulose trong rau
 - người có dạ dày quá nhỏ để chứa cellulose
 - bò, mối có tế bào không cần enzyme
 > Enzyme amylase của người không cắt được liên kết trong cellulose.
-?ds Mạch 1 của một gene có 1 500 nucleotide, trong đó A1 = 300, T1 = 450, G1 = 350.
-+ Số nucleotide C1 là 400. > 1 500 − 300 − 450 − 350 = 400.
-+ Số nucleotide loại A của gene là 750. > A = A1 + T1 = 750.
-- Số nucleotide loại G của gene là 700. > G = G1 + C1 = 750.
-+ Gene có 3 750 liên kết hydrogen. > 2 · 750 + 3 · 750 = 3 750.
+?ds Bảng thành phần chính trong 100 g của một số thực phẩm (số liệu gần đúng).{{bang("Thực phẩm | Carbohydrate (g) | Protein (g) | Lipid (g);;Gạo | 78 | 8 | 1;;Thịt bò nạc | 0 | 21 | 4;;Dầu ăn | 0 | 0 | 100;;Đậu nành | 25 | 34 | 18")}}
++ Gạo là nguồn cung cấp carbohydrate chủ yếu trong bốn loại. > 78 g trong 100 g.
++ Người ăn chay có thể dùng đậu nành để bổ sung protein. > Đậu nành có 34 g protein.
+- Chỉ cần ăn dầu và gạo là đủ các nhóm chất. > Thiếu protein, vitamin, chất khoáng.
++ Cùng khối lượng, dầu ăn cho nhiều năng lượng nhất. > Lipid cho khoảng 9 kcal/g, cao hơn carbohydrate và protein.
 ?so Một protein gồm 4 chuỗi polypeptide, tổng 574 amino acid. Tính số liên kết peptide. | 570 | liên kết
 > Mỗi chuỗi có số liên kết bằng số amino acid trừ 1: 574 − 4 = 570.
-?tl Một đoạn DNA mạch kép có 2 720 liên kết hydrogen và tổng 2 200 nucleotide. Tính số nucleotide từng loại.
-> A + G = 1 100; 2A + 3G = 2 720. Trừ 2(A + G) = 2 200 được G = 520; A = 1 100 − 520 = 580. Vậy A = T = 580, G = C = 520.
+?tl Giải thích vì sao khẩu phần ăn thiếu protein kéo dài làm trẻ chậm lớn, dễ mắc bệnh, phù nề.
+> Protein cấu tạo nên tế bào, mô nên thiếu protein thì chậm lớn, cơ teo. Kháng thể là protein nên thiếu thì sức đề kháng kém. Enzyme, hormone, protein vận chuyển đều thiếu làm chuyển hóa rối loạn. Protein trong máu giảm làm nước thoát ra mô nhiều hơn, gây phù.
 ?tl Bạn em muốn giảm cân bằng cách bỏ hẳn cơm và chất béo, chỉ ăn thịt nạc. Dùng kiến thức bài học để tư vấn.
 > Không nên. Carbohydrate là nguồn năng lượng chính, thiếu sẽ mệt, hạ đường huyết; chất béo cần để hấp thụ vitamin A, D, E, K, cấu tạo màng tế bào, hormone. Ăn quá nhiều thịt làm tăng uric acid, gánh nặng cho thận. Nên ăn đủ nhóm chất với lượng hợp lí, giảm đồ ngọt, đồ chiên, tăng rau xanh và vận động.
 """)

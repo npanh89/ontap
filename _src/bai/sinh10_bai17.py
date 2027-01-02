@@ -248,6 +248,12 @@ Trả lời dựa vào kiến thức về giảm phân.
 - nhân đôi DNA chính xác
 - phân chia tế bào chất
 > Giảm phân tạo nhiều loại giao tử, thụ tinh tổ hợp ngẫu nhiên các giao tử.
+? Cây hoa giấy trồng nơi khô cằn thường ra hoa nhiều hơn cây được tưới đủ nước. Điều này cho thấy
+= điều kiện môi trường ảnh hưởng đến sự ra hoa và giảm phân
+- nước làm mất khả năng giảm phân ở mọi loài
+- giảm phân chỉ do gene quyết định
+- cây thiếu nước không nguyên phân
+> Giảm phân chịu ảnh hưởng của yếu tố bên trong (gene, hormone) và bên ngoài (nước, ánh sáng, nhiệt độ).
 ?ds Một tế bào sinh tinh của loài có 2n = 12 giảm phân bình thường.
 + Ở kì đầu I, tế bào có 24 chromatid. > 12 NST kép · 2 = 24.
 + Ở kì giữa I có 6 cặp NST kép tương đồng. > n = 6.
@@ -270,13 +276,15 @@ Trả lời dựa vào kiến thức về giảm phân.
 > Kì sau I: hai NST kép trong cặp tương đồng tách nhau; NST ở trạng thái kép; tế bào có 2n NST kép.<br>Kì sau II: hai chromatid chị em của mỗi NST kép tách nhau; NST ở trạng thái đơn; mỗi tế bào có 2n NST đơn (n đơn về mỗi cực).
 ?tl Một tế bào sinh tinh có hai cặp NST kí hiệu Aa và Bb. Không có trao đổi chéo. Viết các loại giao tử có thể tạo ra từ tế bào này.
 > Kì giữa I có hai cách sắp xếp. Cách 1: tạo 2 AB và 2 ab. Cách 2: tạo 2 Ab và 2 aB. Một tế bào chỉ theo một trong hai cách nên chỉ tạo 2 loại giao tử (mỗi loại 2 tinh trùng): AB và ab, hoặc Ab và aB.
+?tl Nhà em có một cây cam quả ngon, sai quả. Muốn có nhiều cây giữ đúng đặc điểm đó, nên nhân giống bằng hạt hay chiết, ghép cành? Giải thích.
+> Nên chiết hoặc ghép cành. Hạt tạo ra nhờ giảm phân và thụ tinh nên cây con có tổ hợp gene mới, có thể khác cây mẹ. Cành chiết, cành ghép lớn lên nhờ nguyên phân nên giữ nguyên vật chất di truyền, giữ được đặc điểm tốt của cây mẹ.
 # nc | Bài tập vận dụng | Nâng cao | 30
-? Ở một loài, 100 tế bào sinh tinh giảm phân, trong đó 20 tế bào có trao đổi chéo tại một điểm giữa hai gene A và B trên cùng một NST (kiểu gene AB/ab). Tỉ lệ giao tử hoán vị (Ab và aB) là
-= 10%
-- 20%
-- 5%
-- 40%
-> Mỗi tế bào có trao đổi chéo cho 2 giao tử hoán vị trên 4: 20 · 2 : (100 · 4) = 10%.
+? Trao đổi chéo giữa các NST tương đồng ở kì đầu I có ý nghĩa là
+= tạo các NST mang tổ hợp gene mới, làm giao tử đa dạng hơn
+- làm số NST trong giao tử tăng gấp đôi
+- làm mọi giao tử mang gene giống hệt nhau
+- làm tế bào bỏ qua giảm phân II
+> Các đoạn chromatid của NST từ bố và từ mẹ đổi chỗ cho nhau.
 ? Một người đàn ông có bộ NST bình thường. Trong giảm phân, cặp XY không phân li ở giảm phân I, giảm phân II bình thường. Các loại tinh trùng về NST giới tính là
 = XY và O
 - XX và O

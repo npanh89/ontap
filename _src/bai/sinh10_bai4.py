@@ -237,6 +237,12 @@ Vì sao khi tìm sự sống trên hành tinh khác, các nhà khoa học tìm d
 > 50 · 40 = 2 000 mL = 2 lít.
 ?so Oxygen chiếm 65% khối lượng cơ thể. Một học sinh nặng 48 kg có bao nhiêu kg oxygen? | 31.2 | kg
 > 48 · 65% = 31,2 kg.
+? Nguồn carbon cung cấp cho tế bào của cơ thể người là
+= chất hữu cơ trong thức ăn
+- `CO2` trong không khí hít vào
+- muối khoáng trong nước uống
+- nước hấp thụ qua da
+> Người là sinh vật dị dưỡng, không đồng hóa được `CO2` như cây xanh.
 ?tl Giải thích vì sao nước là dung môi tốt của nhiều chất trong tế bào.
 > Phân tử nước phân cực: đầu O tích điện âm một phần, đầu H tích điện dương một phần. Nước hút và bao quanh các ion (`Na^+`, `Cl^-`) và các phân tử phân cực (glucose, amino acid), tách chúng ra và phân tán đều. Nhờ đó các chất dễ vận chuyển và phản ứng.
 ?tl Vì sao carbon được coi là nguyên tố đặc biệt quan trọng với sự sống?

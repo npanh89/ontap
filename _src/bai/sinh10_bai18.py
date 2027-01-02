@@ -108,7 +108,7 @@ Dựa vào số liệu Bài 1, viết nhận xét về thời gian tương đố
 - NST chưa rõ, nhân tròn nguyên vẹn
 - NST tạo hai nhóm đang đi về hai cực
 > Đó là mặt phẳng xích đạo của thoi phân bào.
-? Dung dịch nhược trương dùng cho ống sinh tinh châu chấu có tác dụng
+? Dung dịch KCl nhược trương dùng cho ống sinh tinh châu chấu có tác dụng
 = làm tế bào trương nước, NST tách rời nhau dễ quan sát
 - làm tế bào co lại, NST dính sát vào nhau
 - nhuộm đỏ toàn bộ tế bào chất

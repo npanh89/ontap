@@ -238,6 +238,12 @@ Nêu cách tận dụng rác hữu cơ nhờ vi sinh vật và lợi ích.
 - nhựa là chất hữu cơ dễ phân giải
 - vi sinh vật không sống được trong đất
 > Các nhà khoa học đang tìm và cải tiến enzyme phân giải nhựa.
+? Triển vọng của công nghệ vi sinh vật trong tương lai là
+= tạo thuốc, nhiên liệu, vật liệu sinh học và xử lí ô nhiễm hiệu quả hơn
+- thay thế hoàn toàn mọi loài thực vật, động vật
+- làm biến mất mọi vi sinh vật trong tự nhiên
+- chấm dứt nhu cầu dùng nước sạch
+> Nhờ kết hợp với công nghệ gene, tự động hóa và tin sinh học.
 ?ds Hai bình đều chứa dung dịch glucose và nấm men. Bình 1 đậy kín, bình 2 sục khí liên tục.
 + Bình 1 tạo nhiều ethanol hơn bình 2. > Nấm men lên men khi thiếu oxygen.
 + Bình 2 có sinh khối nấm men tăng nhiều hơn. > Hô hấp hiếu khí tạo nhiều ATP cho sinh trưởng.
@@ -252,7 +258,7 @@ Nêu cách tận dụng rác hữu cơ nhờ vi sinh vật và lợi ích.
 > 1 mol glucose tạo 2 mol ethanol: 2 · 46 = 92 g.
 ?so Lên men lactic đồng hình 90 g glucose (M = 180 g/mol) với hiệu suất 80%. Khối lượng lactic acid (M = 90 g/mol) thu được là bao nhiêu gam? | 72 | g
 > 0,5 mol glucose tạo 1 mol lactic acid = 90 g; hiệu suất 80%: 72 g.
-?so Một hầm biogas tạo 0,3 `m^3` khí từ mỗi 10 kg phân tươi. Trang trại có 250 kg phân mỗi ngày thì thu được bao nhiêu mét khối khí mỗi ngày? | 7.5 | m³
+?so Một hầm biogas tạo 0,3 m³ khí từ mỗi 10 kg phân tươi. Trang trại có 250 kg phân mỗi ngày thì thu được bao nhiêu mét khối khí mỗi ngày? | 7.5 | m³
 > 250 : 10 · 0,3 = 7,5 m³.
 ?tl So sánh lên men rượu và lên men lactic về vi sinh vật, nguyên liệu, sản phẩm, ứng dụng.
 > Lên men rượu: nấm men; đường; ethanol và `CO2`; làm rượu, bia, bánh mì. Lên men lactic: vi khuẩn lactic; đường; lactic acid (dị hình có thêm `CO2`, ethanol…); làm sữa chua, dưa chua, nem chua. Cả hai diễn ra khi thiếu oxygen.

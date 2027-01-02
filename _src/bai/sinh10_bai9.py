@@ -151,6 +151,14 @@ Vẽ một tế bào vi khuẩn và một tế bào vảy hành quan sát đư�
 > Phóng đại 400 lần; 40 mm = 40 000 µm; 40 000 : 400 = 100 µm.
 ?so Vi khuẩn hình que dài 2 µm, tế bào vảy hành dài 200 µm. Tế bào vảy hành dài gấp bao nhiêu lần? | 100 | lần
 > 200 : 2 = 100.
+? Nhuộm vi khuẩn trong khoang miệng bằng thuốc nhuộm fuchsin (màu đỏ). Nếu tiêu bản thành công, ta thấy
+= các tế bào hình cầu, que, xoắn bắt màu đỏ
+- các tế bào đa giác có nhân màu xanh
+- các sợi dài phân nhánh màu tím
+- không thấy tế bào nào
+> Khoang miệng có nhiều dạng vi khuẩn; màu phụ thuộc thuốc nhuộm.
+?tl Trong bài thực hành, tế bào nhân sơ hay nhân thực dễ quan sát hơn? Giải thích.
+> Tế bào nhân thực dễ quan sát hơn vì có kích thước lớn (10–100 µm), thấy được thành, nhân, tế bào chất ở vật kính 10× và 40×. Vi khuẩn chỉ 1–5 µm nên phải dùng vật kính lớn, chủ yếu chỉ thấy hình dạng.
 ?tl Nêu ba nguyên nhân khiến em không nhìn thấy tế bào khi quan sát và cách khắc phục.
 > (1) Chưa lấy nét: dùng vật kính nhỏ, chỉnh ốc thô rồi ốc vi cấp. (2) Mẫu không nằm giữa vùng sáng: di chuyển tiêu bản. (3) Ánh sáng quá mạnh hoặc yếu, mẫu chưa nhuộm: chỉnh màn chắn, nhuộm lại. Ngoài ra vật kính bẩn: lau bằng giấy chuyên dụng.
 ?tl So sánh tế bào niêm mạc miệng và tế bào vảy hành khi quan sát.

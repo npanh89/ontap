@@ -192,6 +192,14 @@ Nếu toàn bộ vi sinh vật phân giải trong một khu rừng biến mất,
 > 25 : 30 · 100% ≈ 83%.
 ?so Chỉ khoảng 10% năng lượng được truyền từ bậc dinh dưỡng này sang bậc liền kề. Nếu cỏ tích lũy 500 000 kJ thì cáo (ăn thỏ, thỏ ăn cỏ) nhận được khoảng bao nhiêu kJ? | 5000 | kJ
 > Thỏ nhận 50 000 kJ; cáo nhận 5000 kJ.
+? Robot biết di chuyển, trả lời câu hỏi nhưng không phải là vật sống vì robot
+= không tự trao đổi chất, sinh trưởng, sinh sản
+- không có khối lượng
+- không dùng năng lượng
+- không được cấu tạo từ nguyên tử
+> Vật sống có đồng thời các đặc điểm: trao đổi chất, sinh trưởng, phát triển, sinh sản, cảm ứng, tự điều chỉnh.
+?tl Vì sao nói nếu không còn Mặt Trời thì sự sống trên Trái Đất sẽ bị hủy diệt?
+> Ánh sáng mặt trời là nguồn năng lượng chủ yếu của sự sống. Không có ánh sáng, sinh vật sản xuất không quang hợp, không có chất hữu cơ và `O2`; sinh vật tiêu thụ mất thức ăn rồi chết theo. Trái Đất cũng lạnh đi, nước đóng băng, các phản ứng sống ngừng lại.
 ?tl Giải thích vì sao virus không được coi là một cấp độ tổ chức sống cơ bản.
 > Virus chưa có cấu tạo tế bào, không tự chuyển hóa vật chất, không sinh trưởng, không tự sinh sản; chỉ nhân lên khi ở trong tế bào sống. Vì không biểu hiện đủ đặc điểm của sự sống khi đứng độc lập nên không phải cấp độ tổ chức sống cơ bản.
 ?tl Khi trời rất nóng, cơ thể người tự điều chỉnh thân nhiệt như thế nào? Khi nào cơ chế này thất bại?

@@ -240,6 +240,24 @@ Chọn ba cách bảo quản thực phẩm gia đình em hay dùng, giải thíc
 - cung cấp muối khoáng nuôi vi khuẩn có lợi
 - phân hủy hết thuốc trừ sâu trong lá rau
 > Nước muối chỉ hạn chế một phần, vẫn cần rửa dưới vòi nước chảy và chọn rau sạch.
+? Trước đây người ta cho rằng loét dạ dày do ăn cay, căng thẳng. Ngày nay nhiều trường hợp được chữa khỏi bằng thuốc có kháng sinh vì
+= vi khuẩn Helicobacter pylori là nguyên nhân thường gặp
+- kháng sinh làm giảm vị cay của thức ăn
+- virus cúm gây loét dạ dày
+- kháng sinh tăng tiết acid dạ dày
+> Kháng sinh tiêu diệt vi khuẩn, ổ loét có điều kiện lành lại.
+? Một người bị cảm lạnh, hắt hơi, sổ mũi do virus tự mua kháng sinh uống. Nhận xét đúng là
+= không nên, vì kháng sinh không diệt được virus và dễ gây kháng thuốc
+- nên, vì kháng sinh diệt được mọi mầm bệnh
+- nên, vì kháng sinh giúp hạ sốt
+- không nên, vì kháng sinh làm virus sinh sản nhanh
+> Chỉ dùng kháng sinh khi bác sĩ xác định nhiễm khuẩn.
+? Dùng enzyme của vi sinh vật phân giải tinh bột thành đường để làm kẹo, siro là ứng dụng quá trình
+= phân giải polysaccharide
+- tổng hợp protein
+- phân giải lipid
+- tổng hợp nucleic acid
+> Tinh bột là polysaccharide, bị amylase cắt thành đường.
 ?ds Nuôi vi khuẩn có g = 40 phút, ban đầu có 500 tế bào, không có pha tiềm phát.
 + Sau 4 giờ, mỗi tế bào đã phân chia 6 lần. > 240 : 40 = 6.
 - Sau 4 giờ có 16 000 tế bào. > 500 · 2⁶ = 32 000.

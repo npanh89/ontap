@@ -141,6 +141,14 @@ Chọn một nghề liên quan đến sinh học. Nêu công việc, nơi làm v
 - Học sinh không có vai trò gì trong phát triển bền vững. > Tiết kiệm điện, nước, giảm rác nhựa đều có ý nghĩa.
 ?tl Phân biệt nghiên cứu cơ bản và nghiên cứu ứng dụng trong sinh học, cho ví dụ.
 > Nghiên cứu cơ bản: tìm hiểu cấu trúc, phân loại, cách vận hành, tiến hóa của sự sống, ví dụ tìm ra cấu trúc DNA. Nghiên cứu ứng dụng: dùng hiểu biết đó giải quyết vấn đề thực tiễn, ví dụ xét nghiệm DNA, tạo giống mới.
+? Nhóm vật dụng, thực phẩm nào sau đây là sản phẩm của công nghệ sinh học?
+= Sữa chua, nước mắm, vaccine
+- Kính, gạch, xi măng
+- Muối ăn, nước cất, cát
+- Dây đồng, đinh sắt, nhôm
+> Đều được tạo ra nhờ vi sinh vật hoặc kĩ thuật sinh học.
+?tl Kể một số vật dụng trong gia đình có thể thay để giảm tác động xấu tới môi trường.
+> Ví dụ: thay túi nylon bằng túi vải, giấy; ống hút nhựa bằng ống hút tre, inox; hộp xốp bằng hộp bã mía; bóng đèn sợi đốt bằng đèn LED; chất tẩy rửa hóa học mạnh bằng chế phẩm vi sinh. Các vật này dùng được nhiều lần hoặc dễ bị vi sinh vật phân giải.
 ?tl Kể tên năm ngành nghề liên quan đến sinh học và một công việc cụ thể của mỗi ngành.
 > Ví dụ: bác sĩ (chẩn đoán, điều trị), dược sĩ (nghiên cứu, tư vấn thuốc), kĩ sư nông nghiệp (chọn giống), kĩ sư công nghệ thực phẩm (lên men, bảo quản), chuyên viên môi trường (giám sát, xử lí ô nhiễm).
 # lt | Luyện tập tổng hợp | Trung bình | 25

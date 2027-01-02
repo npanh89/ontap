@@ -167,6 +167,8 @@ Em được giao ba cốc chất lỏng không nhãn: sữa đậu nành, nướ
 > 3 · 2 · 2 = 12 mL cho mỗi mẫu.
 ?tl Giải thích vì sao khi nhỏ iodine vào hồ tinh bột đun nóng thì màu xanh tím mất, để nguội lại xuất hiện.
 > Màu xanh tím do phân tử iodine nằm trong vòng xoắn của amylose. Khi đun nóng, vòng xoắn duỗi ra, iodine thoát ra nên mất màu. Khi nguội, vòng xoắn hình thành lại, giữ iodine nên có màu trở lại.
+?tl Vì sao khi chuẩn bị mẫu, glucose và albumin được pha với nước còn dầu ăn phải hòa với cồn?
+> Glucose và albumin tan được trong nước nên pha thành dung dịch với nước. Lipid kị nước, không tan trong nước nhưng tan trong dung môi hữu cơ như ethanol, nên phải hòa với cồn trước rồi mới cho vào nước để tạo huyền phù trắng sữa.
 ?tl Lập bảng kế hoạch thí nghiệm xác định các chất có trong hạt đậu nành.
 > Nghiền đậu với nước, lọc lấy dịch. Chia 4 ống: ống 1 + iodine (tinh bột, màu rất nhạt hoặc không đổi); ống 2 + Benedict, đun (đường khử, ít); ống 3 + Biuret (protein, tím đậm); bột đậu lắc với ethanol rồi cho vào nước (lipid, trắng sữa). Mỗi phép thử có ống đối chứng nước cất.
 # nc | Bài tập vận dụng | Nâng cao | 15

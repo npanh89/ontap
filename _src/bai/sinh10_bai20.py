@@ -242,6 +242,24 @@ Vì sao bác sĩ cần biết vi khuẩn gây bệnh là Gram dương hay Gram �
 - quang tự dưỡng
 - quang dị dưỡng
 > Nguồn năng lượng là chất vô cơ.
+? Một loại vi khuẩn sống được khi môi trường có amino acid methionine là nguồn carbon và năng lượng, không cần ánh sáng. Kiểu dinh dưỡng của nó là
+= hóa dị dưỡng
+- quang tự dưỡng
+- hóa tự dưỡng
+- quang dị dưỡng
+> Nguồn năng lượng và nguồn carbon đều là chất hữu cơ.
+? Một người bị viêm phổi do vi khuẩn. Trước khi chọn kháng sinh, bác sĩ cho nhuộm Gram mẫu đờm nhằm
+= biết vi khuẩn là Gram dương hay Gram âm để chọn thuốc phù hợp
+- tiêu diệt ngay vi khuẩn trong phổi
+- đếm số lượng hồng cầu
+- xác định tuổi của vi khuẩn
+> Hai nhóm vi khuẩn khác nhau ở thành tế bào nên nhạy với các loại kháng sinh khác nhau.
+? Trên cùng một đĩa thạch, loài A tạo khuẩn lạc to, loài B tạo khuẩn lạc nhỏ sau cùng thời gian. Nhận xét hợp lí là
+= loài A sinh trưởng nhanh hơn loài B trong điều kiện này
+- tế bào loài A chắc chắn to hơn tế bào loài B
+- loài B là virus
+- loài A không cần chất dinh dưỡng
+> Kích thước khuẩn lạc phụ thuộc chủ yếu vào số tế bào, không phải kích thước một tế bào.
 ?ds Nhuộm Gram một mẫu gồm hai loài vi khuẩn. Kết quả: loài X hình cầu màu tím, loài Y hình que màu hồng.
 + Loài X là vi khuẩn Gram dương. > Giữ màu tím kết tinh.
 + Loài Y có lớp peptidoglycan mỏng hơn loài X. > Gram âm có lớp peptidoglycan mỏng.

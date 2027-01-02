@@ -239,6 +239,18 @@ Lớp em có một bạn nhiễm HIV từ mẹ. Một số bạn xa lánh. Em s�
 - vaccine là kháng sinh diệt virus dại
 - virus dại chỉ sống được 1 giờ trong cơ thể
 > Khi đã phát bệnh dại, hầu như 100% tử vong.
+? Điều trị người nhiễm HIV cần phối hợp nhiều loại thuốc vì
+= HIV dễ đột biến, dùng một loại thuốc dễ xuất hiện chủng kháng thuốc
+- mỗi loại thuốc chữa cho một người khác nhau
+- một loại thuốc không thể vào được máu
+- các thuốc biến HIV thành vi khuẩn
+> Các thuốc tác động vào những giai đoạn nhân lên khác nhau của virus.
+? Không nên tiếp xúc, ăn thịt động vật hoang dã vì
+= virus từ động vật có thể lây sang người và gây dịch mới
+- thịt động vật hoang dã không có protein
+- động vật hoang dã không mang mầm bệnh
+- virus ở động vật không bao giờ đột biến
+> Nhiều dịch bệnh mới nổi có nguồn gốc từ động vật.
 ?ds Bảng theo dõi một người nhiễm HIV không điều trị (số liệu minh họa).{{bang("Thời gian | 0 | 6 tuần | 3 năm | 8 năm | 10 năm;;Số tế bào T4/mm³ | 1 000 | 600 | 500 | 200 | 50;;Lượng virus | 0 | Cao | Thấp | Tăng | Rất cao")}}
 + Số tế bào T4 giảm dần theo thời gian. > Từ 1 000 còn 50.
 + Ở năm thứ 10, người này dễ mắc bệnh cơ hội. > T4 quá thấp.
@@ -259,6 +271,8 @@ Lớp em có một bạn nhiễm HIV từ mẹ. Một số bạn xa lánh. Em s�
 > Giống: virus RNA, có vỏ ngoài với gai glycoprotein, dễ biến đổi.<br>Khác: cúm A có nhiều đoạn RNA, tấn công tế bào niêm mạc đường hô hấp, lây qua giọt bắn, tiếp xúc, chỉ theo chu kì sinh tan. HIV có hai phân tử RNA giống nhau, có phiên mã ngược, tích hợp vào DNA tế bào T4, lây qua máu, tình dục, mẹ sang con.
 ?tl Vì sao nói phòng bệnh là biện pháp quan trọng nhất đối với bệnh do virus?
 > Virus kí sinh trong tế bào nên thuốc diệt virus dễ ảnh hưởng tế bào người; kháng sinh không có tác dụng; nhiều bệnh chưa có thuốc đặc trị; virus biến đổi nhanh. Trong khi đó vaccine, vệ sinh, cắt đường lây, diệt vật trung gian đơn giản, rẻ và hiệu quả.
+?tl So sánh quá trình nhân lên của HIV và virus cúm trong tế bào chủ.
+> Giống: vật chất di truyền là RNA, có vỏ ngoài và gai, gắn đặc hiệu vào thụ thể, qua năm giai đoạn hấp phụ, xâm nhập, tổng hợp, lắp ráp, phóng thích. Khác: HIV xâm nhập tế bào miễn dịch có thụ thể CD4, vỏ ngoài dung hợp với màng, phiên mã ngược RNA thành DNA rồi cài vào DNA tế bào chủ, có thể ở dạng tiềm ẩn lâu. Virus cúm vào tế bào niêm mạc hô hấp nhờ màng tế bào lõm vào (nhập bào), không phiên mã ngược, không cài vào DNA tế bào chủ, gây bệnh nhanh.
 # nc | Bài tập vận dụng | Nâng cao | 30
 ? Vaccine mRNA phòng COVID-19 hoạt động bằng cách
 = đưa mRNA mã hóa protein gai vào tế bào để tạo kháng nguyên

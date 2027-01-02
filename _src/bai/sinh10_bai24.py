@@ -238,6 +238,12 @@ Vì sao rửa tay bằng xà phòng có thể làm bất hoạt các virus có v
 - 200 lần
 - 50 lần
 > 2 µm = 2 000 nm; 2 000 : 100 = 20.
+? Người ta phun chế phẩm chứa thể thực khuẩn lên rau quả nhằm
+= tiêu diệt vi khuẩn gây hại mà không hại người ăn
+- diệt sâu ăn lá
+- làm rau quả chín nhanh
+- diệt nấm mốc và virus
+> Thể thực khuẩn chỉ xâm nhập vi khuẩn chủ đặc hiệu, không xâm nhập tế bào người.
 ?ds Nuôi vi khuẩn bị nhiễm phage ôn hòa ở 37 °C trong tối, sau đó chiếu tia UV.
 + Trước khi chiếu UV, hệ gene phage nằm trong DNA vi khuẩn. > Đó là trạng thái tiềm tan.
 + Sau khi chiếu UV, số phage trong môi trường có thể tăng mạnh. > Phage chuyển sang chu kì sinh tan.
@@ -258,6 +264,8 @@ Vì sao rửa tay bằng xà phòng có thể làm bất hoạt các virus có v
 > Sinh tan: virus độc; hệ gene nhân lên độc lập; tạo nhiều virus mới; tế bào chủ bị tan.<br>Tiềm tan: virus ôn hòa; hệ gene tích hợp vào hệ gene tế bào chủ và nhân lên cùng; không tạo virus mới; tế bào chủ vẫn sống, phân chia. Virus ôn hòa có thể chuyển sang sinh tan.
 ?tl Vì sao nói virus là thực thể kí sinh nội bào bắt buộc?
 > Virus chưa có cấu tạo tế bào, không có ribosome, không có hệ enzyme chuyển hóa và không tự tạo năng lượng. Muốn nhân lên, virus phải dùng nguyên liệu, enzyme, ribosome, năng lượng của tế bào chủ. Ngoài tế bào sống, virus không có biểu hiện sống.
+?tl Dựa vào năm giai đoạn nhân lên của virus, đề xuất cách tác động của thuốc chống virus.
+> Ngăn hấp phụ: chất che thụ thể hoặc che gai virus. Ngăn xâm nhập: ngăn vỏ ngoài dung hợp với màng tế bào. Ngăn tổng hợp: ức chế enzyme sao chép vật chất di truyền của virus. Ngăn lắp ráp: ức chế enzyme cắt protein tạo vỏ. Ngăn phóng thích: ức chế enzyme giúp virus rời khỏi tế bào. Thuốc cần tác động vào thành phần riêng của virus để ít hại tế bào người.
 # nc | Bài tập vận dụng | Nâng cao | 30
 ? Đường cong số lượng phage trong môi trường nuôi vi khuẩn: 20 phút đầu gần như không đổi, sau đó tăng vọt từ 10³ lên 10⁵, rồi ổn định. Giai đoạn tăng vọt ứng với
 = tế bào vi khuẩn bị phá vỡ, giải phóng phage
@@ -271,9 +279,9 @@ Vì sao rửa tay bằng xà phòng có thể làm bất hoạt các virus có v
 - chết ngay vì thiếu protein màng
 - biến đổi phage T thành phage ôn hòa
 > Đây là một cơ chế vi khuẩn kháng phage.
-? Hershey và Chase đánh dấu DNA của phage bằng `^{32}P` và protein bằng `^{35}S` rồi cho nhiễm vi khuẩn. Chất phóng xạ tìm thấy chủ yếu bên trong vi khuẩn là
-= `^{32}P`
-- `^{35}S`
+? Hershey và Chase đánh dấu DNA của phage bằng ³²P và protein bằng ³⁵S rồi cho nhiễm vi khuẩn. Chất phóng xạ tìm thấy chủ yếu bên trong vi khuẩn là
+= ³²P
+- ³⁵S
 - cả hai loại bằng nhau
 - không có loại nào
 > Chỉ DNA được bơm vào tế bào, chứng minh DNA là vật chất di truyền.

@@ -198,6 +198,14 @@ Nước ngọt có ga có làm cây rau cải lớn nhanh hơn nước máy khô
 > (3 + 4 + 4 + 5 + 4) : 5 = 4.
 ?so Gieo 250 hạt, có 215 hạt nảy mầm. Tỉ lệ nảy mầm là bao nhiêu phần trăm? | 86 | %
 > 215 : 250 · 100% = 86%.
+? Muốn biết trong một khu rừng có bao nhiêu loài cây gỗ, cách làm phù hợp nhất là
+= khảo sát thực địa theo các ô mẫu, ghi chép và thống kê
+- nuôi cấy mô cây rừng trong ống nghiệm
+- quan sát một cây bằng kính hiển vi điện tử
+- hỏi ý kiến một người dân rồi kết luận
+> Nhiều ô mẫu đại diện cho kết quả đáng tin cậy hơn.
+?tl Thiết kế thí nghiệm kiểm chứng giả thuyết: nhân tế bào quyết định sự sống của tế bào (dùng trùng amip lớn).
+> Chia amip thành hai lô, cùng điều kiện nuôi. Lô thí nghiệm: dùng kim cực nhỏ hút bỏ nhân. Lô đối chứng: cũng chọc kim nhưng không lấy nhân. Theo dõi số tế bào sống, khả năng sinh sản. Nếu lô mất nhân chết dần, không sinh sản còn lô đối chứng sống bình thường thì giả thuyết được ủng hộ.
 ?tl Một bạn kết luận "Nghe nhạc làm cây lớn nhanh" chỉ từ hai chậu cây, một chậu để ở phòng có nhạc, một chậu ngoài sân. Chỉ ra ba điểm chưa hợp lí và sửa lại.
 > (1) Số mẫu quá ít, cần ít nhất 10 đến 20 chậu mỗi lô. (2) Hai chậu khác nhau cả ánh sáng, nhiệt độ; cần đặt cùng điều kiện, chỉ khác có hay không có nhạc. (3) Không nói cách đo và số lần lặp; cần đo chiều cao định kì, lặp lại thí nghiệm, xử lí thống kê.
 ?tl So sánh kính hiển vi quang học và kính hiển vi điện tử.
