@@ -25,6 +25,10 @@ MUC = {
  8: ("Khai căn bậc hai với phép nhân và phép chia", "✳️", [("✖️", "Căn và phép nhân", "√A · √B = √(AB)"), ("➗", "Căn và phép chia", "√A : √B = √(A : B)"), ("⚡", "Bài toán thực tế", "Diện tích, cường độ dòng điện")]),
  9: ("Biến đổi đơn giản và rút gọn biểu thức chứa căn thức bậc hai", "🪄", [("↔️", "Đưa thừa số ra ngoài, vào trong căn", "√(A²B) = |A|√B"), ("🧹", "Trục căn thức ở mẫu", "Nhân với biểu thức liên hợp"), ("🪄", "Rút gọn", "Biểu thức số và biểu thức chứa chữ")]),
  10: ("Căn bậc ba và căn thức bậc ba", "🧊", [("🧊", "Căn bậc ba", "Mỗi số thực có đúng một căn bậc ba"), ("🔢", "Căn thức bậc ba", "(∛A)³ = ∛(A³) = A"), ("📦", "Bài toán thực tế", "Cạnh hình lập phương, bể nước")]),
+ 11: ("Tỉ số lượng giác của góc nhọn", "📐", [("📐", "sin, cos, tan, cot", "Tỉ số giữa các cạnh của tam giác vuông"), ("⭐", "Góc 30°, 45°, 60°", "Bảng giá trị đặc biệt"), ("🤝", "Hai góc phụ nhau", "sin góc này bằng cos góc kia")]),
+ 12: ("Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng", "🗼", [("🔗", "Hệ thức cạnh và góc", "b = a·sin B = c·tan B"), ("🧩", "Giải tam giác vuông", "Tìm các cạnh và góc chưa biết"), ("🗼", "Đo gián tiếp", "Chiều cao tháp, bề rộng sông")]),
+ 13: ("Mở đầu về đường tròn", "⭕", [("⭕", "Đường tròn, hình tròn", "Kí hiệu (O; R), tâm và bán kính"), ("📍", "Vị trí của một điểm", "So sánh khoảng cách đến tâm với bán kính"), ("🪞", "Tính đối xứng", "Một tâm đối xứng, vô số trục đối xứng")]),
+ 14: ("Cung và dây của một đường tròn", "🌙", [("📏", "Dây và đường kính", "Đường kính là dây lớn nhất"), ("🌙", "Góc ở tâm, cung", "Cung nhỏ, cung lớn, nửa đường tròn"), ("🔢", "Số đo cung", "Cộng số đo cung, tính độ dài dây")]),
 }
 MAU = ["rgba(139,92,246,.25)", "rgba(34,211,238,.2)", "rgba(244,114,182,.22)", "rgba(251,191,36,.2)"]
 LN = ["Tân binh", "Thợ giải hệ phương trình", "Cao thủ căn thức", "Người đo bóng nắng", "Hiệp sĩ đường tròn", "Bậc thầy parabol", "Thám tử số liệu", "Chuyên gia Toán 9", "Nhà toán học nhí", "Huyền thoại lớp 9"]
