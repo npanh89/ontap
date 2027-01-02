@@ -26,7 +26,7 @@ window.ONTAP_VIDEO = [
     { id: "HdRpA9kMHfI", ten: "Parabol thực tế: xe tải qua cổng vòm, cầu treo", luc: "2027-01-09 12:00" } ] },
   { lop: "10", mon: "toan", ma: "bai11", bai: "Bài 11. Tích vô hướng của hai vectơ", trang: "lop10/toan/bai11/", v: [
     { id: "qcYgYPonTb0", ten: "Tích vô hướng theo tọa độ: tính góc, vuông góc, tìm điểm", luc: "2026-12-18 21:45" } ] },
-  { lop: "10", mon: "li", ma: "bai23", bai: "Bài 23. Năng lượng. Công cơ học", v: [
+  { lop: "10", mon: "li", ma: "bai23", bai: "Bài 23. Năng lượng. Công cơ học", trang: "lop10/li/bai23/", v: [
     { id: "4-eHaLwquNI", ten: "Năng lượng, thực hiện công là gì?", luc: "2026-12-31 17:00" },
     { id: "ARZZE93phEo", ten: "Công thức tính công A = F.s.cosα", luc: "2027-01-01 12:00" },
     { id: "EqC1TNsNw4U", ten: "Bài tập tính công có lời giải", luc: "2027-01-01 16:00" } ] },
