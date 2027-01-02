@@ -15,6 +15,9 @@ MUC = {
  30: ("Đa giác đều", "⬡", [("⬡", "Đa giác đều", "Các cạnh bằng nhau, các góc bằng nhau"), ("📐", "Số đo góc", "Góc trong và góc ở tâm của đa giác đều"), ("🔄", "Phép quay", "Các góc quay giữ nguyên đa giác đều")]),
  31: ("Hình trụ và hình nón", "🥫", [("🥫", "Hình trụ", "Diện tích xung quanh, toàn phần, thể tích"), ("🍦", "Hình nón", "Đường sinh, diện tích xung quanh, thể tích"), ("🏕️", "Bài toán thực tế", "Bể nước, nón lá, lều trại")]),
  32: ("Hình cầu", "🌏", [("🌏", "Hình cầu, mặt cầu", "Tâm, bán kính, mặt cắt là hình tròn"), ("🎨", "Diện tích mặt cầu", "S = 4πR²"), ("🎱", "Thể tích hình cầu", "V = 4πR³/3 và bài toán thực tế")]),
+ 1: ("Khái niệm phương trình và hệ hai phương trình bậc nhất hai ẩn", "✌️", [("✌️", "Phương trình bậc nhất hai ẩn", "Dạng ax + by = c, nghiệm là cặp số"), ("📈", "Biểu diễn nghiệm", "Nghiệm tổng quát, đường thẳng trên mặt phẳng toạ độ"), ("🔗", "Hệ hai phương trình", "Nghiệm chung của hai phương trình")]),
+ 2: ("Giải hệ hai phương trình bậc nhất hai ẩn", "🧩", [("🔁", "Phương pháp thế", "Biểu diễn một ẩn theo ẩn kia rồi thay vào"), ("➕", "Phương pháp cộng đại số", "Khử một ẩn bằng cách cộng hoặc trừ từng vế"), ("♾️", "Số nghiệm của hệ", "Một nghiệm, vô nghiệm, vô số nghiệm")]),
+ 3: ("Giải bài toán bằng cách lập hệ phương trình", "🍊", [("📝", "Ba bước giải", "Lập hệ, giải hệ, đối chiếu điều kiện và trả lời"), ("🚗", "Chuyển động, công việc", "Gặp nhau, xuôi ngược dòng, làm chung"), ("🏷️", "Giá cả, phần trăm", "Giảm giá, lãi suất, pha dung dịch")]),
 }
 MAU = ["rgba(139,92,246,.25)", "rgba(34,211,238,.2)", "rgba(244,114,182,.22)", "rgba(251,191,36,.2)"]
 LN = ["Tân binh", "Thợ giải hệ phương trình", "Cao thủ căn thức", "Người đo bóng nắng", "Hiệp sĩ đường tròn", "Bậc thầy parabol", "Thám tử số liệu", "Chuyên gia Toán 9", "Nhà toán học nhí", "Huyền thoại lớp 9"]
