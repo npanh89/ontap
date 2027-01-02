@@ -2,7 +2,7 @@ from ly10 import bai
 B = bai(33, "Biến dạng của vật rắn", "🪀", """
 🪢 | Biến dạng kéo, biến dạng nén | Kích thước vật thay đổi khi chịu lực
 ↩️ | Giới hạn đàn hồi | Vật lấy lại hình dạng khi thôi tác dụng lực
-📏 | Định luật Hooke | F = k·|Δl|
+📏 | Định luật Hooke | F = k·Δl
 ⚖️ | Vận dụng | Lực kế, cân lò xo, giảm xóc
 """, r"""
 @@ I. Hình thành kiến thức

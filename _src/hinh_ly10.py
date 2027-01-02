@@ -19,7 +19,7 @@ def dt(ds, ox, oy, x, y, w=340, h=240, diem=""):
     b += mt(X(x0), gy, w - 20, gy) + mt(gx, Y(y0), gx, 12) + t(w - 3, gy - 8, ox, a="end", f=12) + t(gx + 9, 18, oy, a="start", f=12)
     for c, ten, P in ds:
         q = [(X(a), Y(k)) for a, k in P]; c = MAU.get(c, c)
-        b += f'<polyline points="{" ".join(f"{a:.1f},{k:.1f}" for a, k in q)}" fill="none" stroke="{c}" stroke-width="2.5"/>' + t(q[-1][0] + 5, q[-1][1] - 4, ten, c, "start", 12)
+        b += f'<polyline points="{" ".join(f"{a:.1f},{k:.1f}" for a, k in q)}" fill="none" stroke="{c}" stroke-width="2.5"/>' + t(q[-1][0] + 5, q[-1][1] - (24 if 0 <= gy - q[-1][1] < 16 else 4), ten, c, "start", 12)
     for s in diem.split():
         n, p = s.split(":"); a, k = (float(z) for z in p.split(",")); b += f'<circle cx="{X(a):.1f}" cy="{Y(k):.1f}" r="4" fill="{M}"/>' + t(X(a) + 7, Y(k) - 7, n, a="start", f=13)
     return svg(w, h, b)
