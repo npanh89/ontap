@@ -26,7 +26,7 @@ PHIEU = [
 
 # ---------- BAI TAP ----------
 BAI_TAP = [
- dict(id="toan12-bai9-bt", subj="toan", title="Bài tập Bài 9", level="Vừa", time=30, note="3 câu tự luận — có lời giải từng câu", mc=[], tf=[], es=[
+ dict(id="toan12-bai9-bt", subj="toan", title="Bài tập tự luận", level="Vừa", time=30, note="3 câu tự luận — có lời giải từng câu", mc=[], tf=[], es=[
    dict(q="Quãng đường chạy bộ trong một tuần của các bạn ở hai nhóm <b>A</b> và <b>B</b> được cho trong bảng sau:"
           + bang(("Quãng đường (km)", "[0;5)", "[5;10)", "[10;15)", "[15;20)", "[20;25)"), ("Số bạn nhóm A", 3, 6, 8, 2, 1), ("Số bạn nhóm B", 0, 7, 10, 3, 0))
           + "Tìm khoảng biến thiên $R_A$, $R_B$ của quãng đường chạy của mỗi nhóm. Theo khoảng biến thiên, quãng đường chạy của nhóm nào phân tán hơn?",
@@ -43,3 +43,7 @@ BAI_TAP = [
           r"<i>Máy B:</i> tần số tích lũy $1;4;22;37;40$. $Q_1=4990+\dfrac{10-4}{18}\cdot10\approx4993{,}33$; $Q_3=5000+\dfrac{30-22}{15}\cdot10\approx5005{,}33$. Suy ra $\Delta_{Q,B}=12$ (g).<br>"
           r"c) Vì $\Delta_{Q,B}\lt\Delta_{Q,A}$ nên khối lượng các túi của máy B tập trung hơn quanh giữa mẫu. Vậy <b>máy B</b> đóng gói ổn định hơn.")]),
 ]
+
+from toan12_bai9b import TN, PHIEU2
+PHIEU = PHIEU + PHIEU2
+BAI_TAP = TN + BAI_TAP
