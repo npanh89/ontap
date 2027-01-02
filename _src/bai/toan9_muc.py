@@ -4,6 +4,9 @@ MUC = {
  19: ("Phương trình bậc hai một ẩn", "🧮", [("🔍", "Phương trình bậc hai", "Nhận biết, xác định hệ số a, b, c"), ("✂️", "Dạng đặc biệt", "Đặt nhân tử chung, lấy căn bậc hai"), ("🧮", "Công thức nghiệm", "Biệt thức Δ và công thức nghiệm thu gọn Δ′")]),
  20: ("Định lí Viète và ứng dụng", "🤝", [("➕", "Định lí Viète", "Tổng và tích hai nghiệm"), ("⚡", "Nhẩm nghiệm", "Trường hợp a + b + c = 0 và a − b + c = 0"), ("🔎", "Tìm hai số", "Biết tổng và tích của hai số")]),
  21: ("Giải bài toán bằng cách lập phương trình", "📝", [("🪜", "Ba bước giải", "Chọn ẩn, giải phương trình, trả lời"), ("🚤", "Chuyển động, năng suất", "Quãng đường, dòng nước, làm chung công việc"), ("💰", "Hình học, lãi suất", "Diện tích, lãi kép, giảm giá")]),
+ 22: ("Bảng tần số và biểu đồ tần số", "📊", [("🔢", "Tần số", "Đếm số lần xuất hiện của mỗi giá trị"), ("📋", "Bảng tần số", "Lập bảng, kiểm tra bằng cỡ mẫu"), ("📊", "Biểu đồ tần số", "Dạng cột và dạng đoạn thẳng")]),
+ 23: ("Bảng tần số tương đối và biểu đồ tần số tương đối", "🥧", [("％", "Tần số tương đối", "Tính tỉ số phần trăm của mỗi giá trị"), ("🥧", "Biểu đồ hình quạt tròn", "Tính số đo cung, đọc tỉ lệ"), ("⚖️", "So sánh công bằng", "Khi nào so sánh tỉ lệ thay cho số lượng?")]),
+ 24: ("Bảng tần số, tần số tương đối ghép nhóm và biểu đồ", "🗂️", [("🗂️", "Ghép nhóm dữ liệu", "Nhóm [a; b), tần số của nhóm"), ("📋", "Bảng ghép nhóm", "Tần số và tần số tương đối ghép nhóm"), ("📊", "Biểu đồ ghép nhóm", "Dạng cột và dạng đoạn thẳng")]),
 }
 MAU = ["rgba(139,92,246,.25)", "rgba(34,211,238,.2)", "rgba(244,114,182,.22)", "rgba(251,191,36,.2)"]
 LN = ["Tân binh", "Thợ giải hệ phương trình", "Cao thủ căn thức", "Người đo bóng nắng", "Hiệp sĩ đường tròn", "Bậc thầy parabol", "Thám tử số liệu", "Chuyên gia Toán 9", "Nhà toán học nhí", "Huyền thoại lớp 9"]

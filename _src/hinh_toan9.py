@@ -81,7 +81,7 @@ def bieu_do(nhan, gt, kieu="cot", tx="", ty="", buoc=None, dv="", lien=False):
     b = "".join(f'<line x1="{l}" y1="{V(v):.1f}" x2="{l + W}" y2="{V(v):.1f}" stroke="#e2e8f0"/><text x="{l - 7}" y="{V(v) + 4:.1f}" text-anchor="end" font-size="13">{vn(v)}</text>' for v in range(0, top + 1, buoc))
     if kieu == "cot": b += "".join(f'<rect x="{l + i * c + (0 if lien else c * .2):.1f}" y="{V(v):.1f}" width="{c * (1 if lien else .6):.1f}" height="{V(0) - V(v):.1f}" fill="#60a5fa" stroke="{K}"/>' for i, v in enumerate(gt))
     else: b += f'<polyline points="{" ".join(f"{l + (i + .5) * c:.1f},{V(v):.1f}" for i, v in enumerate(gt))}" fill="none" stroke="{K}" stroke-width="2.4"/>' + "".join(f'<circle cx="{l + (i + .5) * c:.1f}" cy="{V(v):.1f}" r="4" fill="{K}"/>' for i, v in enumerate(gt))
-    b += "".join(f'<text x="{l + (i + .5) * c:.1f}" y="{V(v) - 8:.1f}" text-anchor="middle" font-size="13">{vn(v)}{dv}</text>' for i, v in enumerate(gt))
+    b += "".join(f'<text x="{l + (i + .5) * c:.1f}" y="{V(v) - 8:.1f}" text-anchor="middle" font-size="13" stroke="#fff" stroke-width="3" paint-order="stroke">{vn(v)}{dv}</text>' for i, v in enumerate(gt))
     b += "".join(f'<text x="{l + (i if lien else i + .5) * c:.1f}" y="{t + H + 18}" text-anchor="middle" font-size="13">{x}</text>' for i, x in enumerate(nhan))
     b += f'<path d="M{l} {t - 12}V{t + H}H{l + W + 8}" fill="none" stroke="{X}" stroke-width="1.5"/><text x="{l - 40}" y="14" font-size="13">{ty}</text><text x="{l + W / 2}" y="{t + H + 38}" text-anchor="middle" font-size="13">{tx}</text>'
     return khung(l + W + 24, t + H + 48, b)
