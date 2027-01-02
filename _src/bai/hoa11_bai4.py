@@ -133,7 +133,7 @@ Nitrogen không độc nhưng vì sao làm việc với nitrogen lỏng trong ph
 - Chất béo
 - Cellulose
 > Protein chứa C, H, O, N và có thể có S.
-? Nitrogen trong tự nhiên gồm hai đồng vị bền `^14N` (99,63%) và `^15N` (0,37%). Nguyên tử khối trung bình của nitrogen gần nhất với
+? Nitrogen trong tự nhiên gồm hai đồng vị bền ¹⁴N (99,63%) và ¹⁵N (0,37%). Nguyên tử khối trung bình của nitrogen gần nhất với
 = 14,00
 - 14,50
 - 15,00
