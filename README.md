@@ -11,6 +11,7 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 | `/lop8/khtn/bai22/` | KHTN 8 – Bài 22 (phiếu học tập + bài tập) |
 | `/lop8/khtn/bai23/` | KHTN 8 – Bài 23 (phiếu học tập + bài tập) |
 | `/lop8/khtn/bai<N>/` | KHTN 8 – các bài còn lại, mỗi bài một trang (phiếu học tập + bài tập), soạn bằng `_src/khtn8_lib.py` |
+| `/lop9/khtn/bai<N>/` | KHTN 9 – đủ 51 bài, mỗi bài một trang (phiếu học tập + bài tập), soạn bằng `_src/bai/k9.py` |
 | `/lop8/toan/ck1/` | Toán 8 – Cuối HK1 |
 | `/lop8/toan/bai1/` … `/lop8/toan/bai39/` | Toán 8 – đủ 39 bài KNTT (phiếu học tập + bài tập) |
 | `/lop9/toan/baiN/` | Toán 9 – từng bài (phiếu học tập + bài tập) |
@@ -79,6 +80,7 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 - Bộ đề viết bằng Python (thay cho `sets.json`): `_src/bo/<module>.py`, biến `BO`; hình không gian và đồ thị vẽ bằng `_src/hinh.py`.
 - Trang theo bài học: nội dung ở `_src/bai/<module>.py` (`PHIEU`, `BAI_TAP`), khai báo trong `BAI` của `_src/build.py`, thêm link vào `bai` của môn trong `_src/menu_tpl.html`. Bài chỉ có bài tập thì để `PHIEU = []`. Bộ chỉ có câu tự luận thì phần Thi thử không chấm điểm, không ghi vào bảng điểm; câu nào học sinh gõ thì vẫn nộp cho cô. Hình mạch điện vẽ bằng `_src/mach.py`.
 - KHTN 8: bài mới chỉ cần tạo `_src/bai/khtn8_bai<N>.py` gọi `doc()` trong `_src/khtn8_lib.py` (cú pháp ghi ở đầu file đó); `BAI` và Menu tự nhận, không phải khai báo thêm.
+- KHTN 9: mỗi bài là một file `_src/bai/khtn9_bai<N>.py` gọi `bai()` trong `_src/bai/k9.py` (cú pháp ghi ở đầu file đó); hình vẽ lấy từ `_src/hinh9.py`. Trang và Menu tự nhận. Đáp án đúng viết trước, máy tự xáo; đáp số `?so` dùng dấu chấm thập phân.
 - Toán 9: thêm một bài thì viết `_src/bai/toan9_baiN.py` (dùng hàm chung ở `toan9_chung.py`, hình ở `_src/hinh_toan9.py`) và thêm một mục vào `MUC` của `_src/bai/toan9_muc.py`; Menu và trang tự có, không phải sửa `build.py` hay `menu_tpl.html`.
 - Nộp bài gõ chữ: phiếu học tập có nút "Nộp cho cô", câu tự luận trong Thi thử có ô gõ; tất cả trang dùng chung `nopBai()` trong `_src/page_tpl.html`, Apps Script ghi vào trang tính `BaiLam`. Trang chỉ báo "đã nộp" khi script trả về đúng mã nộp; chưa được thì bài nằm trong `localStorage` (`ontap_cho_nop`) và tự gửi lại.
 - Video bài giảng (kênh YouTube "Học cùng cô Lily"): danh sách nằm ở `video.js`, Menu và các trang ôn tập cùng đọc file này. Thêm video chỉ cần thêm một dòng `{ id, ten, luc }`, không phải dựng lại trang. `luc` là giờ lên sóng (giờ Việt Nam); trước giờ đó trang không hiện video. Đổi lịch trên YouTube thì sửa cả `luc`. Trang nào muốn hiện video của một bài thì đặt `<div data-video="lớp-môn-mã bài">`; trang theo bài tự có sẵn theo số bài, trang đợt ôn tập khai báo `video="mã bài"` trong `PAGES`.
