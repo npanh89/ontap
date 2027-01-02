@@ -35,7 +35,7 @@ d) Góc $(\V{AB},\V{BC})=$ [[120°|60°|90°]] nên $\V{AB}\cdot\V{BC}=$ [[−a�
 BAI_TAP = [
  bo("toan12-bai6-cb", "Bài tập cơ bản", "Cơ bản", 40,
   mc=[
-   C(r"Cho hình hộp $ABCD.A'B'C'D'$." + HOP + r"Vectơ nào bằng $\V{AB}$?", [r"$\V{D'C'}$", r"$\V{C'D'}$", r"$\V{BA}$", r"$\V{AD}$"], r"$ABC'D'$ có $AB$ và $D'C'$ song song, bằng nhau, cùng hướng."),
+   C(r"Cho hình hộp $ABCD.A'B'C'D'$." + HOP + r"Vectơ nào bằng $\V{AB}$?", [r"$\V{D'C'}$", r"$\V{C'D'}$", r"$\V{BA}$", r"$\V{AD}$"], r"$ABC'D'$ là hình bình hành nên $\V{AB}=\V{D'C'}$."),
    C(r"Cho hình hộp $ABCD.A'B'C'D'$. Tổng $\V{AB}+\V{AD}+\V{AA'}$ bằng", [r"$\V{AC'}$", r"$\V{AC}$", r"$\V{A'C}$", r"$\V{C'A}$"], "Quy tắc hình hộp."),
    C(r"Cho hình hộp $ABCD.A'B'C'D'$. Tổng $\V{BA}+\V{BC}+\V{BB'}$ bằng", [r"$\V{BD'}$", r"$\V{BD}$", r"$\V{D'B}$", r"$\V{B'D}$"], "Quy tắc hình hộp xuất phát từ đỉnh $B$."),
    C(r"Cho bốn điểm $A$, $B$, $C$, $D$ bất kì. Tổng $\V{AB}+\V{CD}+\V{BC}$ bằng", [r"$\V{AD}$", r"$\V{DA}$", r"$\V{AC}$", r"$\vec0$"], r"$\V{AB}+\V{BC}+\V{CD}=\V{AD}$."),

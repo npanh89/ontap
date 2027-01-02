@@ -88,7 +88,7 @@ BAI_TAP = [
      T(r"$P(V\mid T)=0{,}6$.", True, r"$\dfrac{15}{25}$.", "R(15,25)==R(6,10)"),
      T(r"$P(T\mid V)=0{,}5$.", True, r"$\dfrac{15}{30}$."),
      T(r"$V$ và $T$ không độc lập.", False, r"$P(V)=0{,}6=P(V\mid T)$ nên $V$, $T$ độc lập.", "R(30,50)*R(25,50)!=R(15,50)"),
-     T(r"Xác suất người đó không biết chơi cả hai loại cờ bằng $0{,}2$.", True, r"$50-(30+25-15)=10$ người, $\dfrac{10}{50}=0{,}2$.", "R(50-40,50)==R(2,10)")),
+     T(r"Xác suất người đó không biết chơi loại cờ nào trong hai loại trên bằng $0{,}2$.", True, r"$50-(30+25-15)=10$ người, $\dfrac{10}{50}=0{,}2$.", "R(50-40,50)==R(2,10)")),
    D(r"Hộp có $3$ bóng đèn tốt và $2$ bóng hỏng. Lấy lần lượt từng bóng, không hoàn lại, để thử.",
      T(r"Xác suất bóng thứ nhất hỏng bằng $0{,}4$.", True, r"$\dfrac25$."),
      T(r"Biết bóng thứ nhất hỏng, xác suất bóng thứ hai hỏng bằng $0{,}25$.", True, r"$\dfrac14$."),
@@ -108,7 +108,7 @@ BAI_TAP = [
   mc=[
    C(r"Hai xạ thủ cùng bắn một bia, xác suất trúng lần lượt là $0{,}6$ và $0{,}5$, độc lập với nhau. Biết bia trúng đúng một phát, xác suất phát đó của người thứ nhất là", ["$0{,}6$", "$0{,}5$", "$0{,}3$", "$0{,}4$"], r"$P(\text{đúng một phát})=0{,}6\cdot0{,}5+0{,}4\cdot0{,}5=0{,}5$. Người thứ nhất trúng, người thứ hai trượt: $0{,}3$. $\dfrac{0{,}3}{0{,}5}=0{,}6$.", "R(30,50)"),
    C(r"Gieo ba đồng xu cân đối. Biết có ít nhất một đồng ngửa, xác suất có đúng hai đồng ngửa là", [r"$\dfrac37$", r"$\dfrac38$", r"$\dfrac13$", r"$\dfrac27$"], r"Điều kiện có $7$ kết quả, thuận lợi $3$ kết quả.", "R(3,7)"),
-   C(r"Chọn ngẫu nhiên một số có hai chữ số. Biết số đó chia hết cho $3$, xác suất số đó chia hết cho $5$ là", ["$0{,}2$", r"$\dfrac{1}{15}$", r"$\dfrac{6}{90}$", r"$\dfrac13$"], r"Có $30$ số chia hết cho $3$, trong đó $6$ số chia hết cho $15$ ($15;30;45;60;75;90$).", "R(len([i for i in range(10,100) if i%15==0]),len([i for i in range(10,100) if i%3==0]))"),
+   C(r"Chọn ngẫu nhiên một số có hai chữ số. Biết số đó chia hết cho $3$, xác suất số đó chia hết cho $5$ là", ["$0{,}2$", r"$\dfrac{1}{15}$", r"$\dfrac16$", r"$\dfrac13$"], r"Có $30$ số chia hết cho $3$, trong đó $6$ số chia hết cho $15$ ($15;30;45;60;75;90$).", "R(len([i for i in range(10,100) if i%15==0]),len([i for i in range(10,100) if i%3==0]))"),
    C(r"Một trò chơi có ba cánh cửa, sau một cửa có quà. Bạn chọn cửa 1 và giữ nguyên lựa chọn. Xác suất bạn nhận quà là", [r"$\dfrac13$", r"$\dfrac12$", r"$\dfrac23$", r"$\dfrac14$"], r"Ba cửa đồng khả năng, giữ nguyên lựa chọn nên xác suất vẫn là $\dfrac13$.", "R(1,3)"),
   ],
   tf=[
