@@ -111,6 +111,7 @@ const LOP = [
             { url: "lop8/toan/bai22/", ten: "Bài 22. Tính chất cơ bản của phân thức đại số", mo: "Phiếu học tập · bài tập có lời giải" }] }
   ]},
   { lop: "9", ten: "Lớp 9", g: "linear-gradient(120deg,#60a5fa,#34d399)", mon: [
+    { id: "khtn", ten: "Khoa học tự nhiên 9", em: "🔬", nen: "linear-gradient(135deg,#0891b2,#7c3aed)", trang: {}, bai: [] },
     { id: "toan", ten: "Toán 9", em: "📈", nen: "linear-gradient(135deg,#2563eb,#059669)", trang: {} }
   ]},
   { lop: "10", ten: "Lớp 10", g: "linear-gradient(120deg,#34d399,#22d3ee)", mon: [
@@ -145,7 +146,7 @@ const nOpen = m => Object.keys(m.trang).length;
 const V = window.OntapVideo; /* /video.js khong tai duoc thi Menu van chay, chi thieu video */
 const nVideo = (lop, m) => V ? V.dem(lop, m.id) : 0;
 LOP.forEach(l => { l.mon = l.mon.filter(m => nOpen(m) || (m.bai || []).length || nVideo(l.lop, m)); });
-const coGi = (lop, m) => [nOpen(m) && nOpen(m) + " đợt ôn tập", nVideo(lop, m) && nVideo(lop, m) + " video bài giảng"].filter(Boolean).join(" · ");
+const coGi = (lop, m) => [nOpen(m) && nOpen(m) + " đợt ôn tập", (m.bai || []).length && m.bai.length + " bài học", nVideo(lop, m) && nVideo(lop, m) + " video bài giảng"].filter(Boolean).join(" · ");
 let lop = "", mon = "";
 const hm = location.hash.match(/^#lop(\d+)(?:-(\w+))?$/);
 if (hm) { lop = hm[1]; mon = hm[2] || ""; } else { try { lop = localStorage.getItem("menu_lop") || ""; mon = localStorage.getItem("menu_mon") || ""; } catch (e) {} }
@@ -183,7 +184,7 @@ function draw() {
   if (V) V.ve($("#videos"), vs, "");
   $("#dotHint").textContent = m ? "" : l ? "Chọn môn ở bước 2 để xem các đợt ôn tập." : "";
 }
-const noiDung = () => nOpen(M()) ? "#dots" : "#videoTitle";
+const noiDung = () => nOpen(M()) ? "#dots" : (M().bai || []).length ? "#baiTitle" : "#videoTitle";
 $("#grades").addEventListener("click", e => {
   const b = e.target.closest(".grade"); if (!b || b.disabled) return;
   lop = b.dataset.lop; const ms = L().mon; mon = ms.length === 1 ? ms[0].id : ""; save(); draw();

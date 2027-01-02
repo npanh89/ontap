@@ -120,8 +120,9 @@ BAI = [dict(module="khtn8_bai22", lop="8", mon="khtn", so=22, ten="Mạch điệ
        dict(module="toan12_bai12", so=12, ten="Tích phân", **T12,
             PANEL=struct([("📏", "rgba(139,92,246,.25)", "Định nghĩa tích phân", "Tính hiệu F(b) − F(a)"), ("🧮", "rgba(34,211,238,.2)", "Tính chất của tích phân", "Tách cận, dấu giá trị tuyệt đối"),
                           ("🛵", "rgba(244,114,182,.22)", "Bài toán thực tế", "Quãng đường phanh, nhiệt độ trung bình")]))]
+import khtn9_ds; BAI += khtn9_ds.ds(struct)  # KHTN 9: moi bai mot file _src/bai/khtn9_bai*.py
 for b in BAI:
-    m = importlib.import_module(b["module"]); SETS += m.BAI_TAP; n = f"Bài {b['so']}"
+    m = importlib.import_module(b["module"]) if isinstance(b["module"], str) else b["module"]; SETS += m.BAI_TAP; n = f"Bài {b['so']}"
     from mach import mach  # chi dung cho phieu co muc "thu" (bam cong tac de dong, mo mach)
     thu = [mach(tren=[("den", 170, "")], duoi=[("pin", 110, ""), (k, 230, "")]) for k in ("ctmo", "ctdong")]
     thu[1] = thu[1].replace('</svg>', '<circle cx="170" cy="45" r="30" fill="#facc15" opacity=".4"/></svg>').replace('<circle r="14" ', '<circle r="14" style="fill:#fde047" ')
@@ -152,7 +153,7 @@ def redirect(target, note):
 '''
 
 # 1. Menu
-w("index.html", open(W + "menu_tpl.html", encoding="utf-8").read().replace("/*T12CSS*/", css))
+w("index.html", open(W + "menu_tpl.html", encoding="utf-8").read().replace("/*T12CSS*/", css).replace("/*BAI_KHTN9*/[]", khtn9_ds.menu()))
 # 2. Trang lop/mon/dot
 tpl = open(W + "page_tpl.html", encoding="utf-8").read()
 for p in PAGES:
