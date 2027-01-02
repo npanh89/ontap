@@ -119,6 +119,9 @@ import khtn8_lib; BAI += khtn8_lib.ds_bai(LN_KHTN, struct)  # cac bai KHTN 8 soa
 import toan8_ds  # Toan 8: them bai vao _src/bai/toan8_ds.py
 BAI += toan8_ds.BAI(struct, lop="8", mon="toan", MON_NAME="Toán 8", MON_SHORT="Toán 8", MON_EMOJI="📐", LN=LN_TOAN, SCORE_NOTE=NOTE_DEFAULT.replace("mỗi câu trắc nghiệm và mỗi câu Đúng/Sai", "mỗi câu trắc nghiệm, Đúng/Sai và trả lời ngắn"))
 import toan11_ds; BAI += toan11_ds.bai(struct, LN_T11, NOTE_DEFAULT)  # cac bai Toan 11 khai bao trong _src/bai/toan11_ds.py
+import toan12_ds; BAI += [dict(T12, PANEL=struct(d.pop("rows")), **d) for d in toan12_ds.DS]  # cac bai Toan 12 khai bao trong _src/bai/toan12_ds.py
+for b in BAI:
+    if b["lop"] == "12": b["SCORE_NOTE"] = NOTE_DEFAULT.replace("mỗi câu trắc nghiệm và mỗi câu Đúng/Sai", "mỗi câu trắc nghiệm, Đúng/Sai và trả lời ngắn")
 for b in BAI:
     m = importlib.import_module(b["module"]) if isinstance(b["module"], str) else b["module"]; SETS += m.BAI_TAP; n = f"Bài {b['so']}"
     from mach import mach  # chi dung cho phieu co muc "thu" (bam cong tac de dong, mo mach)

@@ -41,11 +41,11 @@ window.ONTAP_VIDEO = [
     { id: "TpAXCj3uI-E", ten: "Tính chất của nguyên hàm và cái bẫy hay sai", luc: "2026-12-24 19:00" },
     { id: "JqH9OBJ3TMo", ten: "Nguyên hàm của hàm số lũy thừa, khi nào ra ln|x|?", luc: "2026-12-26 19:00" },
     { id: "4nLR8kN3wyU", ten: "Bảng nguyên hàm: lượng giác, hàm mũ, không nhầm dấu", luc: "2026-12-30 19:00" } ] },
-  { lop: "12", mon: "toan", ma: "bai12", bai: "Bài 12. Tích phân", v: [
+  { lop: "12", mon: "toan", ma: "bai12", bai: "Bài 12. Tích phân", trang: "lop12/toan/bai12/", v: [
     { id: "HJgEu0WqLwc", ten: "Tích phân là gì? Từ diện tích đến F(b) − F(a)", luc: "2027-01-01 19:00" },
     { id: "KenwjopDxKw", ten: "Tính chất tích phân và bẫy trị tuyệt đối", luc: "2027-01-03 19:00" },
     { id: "IRgufh7lZAg", ten: "Tích phân thực tế: quãng đường phanh xe, giá trị trung bình", luc: "2027-01-05 19:00" } ] },
-  { lop: "12", mon: "toan", ma: "bai13", bai: "Bài 13. Ứng dụng hình học của tích phân", v: [
+  { lop: "12", mon: "toan", ma: "bai13", bai: "Bài 13. Ứng dụng hình học của tích phân", trang: "lop12/toan/bai13/", v: [
     { id: "EX7ssbK92zA", ten: "Tính diện tích hình phẳng bằng tích phân", luc: "2027-01-07 19:00" },
     { id: "EUL_UdoxJaE", ten: "Diện tích giữa hai đồ thị: tìm cận, lấy trên trừ dưới", luc: "2027-01-08 19:00" },
     { id: "3At9g1UkPOU", ten: "Thể tích khối tròn xoay bằng tích phân", luc: "2027-01-10 19:00" } ] },

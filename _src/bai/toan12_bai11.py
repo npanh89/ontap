@@ -1,8 +1,8 @@
-# Toan 12 (KNTT) - Bai 11. Nguyen ham: 3 bo bai tap tu luan, khong co phieu hoc tap
+# Toan 12 (KNTT) - Bai 11. Nguyen ham: phieu hoc tap, 2 bo trac nghiem, 3 bo tu luan
 KEY = "toan12-bai11"
-PHIEU = []
+from toan12_bai11b import PHIEU, TN
 BAI_TAP = [
- dict(id="toan12-bai11-bo1", subj="toan", title="Bộ 1", level="Vừa", time=60, note="12 câu tự luận — có lời giải từng câu", mc=[], tf=[], es=[
+ dict(id="toan12-bai11-bo1", subj="toan", title="Tự luận – Bộ 1", level="Vừa", time=60, note="12 câu tự luận — có lời giải từng câu", mc=[], tf=[], es=[
    dict(q=r"Hàm số $F(x)$ có là một nguyên hàm của hàm số $f(x)$ trên $\mathbb{R}$ không? Vì sao?<br>a) $F(x)=x^3-2x^2+5$ và $f(x)=3x^2-4x$;<br>b) $F(x)=x\sin x$ và $f(x)=x\cos x$.",
         e=r"a) $F'(x)=3x^2-4x=f(x)$ với mọi $x\in\mathbb{R}$. Vậy $F(x)$ <b>là</b> một nguyên hàm của $f(x)$ trên $\mathbb{R}$.<br>b) $F'(x)=\sin x+x\cos x$. Tại $x=\dfrac\pi2$: $F'\left(\dfrac\pi2\right)=1\neq0=f\left(\dfrac\pi2\right)$. Vậy $F(x)$ <b>không là</b> nguyên hàm của $f(x)$ trên $\mathbb{R}$."),
    dict(q=r"Tìm:<br>a) $\displaystyle\int (6x^2-4x+3)\,\mathrm{d}x$;<br>b) $\displaystyle\int \left(x^4+\dfrac2x\right)\,\mathrm{d}x$;<br>c) $\displaystyle\int (e^x-3\sin x)\,\mathrm{d}x$;<br>d) $\displaystyle\int \left(\dfrac{5}{\cos^2x}-1\right)\,\mathrm{d}x$.",
@@ -27,7 +27,7 @@ BAI_TAP = [
         e=r"$P(t)=\displaystyle\int 150\sqrt t\,\mathrm{d}t=150\cdot\dfrac23t^{\frac32}+C=100t\sqrt t+C$. Vì $P(0)=1000$ nên $C=1000$, do đó $P(t)=100t\sqrt t+1000$.<br>a) $P(4)=100\cdot4\cdot2+1000=\boldsymbol{1800}$ (con).<br>b) $P(t)=3700\Leftrightarrow t\sqrt t=27\Leftrightarrow\left(\sqrt t\right)^3=3^3\Leftrightarrow t=9$. Vậy sau <b>9 giờ</b>."),
    dict(q=r"Cho hàm số $f(x)=\begin{cases}2x+1 & \text{khi } x\ge1\\ 3x^2 & \text{khi } x\lt 1.\end{cases}$ Biết $F(x)$ là nguyên hàm của $f(x)$ trên $\mathbb{R}$ thoả mãn $F(0)=2$. Tính $F(-1)+F(2)$.",
         e=r"Ta có $\lim\limits_{x\to1^-}f(x)=3=\lim\limits_{x\to1^+}f(x)=f(1)$ nên $f(x)$ liên tục trên $\mathbb{R}$, do đó $f(x)$ có nguyên hàm trên $\mathbb{R}$ và<br>$\displaystyle F(x)=\begin{cases}x^2+x+C_1 & \text{khi } x\ge1\\ x^3+C_2 & \text{khi } x\lt 1.\end{cases}$<br>$\bullet$ $F(0)=2\Rightarrow C_2=2$.<br>$\bullet$ $F(x)$ có đạo hàm trên $\mathbb{R}$ nên liên tục tại $x=1$: $\lim\limits_{x\to1^-}F(x)=F(1)\Rightarrow1+C_2=2+C_1\Rightarrow C_1=1$.<br>Vậy $F(-1)+F(2)=(-1+2)+(4+2+1)=1+7=\boldsymbol{8}$.<br><i>Lưu ý: hai khoảng có hai hằng số khác nhau. Nếu dùng chung một hằng số $C$ thì ra $F(2)=8$ và kết quả sai là 9.</i>")]),
- dict(id="toan12-bai11-bo2", subj="toan", title="Bộ 2", level="Vừa", time=60, note="12 câu tự luận — có lời giải từng câu", mc=[], tf=[], es=[
+ dict(id="toan12-bai11-bo2", subj="toan", title="Tự luận – Bộ 2", level="Vừa", time=60, note="12 câu tự luận — có lời giải từng câu", mc=[], tf=[], es=[
    dict(q=r"Hàm số $F(x)$ có là một nguyên hàm của hàm số $f(x)$ trên $\mathbb{R}$ không? Vì sao?<br>a) $F(x)=2x^4-x^2+1$ và $f(x)=8x^3-2x$;<br>b) $F(x)=x^2e^x$ và $f(x)=2xe^x$.",
         e=r"a) $F'(x)=8x^3-2x=f(x)$ với mọi $x\in\mathbb{R}$. Vậy $F(x)$ <b>là</b> một nguyên hàm của $f(x)$ trên $\mathbb{R}$.<br>b) $F'(x)=2xe^x+x^2e^x$. Tại $x=1$: $F'(1)=3e\neq2e=f(1)$. Vậy $F(x)$ <b>không là</b> nguyên hàm của $f(x)$ trên $\mathbb{R}$."),
    dict(q=r"Tìm:<br>a) $\displaystyle\int (8x^3+3x^2-5)\,\mathrm{d}x$;<br>b) $\displaystyle\int \left(\dfrac3x-2x\right)\,\mathrm{d}x$;<br>c) $\displaystyle\int (4\cos x+e^x)\,\mathrm{d}x$;<br>d) $\displaystyle\int \left(3-\dfrac{2}{\sin^2x}\right)\,\mathrm{d}x$.",
@@ -52,7 +52,7 @@ BAI_TAP = [
         e=r"Dùng $K$ để kí hiệu hằng số (tránh nhầm với hàm chi phí $C$): $C(x)=\displaystyle\int (3x^2-12x+20)\,\mathrm{d}x=x^3-6x^2+20x+K$. Vì $C(0)=50$ nên $K=50$, do đó $C(x)=x^3-6x^2+20x+50$.<br>a) $C(10)=1000-600+200+50=\boldsymbol{650}$ (triệu đồng).<br>b) Chi phí trung bình: $\dfrac{C(10)}{10}=\dfrac{650}{10}=\boldsymbol{65}$ (triệu đồng/tấn)."),
    dict(q=r"Cho hàm số $y=f(x)$ có đạo hàm trên khoảng $(0;+\infty)$, thoả mãn $f(1)=3$ và $f(x)+x\cdot f'(x)=4x^3+2x$ với mọi $x\gt 0$. Tính $f(2)$.",
         e=r"Ta có $\left[x\cdot f(x)\right]'=f(x)+x\cdot f'(x)=4x^3+2x$ với mọi $x\gt 0$.<br>Do đó $x\cdot f(x)$ là một nguyên hàm của $4x^3+2x$ trên $(0;+\infty)$, suy ra $x\cdot f(x)=x^4+x^2+C$.<br>Thay $x=1$: $1\cdot f(1)=1+1+C\Rightarrow3=2+C\Rightarrow C=1$.<br>Vậy $f(x)=\dfrac{x^4+x^2+1}{x}$ và $f(2)=\dfrac{16+4+1}{2}=\dfrac{21}{2}=\boldsymbol{10{,}5}$.<br><i>Lưu ý: vế trái chính là đạo hàm của tích $x\cdot f(x)$. Đừng quên hằng số $C$, nếu quên sẽ ra $f(2)=10$.</i>")]),
- dict(id="toan12-bai11-bo3", subj="toan", title="Bộ 3", level="Vừa", time=60, note="12 câu tự luận — có lời giải từng câu", mc=[], tf=[], es=[
+ dict(id="toan12-bai11-bo3", subj="toan", title="Tự luận – Bộ 3", level="Vừa", time=60, note="12 câu tự luận — có lời giải từng câu", mc=[], tf=[], es=[
    dict(q=r"Hàm số $F(x)$ có là một nguyên hàm của hàm số $f(x)$ trên $\mathbb{R}$ không? Vì sao?<br>a) $F(x)=x^3+4x-7$ và $f(x)=3x^2+4$;<br>b) $F(x)=e^x\cos x$ và $f(x)=-e^x\sin x$.",
         e=r"a) $F'(x)=3x^2+4=f(x)$ với mọi $x\in\mathbb{R}$. Vậy $F(x)$ <b>là</b> một nguyên hàm của $f(x)$ trên $\mathbb{R}$.<br>b) $F'(x)=e^x\cos x-e^x\sin x$. Tại $x=0$: $F'(0)=1\neq0=f(0)$. Vậy $F(x)$ <b>không là</b> nguyên hàm của $f(x)$ trên $\mathbb{R}$."),
    dict(q=r"Tìm:<br>a) $\displaystyle\int (4x^3-6x+2)\,\mathrm{d}x$;<br>b) $\displaystyle\int \left(\dfrac5x+3x^2\right)\,\mathrm{d}x$;<br>c) $\displaystyle\int (2\sin x-\cos x)\,\mathrm{d}x$;<br>d) $\displaystyle\int \left(\dfrac{4}{\cos^2x}+e^x\right)\,\mathrm{d}x$.",
@@ -78,3 +78,4 @@ BAI_TAP = [
    dict(q=r"Cho hàm số $y=f(x)$ có đạo hàm trên khoảng $(0;+\infty)$, thoả mãn $f(1)=3$ và $x\cdot f'(x)-f(x)=2x^3+x^2$ với mọi $x\gt 0$. Tính $f(2)$.",
         e=r"Với $x\gt 0$, chia hai vế cho $x^2$ ta được $\dfrac{x\cdot f'(x)-f(x)}{x^2}=2x+1$, tức là $\left[\dfrac{f(x)}{x}\right]'=2x+1$.<br>Suy ra $\dfrac{f(x)}{x}=\displaystyle\int (2x+1)\,\mathrm{d}x=x^2+x+C$.<br>Thay $x=1$: $f(1)=2+C\Rightarrow3=2+C\Rightarrow C=1$.<br>Vậy $f(x)=x(x^2+x+1)=x^3+x^2+x$ và $f(2)=8+4+2=\boldsymbol{14}$.<br><i>Lưu ý: vế trái là tử số trong công thức đạo hàm của thương $\dfrac{f(x)}{x}$. Đừng quên hằng số $C$, nếu quên sẽ ra $f(2)=12$.</i>")]),
 ]
+BAI_TAP = TN + BAI_TAP

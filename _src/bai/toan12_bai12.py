@@ -42,7 +42,7 @@ PHIEU = [
 
 # ---------- BAI TAP ----------
 BAI_TAP = [
- dict(id="toan12-bai12-bt", subj="toan", title="Bài tập Bài 12", level="Vừa", time=60, note="10 câu tự luận — có lời giải từng câu", mc=[], tf=[], es=[
+ dict(id="toan12-bai12-bt", subj="toan", title="Bài tập tự luận", level="Vừa", time=60, note="10 câu tự luận — có lời giải từng câu", mc=[], tf=[], es=[
    dict(q=r"Tính các tích phân sau:<br>a) $\displaystyle\int_{0}^{2} x^3\,\mathrm{d}x$;<br>b) $\displaystyle\int_{1}^{e^2}\dfrac{1}{x}\,\mathrm{d}x$;<br>c) $\displaystyle\int_{0}^{\frac{\pi}{3}}\sin x\,\mathrm{d}x$;<br>d) $\displaystyle\int_{0}^{\frac{\pi}{3}}\dfrac{1}{\cos^2 x}\,\mathrm{d}x$.",
         e=r"a) $\displaystyle\int_{0}^{2}x^3\,\mathrm{d}x=\dfrac{x^4}{4}\Big|_0^2=\dfrac{16}{4}-0=\boldsymbol{4}$.<br>b) $\displaystyle\int_{1}^{e^2}\dfrac1x\,\mathrm{d}x=\ln|x|\,\Big|_1^{e^2}=2-0=\boldsymbol{2}$.<br>c) $\displaystyle\int_{0}^{\frac{\pi}{3}}\sin x\,\mathrm{d}x=-\cos x\Big|_0^{\frac{\pi}{3}}=-\dfrac12-(-1)=\boldsymbol{\dfrac12}$.<br>d) $\displaystyle\int_{0}^{\frac{\pi}{3}}\dfrac{1}{\cos^2x}\,\mathrm{d}x=\tan x\Big|_0^{\frac{\pi}{3}}=\boldsymbol{\sqrt3}$."),
    dict(q=r"Cho hàm số $f(x)$ liên tục trên đoạn $[1;4]$ và $F(x)$ là một nguyên hàm của $f(x)$ trên đoạn đó. Biết $F(1)=-2$, $F(4)=7$. Tính:<br>a) $\displaystyle\int_{1}^{4} f(x)\,\mathrm{d}x$;<br>b) $\displaystyle\int_{4}^{1} f(x)\,\mathrm{d}x$;<br>c) $\displaystyle\int_{2}^{2} f(x)\,\mathrm{d}x$.",
@@ -64,3 +64,5 @@ BAI_TAP = [
    dict(q=r"<i>Giá trị trung bình</i> của hàm số liên tục $f(x)$ trên $[a;b]$ là $\dfrac{1}{b-a}\displaystyle\int_{a}^{b} f(x)\,\mathrm{d}x$. Giả sử nhiệt độ ngoài trời (đơn vị: $^\circ$C) tại một địa phương từ 6 giờ đến 18 giờ trong một ngày được mô hình hoá bởi hàm số<br>$\displaystyle T(t)=-0{,}1t^2+2{,}8t+14{,}4$ với $6\le t\le 18$ ($t$ tính bằng giờ).<br>a) Tính nhiệt độ trung bình trong khoảng thời gian từ 6 giờ đến 18 giờ.<br>b) Vào những thời điểm nào trong khoảng thời gian trên, nhiệt độ đúng bằng nhiệt độ trung bình?",
         e=r"a) Nhiệt độ trung bình:<br>$\dfrac{1}{18-6}\displaystyle\int_{6}^{18}\left(-0{,}1t^2+2{,}8t+14{,}4\right)\,\mathrm{d}t=\dfrac1{12}\left(-\dfrac{t^3}{30}+1{,}4t^2+14{,}4t\right)\Big|_6^{18}$<br>$=\dfrac{518{,}4-129{,}6}{12}=\dfrac{388{,}8}{12}=\boldsymbol{32{,}4}$ ($^\circ$C).<br>b) $T(t)=32{,}4\Leftrightarrow-0{,}1t^2+2{,}8t-18=0\Leftrightarrow t^2-28t+180=0\Leftrightarrow t=10$ hoặc $t=18$ (đều thoả mãn $6\le t\le18$).<br>Vậy nhiệt độ bằng nhiệt độ trung bình lúc <b>10 giờ</b> và <b>18 giờ</b>.")]),
 ]
+from toan12_bai12b import TN
+BAI_TAP = TN + BAI_TAP

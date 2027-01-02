@@ -26,8 +26,9 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 | `/lop12/toan/ck1/de/` | Toán 12 – Cuối HK1 (Đề 1–7, bài tập luyện thêm) |
 | `/lop12/toan/bai8/` | Toán 12 – Bài 8 (phiếu học tập + bài tập) |
 | `/lop12/toan/bai9/` | Toán 12 – Bài 9 (phiếu học tập + bài tập) |
-| `/lop12/toan/bai11/` | Toán 12 – Bài 11 (3 bộ bài tập, không có phiếu) |
+| `/lop12/toan/bai11/` | Toán 12 – Bài 11 (phiếu học tập + bài tập) |
 | `/lop12/toan/bai12/` | Toán 12 – Bài 12 (phiếu học tập + bài tập) |
+| `/lop12/toan/bai13/` | Toán 12 – Bài 13 (phiếu học tập + bài tập) |
 
 - `/lop8/`, `/lop12/toan/` và repo `ontap-toan12` giữ lại để chuyển hướng các link cũ.
 - Thêm trang cho đợt mới: thêm `{ url, mo }` vào mục `trang` của môn trong mảng `LOP` ở `index.html`.
