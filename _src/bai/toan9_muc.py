@@ -1,6 +1,9 @@
 # Danh muc cac bai Toan 9 da co trang: so bai -> (ten, bieu tuong, [(bieu tuong, muc, mo ta) x 3-4])
 MUC = {
  18: ("Hàm số y = ax² (a ≠ 0)", "📈", [("🧮", "Hàm số y = ax²", "Lập bảng giá trị, tính giá trị của hàm số"), ("📈", "Đồ thị hàm số y = ax²", "Vẽ parabol, trục đối xứng, bề lõm"), ("🌉", "Bài toán thực tế", "Cổng vòm, vật rơi tự do, diện tích")]),
+ 19: ("Phương trình bậc hai một ẩn", "🧮", [("🔍", "Phương trình bậc hai", "Nhận biết, xác định hệ số a, b, c"), ("✂️", "Dạng đặc biệt", "Đặt nhân tử chung, lấy căn bậc hai"), ("🧮", "Công thức nghiệm", "Biệt thức Δ và công thức nghiệm thu gọn Δ′")]),
+ 20: ("Định lí Viète và ứng dụng", "🤝", [("➕", "Định lí Viète", "Tổng và tích hai nghiệm"), ("⚡", "Nhẩm nghiệm", "Trường hợp a + b + c = 0 và a − b + c = 0"), ("🔎", "Tìm hai số", "Biết tổng và tích của hai số")]),
+ 21: ("Giải bài toán bằng cách lập phương trình", "📝", [("🪜", "Ba bước giải", "Chọn ẩn, giải phương trình, trả lời"), ("🚤", "Chuyển động, năng suất", "Quãng đường, dòng nước, làm chung công việc"), ("💰", "Hình học, lãi suất", "Diện tích, lãi kép, giảm giá")]),
 }
 MAU = ["rgba(139,92,246,.25)", "rgba(34,211,238,.2)", "rgba(244,114,182,.22)", "rgba(251,191,36,.2)"]
 LN = ["Tân binh", "Thợ giải hệ phương trình", "Cao thủ căn thức", "Người đo bóng nắng", "Hiệp sĩ đường tròn", "Bậc thầy parabol", "Thám tử số liệu", "Chuyên gia Toán 9", "Nhà toán học nhí", "Huyền thoại lớp 9"]
