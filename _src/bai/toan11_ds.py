@@ -13,6 +13,9 @@ DS = [
  (28, "Biến cố hợp, biến cố giao, biến cố độc lập", [("➕", "Biến cố hợp", "Ít nhất một biến cố xảy ra"), ("🔁", "Biến cố giao", "Cả hai biến cố cùng xảy ra"), ("🎲", "Biến cố độc lập", "Không ảnh hưởng xác suất của nhau")]),
  (29, "Công thức cộng xác suất", [("🚫", "Biến cố xung khắc", "Không thể cùng xảy ra"), ("➕", "Công thức cộng", "Cho hai biến cố xung khắc và hai biến cố bất kì"), ("📋", "Bài toán thực tế", "Khảo sát sở thích, dịch vụ, bảo hiểm")]),
  (30, "Công thức nhân xác suất cho hai biến cố độc lập", [("✖️", "Công thức nhân", "Dùng khi hai biến cố độc lập"), ("🌳", "Sơ đồ hình cây", "Chia trường hợp, tính nhanh bằng biến cố đối"), ("🎯", "Bài toán thực tế", "Bắn bia, thi đấu, máy móc dự phòng")]),
+ (31, "Định nghĩa và ý nghĩa của đạo hàm", [("🚗", "Từ vận tốc tức thời", "Giới hạn của vận tốc trung bình"), ("📖", "Định nghĩa đạo hàm", "Tính đạo hàm tại một điểm"), ("📐", "Tiếp tuyến của đồ thị", "Hệ số góc, phương trình tiếp tuyến")]),
+ (32, "Các quy tắc tính đạo hàm", [("🧾", "Bảng đạo hàm cơ bản", "Lũy thừa, lượng giác, mũ, lôgarit"), ("🧮", "Quy tắc tính", "Tổng, hiệu, tích, thương, hàm số hợp"), ("🌊", "Bài toán thực tế", "Tốc độ thay đổi, tiếp tuyến")]),
+ (33, "Đạo hàm cấp hai", [("✌️", "Khái niệm", "Đạo hàm của đạo hàm"), ("🧮", "Cách tính", "Tính hai lần liên tiếp"), ("🎢", "Ý nghĩa cơ học", "Gia tốc của chuyển động thẳng")]),
 ]
 def bai(struct, LN, note):
     note = note.replace("mỗi câu trắc nghiệm và mỗi câu Đúng/Sai", "mỗi câu trắc nghiệm, Đúng/Sai và trả lời ngắn")
