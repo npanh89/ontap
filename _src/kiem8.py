@@ -20,6 +20,7 @@ def py(s):
         elif s.startswith("\\widehat{", i): a, i = nhom(s, i + 8); t.append(("v", "V['g" + a.replace("'", "_") + "']"))
         elif m := re.match(r"\\(cdot|times)", s[i:]): t.append(("o", "*")); i += len(m[0])
         elif m := re.match(r"\\pi(?![a-z])", s[i:]): t.append(("v", "pi")); i += 3
+        elif m := re.match(r"[fghPQ]\([^()]*\)", s[i:]): t.append(("v", "V['" + re.sub(r"\W", "_", m[0]) + "']")); i += len(m[0])
         elif m := re.match(r"S_\{(\w+)\}|[A-Z][A-Z']*(_\d)?|[a-z](_\{?\w+\}?)?", s[i:]): t.append(("v", "V['" + re.sub(r"\W", "_", m[0]) + "']")); i += len(m[0])
         elif c == "^":
             if s[i + 1] == "{": a, i = nhom(s, i + 1)
@@ -48,6 +49,22 @@ def bang(a, b, sai=1e-7):
         if abs(x - y) > sai * max(1, abs(x), abs(y)): return False
     return True
 LE = re.compile(r"^-?\(*V\['\w+'\]\)*$")
+def nghiem(A, B):  # nghiem cua phuong trinh bac nhat an x, None neu khong phai
+    if "V[" not in A + B or re.search(r"V\['(?!x'\])", A + B): return None
+    try: g = [eval(A, dict(V=dict(x=t), sqrt=math.sqrt, pi=math.pi)) - eval(B, dict(V=dict(x=t), sqrt=math.sqrt, pi=math.pi)) for t in (1.3, 2.9, 5.7)]
+    except (ZeroDivisionError, ValueError): return None
+    a = (g[1] - g[0]) / 1.6; return round(1.3 - g[0] / a, 6) if abs(a) > 1e-9 and abs(g[0] + a * 4.4 - g[2]) < 1e-7 else None
+def soat_nghiem(s, ten):  # cac phuong trinh trong cung mot dong loi giai phai cung nghiem
+    for dong in s.split("<br>"):
+        ds = []
+        for f in re.findall(r"\$([^$]+)\$", dong):
+            for d in re.split(r";|,(?!\})|\\(?:ne|le|lt|ge|gt|approx)\b", f):
+                p = d.split("=")
+                if len(p) != 2: continue
+                try: n = nghiem(py(p[0]), py(p[1]))
+                except (ValueError, IndexError): continue
+                if n is not None: ds.append((n, d.strip()))
+        if len({n for n, _ in ds}) > 1: print("  NGHIEM KHAC NHAU", ten, ds)
 def soat(s, ten):
     for f in re.findall(r"\$([^$]+)\$", s):
         if re.search(r"\\(ne|le|lt|ge|gt|backsim|perp|parallel|triangle|in)\b", f) and "=" not in f: continue
@@ -59,7 +76,7 @@ def soat(s, ten):
                 so = "V[" not in A + B
                 if not so and (LE.match(A) or LE.match(B)): continue
                 r = bang(A, B, 1e-7 if d == "=" else .02)
-                if r is False: print(f"  {'SAI SO' if so else 'kiem ' + str(len(p) // 2 + 1)} {ten}: {a.strip()} {d} {b.strip()}")
+                if r is False and not (len(p) == 3 and ("V[" not in B or nghiem(A, B) is not None)): print(f"  {'SAI SO' if so else 'kiem ' + str(len(p) // 2 + 1)} {ten}: {a.strip()} {d} {b.strip()}")
 trong = lambda s: re.sub(r"[\s$]|\\[,;]", "", s)
 def main(so):
     m = importlib.import_module(f"toan8_bai{so}"); print(f"== Bài {so}:", [(len(b["mc"]), len(b["tf"]), len(b.get("sa", [])), len(b["es"])) for b in m.BAI_TAP], sum(len(b.get(k, [])) for b in m.BAI_TAP for k in ("mc", "tf", "sa", "es")), "câu, phiếu", len(m.PHIEU))
@@ -69,7 +86,7 @@ def main(so):
     for b in m.BAI_TAP:
         for k in ("mc", "tf", "sa", "es"):
             for i, c in enumerate(b.get(k, [])):
-                ten = f"{b['id'][-2:]}.{k}{i + 1}"; soat(c["q"], ten); soat(c.get("e", ""), ten)
+                ten = f"{b['id'][-2:]}.{k}{i + 1}"; soat(c["q"], ten); soat(c.get("e", ""), ten); soat_nghiem((c["q"] + " " if k != "es" and k != "tf" else "") + c.get("e", ""), ten)
                 if (q := trong(c["q"] + "".join(c.get("o", [])))) in thay: print("  TRUNG", ten, thay[q])
                 thay[q] = ten
                 if k == "tf":

@@ -70,7 +70,7 @@ def baitap(key, txt):
         b = ds[-1]
         if k == "?": c = dict(q=td(s), o=[], a=0, e=""); b["mc"].append(c)
         elif k == "??": c = dict(q=td(s), s=[]); b["tf"].append(c)
-        elif k == "?=": q, a, *u = s.split("::"); c = dict(q=td(q), a=float(a.strip().replace(",", ".")), e="", **({"unit": u[0].strip()} if u else {})); c["a"] = int(c["a"]) if c["a"] == int(c["a"]) else c["a"]; b["sa"].append(c)
+        elif k == "?=": q, a, *u = s.split("::"); c = dict(q=td(q), a=float(a.strip().replace(",", ".").replace("−", "-")), e="", **({"unit": u[0].strip()} if u else {})); c["a"] = int(c["a"]) if c["a"] == int(c["a"]) else c["a"]; b["sa"].append(c)
         elif k == "?!": c = dict(q=td(s), e=""); b["es"].append(c)
         elif k == ">": c["o"] = [td(x) for x in s.split(" | ")]; assert len(c["o"]) == len(set(c["o"])) == 4, c
         elif k == "=": c["e"] = td(s)

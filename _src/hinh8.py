@@ -2,7 +2,7 @@
 import math
 from hinh import _svg, _ln, K
 def _chu(x, y, s, a="middle", it=False, mau="#111", sz=None):
-    return f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{a}"' + (' font-style="italic"' if it else "") + (f' font-size="{sz}"' if sz else "") + f' fill="{mau}">{s}</text>'
+    return f'<text x="{x:.1f}" y="{y:.1f}" text-anchor="{a}"' + (' font-style="italic"' if it else "") + (f' font-size="{sz}"' if sz else "") + f' fill="{mau}"' + (' stroke="#fff" stroke-width="3" paint-order="stroke"' if mau != "#fff" else "") + f'>{s}</text>'
 def _ten(s):  # "AB'" -> ["A", "B'"]
     r = []
     for c in s:
@@ -59,8 +59,8 @@ def oxy(x0=-4, x1=4, y0=-4, y1=4, dt=(), diem=(), s=30, luoi=True, giong=True, s
     b += f'<line x1="{X(x0)}" y1="{Y(0)}" x2="{X(x1) + 10}" y2="{Y(0)}" {t}/><path d="M{X(x1) + 14} {Y(0)}l-8 -4v8z"/><line x1="{X(0)}" y1="{Y(y0)}" x2="{X(0)}" y2="{Y(y1) - 10}" {t}/><path d="M{X(0)} {Y(y1) - 14}l-4 8h8z"/>'
     b += _chu(X(x1) + 8, Y(0) + 18, "x", it=True) + _chu(X(0) + 12, Y(y1) - 2, "y", it=True) + _chu(X(0) - 9, Y(0) + 16, "O", it=True)
     if so is None:
-        for i in range(x0 + 1, x1): b += _chu(X(i), Y(0) + 15, str(i).replace("-", "−"), sz=12) if i else ""
-        for i in range(y0 + 1, y1): b += _chu(X(0) - 5, Y(i) + 4, str(i).replace("-", "−"), "end", sz=12) if i else ""
+        for i in range(x0 + 1, x1): b += _chu(X(i), Y(0) + 15, str(i).replace("-", "−"), sz=12) if i and (i != -1 or s > 23) else ""
+        for i in range(y0 + 1, y1): b += _chu(X(0) - 5, Y(i) + 4, str(i).replace("-", "−"), "end", sz=12) if i and (i != -1 or s > 23) else ""
     mau = [K, "#dc2626", "#059669"]
     for i, d in enumerate(dt):
         a, c, ten = d; pt = []
@@ -70,11 +70,12 @@ def oxy(x0=-4, x1=4, y0=-4, y1=4, dt=(), diem=(), s=30, luoi=True, giong=True, s
             for x in (x0, x1): (y0 - 1e-9 <= a * x + c <= y1 + 1e-9) and pt.append((x, a * x + c))
             for y in (y0, y1): (x0 + 1e-9 < (y - c) / a < x1 - 1e-9) and pt.append(((y - c) / a, y))
         p, q = pt[:2]; b += f'<line x1="{X(p[0]):.1f}" y1="{Y(p[1]):.1f}" x2="{X(q[0]):.1f}" y2="{Y(q[1]):.1f}" stroke="{mau[i % 3]}" stroke-width="2.4"/>'
-        if ten: h = max(p, q, key=lambda z: z[1]); r = X(h[0]) > W / 2; b += _chu(X(h[0]) + (-10 if r else 10), Y(h[1]) + 16, ten, "end" if r else "start", mau=mau[i % 3], sz=14)
     for x, y, ten in diem:
         if giong and x and y: b += f'<path d="M{X(x)} {Y(0)}V{Y(y)}H{X(0)}" fill="none" stroke="#111" stroke-dasharray="3 3"/>'
         b += f'<circle cx="{X(x)}" cy="{Y(y)}" r="4" fill="#dc2626"/>' + (_chu(X(x) + 9, Y(y) - 8, ten, "start", it=True) if ten else "")
-    return _svg(round(W), round(H), b)
+    ct = [(mau[i % 3], d[2]) for i, d in enumerate(dt) if d[2]]  # chu thich ten duong thang o duoi hinh
+    for i, (c, ten) in enumerate(ct): b += f'<line x1="{m}" y1="{H + 8 + i * 20}" x2="{m + 24}" y2="{H + 8 + i * 20}" stroke="{c}" stroke-width="3"/>' + _chu(m + 32, H + 13 + i * 20, ten, "start", mau=c, sz=15)
+    return _svg(round(W), round(H) + 20 * len(ct), b)
 MAU = ["#2563eb", "#f59e0b", "#059669", "#db2777", "#7c3aed", "#0891b2"]
 _so = lambda v: f"{v:g}".replace(".", ",")
 def _truc(ten, vmax, buoc, W, donvi):
