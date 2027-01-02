@@ -66,3 +66,4 @@ def ve(xr, yr, s=34, truc=True, luoi=False, vach=True, do=(), diem=(), doan=(), 
     for x, y, t, v in diem: b += f'<circle cx="{X(x):.1f}" cy="{Y(y):.1f}" r="3.2" fill="{K}"/>' + nhan(x, y, t, v, ' font-style="italic"')
     for c in chu: b += nhan(c[0], c[1], c[2], c[3] if len(c) > 3 else "r", "")
     return _svg(w, h, b)
+def PT(x, y): return r"\begin{cases}x=" + x + r"\\y=" + y + r"\end{cases}"  # phuong trinh tham so
