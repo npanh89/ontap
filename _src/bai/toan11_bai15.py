@@ -48,3 +48,46 @@ BAI_TAP = [
     r"Cạnh của hình vuông sau bằng $\dfrac{\sqrt2}2$ cạnh của hình vuông trước.<br>a) Chu vi lập thành cấp số nhân có số hạng đầu 16, công bội $\dfrac{\sqrt2}2$: tổng bằng $\dfrac{16}{1-\frac{\sqrt2}2}=32+16\sqrt2\approx54{,}63$ (cm).<br>b) Diện tích lập thành cấp số nhân có số hạng đầu 16, công bội $\dfrac12$: tổng bằng $\dfrac{16}{1-\frac12}=32$ (cm²)."),
  ]),
 ]
+
+# --- them bo luyen tap (viet bang t11.py) ---
+import t11
+from t11 import bo
+_C, _F, _S, _E = t11.C, t11.F, t11.S, t11.E
+BAI_TAP += [
+ bo(KEY, "cb", "Trắc nghiệm cơ bản", "Cơ bản", 40, mc=[
+  _C(r"$\lim\limits_{n\to+\infty}\dfrac1{n^2}$ bằng", "$0$", ["$1$", r"$+\infty$", "$2$"], r"Giới hạn cơ bản."),
+  _C(r"Dãy số nào có giới hạn 0?", r"$u_n=\left(\dfrac23\right)^n$", [r"$u_n=\left(\dfrac32\right)^n$", "$u_n=(-1)^n$", "$u_n=n$"], r"$|q|<1$."),
+  _C(r"$\lim\limits_{n\to+\infty}\dfrac{5n-2}{2n+3}$ bằng", r"$\dfrac52$", [r"$-\dfrac23$", r"$+\infty$", "$0$"], r"Chia cả tử và mẫu cho $n$."),
+  _C(r"$\lim\limits_{n\to+\infty}\dfrac{n+1}{n^2+2}$ bằng", "$0$", ["$1$", r"$\dfrac12$", r"$+\infty$"], r"Bậc tử nhỏ hơn bậc mẫu."),
+  _C(r"$\lim\limits_{n\to+\infty}\dfrac{3^n+2^n}{3^n}$ bằng", "$1$", ["$2$", "$0$", r"$+\infty$"], r"$1+\left(\dfrac23\right)^n$."),
+  _C(r"Biết $\lim u_n=3$, $\lim v_n=-2$. Khi đó $\lim(2u_n+v_n)$ bằng", "$4$", ["$1$", "$8$", "$6$"], r"$6-2$."),
+  _C(r"$\lim\limits_{n\to+\infty}(2n^2-5n)$ bằng", r"$+\infty$", [r"$-\infty$", "$2$", "$0$"], r"$n^2\left(2-\dfrac5n\right)$."),
+  _C(r"Tổng $1+\dfrac13+\dfrac19+\ldots$ bằng", r"$\dfrac32$", [r"$\dfrac43$", "$2$", "$3$"], r"$\dfrac1{1-\frac13}$."),
+  _C(r"Số $0,(5)$ viết dưới dạng phân số là", r"$\dfrac59$", [r"$\dfrac5{10}$", r"$\dfrac5{99}$", r"$\dfrac{11}{20}$"], r"$\dfrac{0,5}{1-0,1}$."),
+  _C(r"Công thức tổng của cấp số nhân lùi vô hạn là", r"$S=\dfrac{u_1}{1-q}$ với $|q|<1$", [r"$S=\dfrac{u_1}{1-q}$ với mọi $q$", r"$S=\dfrac{u_1}{1+q}$ với $|q|<1$", r"$S=\dfrac{1-q}{u_1}$ với $|q|<1$"], r"Công thức."),
+ ], tf=[
+  _F(r"Cho dãy số $u_n=\dfrac{4n+1}{2n-1}$.", (r"$u_1=5$.", 1, r"$\dfrac51$."), (r"$u_n-2=\dfrac3{2n-1}$.", 1, r"$4n+1-2(2n-1)=3$."), (r"$\lim u_n=4$.", 0, r"Bằng 2."), (r"$\lim(u_n-2)=0$.", 1, r"$\dfrac3{2n-1}\to0$.")),
+  _F(r"Cho cấp số nhân lùi vô hạn $6;-3;\dfrac32;\ldots$", (r"Công bội $q=-\dfrac12$.", 1, r"$-3:6$."), (r"$u_4=\dfrac34$.", 0, r"$u_4=-\dfrac34$."), (r"$\lim u_n=0$.", 1, r"$|q|<1$."), (r"Tổng của cấp số nhân là 4.", 1, r"$\dfrac6{1+\frac12}$.")),
+ ], sa=[
+  _S(r"Tính $\lim\limits_{n\to+\infty}\dfrac{7n^2+n}{2n^2+5}$.", 3.5, r"$\dfrac72$."),
+  _S(r"Cho $u_n=\dfrac{an+1}{n+2}$ có giới hạn bằng 6. Tìm $a$.", 6, r"Giới hạn bằng $a$."),
+ ]),
+ bo(KEY, "vd", "Bài tập vận dụng", "Nâng cao", 40, mc=[
+  _C(r"$\lim\limits_{n\to+\infty}\dfrac{2^{n+1}+5^n}{3\cdot5^n-2^n}$ bằng", r"$\dfrac13$", ["$-2$", "$0$", r"$\dfrac53$"], r"Chia cả tử và mẫu cho $5^n$."),
+  _C(r"$\lim\limits_{n\to+\infty}\dfrac{\sqrt{4n^2+1}-n}{3n+2}$ bằng", r"$\dfrac13$", [r"$\dfrac23$", "$1$", r"$\dfrac43$"], r"$\dfrac{2-1}3$."),
+  _C(r"$\lim\limits_{n\to+\infty}\left(\sqrt{n^2+1}-n\right)$ bằng", "$0$", [r"$\dfrac12$", "$1$", r"$+\infty$"], r"$\dfrac1{\sqrt{n^2+1}+n}\to0$."),
+  _C(r"$\lim\limits_{n\to+\infty}\dfrac{\sin n}n$ bằng", "$0$", ["$1$", "không tồn tại", r"$+\infty$"], r"$\left|\dfrac{\sin n}n\right|\le\dfrac1n$."),
+  _C(r"Cấp số nhân lùi vô hạn có $u_1=4$ và tổng bằng 6. Công bội là", r"$\dfrac13$", [r"$\dfrac23$", r"$-\dfrac13$", r"$\dfrac12$"], r"$1-q=\dfrac46$."),
+  _C(r"$\lim\limits_{n\to+\infty}\dfrac{1+2+\ldots+n}{n^2}$ bằng", r"$\dfrac12$", ["$0$", "$1$", r"$+\infty$"], r"$\dfrac{n(n+1)}{2n^2}$."),
+  _C(r"$\lim\limits_{n\to+\infty}\left(\dfrac1{1\cdot2}+\dfrac1{2\cdot3}+\ldots+\dfrac1{n(n+1)}\right)$ bằng", "$1$", ["$0$", "$2$", r"$\dfrac12$"], r"$1-\dfrac1{n+1}$."),
+  _C(r"Biết $\lim\left(\sqrt{n^2+an}-n\right)=3$. Giá trị của $a$ là", "$6$", ["$3$", "$9$", r"$\dfrac32$"], r"Giới hạn bằng $\dfrac a2$."),
+ ], tf=[
+  _F(r"Một tam giác đều cạnh 8 cm. Nối trung điểm các cạnh được tam giác thứ hai, cứ tiếp tục như vậy mãi. Gọi $p_n$ là chu vi, $s_n$ là diện tích tam giác thứ $n$.", (r"$p_1=24$ cm, $p_2=12$ cm.", 1, r"Cạnh giảm một nửa."), (r"$(s_n)$ là cấp số nhân với công bội $\dfrac12$.", 0, r"Công bội $\dfrac14$."), (r"Tổng chu vi tất cả các tam giác là 48 cm.", 1, r"$\dfrac{24}{1-\frac12}$."), (r"Tổng diện tích tất cả các tam giác là $\dfrac{64\sqrt3}3$ cm².", 1, r"$\dfrac{16\sqrt3}{1-\frac14}$.")),
+ ], sa=[
+  _S(r"Một quả bóng rơi từ độ cao 6 m, mỗi lần nảy lên bằng $\dfrac12$ độ cao trước đó. Tổng quãng đường bóng đi được đến khi dừng hẳn là bao nhiêu mét?", 18, r"$6+2\cdot(3+1,5+\ldots)=6+2\cdot6$.", "m"),
+  _S(r"Nồng độ một chất trong hồ sau $n$ ngày là $C_n=\dfrac{8n+5}{4n+20}$ (mg/L). Sau thời gian rất dài, nồng độ dần tới bao nhiêu mg/L?", 2, r"$\dfrac84$.", "mg/L"),
+ ], es=[
+  _E(r"Một bệnh nhân mỗi ngày uống 150 mg thuốc, sau một ngày cơ thể đào thải 80% lượng thuốc đang có.<br>a) Tính lượng thuốc trong cơ thể ngay sau lần uống thứ 2, thứ 3.<br>b) Ước tính lượng thuốc ngay sau khi uống nếu dùng thuốc trong thời gian dài.", r"a) Còn lại 20% mỗi ngày: $150+150\cdot0,2=180$ (mg); $150+180\cdot0,2=186$ (mg).<br>b) $150(1+0,2+0,2^2+\ldots)=\dfrac{150}{1-0,2}=187,5$ (mg)."),
+  _E(r"Cho dãy số $u_1=1$, $u_{n+1}=\dfrac12u_n+3$.<br>a) Chứng minh dãy $v_n=u_n-6$ là cấp số nhân.<br>b) Tính $\lim u_n$.", r"a) $v_{n+1}=\dfrac12u_n+3-6=\dfrac12(u_n-6)=\dfrac12v_n$.<br>b) $v_n=-5\cdot\left(\dfrac12\right)^{n-1}\to0$ nên $\lim u_n=6$."),
+ ]),
+]

@@ -33,6 +33,8 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 | `/lop11/toan/bai13/` | Toán 11 – Bài 13 (phiếu học tập + bài tập) |
 | `/lop11/toan/bai14/` | Toán 11 – Bài 14 (phiếu học tập + bài tập) |
 | `/lop11/toan/bai15/` | Toán 11 – Bài 15 (phiếu học tập + bài tập) |
+| `/lop11/toan/bai16/` | Toán 11 – Bài 16 (phiếu học tập + bài tập) |
+| `/lop11/toan/bai17/` | Toán 11 – Bài 17 (phiếu học tập + bài tập) |
 | `/lop11/toan/bai18/` | Toán 11 – Bài 18 (phiếu học tập + bài tập) |
 | `/lop11/toan/bai19/` | Toán 11 – Bài 19 (phiếu học tập + bài tập) |
 | `/lop11/toan/bai20/` | Toán 11 – Bài 20 (phiếu học tập + bài tập) |

@@ -14,6 +14,8 @@ DS = [
  (12, "Đường thẳng và mặt phẳng song song", [("📏", "Điều kiện song song", "Song song với một đường trong mặt phẳng"), ("✂️", "Tính chất giao tuyến", "Giao tuyến song song với đường thẳng"), ("🚪", "Thực tế", "Cánh cửa, thanh xà")]),
  (13, "Hai mặt phẳng song song", [("📚", "Điều kiện song song", "Hai đường thẳng cắt nhau"), ("📏", "Định lí Thalès", "Ba mặt phẳng song song"), ("📦", "Lăng trụ, hình hộp", "Cạnh bên, mặt bên, đường chéo")]),
  (14, "Phép chiếu song song", [("☀️", "Phép chiếu", "Phương chiếu, mặt phẳng chiếu"), ("🔗", "Tính chất", "Giữ thẳng hàng, song song, tỉ số"), ("✏️", "Hình biểu diễn", "Vẽ hình không gian đúng cách")]),
+ (16, "Giới hạn của hàm số", [("🎯", "Giới hạn tại một điểm", "Khử dạng 0/0, giới hạn một bên"), ("♾️", "Giới hạn tại vô cực", "Chia cho lũy thừa cao nhất"), ("🚀", "Giới hạn vô cực", "Xét dấu tử và mẫu")]),
+ (17, "Hàm số liên tục", [("🔗", "Liên tục tại một điểm", "So sánh giới hạn và giá trị hàm số"), ("📏", "Liên tục trên khoảng, đoạn", "Đa thức, phân thức, lượng giác"), ("🔍", "Tồn tại nghiệm", "Hàm số đổi dấu trên một đoạn")]),
  (19, "Lôgarit", [("🔎", "Khái niệm lôgarit", "Định nghĩa, tính giá trị"), ("🧮", "Tính chất", "Lôgarit của tích, thương, lũy thừa; đổi cơ số"), ("🧪", "Ứng dụng", "Độ pH, mức cường độ âm, độ Richter")]),
  (20, "Hàm số mũ và hàm số lôgarit", [("📈", "Hàm số mũ", "Tập xác định, tính đồng biến, đồ thị"), ("📉", "Hàm số lôgarit", "Tập xác định, tính đồng biến, đồ thị"), ("🏙️", "Ứng dụng", "Dân số, lãi kép, phóng xạ, nhiệt độ")]),
  (21, "Phương trình, bất phương trình mũ và lôgarit", [("🟰", "Phương trình mũ, lôgarit", "Đưa về cùng cơ số, đặt ẩn phụ"), ("⚖️", "Bất phương trình mũ, lôgarit", "Chú ý cơ số và điều kiện"), ("🏦", "Bài toán thực tế", "Tìm thời gian gửi tiền, phân rã, nguội dần")]),
