@@ -90,7 +90,7 @@ Vẽ một tế bào vi khuẩn và một tế bào vảy hành quan sát đư�
 - nhân
 - thành tế bào
 - tế bào chất
-> Hành tây là thân ngầm (vảy), không có lục lạp.
+> Vảy hành là lá biến đổi để dự trữ chất, nằm dưới đất nên không có lục lạp.
 ? Sau khi dùng xong kính hiển vi cần
 = tắt đèn, hạ bàn kính, lau sạch, che kính
 - để nguyên tiêu bản trên bàn kính

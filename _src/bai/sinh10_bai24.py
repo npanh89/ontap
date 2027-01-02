@@ -166,7 +166,7 @@ Vì sao rửa tay bằng xà phòng có thể làm bất hoạt các virus có v
 ?tl Nêu năm giai đoạn trong chu trình nhân lên của virus.
 > Hấp phụ: virus bám vào thụ thể đặc hiệu. Xâm nhập: vật chất di truyền vào tế bào (phage bơm DNA; virus động vật đưa cả nucleocapsid rồi cởi vỏ). Tổng hợp: tạo nucleic acid, protein của virus nhờ tế bào chủ. Lắp ráp: nucleic acid vào vỏ protein. Giải phóng: virus phá vỡ tế bào hoặc nảy chồi, xuất bào ra ngoài.
 # lt | Luyện tập tổng hợp | Trung bình | 40
-? Trong thí nghiệm của Franklin và Conrat, lai RNA của chủng virus khảm A với vỏ protein của chủng B, rồi cho nhiễm vào cây. Virus mới phân lập từ cây bệnh là
+? Trong thí nghiệm của Fraenkel-Conrat, lai RNA của chủng virus khảm A với vỏ protein của chủng B, rồi cho nhiễm vào cây. Virus mới phân lập từ cây bệnh là
 = chủng A
 - chủng B
 - chủng mang RNA của A và vỏ của B

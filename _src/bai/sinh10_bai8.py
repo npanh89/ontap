@@ -300,8 +300,8 @@ Ví tế bào như một nhà máy. Hãy tìm bộ phận tương ứng với: b
 - tăng khối lượng cơ thể
 > Đuôi acid béo không no gấp khúc làm các phân tử xếp lỏng lẻo, màng linh hoạt hơn.
 ? Chất ức chế ribosome 70S có thể gây tác dụng phụ ở người vì
-= ribosome trong ti thể của người là loại 70S
-- ribosome trong tế bào chất của người là loại 70S
+= ribosome trong ti thể của người gần giống loại 70S
+- ribosome trong tế bào chất của người gần giống loại 70S
 - màng nhân của người có ribosome 70S
 - lysosome của người chứa ribosome 70S
 > Tổng hợp protein ở ti thể bị ảnh hưởng.

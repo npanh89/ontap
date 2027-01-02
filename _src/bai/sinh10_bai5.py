@@ -201,7 +201,7 @@ Giải thích: (a) lòng trắng trứng đông lại khi luộc; (b) dầu th�
 - 40%
 - 70%
 > A + G = 50% nên G = 20%.
-? Vì sao người ta hồ vải, làm giấy từ các vật liệu chứa cellulose?
+? Vì sao người ta dệt vải, làm giấy từ các vật liệu chứa cellulose?
 = Cellulose có các phân tử xếp song song, liên kết thành bó sợi bền chắc
 - Cellulose tan tốt trong nước nóng
 - Cellulose dễ bị enzyme của người phân giải

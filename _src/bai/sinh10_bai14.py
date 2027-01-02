@@ -173,7 +173,7 @@ Dùng quang hợp và hô hấp để chứng minh chuyển hóa vật chất lu
 ?tl Trình bày hai pha của quang hợp và mối quan hệ giữa chúng.
 > Pha sáng (màng thylakoid): dùng ánh sáng, nước, tạo ATP, NADPH và `O2`. Chu trình Calvin (chất nền): dùng ATP, NADPH để biến `CO2` thành carbohydrate, trả lại ADP, NADP⁺. Pha sáng cung cấp năng lượng cho chu trình Calvin; chu trình Calvin cung cấp ADP, NADP⁺ cho pha sáng.
 # lt | Luyện tập tổng hợp | Trung bình | 35
-? Cho bột nở (nấm men) vào bột bánh, bột phồng lên do
+? Cho men nở (nấm men) vào bột bánh, bột phồng lên do
 = nấm men lên men tạo khí `CO2`
 - nấm men quang hợp tạo `O2`
 - nấm men tạo ra lactate

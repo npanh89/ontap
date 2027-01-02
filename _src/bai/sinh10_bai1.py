@@ -176,12 +176,12 @@ Chọn một nghề liên quan đến sinh học. Nêu công việc, nơi làm v
 - Đốt phân ngoài trời
 - Chôn phân cạnh giếng nước
 > Thu khí đốt và phân bón, giảm mùi, giảm mầm bệnh.
-? Loài tê giác một sừng ở Việt Nam đã tuyệt chủng năm 2010. Hậu quả lớn nhất về mặt sinh học là
-= mất vĩnh viễn nguồn gene và vai trò của loài trong hệ sinh thái
+? Phân loài tê giác một sừng ở Việt Nam được công bố tuyệt chủng (năm 2011, cá thể cuối cùng chết năm 2010). Hậu quả lớn nhất về mặt sinh học là
+= mất vĩnh viễn nguồn gene và vai trò của chúng trong hệ sinh thái
 - làm tăng số loài khác trong rừng
 - làm đất rừng màu mỡ hơn
 - không có hậu quả vì chỉ mất một loài
-> Loài đã tuyệt chủng không phục hồi được.
+> Nguồn gene đã mất thì không phục hồi được.
 ? Để quyết định có dùng cây trồng biến đổi gene, cách tiếp cận hợp lí là
 = đánh giá khoa học về an toàn, lợi ích, rủi ro rồi quản lí chặt chẽ
 - cấm tuyệt đối mà không cần đánh giá
