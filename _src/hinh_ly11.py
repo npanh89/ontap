@@ -1,6 +1,6 @@
 """Hinh ve (SVG) cho cac bai Vat li 11. Dung them cac ham chung cua hinh9."""
 import math
-from math import pi, sin, cos, sqrt, radians
+from math import pi, sin, cos, sqrt, radians, exp
 from hinh9 import M, DO, XA, svg, t, ln, dau, mt, o, bang, mach_dt, do_thi, _R, _tron, fig
 LA = "#15803d"
 f_ = lambda v: f"{round(v, 6):g}".replace(".", ",").replace("-", "−")
@@ -10,17 +10,26 @@ def dt(ds, x, y, ox="t (s)", oy="x (cm)", w=400, h=230, nhan=True, diem=(), vx=N
     diem = [(x, y, chu)]; vx = danh sach nhan thay cho so tren truc hoanh."""
     L, R, T, B = 48, 52, 26, 24; x0, x1, sx = x; y0, y1, sy = y
     X = lambda v: L + (v - x0) / (x1 - x0) * (w - L - R); Y = lambda v: T + (y1 - v) / (y1 - y0) * (h - T - B)
-    b = ""; goc = min(max(0, y0), y1)
+    b = so = ""; goc = min(max(0, y0), y1)
     for i in range(round((x1 - x0) / sx) + 1):
         v = x0 + i * sx; b += ln(X(v), Y(y0), X(v), Y(y1), "#e2e8f0", 1)
-        if nhan and (i or x0): b += t(X(v), Y(goc) + 15, f_(v) if vx is None else vx[i], f=11, b=500)
+        if nhan and (i or x0): so += t(X(v), Y(goc) + 15, f_(v) if vx is None else vx[i], f=11, b=500)
     for i in range(round((y1 - y0) / sy) + 1):
         v = y0 + i * sy; b += ln(X(x0), Y(v), X(x1), Y(v), "#e2e8f0", 1)
         if nhan: b += t(L - 6, Y(v) + 4, f_(v), a="end", f=11, b=500)
     b += mt(X(x0), Y(goc), w - 26, Y(goc)) + mt(L, h - B + 6, L, 8) + t(w - 2, Y(goc) - 8, ox, a="end", f=12) + t(L + 8, 14, oy, a="start", f=12)
+    da = []
     for c, ten, g in ds:
         P = [(x0 + (x1 - x0) * i / 160, g(x0 + (x1 - x0) * i / 160)) for i in range(161)] if callable(g) else g
-        b += f'<polyline points="{" ".join(f"{X(a):.1f},{Y(k):.1f}" for a, k in P)}" fill="none" stroke="{c}" stroke-width="2.5"/>' + (t(X(P[-1][0]) + 5, Y(P[-1][1]) + 4, ten, c, "start", 12) if ten else "")
+        b += f'<polyline points="{" ".join(f"{X(a):.1f},{Y(k):.1f}" for a, k in P)}" fill="none" stroke="{c}" stroke-width="2.5"/>' 
+        if ten:
+            lx, ly = X(P[-1][0]) + 5, Y(P[-1][1]) + 4
+            if abs(ly - 4 - Y(goc)) < 16:  # cuoi duong sat truc: ghi ten o dinh xa truc nhat
+                a_, k_ = max(P, key=lambda q: (round(abs(q[1] - goc), 6), q[0])); b += t(X(a_), Y(k_) + (-6 if k_ >= goc else 16), ten, c, "middle", 12)
+            else:
+                while any(abs(ly - q) < 13 for q in da): ly += 14
+                da.append(ly); b += t(lx, ly, ten, c, "start", 12)
+    b += f'<g stroke="#fff" stroke-width="3" style="paint-order:stroke">{so}</g>'
     for a, k, s in diem: b += f'<circle cx="{X(a):.1f}" cy="{Y(k):.1f}" r="4" fill="{DO}"/>' + t(X(a) + 7, Y(k) - 8, s, DO, "start", 13)
     return svg(w, h, b)
 def dh(A, T, ph=0, tmax=None, sx=None, sy=None, ten="", oy="x (cm)", mau=DO, them=(), diem=(), ox="t (s)"):
