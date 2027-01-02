@@ -29,6 +29,9 @@ MUC = {
  12: ("Một số hệ thức giữa cạnh, góc trong tam giác vuông và ứng dụng", "🗼", [("🔗", "Hệ thức cạnh và góc", "b = a·sin B = c·tan B"), ("🧩", "Giải tam giác vuông", "Tìm các cạnh và góc chưa biết"), ("🗼", "Đo gián tiếp", "Chiều cao tháp, bề rộng sông")]),
  13: ("Mở đầu về đường tròn", "⭕", [("⭕", "Đường tròn, hình tròn", "Kí hiệu (O; R), tâm và bán kính"), ("📍", "Vị trí của một điểm", "So sánh khoảng cách đến tâm với bán kính"), ("🪞", "Tính đối xứng", "Một tâm đối xứng, vô số trục đối xứng")]),
  14: ("Cung và dây của một đường tròn", "🌙", [("📏", "Dây và đường kính", "Đường kính là dây lớn nhất"), ("🌙", "Góc ở tâm, cung", "Cung nhỏ, cung lớn, nửa đường tròn"), ("🔢", "Số đo cung", "Cộng số đo cung, tính độ dài dây")]),
+ 15: ("Độ dài của cung tròn. Diện tích hình quạt tròn và hình vành khuyên", "🍕", [("➰", "Độ dài cung tròn", "l = πRn/180"), ("🍕", "Hình quạt tròn", "S = πR²n/360"), ("💿", "Hình vành khuyên", "S = π(R² − r²)")]),
+ 16: ("Vị trí tương đối của đường thẳng và đường tròn", "🌅", [("🌅", "Ba vị trí tương đối", "Cắt nhau, tiếp xúc nhau, không giao nhau"), ("📍", "Tiếp tuyến", "Dấu hiệu nhận biết, vuông góc với bán kính"), ("✌️", "Hai tiếp tuyến cắt nhau", "AB = AC, tia phân giác")]),
+ 17: ("Vị trí tương đối của hai đường tròn", "⚙️", [("🔗", "Cắt nhau, tiếp xúc nhau", "Hai điểm chung, tiếp xúc ngoài, tiếp xúc trong"), ("🎯", "Không giao nhau", "Ở ngoài nhau, đựng nhau, đồng tâm"), ("⚙️", "Hệ thức OO', R, r", "So sánh với R + r và R − r")]),
 }
 MAU = ["rgba(139,92,246,.25)", "rgba(34,211,238,.2)", "rgba(244,114,182,.22)", "rgba(251,191,36,.2)"]
 LN = ["Tân binh", "Thợ giải hệ phương trình", "Cao thủ căn thức", "Người đo bóng nắng", "Hiệp sĩ đường tròn", "Bậc thầy parabol", "Thám tử số liệu", "Chuyên gia Toán 9", "Nhà toán học nhí", "Huyền thoại lớp 9"]
