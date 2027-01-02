@@ -149,7 +149,7 @@ Một mặt bàn hình thang cân có ba cạnh bằng nhau (đáy nhỏ và hai
 - $AD=2AB$. :: Kết quả đúng là $AD=AB+CD$.
 ?= Hình thang cân có chu vi 46 cm, cạnh bên 10 cm, đáy lớn hơn đáy nhỏ 6 cm. Tính đáy lớn. :: 16 :: cm
 = Tổng hai đáy $46-20=26$; đáy lớn $(26+6):2=16$ (cm).
-?= Hình thang $ABCD$ ($AB // CD$) có $∠A:∠B:∠C:∠D$ với $∠A=5x$, $∠D=4x$, $∠B=7y$, $∠C=2y$. Tính $∠A$ (độ). :: 100
+?= Hình thang $ABCD$ ($AB // CD$) có $∠A=5x$, $∠D=4x$, $∠B=7y$, $∠C=2y$. Tính $∠A$ (độ). :: 100
 = $9x=180°$, $x=20°$, $∠A=100°$.
 ?= Hình thang cân $ABCD$ ($AB // CD$) có $∠D=60°$, $AB=4$ cm, $CD=10$ cm. Tính cạnh bên $AD$. :: 6 :: cm
 = $DH=3$ cm; tam giác $AHD$ vuông có $∠DAH=30°$ nên $AD=2DH=6$ (cm).

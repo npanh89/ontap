@@ -139,7 +139,7 @@ Muốn đo khoảng cách hai điểm $B$, $C$ ở hai bên bờ hồ, người 
 + $EFGH$ là hình thoi. :: $EF=\f{1}{2}AC=\f{1}{2}BD=FG$.
 + $EG ⊥ FH$. :: Hai đường chéo của hình thoi.
 - $EG=FH$ với mọi tứ giác như trên. :: Chỉ khi $AC ⊥ BD$ thì $EFGH$ mới là hình vuông.
-?? Cho tam giác $ABC$ có đường cao $AH$; $M$, $N$, $P$ là trung điểm của $AB$, $AC$, $BC$ ($H$ khác $P$).
+?? Cho tam giác $ABC$ có đường cao $AH$; $M$, $N$, $P$ là trung điểm của $AB$, $AC$, $BC$ (biết $AB<AC$).
 + $MN // HP$. :: $MN // BC$.
 + $HM=\f{1}{2}AB$. :: Trung tuyến ứng với cạnh huyền của tam giác vuông $AHB$.
 + $MHPN$ là hình thang có $HM=NP$. :: $NP=\f{1}{2}AB=HM$.

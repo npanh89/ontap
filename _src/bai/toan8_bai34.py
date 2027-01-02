@@ -131,7 +131,7 @@ Cho tam giác $ABC$ có $AB=8$ cm, $AC=12$ cm. Trên $AB$ lấy $E$, trên $AC$ 
 > $7,5$ | $6$ | $10$ | $8$
 = $\f{AB}{AC}=\f{4}{6}=\f{6}{9}=\f{AC}{AD}$, $∠BAC=∠CAD$ nên $△ABC∽△ACD$ (c.g.c). $CD=5*\f{6}{4}=7,5$.
 ? Tam giác $ABC$ cân tại $A$, $∠A=36°$, $BD$ là phân giác góc $B$. Tam giác nào đồng dạng với tam giác $ABC$?
-> $BCD$ | $ABD$ | $BDC$ | $DAB$
+> tam giác $BCD$ | tam giác $ABD$ | cả hai tam giác $ABD$ và $BCD$ | không có tam giác nào
 = $∠B=∠C=72°$, $∠DBC=36°$, $∠C=72°$. $A→B$, $B→C$, $C→D$: $△ABC∽△BCD$.
 ? Cột cờ có bóng dài 10 m, cùng lúc thước 1 m đặt vuông góc với mặt đất có bóng 0,8 m. Cột cờ cao
 > 12,5 m | 8 m | 10,8 m | 9,2 m

@@ -149,7 +149,7 @@ Gia đình Lan về quê cách nhà 120 km với tốc độ $x$ km/h. Lúc tr�
 ?? Cho biểu thức $A=\f{2}{x-5}+\f{x-25}{x^2-5x}$.
 + Điều kiện xác định của $A$ là $x!=0$ và $x!=5$. :: $x^2-5x=x(x-5)$ khác 0 khi $x!=0$ và $x!=5$.
 + Mẫu thức chung đơn giản nhất là $x(x-5)$. :: Mẫu thứ hai $x(x-5)$ chia hết cho mẫu thứ nhất.
-- Cộng xong, tử thức (trước khi rút gọn) là $3x-23$. :: Quên nhân tử thứ nhất với $x$. Tử thức đúng là $2x+x-25=3x-25$.
+- Cộng xong, tử thức (trước khi rút gọn) là $3x-23$. :: Nhân tử của phân thức thứ nhất với $x$ rồi cộng, tử thức đúng là $2x+x-25=3x-25$.
 - Tại $x=10$, giá trị của $A$ là $1$. :: $A=\f{3x-25}{x(x-5)}$, tại $x=10$ bằng $\f{30-25}{10*5}=\f{1}{10}$.
 ?? Mỗi khẳng định sau đúng hay sai?
 + $\f{a}{a-b}+\f{b}{b-a}=1$. :: $\f{b}{b-a}=\f{-b}{a-b}$ nên tổng là $\f{a-b}{a-b}=1$.

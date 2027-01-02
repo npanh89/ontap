@@ -205,7 +205,7 @@ Người thợ làm khung cửa hình tứ giác có hai cặp cạnh đối b�
 = a) $AEDF$ có ba góc vuông nên là hình chữ nhật, hai đường chéo $AD$, $EF$ cắt nhau tại trung điểm mỗi đường. Vậy $I$ là trung điểm của $AD$: $A$, $I$, $D$ thẳng hàng.<br>b) Tam giác $AHD$ vuông tại $H$ có $HI$ là trung tuyến nên $HI=\f{1}{2}AD=\f{1}{2}EF$. Tam giác $EHF$ có trung tuyến $HI$ bằng nửa $EF$ nên vuông tại $H$.
 ?! Cho hình chữ nhật $ABCD$, kẻ $BH ⊥ AC$. Gọi $M$, $K$ là trung điểm của $AH$, $CD$, $N$ là trung điểm của $BH$. Biết $MN // AB$ và $MN=\f{1}{2}AB$.<br>a) Chứng minh $MNCK$ là hình bình hành.<br>b) Chứng minh $BM ⊥ MK$.
 = a) $MN // AB // CK$, $MN=\f{1}{2}AB=\f{1}{2}CD=CK$ nên $MNCK$ là hình bình hành.<br>b) $MN // AB$, $AB ⊥ BC$ nên $MN ⊥ BC$. Tam giác $BMC$ có $BH ⊥ MC$, $MN ⊥ BC$, hai đường cao cắt nhau tại $N$ nên $CN ⊥ BM$. Mà $MK // CN$ nên $BM ⊥ MK$.
-?! Cho tam giác $ABC$ có $∠A=90°$, $AB<AC$. Trên $AC$ lấy $D$ với $AD=AB$, $M$ là trung điểm của $BC$, $E$ là trung điểm của $BD$.<br>a) Tính $∠ADB$.<br>b) Chứng minh $AE ⊥ BD$ và $AE=\f{1}{2}BD$.
+?! Cho tam giác $ABC$ có $∠A=90°$, $AB<AC$. Trên $AC$ lấy $D$ với $AD=AB$, $E$ là trung điểm của $BD$.<br>a) Tính $∠ADB$.<br>b) Chứng minh $AE ⊥ BD$ và $AE=\f{1}{2}BD$.
 = a) Tam giác $ABD$ vuông cân tại $A$ nên $∠ADB=45°$.<br>b) $AE$ là trung tuyến của tam giác cân tại $A$ nên $AE ⊥ BD$; là trung tuyến ứng với cạnh huyền nên $AE=\f{1}{2}BD$.
 ?! Chứng minh rằng trong hình chữ nhật $ABCD$, nếu $M$ là điểm bất kì trên cạnh $AB$ thì tổng khoảng cách từ $M$ đến hai đường chéo không đổi.
 = Gọi $O$ là giao điểm hai đường chéo, $ME ⊥ OA$, $MF ⊥ OB$.<br>$S_{OAB}=S_{MOA}+S_{MOB}=\f{1}{2}OA*ME+\f{1}{2}OB*MF=\f{1}{2}OA*(ME+MF)$ vì $OA=OB$.<br>Suy ra $ME+MF=\f{2S_{OAB}}{OA}$, không phụ thuộc vị trí của $M$.

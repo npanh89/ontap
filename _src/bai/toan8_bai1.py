@@ -207,8 +207,8 @@ Một thùng hàng hình hộp chữ nhật có chiều rộng $x$ (dm), chiều
 = $x^3y^3=x^2y*xy^2=3*(-4)=-12$.
 ?= Tìm hệ số $a$ để đơn thức $ax^2y^3$ nhận giá trị $-48$ tại $x=2$, $y=-1$. :: 12
 = $a*4*(-1)=-48$ nên $a=12$.
-?= Cho $2^x=3$, $2^y=5$. Tính $2^{x+y}$. :: 15
-= $2^{x+y}=2^x*2^y=3*5=15$.
+?= Cho hai số tự nhiên $x$, $y$ thỏa mãn $2^x=8$, $2^y=16$. Tính $2^{x+y}$. :: 128
+= $2^{x+y}=2^x*2^y=8*16=128$.
 ?! Cho $A=3x^2y^3$, $B=-2x^3y$, $C=5xy^4$.<br>a) Tính $A*C$ và $B^2$.<br>b) Với $x$, $y$ khác 0, hãy so sánh dấu của $A*C$ và $B^2$ khi $y<0$, $x>0$.
 = a) $A*C=15x^3y^7$; $B^2=4x^6y^2$.<br>b) Khi $x>0$, $y<0$: $x^3>0$, $y^7<0$ nên $A*C<0$; $B^2>0$. Hai biểu thức trái dấu.
 ?! Chứng minh rằng ba đơn thức $-2xy^2$, $3x^2y$, $xy^3$ không thể cùng nhận giá trị dương.
