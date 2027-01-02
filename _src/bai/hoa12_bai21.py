@@ -31,8 +31,8 @@ B = bai("hoa12", 21, "Hợp kim", "🏗️", """
 * Nắp cống :: Gang
 * Nhẫn, dây chuyền :: Hợp kim Au–Cu
 @w Bài 2. Thành phần của mẫu hợp kim
-Hòa tan 10 g một mẫu duralumin trong dung dịch NaOH dư, còn lại 0,5 g chất rắn không tan (coi chỉ Al tan). Tính phần trăm khối lượng Al.
-> m(Al) = 10 – 0,5 = 9,5 g. %Al = 95%.
+Hòa tan 10 g một mẫu hợp kim Al–Cu trong dung dịch HCl dư, còn lại 0,5 g chất rắn không tan. Tính phần trăm khối lượng Al.
+> Cu không tác dụng với HCl nên chất rắn là Cu. m(Al) = 10 – 0,5 = 9,5 g. %Al = 95%.
 @@ III. Vận dụng
 @w Bài 3. Vì sao nhẫn vàng thường là vàng 18K?
 Vàng 24K là vàng nguyên chất. Vàng 18K chứa bao nhiêu phần trăm vàng? Vì sao trang sức thường làm bằng vàng 18K?
@@ -174,7 +174,7 @@ Vàng 24K là vàng nguyên chất. Vàng 18K chứa bao nhiêu phần trăm và
 - độ cứng rất lớn
 - khả năng cách điện
 > Dây chảy đứt khi dòng điện quá lớn để bảo vệ mạch.
-? Ngâm mẫu hợp kim Al–Cu trong dung dịch NaOH dư, hiện tượng là
+? Ngâm mẫu hợp kim Al–Cu trong dung dịch HCl dư, hiện tượng là
 = hợp kim tan một phần, có khí thoát ra
 - tan hết, dung dịch màu xanh
 - không có hiện tượng

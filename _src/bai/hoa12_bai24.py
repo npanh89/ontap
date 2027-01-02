@@ -139,6 +139,12 @@ Vì sao khi nướng, bánh có bột nở `NaHCO3` lại xốp? Vì sao cho qu�
 - `CO2`
 - `Cl2`
 > `2M + 2H2O -> 2MOH + H2`.
+? Thành phần chính của khoáng vật halite (muối mỏ) là
+= NaCl
+- `NaHCO3`
+- `Na2SO4`
+- KCl
+> Halite là NaCl; sylvinite là hỗn hợp NaCl và KCl.
 ?ds Xét kim loại kiềm.
 + Là các nguyên tố s. > Electron cuối điền vào phân lớp s.
 + Có tính khử mạnh. > Thế điện cực chuẩn rất âm.

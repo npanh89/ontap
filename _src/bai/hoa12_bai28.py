@@ -241,18 +241,18 @@ Trong thuốc thử Tollens, ion `Ag^+` nằm trong phức chất nào? Vì sao 
 - `[CrCl(H2O)5]Cl2·H2O`
 - `[CrCl3(H2O)3]·3H2O`
 > Chỉ 1 ion `Cl^-` ở cầu ngoại.
-? Phức chất vuông phẳng `[PtCl2(NH3)2]` có số đồng phân hình học (cis, trans) là
-= 2
-- 1
-- 3
-- 4
-> Hai `Cl^-` ở hai đỉnh kề nhau (cis) hoặc đối nhau (trans).
-? Nếu `[ML2X2]` có dạng tứ diện thì số đồng phân hình học kiểu cis, trans là
-= không có, vì các đỉnh tứ diện đều kề nhau
-- 2
-- 3
-- 4
-> Đây là một bằng chứng cho thấy `[PtCl2(NH3)2]` có dạng vuông phẳng.
+? Nguyên tử trung tâm có số oxi hóa cao nhất trong phức chất nào?
+= `[CoF6]^3-`
+- `[PtCl4]^2-`
+- `[Ag(NH3)2]^+`
+- `[Ni(CO)4]`
+> `[CoF6]^3-`: Co +3; `[PtCl4]^2-`: Pt +2; `[Ag(NH3)2]^+`: Ag +1; `[Ni(CO)4]`: Ni 0.
+? Phức chất X dạng vuông phẳng, không mang điện, tạo bởi `Pt^2+` với các phối tử `NH3` và `Cl^-`. Phân tử khối của X là (Pt = 195, Cl = 35,5, N = 14, H = 1)
+= 300
+- 266
+- 229
+- 337
+> X không mang điện nên có 2 phối tử `Cl^-`; dạng vuông phẳng có 4 phối tử nên còn 2 `NH3`. X là `[PtCl2(NH3)2]`, M = 195 + 71 + 34 = 300.
 ?ds Hai phức chất: X là `[CoCl(NH3)5]SO4`, Y là `[Co(SO4)(NH3)5]Cl`.
 + X tạo kết tủa với `BaCl2`. > `SO4^2-` ở cầu ngoại.
 + Y tạo kết tủa với `AgNO3`. > `Cl^-` ở cầu ngoại.

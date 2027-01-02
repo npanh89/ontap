@@ -166,10 +166,10 @@ Viết phản ứng tổng quát điều chế biodiesel từ dầu ăn đã qua
 - 29 kcal
 - 160 kcal
 > 20·9 = 180 kcal.
-?ds Ester X mạch hở có công thức `C4H6O2`, khi thủy phân trong NaOH thu được muối và `CH3CHO`.
-+ X là `CH3COOCH=CH2`. > Vinyl acetate.
-+ Muối là `CH3COONa`. > Gốc acid acetate.
-- X không cộng được với `Br2`. > Có liên kết C=C.
+?ds Ester X no, đơn chức, mạch hở có công thức `C4H8O2`, khi đun với dung dịch NaOH thu được sodium acetate và chất Y.
++ X là `CH3COOC2H5`. > Muối `CH3COONa` nên gốc acid là `CH3COO-`, gốc còn lại là `C2H5-`.
++ Y là ethanol. > `CH3COOC2H5 + NaOH -> CH3COONa + C2H5OH`.
+- X có nhiệt độ sôi cao hơn butanoic acid. > Ester không có liên kết hydrogen giữa các phân tử nên sôi thấp hơn acid cùng công thức phân tử.
 + 0,1 mol X phản ứng với 0,1 mol NaOH. > Ester đơn chức.
 ?ds Nấu xà phòng từ 88,4 kg triolein (M = 884) và NaOH vừa đủ, hiệu suất 100%.
 + Cần 12 kg NaOH. > 0,1 kmol·3·40.

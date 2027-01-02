@@ -201,12 +201,12 @@ Vì sao người mệt lả, kiệt sức được truyền dung dịch glucose 
 - đường kết tủa xuống đáy
 - đường biến thành tinh bột
 > Lên men cần ít oxygen.
-? Chất dùng làm thuốc nhuận tràng, tạo ra khi khử glucose bằng `H2` là
-= sorbitol
-- gluconic acid
-- lactic acid
-- ethanol
-> `CH2OH[CHOH]4CHO + H2 -> CH2OH[CHOH]4CH2OH`.
+? Khi cho glucose tác dụng với nước bromine, nhóm chức của glucose bị biến đổi là
+= nhóm aldehyde, bị oxi hóa thành nhóm carboxyl
+- nhóm aldehyde, bị khử thành nhóm alcohol
+- các nhóm hydroxy, bị oxi hóa thành nhóm ketone
+- nhóm –OH hemiacetal, tạo ether
+> `CH2OH[CHOH]4CHO + Br2 + H2O -> CH2OH[CHOH]4COOH + 2HBr`.
 ? Khi muối dưa cải, glucose trong rau chuyển thành
 = lactic acid
 - acetone

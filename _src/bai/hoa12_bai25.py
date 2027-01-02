@@ -140,6 +140,12 @@ Trình bày cách nhận biết riêng từng ion `Ba^2+`, `CO3^2-`, `SO4^2-` tr
 - thêm muối calcium vào nước
 - lọc nước qua bông để giữ ion
 > Thường dùng trong máy lọc nước gia đình.
+? Khoáng vật dolomite chứa hai muối nào?
+= `CaCO3` và `MgCO3`
+- `CaCO3` và `CaSO4`
+- `MgCO3` và `BaCO3`
+- `Ca3(PO4)2` và `CaF2`
+> Dolomite là `CaCO3·MgCO3`; calcite là `CaCO3`.
 ?ds Xét kim loại nhóm IIA.
 + Đều có 2 electron hóa trị. > Cấu hình ns².
 - Đều tác dụng với nước ở nhiệt độ thường. > Be không phản ứng, Mg rất chậm.

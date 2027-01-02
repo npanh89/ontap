@@ -125,6 +125,12 @@ Khi làm xà phòng thủ công từ dầu ăn đã qua sử dụng, cần chú 
 - Chất tạo hương
 - Chất diệt khuẩn
 > Ba loại còn lại thường được thêm vào.
+? Nguyên liệu ban đầu để sản xuất phần lớn chất giặt rửa tổng hợp là
+= dầu mỏ
+- đá vôi
+- cellulose
+- quặng bauxite
+> Sản phẩm từ dầu mỏ được chuyển hóa thành muối sulfonate hoặc sulfate có mạch carbon dài.
 ?ds Xét xà phòng.
 + Là muối của acid béo với Na hoặc K. > Theo định nghĩa.
 + Được điều chế bằng phản ứng xà phòng hóa chất béo. > Đun chất béo với NaOH, KOH.
@@ -158,7 +164,7 @@ Khi làm xà phòng thủ công từ dầu ăn đã qua sử dụng, cần chú 
 - tạo khí `H2`
 - tạo glycerol
 > `C17H35COONa + HCl -> C17H35COOH + NaCl`.
-? Để trung hòa kiềm dư trong xà phòng thủ công, có thể
+? Để xà phòng thủ công không còn dư kiềm, khi làm cần
 = điều chỉnh lượng NaOH vừa đủ và ủ đủ thời gian
 - thêm thật nhiều NaOH
 - thêm nước vôi

@@ -275,8 +275,8 @@ Vì sao nên gom lon nhôm để tái chế? Kể các bước chính của quy 
 > `2Al2O3 + 3C -> 4Al + 3CO2`: 108 tấn Al ứng với 36 tấn C. Với 54 tấn Al: 18 tấn.
 ?so Khai thác 1 tấn quặng vàng thu được 5 g vàng, còn 1 tấn điện thoại cũ chứa khoảng 300 g vàng (số liệu gần đúng), hiệu suất thu hồi từ điện thoại là 95%. Lượng vàng thu được từ 1 tấn điện thoại gấp bao nhiêu lần từ 1 tấn quặng? | 57 | lần
 > 300·0,95/5 = 285/5 = 57 lần.
-?tl Nêu sơ đồ và viết phương trình tách riêng Cu, Fe, Al ra khỏi hỗn hợp bột CuO, `Fe2O3`, `Al2O3` (các chất khác tự chọn).
-> Cho hỗn hợp vào dung dịch NaOH dư: `Al2O3 + 2NaOH + 3H2O -> 2Na[Al(OH)4]`, lọc. Dung dịch thu được sục `CO2` dư được `Al(OH)3`, nung thành `Al2O3`, điện phân nóng chảy được Al. Phần không tan (CuO, `Fe2O3`) khử bằng `H2` dư, nung nóng được Cu và Fe. Cho hỗn hợp vào HCl dư: Cu không tan, lọc lấy Cu. Dung dịch `FeCl2` tác dụng với NaOH, nung kết tủa trong không khí được `Fe2O3`, khử bằng `H2` được Fe.
+?tl Nêu sơ đồ và viết phương trình thu riêng Cu và Fe từ hỗn hợp bột CuO, `Fe2O3` (các chất khác tự chọn).
+> Khử hỗn hợp bằng `H2` dư, nung nóng: `CuO + H2 ->[t°] Cu + H2O`; `Fe2O3 + 3H2 ->[t°] 2Fe + 3H2O`. Cho hỗn hợp Cu, Fe vào HCl dư: Fe tan (`Fe + 2HCl -> FeCl2 + H2`), lọc lấy Cu. Cho dung dịch `FeCl2` tác dụng với NaOH dư, lọc kết tủa, nung trong không khí được `Fe2O3`: `FeCl2 + 2NaOH -> Fe(OH)2 + 2NaCl`; `4Fe(OH)2 + O2 ->[t°] 2Fe2O3 + 4H2O`. Khử `Fe2O3` bằng `H2` dư được Fe.
 ?tl Rác thải điện tử được ví như "mỏ quặng đô thị". Giải thích và nêu hai rủi ro khi tháo dỡ thủ công.
 > Rác điện tử chứa Cu, Au, Ag, Pd với hàm lượng cao hơn nhiều quặng tự nhiên, thu hồi được sẽ tiết kiệm tài nguyên và năng lượng. Rủi ro: đốt nhựa, dây điện sinh khí độc; chì, thủy ngân, cadmium và acid ngấm vào đất, nước, gây hại cho người làm và môi trường. Cần giao cho cơ sở có công nghệ xử lí.
 """)

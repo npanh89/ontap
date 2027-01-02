@@ -148,11 +148,11 @@ Vì sao không nên dùng lại dầu mỡ đã chiên rán nhiều lần? Nêu 
 - Tan tốt trong nước nóng. > Không tan trong nước.
 + Là nguồn dự trữ năng lượng của cơ thể. > Cung cấp nhiều năng lượng hơn carbohydrate cùng khối lượng.
 + Giúp vận chuyển vitamin A, D, E, K. > Các vitamin này tan trong chất béo.
-?ds Xét ester X có công thức `CH3COOCH=CH2`.
-+ Tên là vinyl acetate. > Gốc `CH2=CH-` là vinyl.
-+ Làm mất màu nước bromine. > Có liên kết C=C.
-- Thủy phân X trong NaOH thu được `C2H5OH`. > Thu được `CH3CHO` vì `CH2=CH-OH` không bền.
-+ X trùng hợp được. > Tạo poly(vinyl acetate).
+?ds Lấy hai ống nghiệm đều chứa ethyl acetate. Ống (1) thêm dung dịch `H2SO4` loãng, ống (2) thêm dung dịch NaOH đặc dư, lắc đều rồi đun cách thủy một thời gian.
++ Ban đầu chất lỏng ở cả hai ống đều tách thành hai lớp. > Ethyl acetate ít tan trong nước và nhẹ hơn nước.
++ Sau khi đun, ống (2) tạo thành dung dịch đồng nhất. > Ester phản ứng hết, tạo muối và alcohol tan trong nước.
+- Sau khi đun, ester ở ống (1) cũng phản ứng hết. > Phản ứng trong acid thuận nghịch nên ester còn lại, chất lỏng vẫn tách lớp.
++ Cả hai ống đều tạo ra ethanol. > Đều thủy phân ester thành `C2H5OH`; ống (1) tạo thêm `CH3COOH`, ống (2) tạo thêm `CH3COONa`.
 ?tl Viết công thức cấu tạo và gọi tên các ester có công thức phân tử `C3H6O2`.
 > `HCOOC2H5` ethyl formate; `CH3COOCH3` methyl acetate.
 ?tl So sánh phản ứng thủy phân ester trong môi trường acid và môi trường kiềm.
@@ -239,12 +239,12 @@ Vì sao không nên dùng lại dầu mỡ đã chiên rán nhiều lần? Nêu 
 ?tl Cho 13,2 g hỗn hợp methyl propionate và ethyl acetate tác dụng vừa đủ với V mL dung dịch NaOH 1 M. Tính V. Nếu thu được 5,5 g hỗn hợp alcohol thì mỗi ester có bao nhiêu mol?
 > Hai ester cùng M = 88, n = 0,15 mol, V = 150 mL. Gọi x là số mol `CH3OH`, y là số mol `C2H5OH`: x + y = 0,15; 32x + 46y = 5,5. Giải ra x = 0,1; y = 0,05. Vậy có 0,1 mol methyl propionate và 0,05 mol ethyl acetate.
 # nc | Vận dụng, nâng cao | Nâng cao | 35
-? Ester X mạch hở `C4H6O2` thủy phân trong môi trường acid tạo hai sản phẩm đều có phản ứng tráng bạc. X là
-= `HCOOCH=CHCH3`
-- `CH3COOCH=CH2`
-- `HCOOCH2CH=CH2`
-- `CH2=CHCOOCH3`
-> Tạo `HCOOH` và `CH3CH2CHO`.
+? Ba chất methyl acetate, butan-1-ol, propanoic acid có phân tử khối đều bằng 74; nhiệt độ sôi của chúng (không theo thứ tự) là 57 °C, 118 °C, 141 °C. Nhiệt độ sôi của methyl acetate, butan-1-ol, propanoic acid lần lượt là
+= 57 °C, 118 °C, 141 °C
+- 118 °C, 57 °C, 141 °C
+- 141 °C, 118 °C, 57 °C
+- 57 °C, 141 °C, 118 °C
+> Ester không có liên kết hydrogen giữa các phân tử nên sôi thấp nhất. Liên kết hydrogen giữa các phân tử carboxylic acid bền hơn giữa các phân tử alcohol nên acid sôi cao nhất.
 ? Đun 0,1 mol phenyl acetate `CH3COOC6H5` với dung dịch NaOH dư, số mol NaOH phản ứng là
 = 0,2
 - 0,1

@@ -138,12 +138,12 @@ Từ 1 tấn sắn khô chứa 70% tinh bột sản xuất được bao nhiêu l
 - 32,4 g
 - 86,4 g
 > 0,2 mol glucose cho 0,4 mol Ag.
-? Hydrogen hóa 27 g glucose thu được 21,84 g sorbitol (M = 182). Hiệu suất phản ứng là
+? Cho 27 g glucose tác dụng với nước bromine, thu được 23,52 g gluconic acid (M = 196). Hiệu suất phản ứng là
 = 80%
 - 75%
 - 90%
 - 60%
-> n(glucose) = 0,15; n(sorbitol) = 0,12; H = 80%.
+> n(glucose) = 27/180 = 0,15; n(gluconic acid) = 23,52/196 = 0,12; H = 80%.
 ? Hỗn hợp X gồm 0,1 mol glucose và 0,1 mol saccharose. Thủy phân hoàn toàn X, trung hòa acid rồi tráng bạc, khối lượng Ag tối đa là
 = 64,8 g
 - 43,2 g

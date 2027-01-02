@@ -250,6 +250,6 @@ Vì sao hít phải khí CO từ bếp than trong phòng kín có thể gây ch�
 - Cần ít nhất 0,002 mol `NH3` để hòa tan kết tủa. > Cần ít nhất 0,004 mol.
 ?so Hỗn hợp 4,9 g gồm `Cu(OH)2` và `Al(OH)3`. Cho vào dung dịch `NH3` dư, chất rắn còn lại nặng 3,9 g. Phần trăm khối lượng `Cu(OH)2` là bao nhiêu? (làm tròn đến hàng phần mười) | 20.4 | %
 > `Al(OH)3` không tan nên m(`Cu(OH)2`) = 1,0 g, chiếm 1/4,9 = 20,4%.
-?tl Giải thích vì sao đồng phân cis của `[PtCl2(NH3)2]` chữa được ung thư còn đồng phân trans thì không, dựa trên cấu trúc không gian (ở mức độ phổ thông).
-> Ở dạng cis, hai phối tử `Cl^-` nằm cạnh nhau. Trong tế bào, hai `Cl^-` này bị thay thế và `Pt^2+` liên kết với hai base gần nhau trên cùng mạch DNA, làm DNA biến dạng, tế bào ung thư không nhân đôi được. Dạng trans có hai `Cl^-` ở hai phía đối nhau nên không liên kết được với hai base kề nhau theo cách đó.
+?tl Viết phương trình thế phối tử khi: a) 6 phối tử `H2O` trong `[Co(H2O)6]^2+` được thay hết bằng `NH3`; b) 2 phối tử `Cl^-` trong `[PtCl4]^2-` được thay bằng `NH3`. Điện tích của phức chất thay đổi thế nào, vì sao?
+> a) `[Co(H2O)6]^2+ + 6NH3 -> [Co(NH3)6]^2+ + 6H2O`. Điện tích vẫn là 2+ vì cả hai phối tử đều trung hòa điện.<br>b) `[PtCl4]^2- + 2NH3 -> [PtCl2(NH3)2] + 2Cl^-`. Điện tích từ 2– thành 0 vì mất hai phối tử mang điện 1–, thay bằng hai phối tử trung hòa.
 """)

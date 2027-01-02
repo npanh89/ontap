@@ -276,8 +276,8 @@ Khi nhiệt kế thủy ngân bị vỡ trong phòng, cần làm gì? Giải th�
 > n(Fe) = 0,05; n(`Ag^+`) = 0,12. Fe lên `Fe^2+` dùng 0,1 mol `Ag^+`, còn 0,02 mol `Ag^+` oxi hóa 0,02 mol `Fe^2+`. Cả 0,12 mol Ag sinh ra: 12,96 g.
 ?so Hòa tan hết 12 g hỗn hợp Fe và Cu bằng dung dịch `H2SO4` đặc, nóng, dư thu được 0,25 mol `SO2` (sản phẩm khử duy nhất). Khối lượng Cu trong hỗn hợp là bao nhiêu gam? (Fe = 56, Cu = 64) | 6.4 | g
 > 56x + 64y = 12; 3x + 2y = 0,5. Giải ra x = 0,1; y = 0,1. m(Cu) = 6,4 g.
-?tl Vì sao không dùng bình bằng nhôm để đựng dung dịch kiềm hoặc nước vôi, nhưng có thể dùng thùng sắt, thùng nhôm chở `H2SO4` đặc, nguội?
-> Lớp `Al2O3` tan trong kiềm, rồi Al tiếp tục tác dụng với nước và kiềm tạo `H2` nên bình bị phá hủy. `H2SO4` đặc, nguội làm Fe, Al thụ động (tạo lớp oxide bền) nên không phản ứng tiếp. Lưu ý thùng phải kín, khô, vì acid loãng sẽ hòa tan kim loại.
-?tl Có ba gói bột kim loại Al, Fe, Cu mất nhãn. Trình bày cách nhận biết bằng hai dung dịch thuốc thử.
-> Dùng dung dịch NaOH: mẫu có khí thoát ra là Al. Hai mẫu còn lại dùng dung dịch HCl: mẫu có khí thoát ra là Fe (`Fe + 2HCl -> FeCl2 + H2`), mẫu không phản ứng là Cu.
+?tl Vì sao có thể dùng thùng thép để chở `H2SO4` đặc, nguội nhưng không được dùng để chở `H2SO4` loãng? Nêu một lưu ý khi dùng thùng này.
+> `H2SO4` đặc, nguội làm Fe thụ động (tạo lớp oxide bền trên bề mặt) nên không phản ứng tiếp. `H2SO4` loãng hòa tan thép: `Fe + H2SO4 -> FeSO4 + H2`, làm thủng thùng và sinh khí `H2` dễ cháy nổ. Lưu ý thùng phải khô, kín, vì nước lọt vào sẽ làm loãng acid.
+?tl Có ba gói bột kim loại Fe, Cu, Ag mất nhãn. Trình bày cách nhận biết bằng hai dung dịch thuốc thử.
+> Dùng dung dịch HCl: mẫu có khí thoát ra là Fe (`Fe + 2HCl -> FeCl2 + H2`). Hai mẫu còn lại dùng dung dịch `AgNO3`: mẫu làm dung dịch chuyển dần sang màu xanh là Cu (`Cu + 2AgNO3 -> Cu(NO3)2 + 2Ag`), mẫu không phản ứng là Ag.
 """)

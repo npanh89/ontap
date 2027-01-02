@@ -153,12 +153,12 @@ Hãy so sánh thép thường sơn, thép mạ kẽm, thép không gỉ và đ�
 - 3
 - 4
 > `Cl2` và `AgNO3` dư tạo muối sắt(III).
-? Hợp kim Al–Cu nặng 15 g tác dụng với dung dịch NaOH dư thu được 0,3 mol `H2`. Phần trăm khối lượng Al là
+? Hợp kim Al–Cu nặng 15 g tác dụng với dung dịch HCl dư thu được 0,3 mol `H2`. Phần trăm khối lượng Al là
 = 36%
 - 54%
 - 72%
 - 18%
-> n(Al) = 0,2 mol (`2Al + 2NaOH + 6H2O -> 2Na[Al(OH)4] + 3H2`), m = 5,4 g, chiếm 36%.
+> n(Al) = 0,2 mol (`2Al + 6HCl -> 2AlCl3 + 3H2`), m = 5,4 g, chiếm 36%.
 ? Điện phân dung dịch `CuSO4` với I = 9,65 A, sau 400 giây khối lượng Cu thu được là (F = 96 500 C/mol)
 = 1,28 g
 - 2,56 g

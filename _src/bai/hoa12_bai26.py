@@ -167,12 +167,12 @@ Nhà em dùng nước giếng, thấy xà phòng ít bọt, ấm đóng cặn. H
 - có kết tủa xanh
 - không hiện tượng
 > `NaHCO3 + Ca(OH)2 -> CaCO3 + NaOH + H2O`.
-? Hỗn hợp Na và Al (tỉ lệ mol 1 : 1) cho vào nước dư thì
-= tan hết, có khí thoát ra
-- chỉ Na tan
-- chỉ Al tan
-- không tan
-> Na tạo NaOH, NaOH hòa tan vừa hết Al: `2Al + 2NaOH + 6H2O -> 2Na[Al(OH)4] + 3H2`.
+? Cho mẩu Na vào dung dịch `Ca(HCO3)2`, hiện tượng quan sát được là
+= có khí thoát ra và có kết tủa trắng
+- chỉ có khí thoát ra
+- chỉ có kết tủa trắng
+- có kim loại Ca bám trên mẩu Na
+> `2Na + 2H2O -> 2NaOH + H2`; `Ca(HCO3)2 + 2NaOH -> CaCO3 + Na2CO3 + 2H2O`.
 ?ds Cho 13,7 g Ba vào 200 mL dung dịch `CuSO4` 0,5 M (Ba = 137, S = 32, Cu = 64).
 + n(Ba) = 0,1 mol. > 13,7/137.
 + Khí thoát ra có thể tích 2,479 L (đkc). > `Ba + 2H2O -> Ba(OH)2 + H2`.

@@ -177,18 +177,18 @@ Vàng dát được thành lá rất mỏng mà không vỡ, còn tinh thể mu�
 - Al không dẫn điện
 - Al dễ nhường electron hơn Na
 > Al có 3 electron hóa trị và ion `Al^3+` nhỏ, liên kết kim loại bền hơn.
-? Ở mạng lập phương tâm khối, một ô mạng chứa số nguyên tử là
-= 2
-- 1
-- 4
-- 9
-> 8 đỉnh · 1/8 + 1 tâm = 2.
-? Ở mạng lập phương tâm mặt, một ô mạng chứa số nguyên tử là
-= 4
-- 2
-- 6
-- 14
-> 8 · 1/8 + 6 · 1/2 = 4.
+? Trong mạng lập phương tâm khối, phần không gian trống chiếm khoảng
+= 32% thể tích
+- 26% thể tích
+- 68% thể tích
+- 74% thể tích
+> Các ion kim loại chiếm 68%, phần trống là 100% – 68% = 32%.
+? Ở điều kiện thường, kim loại có mạng tinh thể lục phương chặt khít là
+= Mg
+- Na
+- Cu
+- K
+> Be, Mg: lục phương chặt khít; Na, K: lập phương tâm khối; Cu: lập phương tâm mặt.
 ? Tính chất nào của kim loại do electron tự do gây ra?
 = Dẫn điện, dẫn nhiệt, ánh kim, tính dẻo
 - Khối lượng riêng lớn
@@ -226,27 +226,27 @@ Vàng dát được thành lá rất mỏng mà không vỡ, còn tinh thể mu�
 - Cr (Z = 24)
 - Co (Z = 27)
 > M có 18 + 5 + 2 = 25 electron.
-? Copper có mạng lập phương tâm mặt, cạnh ô mạng a. Bán kính nguyên tử r liên hệ với a theo
-= 4r = a√2
-- 4r = a√3
-- 2r = a
-- r = a√2
-> Các nguyên tử tiếp xúc nhau theo đường chéo mặt: a√2 = 4r.
+? Dãy gồm các nguyên tố đều thuộc khối d là
+= Sc (Z = 21), Ti (Z = 22), Fe (Z = 26)
+- Na (Z = 11), Mg (Z = 12), Al (Z = 13)
+- K (Z = 19), Ca (Z = 20), Sc (Z = 21)
+- Al (Z = 13), Ti (Z = 22), Cu (Z = 29)
+> Na, Mg, K, Ca thuộc khối s; Al thuộc khối p; Sc, Ti, Fe, Cu thuộc khối d.
 ? Hai kim loại cùng khối lượng mol, bán kính nguyên tử như nhau. Kim loại nào có khối lượng riêng lớn hơn?
 = Kim loại có mạng lập phương tâm mặt
 - Kim loại có mạng lập phương tâm khối
 - Hai kim loại bằng nhau
 - Không so sánh được vì thiếu số electron hóa trị
 > Mạng đặc khít hơn (74% so với 68%) thì cùng thể tích chứa nhiều nguyên tử hơn.
-?ds Sodium có mạng lập phương tâm khối với cạnh ô mạng a.
-+ Mỗi ô mạng chứa 2 nguyên tử Na. > 8·1/8 + 1 = 2.
-- Các nguyên tử tiếp xúc nhau dọc theo cạnh ô mạng. > Tiếp xúc theo đường chéo khối: a√3 = 4r.
-+ Mỗi nguyên tử có 8 nguyên tử gần nhất. > Số phối trí 8.
+?ds Tinh thể sodium có mạng lập phương tâm khối.
++ Các ion `Na^+` nằm ở nút mạng. > Electron hóa trị 3s tách ra, chuyển động tự do trong mạng.
+- Mạng này đặc khít hơn mạng lập phương tâm mặt. > Lập phương tâm khối 68%, lập phương tâm mặt 74%.
++ Mỗi nguyên tử có 8 nguyên tử gần nhất. > Nguyên tử ở tâm tiếp giáp 8 nguyên tử ở đỉnh.
 + Khoảng trống chiếm 32% thể tích. > 100% – 68% = 32%.
 ?so Tổng số hạt proton, neutron, electron của nguyên tử kim loại X là 34, trong đó số hạt mang điện nhiều hơn số hạt không mang điện là 10. Số hiệu nguyên tử của X là bao nhiêu? | 11 |
 > 2Z + N = 34, 2Z – N = 10 nên 4Z = 44, Z = 11 (Na).
-?so Một ô mạng lập phương tâm mặt của Al có cạnh 0,405 nm. Bán kính nguyên tử Al là bao nhiêu nm? (làm tròn đến hàng phần trăm) | 0.14 | nm
-> r = a√2/4 = 0,405·1,414/4 = 0,1432 ≈ 0,14 nm.
-?tl Sắt ở nhiệt độ thường có mạng lập phương tâm khối với cạnh ô mạng 2,87·10⁻⁸ cm. Tính khối lượng riêng của sắt (Fe = 55,85; N(A) = 6,022·10²³).
-> Mỗi ô có 2 nguyên tử: m = 2·55,85/(6,022·10²³) = 1,855·10⁻²² g. V = (2,87·10⁻⁸)³ = 2,364·10⁻²³ cm³. D ≈ 7,85 g/cm³, phù hợp giá trị thực tế (7,87 g/cm³).
+?so Nguyên tử Ti (Z = 22) có bao nhiêu electron hóa trị? | 4 |
+> Cấu hình [Ar]3d²4s², electron hóa trị gồm 2 electron 3d và 2 electron 4s, tổng là 4.
+?tl Viết cấu hình electron của Na (Z = 11), Ca (Z = 20), Sc (Z = 21), Ti (Z = 22). Cho biết mỗi nguyên tố thuộc khối nào và có bao nhiêu electron hóa trị.
+> Na: [Ne]3s¹, khối s, 1 electron hóa trị. Ca: [Ar]4s², khối s, 2 electron hóa trị. Sc: [Ar]3d¹4s², khối d, 3 electron hóa trị. Ti: [Ar]3d²4s², khối d, 4 electron hóa trị.
 """)
