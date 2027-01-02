@@ -62,7 +62,7 @@ BAI_TAP = [
   C(r"Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, tam giác $SAB$ đều và nằm trong mặt phẳng vuông góc với đáy. Thể tích khối chóp là", r"$\dfrac{a^3\sqrt3}6$", [r"$\dfrac{a^3\sqrt3}2$", r"$\dfrac{a^3\sqrt3}3$", r"$\dfrac{a^3}6$"], r"$\dfrac13a^2\cdot\dfrac{a\sqrt3}2$."),
   C(r"Cho khối lăng trụ $ABC.A'B'C'$ có thể tích $V$. Thể tích khối chóp $A'.BCC'B'$ bằng" + LT, r"$\dfrac23V$", [r"$\dfrac13V$", r"$\dfrac12V$", r"$\dfrac34V$"], r"$V_{A'.ABC}=\dfrac13V$, phần còn lại là $\dfrac23V$."),
   C(r"Cho hình chóp $S.ABC$ có $SA\perp(ABC)$, tam giác $ABC$ đều cạnh $a$, góc giữa $(SBC)$ và $(ABC)$ bằng $60^\circ$. Thể tích khối chóp là", r"$\dfrac{a^3\sqrt3}8$", [r"$\dfrac{a^3\sqrt3}{24}$", r"$\dfrac{3a^3\sqrt3}8$", r"$\dfrac{a^3\sqrt3}4$"], r"$AM=\dfrac{a\sqrt3}2$, $SA=\dfrac{3a}2$, $V=\dfrac13\cdot\dfrac{a^2\sqrt3}4\cdot\dfrac{3a}2$."),
-  C(r"Cho khối hộp $ABCD.A'B'C'D'$ có thể tích $V$. Thể tích khối tứ diện $ACB'D'$ bằng" + LP, r"$\dfrac V3$", [r"$\dfrac V6$", r"$\dfrac V4$", r"$\dfrac V2$"], r"Khối hộp trừ đi 4 khối tứ diện ở góc, mỗi khối $\dfrac V6$: $V-\dfrac{4V}6=\dfrac V3$."),
+  C(r"Cho khối hộp $ABCD.A'B'C'D'$ có thể tích $V$. Thể tích khối tứ diện $A'ABD$ bằng" + LP, r"$\dfrac V6$", [r"$\dfrac V3$", r"$\dfrac V4$", r"$\dfrac V2$"], r"$S_{ABD}$ bằng nửa diện tích đáy hộp, cùng chiều cao: $\dfrac13\cdot\dfrac12V=\dfrac V6$."),
   C(r"Hình hộp chữ nhật có diện tích ba mặt chung đỉnh là 6; 8; 12. Thể tích bằng", "$24$", ["$26$", "$576$", "$48$"], r"$V^2=(ab)(bc)(ca)=576$."),
   C(r"Cho khối chóp $S.ABC$ có thể tích 12. Gọi $M$ là trung điểm $BC$. Thể tích khối chóp $S.ABM$ bằng", "$6$", ["$4$", "$3$", "$8$"], r"Cùng chiều cao, diện tích đáy giảm một nửa."),
  ], tf=[

@@ -89,6 +89,6 @@ BAI_TAP += [
   S(r"Gửi 50 triệu đồng, lãi kép 6%/năm, kì hạn 1 tháng. Sau 2 năm có bao nhiêu triệu đồng (làm tròn đến hàng phần mười)?", 56.4, r"$50\cdot1,005^{24}\approx56,4$.", "triệu đồng"),
  ], es=[
   E(r"Rút gọn $A=\dfrac{a-b}{\sqrt a-\sqrt b}-\dfrac{a\sqrt a-b\sqrt b}{a-b}$ với $a$, $b$ dương, $a\ne b$.", r"Đặt $x=\sqrt a$, $y=\sqrt b$: $A=x+y-\dfrac{x^2+xy+y^2}{x+y}=\dfrac{xy}{x+y}=\dfrac{\sqrt{ab}}{\sqrt a+\sqrt b}$."),
-  E(r"Chứng minh rằng $\sqrt{4+2\sqrt3}-\sqrt{4-2\sqrt3}=2$.", r"$4\pm2\sqrt3=(\sqrt3\pm1)^2$ nên vế trái bằng $(\sqrt3+1)-(\sqrt3-1)=2$."),
+  E(r"Chứng minh rằng $\sqrt{6+2\sqrt5}-\sqrt{6-2\sqrt5}=2$.", r"$6\pm2\sqrt5=(\sqrt5\pm1)^2$ nên vế trái bằng $(\sqrt5+1)-(\sqrt5-1)=2$."),
  ]),
 ]

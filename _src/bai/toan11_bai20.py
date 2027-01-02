@@ -70,7 +70,7 @@ BAI_TAP = [
   F(r"Cho hàm số $f(x)=\log_2(x-1)$.", (r"Tập xác định của hàm số là $(1;+\infty)$.", 1, r"$x-1>0$."), (r"Hàm số đồng biến trên tập xác định.", 1, r"Khi $x$ tăng thì $x-1$ tăng và cơ số $2>1$."), (r"$f(x)=0$ khi $x=1$.", 0, r"$f(x)=0\iff x-1=1\iff x=2$."), (r"$f(x)>3$ khi $x>9$.", 1, r"$x-1>8\iff x>9$.")),
   F(r"Cho đồ thị hai hàm số $y=a^x$ và $y=b^x$, trong đó $y=a^x$ đi lên, $y=b^x$ đi xuống từ trái sang phải.", (r"$a>1$.", 1, r"Hàm số $y=a^x$ đồng biến."), (r"$b<0$.", 0, r"$0<b<1$."), (r"Hai đồ thị cắt nhau tại điểm $(0;1)$.", 1, r"$a^0=b^0=1$."), (r"$a^2<b^2$.", 0, r"$a>1>b>0$ nên $a^2>b^2$.")),
  ], sa=[
-  S(r"Có bao nhiêu số nguyên $m$ để hàm số $y=\ln(x^2-2mx+9)$ xác định với mọi $x\in\mathbb R$?", 5, r"Cần $m^2-9<0\iff-3<m<3$: có 5 số nguyên."),
+  S(r"Tìm số nguyên lớn nhất thuộc tập xác định của hàm số $y=\log_{0,5}(7-2x)$.", 3, r"$7-2x>0\iff x<3,5$."),
   S(r"Giá trị nhỏ nhất của hàm số $y=\log_2x$ trên đoạn $\left[\dfrac18;4\right]$ là bao nhiêu?", -3, r"Hàm số đồng biến, nhỏ nhất tại $x=\dfrac18$: $y=-3$."),
   S(r"Tổng giá trị lớn nhất và giá trị nhỏ nhất của hàm số $y=3^x$ trên đoạn $[0;2]$ là bao nhiêu?", 10, r"$3^2+3^0=10$."),
   S(r"Hàm số $y=\log_{2m-5}x$ nghịch biến trên $(0;+\infty)$ khi $m\in(a;b)$. Tính $a+b$.", 5.5, r"$0<2m-5<1\iff\dfrac52<m<3$. Tổng là $5,5$."),
@@ -89,12 +89,12 @@ BAI_TAP = [
  ], sa=[
   S(r"Số lượng vi khuẩn sau $t$ giờ là $N(t)=500\cdot3^{\frac t4}$. Sau 8 giờ có bao nhiêu con vi khuẩn?", 4500, r"$500\cdot3^2=4500$.", "con"),
   S(r"Bác An gửi 300 triệu đồng, lãi kép 5,5%/năm, số tiền sau $n$ năm là $300\cdot1,055^n$ (triệu đồng). Sau 4 năm bác An có bao nhiêu triệu đồng (làm tròn đến hàng đơn vị)?", 372, r"$300\cdot1,055^4\approx371,6$, làm tròn được 372.", "triệu đồng"),
-  S(r"Tỉ lệ học sinh nhớ bài sau $t$ tháng là $M(t)=75-20\ln(t+1)$ (%). Sau 6 tháng, tỉ lệ này là bao nhiêu phần trăm (làm tròn đến hàng đơn vị)?", 36, r"$75-20\ln7\approx36,08$.", "%"),
+  S(r"Tỉ lệ học sinh nhớ bài sau $t$ tháng là $M(t)=80-15\ln(t+1)$ (%). Sau 6 tháng, tỉ lệ này là bao nhiêu phần trăm (làm tròn đến hàng đơn vị)?", 51, r"$80-15\ln7\approx50,8$.", "%"),
   S(r"Một ô tô giá 800 triệu đồng, mỗi năm giảm 15% giá trị so với năm trước. Sau 3 năm xe còn bao nhiêu triệu đồng (làm tròn đến hàng đơn vị)?", 491, r"$800\cdot0,85^3=491,3$.", "triệu đồng"),
-  S(r"Có bao nhiêu số nguyên $m\in[-10;10]$ để hàm số $y=\ln(x^2+mx+4)$ có tập xác định là $\mathbb R$?", 7, r"$m^2-16<0\iff-4<m<4$: có 7 số nguyên."),
+  S(r"Áp suất khí quyển ở độ cao $h$ (km) là $p(h)=101,3\cdot e^{-0,12h}$ (kPa). Ở đỉnh núi cao 3 km, áp suất là bao nhiêu kPa (làm tròn đến hàng đơn vị)?", 71, r"$101,3\cdot e^{-0,36}\approx70,7$.", "kPa"),
  ], es=[
   E(r"Cường độ ánh sáng ở độ sâu $x$ (mét) dưới mặt hồ là $I(x)=I_0\cdot0,8^x$, với $I_0$ là cường độ tại mặt nước.<br>a) Ở độ sâu 1 m, cường độ ánh sáng bằng bao nhiêu phần trăm so với mặt nước?<br>b) Ở độ sâu 5 m, cường độ ánh sáng còn bao nhiêu phần trăm (làm tròn đến hàng đơn vị)?<br>c) Giải thích vì sao càng xuống sâu càng tối.", r"a) $0,8^1=80\%$.<br>b) $0,8^5\approx0,328$, tức khoảng $33\%$.<br>c) Hàm số $y=0,8^x$ nghịch biến vì $0<0,8<1$, nên $x$ tăng thì $I(x)$ giảm."),
-  E(r"Tìm tất cả giá trị của tham số $m$ để hàm số $y=\log_2(mx^2-2mx+3)$ có tập xác định là $\mathbb R$.", r"Cần $mx^2-2mx+3>0$ với mọi $x$.<br>Nếu $m=0$: $3>0$, thỏa mãn.<br>Nếu $m\ne0$: cần $m>0$ và $\Delta'=m^2-3m<0$, tức là $0<m<3$.<br>Vậy $0\le m<3$."),
+  E(r"Cho hàm số mũ $y=(m-1)^x$ với $m>1$, $m\ne2$.<br>a) Tìm $m$ để hàm số đồng biến trên $\mathbb R$; nghịch biến trên $\mathbb R$.<br>b) Tìm $m$ để đồ thị hàm số đi qua điểm $(2;9)$. Khi đó hàm số đồng biến hay nghịch biến?", r"a) Đồng biến khi $m-1>1\iff m>2$. Nghịch biến khi $0<m-1<1\iff1<m<2$.<br>b) $(m-1)^2=9$ và $m-1>0$ nên $m-1=3\iff m=4$. Hàm số $y=3^x$ đồng biến."),
   E(r"Cho hàm số $y=\log_2x$. Trên đồ thị lấy hai điểm $A$, $B$ có hoành độ lần lượt là $2$ và $8$.<br>a) Tìm tọa độ $A$, $B$ và trung điểm $I$ của $AB$.<br>b) Điểm $I$ nằm phía trên hay phía dưới đồ thị?", r"a) $A(2;1)$, $B(8;3)$, $I(5;2)$.<br>b) Điểm trên đồ thị có hoành độ 5 có tung độ $\log_25>\log_24=2$. Vậy $I$ nằm phía dưới đồ thị."),
   E(r"Hai ngân hàng nhận tiền gửi theo lãi kép. Ngân hàng A: lãi suất 6%/năm, kì hạn 1 năm. Ngân hàng B: lãi suất 5,9%/năm, kì hạn 1 tháng (mỗi tháng được $\dfrac{5,9\%}{12}$). Gửi 100 triệu đồng trong 1 năm thì gửi ngân hàng nào lợi hơn?", r"Ngân hàng A: $100\cdot1,06=106$ (triệu đồng).<br>Ngân hàng B: $100\left(1+\dfrac{0,059}{12}\right)^{12}\approx106,06$ (triệu đồng).<br>Gửi ngân hàng B lợi hơn khoảng 62 nghìn đồng."),
  ]),

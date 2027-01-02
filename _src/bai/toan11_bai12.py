@@ -5,7 +5,7 @@ KEY = "toan11-bai12"
 LP, BH = hop(), chopt(cheo=True)
 SM = chopt(cheo=True, them=dict(M=(tg(.5, "S", "C"), "r")), lien="M-B M-D", dut="O-M")
 PHIEU = [
- chon("vt", "Hoạt động 1. Vị trí tương đối của đường thẳng và mặt phẳng", r"Quan sát hình hộp $ABCD.A'B'C'D'$ và mặt phẳng đáy $(ABCD)$." + LP, r"""
+ chon("vt", "Hoạt động 1. Vị trí tương đối của đường thẳng và mặt phẳng", r"Quan sát hình hộp chữ nhật $ABCD.A'B'C'D'$ và mặt phẳng đáy $(ABCD)$." + LP, r"""
   $A'B'$ và $(ABCD)$ => [[song song|cắt nhau|đường thẳng nằm trong mặt phẳng]]
   $AA'$ và $(ABCD)$ => [[cắt nhau|song song|đường thẳng nằm trong mặt phẳng]]
   $AC$ và $(ABCD)$ => [[đường thẳng nằm trong mặt phẳng|song song|cắt nhau]]
@@ -31,7 +31,7 @@ BAI_TAP = [
   C(r"Nếu $a\not\subset(P)$, $a$ // $b$ và $b\subset(P)$ thì", "$a$ // $(P)$", ["$a$ cắt $(P)$", "$a\\subset(P)$", "$a\\perp(P)$"], r"Điều kiện song song."),
   C(r"Cho hình chóp $S.ABCD$ có đáy là hình bình hành. Đường thẳng $AB$ song song với mặt phẳng" + BH, "$(SCD)$", ["$(SBC)$", "$(SAD)$", "$(SAC)$"], r"$AB$ // $CD$."),
   C(r"Với hình chóp $S.ABCD$ đáy là hình bình hành, $AD$ song song với mặt phẳng" + BH, "$(SBC)$", ["$(SCD)$", "$(SAB)$", "$(SBD)$"], r"$AD$ // $BC$."),
-  C(r"Cho hình hộp sau. $AA'$ song song với mặt phẳng nào?" + LP, "$(BCC'B')$", ["$(ABCD)$", "$(A'B'C'D')$", "$(ABB'A')$"], r"$AA'$ // $BB'$."),
+  C(r"Cho hình hộp chữ nhật sau. $AA'$ song song với mặt phẳng nào?" + LP, "$(BCC'B')$", ["$(ABCD)$", "$(A'B'C'D')$", "$(ABB'A')$"], r"$AA'$ // $BB'$."),
   C(r"Cho tứ diện $ABCD$; $M$, $N$ là trung điểm $AB$, $AC$. Đường thẳng $MN$ song song với", "$(BCD)$", ["$(ABC)$", "$(ABD)$", "$(ACD)$"], r"$MN$ // $BC$."),
   C(r"Cho $a$ // $(P)$, $a\subset(Q)$, $(P)\cap(Q)=b$. Khi đó", "$a$ // $b$", ["$a$ cắt $b$", "$a$, $b$ chéo nhau", "$a$ trùng $b$"], r"Tính chất."),
   C(r"Cho hai đường thẳng chéo nhau $a$, $b$. Có bao nhiêu mặt phẳng chứa $a$ và song song với $b$?", "$1$", ["$0$", "$2$", "Vô số"], r"Tính chất."),
@@ -43,7 +43,7 @@ BAI_TAP = [
   F(r"Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$, $M$ là trung điểm $SC$." + SM, (r"$OM$ // $(SAD)$.", 1, r"$OM$ // $SA$."), (r"$SA$ // $(MBD)$.", 1, r"$SA$ // $OM$."), (r"$CD$ // $(SAB)$.", 1, r"$CD$ // $AB$."), (r"$BD$ // $(SAC)$.", 0, r"$BD$ cắt $(SAC)$ tại $O$.")),
   F(r"Xét các khẳng định sau.", (r"Nếu $a$ // $(P)$ thì $a$ song song với mọi đường thẳng nằm trong $(P)$.", 0, r"Có thể chéo nhau."), (r"Nếu $a$ // $(P)$ thì trong $(P)$ có đường thẳng song song với $a$.", 1, r"Giao tuyến của $(P)$ với một mặt phẳng chứa $a$."), (r"Hai đường thẳng cùng song song với một mặt phẳng thì song song với nhau.", 0, r"Có thể cắt nhau hoặc chéo nhau."), (r"Nếu $a$ // $b$ và $b$ // $(P)$ thì $a$ // $(P)$ hoặc $a\subset(P)$.", 1, r"Tính chất.")),
  ], sa=[
-  S(r"Trong hình hộp $ABCD.A'B'C'D'$, có bao nhiêu mặt của hình hộp song song với cạnh $AB$?", 2, r"$(CDD'C')$ và $(A'B'C'D')$."),
+  S(r"Trong hình hộp chữ nhật $ABCD.A'B'C'D'$, có bao nhiêu mặt của hình hộp chữ nhật song song với cạnh $AB$?", 2, r"$(CDD'C')$ và $(A'B'C'D')$."),
   S(r"Cho tứ diện $ABCD$, $M$ thuộc $BC$ với $BM=2MC$, $N$ thuộc $BD$ và $MN$ // $(ACD)$. Tính $\dfrac{BN}{ND}$.", 2, r"$MN$ // $CD$."),
   S(r"Cho hình chóp $S.ABCD$ đáy là hình bình hành, $M\in SA$, $SM=3$, $SA=9$, $N\in SB$, $SB=12$, $MN$ // $(ABCD)$. Tính $SN$.", 4, r"$MN$ // $AB$: $SN=\dfrac13\cdot12$."),
  ], es=[
@@ -75,7 +75,7 @@ BAI_TAP = [
   C(r"Muốn kiểm tra thước thẳng $AB$ song song với mặt bàn, cách nào đúng?", "Đo khoảng cách từ $A$ và $B$ đến mặt bàn, thấy bằng nhau và cùng phía", ["Chỉ cần đo khoảng cách từ $A$", "Thấy $AB$ không chạm bàn", "Đo độ dài $AB$"], r"Hai khoảng cách bằng nhau, cùng phía thì $AB$ song song với mặt bàn."),
   C(r"Cho tứ diện $ABCD$ có $AB=8$, $CD=12$. Mặt phẳng song song với $AB$, $CD$ cắt tứ diện theo hình thoi có cạnh", "$4,8$", ["$5$", "$10$", "$4$"], r"$\dfrac x8+\dfrac x{12}=1$."),
  ], tf=[
-  F(r"Cho hình lăng trụ tam giác $ABC.A'B'C'$; $M$ là trung điểm $BC$." + tru3(them=dict(M=(tg(.5, "B", "C"), "br")), dut="A-M"), (r"$BB'$ // $(ACC'A')$.", 1, r"$BB'$ // $AA'$."), (r"$A'B$ // $(AMC')$.", 1, r"Gọi $I=AC'\cap A'C$: $IM$ // $A'B$."), (r"$B'C'$ // $(ABC)$.", 1, r"$B'C'$ // $BC$."), (r"$A'M$ // $(BCC'B')$.", 0, r"$M$ thuộc $(BCC'B')$.")),
+  F(r"Cho hình lăng trụ đứng tam giác $ABC.A'B'C'$; $M$ là trung điểm $BC$." + tru3(them=dict(M=(tg(.5, "B", "C"), "br")), dut="A-M"), (r"$BB'$ // $(ACC'A')$.", 1, r"$BB'$ // $AA'$."), (r"$A'B$ // $(AMC')$.", 1, r"Gọi $I=AC'\cap A'C$: $IM$ // $A'B$."), (r"$B'C'$ // $(ABC)$.", 1, r"$B'C'$ // $BC$."), (r"$A'M$ // $(BCC'B')$.", 0, r"$M$ thuộc $(BCC'B')$.")),
  ], sa=[
   S(r"Một khung trại dạng hình chóp có đỉnh $S$, đáy $ABC$ là tam giác có $AB=6$ m. Người ta căng một sợi dây $MN$ song song với mặt đất, $M\in SA$, $N\in SB$, $SM=\dfrac23SA$. Dây dài bao nhiêu mét?", 4, r"$MN$ // $AB$, $MN=\dfrac23\cdot6$.", "m"),
   S(r"Cho tứ diện đều cạnh 12. $(P)$ song song với hai cạnh đối và đi qua trung điểm của một cạnh khác. $(P)$ cắt tứ diện theo một hình vuông. Tính diện tích hình đó.", 36, r"Cạnh bằng 6."),

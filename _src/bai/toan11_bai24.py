@@ -36,7 +36,7 @@ BAI_TAP = [
   C(r"Nếu đường thẳng $a$ song song với mặt phẳng $(P)$ thì góc giữa $a$ và $(P)$ bằng", r"$0^\circ$", [r"$90^\circ$", r"$180^\circ$", r"$45^\circ$"], r"$a$ song song với hình chiếu của nó trên $(P)$."),
   C(r"Cho hình chóp $S.ABCD$ có đáy là hình vuông, $SA\perp(ABCD)$. Hình chiếu vuông góc của $SC$ trên $(SAD)$ là", "$SD$", ["$SA$", "$AD$", "$SB$"], r"$CD\perp(SAD)$ nên hình chiếu của $C$ là $D$."),
   C(r"Một điểm $S$ có hình chiếu trên $(P)$ là $H$, $A\in(P)$, $SH=3$, $HA=4$. Độ dài $SA$ là", "$5$", ["$7$", r"$\sqrt7$", "$1$"], r"$SA=\sqrt{9+16}=5$."),
-  C(r"Theo định lí ba đường vuông góc, nếu $b\subset(P)$ và $b$ vuông góc với hình chiếu $a'$ của $a$ trên $(P)$ thì", r"$b\perp a$", [r"$b\parallel a$", r"$b\perp(P)$", r"$a\perp(P)$"], r"Nội dung định lí ba đường vuông góc."),
+  C(r"Theo định lí ba đường vuông góc, nếu $b\subset(P)$ và $b$ vuông góc với hình chiếu $a'$ của $a$ trên $(P)$ thì", r"$b\perp a$", [r"$b\mathrel{/\!/} a$", r"$b\perp(P)$", r"$a\perp(P)$"], r"Nội dung định lí ba đường vuông góc."),
   C(r"Cho hình chóp đều $S.ABCD$ tâm đáy $O$. Góc giữa $SB$ và $(ABCD)$ là" + SD, r"$\widehat{SBO}$", [r"$\widehat{SBA}$", r"$\widehat{SBC}$", r"$\widehat{BSO}$"], r"$SO\perp(ABCD)$ nên hình chiếu của $SB$ là $OB$."),
  ], tf=[
   F(r"Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA\perp(ABCD)$, $SA=a\sqrt2$." + S1, (r"Góc giữa $SC$ và $(ABCD)$ bằng $45^\circ$.", 1, r"$AC=a\sqrt2=SA$."), (r"Góc giữa $SB$ và $(ABCD)$ bằng $60^\circ$.", 0, r"$\tan\widehat{SBA}=\sqrt2$, không phải $\sqrt3$."), (r"Góc giữa $SB$ và $(SAD)$ là $\widehat{BSA}$.", 1, r"$BA\perp(SAD)$ nên hình chiếu của $SB$ là $SA$."), (r"Góc giữa $SC$ và $(SAB)$ bằng $30^\circ$.", 1, r"$SB=a\sqrt3$, $BC=a$: $\tan\widehat{BSC}=\dfrac1{\sqrt3}$.")),
@@ -81,7 +81,7 @@ BAI_TAP = [
   S(r"Cho hình chóp $S.ABCD$ có đáy là hình chữ nhật, $SA\perp(ABCD)$, $AB=3$, $BC=4$, góc giữa $SC$ và đáy bằng $45^\circ$. Tính $SB^2$.", 34, r"$SA=AC=5$, $SB^2=25+9=34$."),
  ], es=[
   E(r"Một đường dây điện căng thẳng từ đỉnh cột $A$ cao 8 m đến đỉnh cột $B$ cao 5 m, hai chân cột cách nhau 40 m trên mặt đất phẳng.<br>a) Tính góc giữa dây điện và mặt đất (làm tròn đến độ).<br>b) Tính độ dài dây (làm tròn đến hàng phần trăm mét).", r"a) $\tan\alpha=\dfrac{8-5}{40}=0,075$ nên $\alpha\approx4^\circ$.<br>b) $\sqrt{40^2+3^2}\approx40,11$ (m)."),
-  E(r"Cho hình chóp $S.ABCD$ có đáy là hình vuông cạnh $a$, $SA\perp(ABCD)$, $SA=a$. Tính sin của góc giữa $SD$ và $(SBC)$.", r"Kẻ $AH\perp SB$ thì $AH\perp(SBC)$, $AH=\dfrac{a\sqrt2}2$.<br>$AD\parallel BC$ nên $AD\parallel(SBC)$, khoảng cách từ $D$ đến $(SBC)$ bằng $AH$.<br>$SD=a\sqrt2$. $\sin\varphi=\dfrac{AH}{SD}=\dfrac12$ (góc bằng $30^\circ$)."),
+  E(r"Một con diều được thả với dây căng thẳng dài 50 m, dây tạo với mặt đất phẳng góc $40^\circ$. Đầu dây được giữ sát mặt đất.<br>a) Tính độ dài hình chiếu vuông góc của dây diều trên mặt đất (làm tròn đến hàng phần mười).<br>b) Tính độ cao của diều so với mặt đất (làm tròn đến hàng phần mười).", r"a) $50\cos40^\circ\approx38,3$ (m).<br>b) $50\sin40^\circ\approx32,1$ (m)."),
   E(r"Cho hình chóp $S.ABC$ có các cạnh bên cùng tạo với đáy góc $60^\circ$, tam giác $ABC$ có $AB=6$, $BC=8$, $CA=10$. Tính chiều cao của hình chóp.", r"Gọi $H$ là hình chiếu của $S$. Ba góc bằng nhau nên $HA=HB=HC$, $H$ là tâm đường tròn ngoại tiếp.<br>Tam giác $ABC$ vuông tại $B$ nên $H$ là trung điểm $AC$, $HA=5$.<br>$SH=5\tan60^\circ=5\sqrt3$."),
  ]),
 ]

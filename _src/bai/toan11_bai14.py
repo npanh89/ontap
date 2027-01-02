@@ -32,7 +32,7 @@ BAI_TAP = [
   C(r"Hình chiếu song song của một đường thẳng không song song với phương chiếu là", "một đường thẳng", ["một điểm", "một mặt phẳng", "một tia"], r"Tính chất."),
   C(r"Hình chiếu song song của một đường thẳng song song với phương chiếu là", "một điểm", ["một đường thẳng", "một đoạn thẳng", "một tia"], r"Mọi điểm có cùng hình chiếu."),
   C(r"Trong hình hộp sau, hình chiếu của $B'$ trên $(ABCD)$ theo phương $CC'$ là" + LP, "$B$", ["$A$", "$C$", "$D$"], r"$BB'$ // $CC'$."),
-  C(r"Trong hình hộp sau, hình chiếu của $C'$ trên $(ABCD)$ theo phương $A'B$ là" + LP, "điểm đối xứng với $D$ qua $C$", ["$C$", "$D$", "$B$"], r"Hình chiếu $E$ có $\overrightarrow{C'E}=\overrightarrow{A'B}=\overrightarrow{D'C}$, nên $\overrightarrow{CE}=\overrightarrow{D'C'}=\overrightarrow{DC}$."),
+  C(r"Trong hình hộp sau, hình chiếu của $C'$ trên $(ABCD)$ theo phương $A'B$ là" + LP, "điểm đối xứng với $D$ qua $C$", ["$C$", "$D$", "$B$"], r"$A'B$ // $D'C$. Kẻ $C'E$ // $D'C$ với $E\in DC$ thì $D'C'EC$ là hình bình hành, nên $CE=D'C'=DC$: $C$ là trung điểm của $DE$."),
   C(r"Hình chiếu song song của hai đường thẳng song song có thể là", "hai đường thẳng song song hoặc trùng nhau", ["hai đường thẳng cắt nhau", "hai đường thẳng chéo nhau", "một tam giác"], r"Tính chất."),
   C(r"Phép chiếu song song không nhất thiết giữ nguyên", "độ dài đoạn thẳng", ["tính thẳng hàng", "tính song song (hoặc trùng) của hai đường thẳng song song", "trung điểm của đoạn thẳng"], r"Độ dài có thể thay đổi."),
   C(r"Hình biểu diễn của hình vuông thường là", "hình bình hành", ["hình thang cân", "tam giác", "hình tròn"], r"Giữ tính song song."),
@@ -78,6 +78,6 @@ BAI_TAP = [
   S(r"Một chiếc thang dựa tường có 9 bậc cách đều. Bóng của đoạn từ bậc 1 đến bậc 9 trên sàn phẳng dài 2,4 m. Bóng của đoạn từ bậc 1 đến bậc 4 dài bao nhiêu mét?", 0.9, r"$2,4\cdot\dfrac38$.", "m"),
   S(r"Cho hình hộp $ABCD.A'B'C'D'$, đáy có diện tích 20. Hình chiếu của tam giác $A'B'D'$ lên $(ABCD)$ theo phương $AC'$ có diện tích bằng bao nhiêu?", 10, r"Mặt phẳng $(A'B'D')$ song song với mặt phẳng chiếu nên hình chiếu bằng tam giác $A'B'D'$, diện tích $\dfrac{20}2$."),
  ], es=[
-  E(r"Cho hình hộp $ABCD.A'B'C'D'$. Tìm điểm $M$ trên đường thẳng $AC$ và điểm $N$ trên đường thẳng $BC'$ sao cho $MN$ // $B'D$.", r"Chiếu lên $(ABCD)$ theo phương $B'D$: $B'$ thành $D$, $B$ giữ nguyên, $C'$ thành $E$ với $\overrightarrow{C'E}=\overrightarrow{B'D}$, tức là $\overrightarrow{DE}=\overrightarrow{B'C'}=\overrightarrow{AD}$.<br>$N\in BC'$ nên hình chiếu $M$ của $N$ thuộc $BE$; $M=AC\cap BE$. Từ $M$ kẻ đường thẳng song song với $B'D$ cắt $BC'$ tại $N$.<br>$BC$ // $AE$, $AE=2BC$ nên $MA=2MC$, $ME=2MB$; do đó $NC'=2NB$."),
+  E(r"Cho hình chóp $S.ABCD$ có đáy là hình bình hành tâm $O$; $M$, $N$ là trung điểm của $SB$, $SD$. Xét phép chiếu song song lên $(ABCD)$ theo phương $SA$.<br>a) Xác định hình chiếu của $S$, $M$, $N$.<br>b) Chứng minh hình chiếu của đoạn thẳng $MN$ đi qua trung điểm của $AO$.", r"a) Hình chiếu của $S$ là $A$. $B$, $D$ là hình chiếu của chính nó. Phép chiếu song song giữ nguyên trung điểm nên hình chiếu của $M$ là trung điểm $E$ của $AB$, hình chiếu của $N$ là trung điểm $F$ của $AD$.<br>b) Hình chiếu của $MN$ là $EF$. $EF$ là đường trung bình của tam giác $ABD$. Gọi $I=EF\cap AO$: $EI$ // $BO$, $E$ là trung điểm $AB$ nên $I$ là trung điểm $AO$."),
  ]),
 ]

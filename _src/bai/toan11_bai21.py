@@ -59,15 +59,15 @@ BAI_TAP = [
   C(r"Tổng các nghiệm của phương trình $2^{x^2-5x+6}=1$ là", "$5$", ["$6$", "$-5$", "$1$"], r"$x^2-5x+6=0\iff x=2$ hoặc $x=3$. Tổng bằng 5."),
   C(r"Nghiệm của phương trình $\left(\dfrac13\right)^{x-2}=9^{x}$ là", r"$x=\dfrac23$", [r"$x=-2$", r"$x=2$", r"$x=-\dfrac23$"], r"$3^{2-x}=3^{2x}\iff x=\dfrac23$."),
   C(r"Số nghiệm của phương trình $\log_3x+\log_3(x-6)=3$ là", "$1$", ["$2$", "$0$", "$3$"], r"Điều kiện $x>6$. $x^2-6x-27=0\iff x=9$ hoặc $x=-3$ (loại)."),
-  C(r"Đặt $t=3^x$, phương trình $9^x-4\cdot3^x+3=0$ trở thành", "$t^2-4t+3=0$", ["$3t-4t+3=0$", "$t^2-12t+3=0$", "$2t-4t+3=0$"], r"$9^x=(3^x)^2=t^2$."),
-  C(r"Tích các nghiệm của phương trình $\log_2^2x-3\log_2x+2=0$ là", "$8$", ["$2$", "$6$", "$3$"], r"$\log_2x=1$ hoặc $\log_2x=2$ nên $x=2$ hoặc $x=4$. Tích bằng 8."),
+  C(r"Nghiệm của phương trình $3^x=2^{x+1}$ là", r"$x=\log_{1,5}2$", [r"$x=\log_21,5$", r"$x=\log_32$", "$x=1$"], r"Chia hai vế cho $2^x$: $\left(\dfrac32\right)^x=2$."),
+  C(r"Tích các nghiệm của phương trình $\log_3(x^2-6x+14)=2$ là", "$5$", ["$6$", "$9$", "$14$"], r"$x^2-6x+14=9\iff x=1$ hoặc $x=5$."),
   C(r"Tập nghiệm của bất phương trình $3^{x^2-2x}<27$ là", "$(-1;3)$", [r"$(-\infty;-1)\cup(3;+\infty)$", "$(-3;1)$", r"$(-\infty;3)$"], r"$x^2-2x-3<0\iff-1<x<3$."),
   C(r"Tập nghiệm của bất phương trình $\log_{\frac12}(x-1)>-2$ là", "$(1;5)$", [r"$(5;+\infty)$", r"$(-\infty;5)$", r"$(1;+\infty)$"], r"$0<x-1<4\iff1<x<5$."),
   C(r"Tập nghiệm của bất phương trình $\log_2(3x-2)>\log_2(6-5x)$ là", r"$\left(1;\dfrac65\right)$", [r"$(1;+\infty)$", r"$\left(\dfrac23;1\right)$", r"$\left(\dfrac23;\dfrac65\right)$"], r"$3x-2>6-5x>0\iff x>1$ và $x<\dfrac65$."),
   C(r"Phương trình $3^x=m-2$ có nghiệm khi và chỉ khi", "$m>2$", [r"$m\ge2$", "$m>0$", r"$m\ne2$"], r"Cần $m-2>0$."),
   C(r"Nghiệm của phương trình $2^x=3^{x}$ là", "$x=0$", ["$x=1$", "Vô nghiệm", r"$x=\log_23$"], r"$\left(\dfrac23\right)^x=1\iff x=0$."),
  ], tf=[
-  F(r"Xét phương trình $4^x-6\cdot2^x+8=0$.", (r"Đặt $t=2^x$ thì $t>0$.", 1, r"$2^x>0$ với mọi $x$."), (r"Phương trình theo $t$ là $t^2-6t+8=0$.", 1, r"$4^x=(2^x)^2$."), (r"Phương trình đã cho có hai nghiệm $x=2$ và $x=4$.", 0, r"$t=2$, $t=4$ nên $x=1$, $x=2$."), (r"Tổng các nghiệm bằng 3.", 1, r"$1+2=3$.")),
+  F(r"Xét phương trình $4^{x-1}=8^{3-x}$.", (r"Phương trình tương đương với $2^{2x-2}=2^{9-3x}$.", 1, r"$4=2^2$, $8=2^3$."), (r"Phương trình tương đương với $2x-2=9-3x$.", 1, r"Hai lũy thừa cùng cơ số 2 bằng nhau khi số mũ bằng nhau."), (r"Nghiệm của phương trình là $x=2$.", 0, r"$5x=11\iff x=2,2$."), (r"Nghiệm của phương trình thuộc khoảng $(2;3)$.", 1, r"$x=2,2$.")),
   F(r"Xét bất phương trình $\log_{0,5}(x+2)\ge\log_{0,5}(2x-1)$.", (r"Điều kiện là $x>\dfrac12$.", 1, r"$x+2>0$ và $2x-1>0$."), (r"Bất phương trình tương đương với $x+2\ge2x-1$ (kèm điều kiện).", 0, r"Cơ số nhỏ hơn 1 nên đổi chiều: $x+2\le2x-1$."), (r"Tập nghiệm là $[3;+\infty)$.", 1, r"$x+2\le2x-1\iff x\ge3$, thỏa mãn điều kiện."), (r"$x=1$ là một nghiệm.", 0, r"$1<3$ nên không phải nghiệm.")),
  ], sa=[
   S(r"Tìm nghiệm của phương trình $2^{x+1}+2^{x-1}=40$.", 4, r"$2^x\left(2+\dfrac12\right)=40\iff2^x=16\iff x=4$."),
@@ -75,27 +75,27 @@ BAI_TAP = [
   S(r"Bất phương trình $\left(\dfrac12\right)^{x^2-4x}>\dfrac1{32}$ có bao nhiêu nghiệm nguyên?", 5, r"$x^2-4x<5\iff-1<x<5$: $0;1;2;3;4$ gồm 5 số."),
   S(r"Nghiệm nguyên nhỏ nhất của bất phương trình $\log_3(2x+5)>2$ là bao nhiêu?", 3, r"$2x+5>9\iff x>2$. Số nguyên nhỏ nhất là 3."),
  ], es=[
-  E(r"Giải các phương trình:<br>a) $25^x-6\cdot5^x+5=0$; &nbsp; b) $\log_2(x^2-3x+4)=\log_2(x+1)$; &nbsp; c) $3^{x}\cdot2^{x+1}=72$.", r"a) $t=5^x>0$: $t=1$ hoặc $t=5$ nên $x=0$ hoặc $x=1$.<br>b) $x+1>0$ và $x^2-4x+3=0$: $x=1$ hoặc $x=3$ (đều thỏa mãn).<br>c) $2\cdot6^x=72\iff6^x=36\iff x=2$."),
-  E(r"Giải các bất phương trình:<br>a) $9^x-10\cdot3^x+9\le0$; &nbsp; b) $\log_2(x-1)+\log_2(x+1)<3$.", r"a) $t=3^x$: $1\le t\le9\iff0\le x\le2$.<br>b) Điều kiện $x>1$. $x^2-1<8\iff-3<x<3$. Kết hợp: $1<x<3$."),
+  E(r"Giải các phương trình:<br>a) $5^{x^2-2x}=125$; &nbsp; b) $\log_2(x^2-3x+4)=\log_2(x+1)$; &nbsp; c) $3^{x}\cdot2^{x+1}=72$.", r"a) $x^2-2x=3\iff x=-1$ hoặc $x=3$.<br>b) $x+1>0$ và $x^2-4x+3=0$: $x=1$ hoặc $x=3$ (đều thỏa mãn).<br>c) $2\cdot6^x=72\iff6^x=36\iff x=2$."),
+  E(r"Giải các bất phương trình:<br>a) $9^x\le3^{x+4}$; &nbsp; b) $\log_2(x-1)+\log_2(x+1)<3$.", r"a) $3^{2x}\le3^{x+4}\iff2x\le x+4\iff x\le4$.<br>b) Điều kiện $x>1$. $x^2-1<8\iff-3<x<3$. Kết hợp: $1<x<3$."),
   E(r"Tìm tất cả giá trị của $m$ để phương trình $\log_2(x-1)=\log_2(2x-m)$ có nghiệm.", r"Điều kiện $x>1$. Phương trình cho $x-1=2x-m\iff x=m-1$.<br>Cần $m-1>1\iff m>2$ (khi đó $2x-m=x-1>0$)."),
  ]),
  bo(KEY, "vd", "Bài tập vận dụng", "Nâng cao", 55, mc=[
   C(r"Số lượng vi khuẩn sau $t$ giờ là $N=1000\cdot2^t$. Thời gian để số vi khuẩn đạt 32000 con là", "5 giờ", ["4 giờ", "32 giờ", "16 giờ"], r"$2^t=32\iff t=5$."),
   C(r"Chất phóng xạ có chu kì bán rã 8 ngày, khối lượng còn lại sau $t$ ngày là $m=m_0\cdot2^{-\frac t8}$. Sau bao nhiêu ngày thì còn lại $\dfrac18$ khối lượng ban đầu?", "24 ngày", ["16 ngày", "64 ngày", "32 ngày"], r"$2^{-\frac t8}=2^{-3}\iff t=24$."),
-  C(r"Số nghiệm nguyên của bất phương trình $\log_2^2x-5\log_2x+4\le0$ là", "$15$", ["$14$", "$16$", "$4$"], r"$1\le\log_2x\le4\iff2\le x\le16$: có 15 số nguyên."),
-  C(r"Phương trình $4^x-2m\cdot2^x+m+2=0$ có hai nghiệm phân biệt khi và chỉ khi", "$m>2$", ["$m<-1$ hoặc $m>2$", "$-2<m<2$", "$m>0$"], r"Cần $t^2-2mt+m+2=0$ có hai nghiệm dương phân biệt: $m^2-m-2>0$, $2m>0$, $m+2>0$, suy ra $m>2$."),
+  C(r"Số nghiệm nguyên của bất phương trình $\log_2(x-1)\le3$ là", "$8$", ["$9$", "$7$", "$10$"], r"$0<x-1\le8\iff1<x\le9$: có 8 số nguyên."),
+  C(r"Mức cường độ âm là $L=10\log\dfrac I{I_0}$ (dB), $I_0=10^{-12}$ W/m². Muốn $L\le80$ dB thì cường độ âm $I$ (W/m²) phải thỏa mãn", r"$I\le10^{-4}$", [r"$I\le10^{-8}$", r"$I\le10^{-2}$", r"$I\ge10^{-4}$"], r"$\log\dfrac I{I_0}\le8\iff I\le10^8\cdot10^{-12}=10^{-4}$."),
  ], tf=[
   F(r"Dân số một thành phố sau $t$ năm là $P=5\cdot e^{0,012t}$ (triệu người).", (r"Dân số ban đầu là 5 triệu người.", 1, r"$P(0)=5$."), (r"Để tìm năm dân số đạt 6 triệu, ta giải $e^{0,012t}=1,2$.", 1, r"$5e^{0,012t}=6$."), (r"Nghiệm của phương trình đó là $t=\dfrac{1,2}{0,012}=100$.", 0, r"$t=\dfrac{\ln1,2}{0,012}\approx15,2$."), (r"Sau 16 năm, dân số vượt 6 triệu người.", 1, r"$16>15,2$ và hàm số đồng biến.")),
  ], sa=[
   S(r"Gửi 200 triệu đồng, lãi kép 5%/năm, kì hạn 1 năm. Sau ít nhất bao nhiêu năm thì số tiền (cả vốn lẫn lãi) vượt 260 triệu đồng?", 6, r"$1,05^n>1,3\iff n>\log_{1,05}1,3\approx5,38$. Ít nhất 6 năm.", "năm"),
   S(r"Nồng độ thuốc trong máu sau $t$ giờ là $C=12\cdot0,8^t$ (mg/l). Sau ít nhất bao nhiêu giờ (số nguyên) thì nồng độ dưới 3 mg/l?", 7, r"$0,8^t<0,25\iff t>\log_{0,8}0,25\approx6,2$. Ít nhất 7 giờ.", "giờ"),
-  S(r"Tổng các nghiệm của phương trình $3^x+3^{2-x}=10$ là bao nhiêu?", 2, r"$t+\dfrac9t=10\iff t=1$ hoặc $t=9$ nên $x=0$ hoặc $x=2$."),
+  S(r"Dùng máy tính cầm tay, tìm nghiệm của phương trình $3^x=7$ (làm tròn đến hàng phần trăm).", 1.77, r"$x=\log_37\approx1,77$."),
   S(r"Một tách trà nguội theo công thức $T=22+70e^{-0,04t}$ (°C), $t$ tính bằng phút. Sau bao nhiêu phút trà còn 50 °C (làm tròn đến hàng đơn vị)?", 23, r"$e^{-0,04t}=0,4\iff t=-\dfrac{\ln0,4}{0,04}\approx22,9$.", "phút"),
   S(r"Có bao nhiêu số nguyên $x$ thỏa mãn $(3^x-9)(\log_2x-4)<0$?", 13, r"Điều kiện $x>0$. Hai thừa số trái dấu khi $2<x<16$: có 13 số nguyên."),
  ], es=[
   E(r"Một người vay 500 triệu đồng, mỗi năm nợ tăng theo lãi kép 9%. Nếu không trả gì thì sau ít nhất bao nhiêu năm (tròn năm) khoản nợ vượt 1 tỉ đồng?", r"Nợ sau $n$ năm: $500\cdot1,09^n$ (triệu đồng).<br>$500\cdot1,09^n>1000\iff n>\log_{1,09}2\approx8,04$.<br>Vậy sau ít nhất 9 năm."),
-  E(r"Giải phương trình $\log_3(3^x-1)\cdot\log_3(3^{x+1}-3)=6$.", r"Điều kiện $x>0$. $\log_3(3^{x+1}-3)=1+\log_3(3^x-1)$.<br>Đặt $t=\log_3(3^x-1)$: $t(t+1)=6\iff t=2$ hoặc $t=-3$.<br>$t=2$: $3^x=10\iff x=\log_310$.<br>$t=-3$: $3^x=\dfrac{28}{27}\iff x=\log_3\dfrac{28}{27}$.<br>Cả hai đều thỏa mãn."),
+  E(r"Một chiếc xe giá 800 triệu đồng, mỗi năm giảm 15% giá trị so với năm trước.<br>a) Viết công thức giá trị xe sau $n$ năm.<br>b) Sau ít nhất bao nhiêu năm (tròn năm) thì giá trị xe dưới 400 triệu đồng?", r"a) $T_n=800\cdot0,85^n$ (triệu đồng).<br>b) $800\cdot0,85^n<400\iff0,85^n<0,5$ $\iff n>\log_{0,85}0,5\approx4,27$ (cơ số nhỏ hơn 1 nên đổi chiều). Vậy sau ít nhất 5 năm."),
   E(r"Độ pH của nước ao nuôi tôm cần nằm trong khoảng từ 7,5 đến 8,5. Biết $\text{pH}=-\log[H^+]$. Hỏi nồng độ $[H^+]$ (mol/lít) phải nằm trong khoảng nào?", r"$7,5\le-\log[H^+]\le8,5\iff-8,5\le\log[H^+]\le-7,5$.<br>Vậy $10^{-8,5}\le[H^+]\le10^{-7,5}$, tức là từ khoảng $3,16\cdot10^{-9}$ đến khoảng $3,16\cdot10^{-8}$ (mol/lít)."),
-  E(r"Tìm $m$ để bất phương trình $4^x-2^{x+1}-m\ge0$ đúng với mọi $x\in\mathbb R$.", r"Đặt $t=2^x>0$. Cần $m\le t^2-2t$ với mọi $t>0$.<br>$t^2-2t=(t-1)^2-1\ge-1$, dấu bằng tại $t=1$.<br>Vậy $m\le-1$."),
+  E(r"Độ lớn của một trận động đất là $M=\log\dfrac A{A_0}$, với $A$ là biên độ rung chấn tối đa, $A_0$ là biên độ chuẩn.<br>a) Một trận động đất có độ lớn từ 5 đến 6. Tính khoảng giá trị của $A$ theo $A_0$.<br>b) Trận động đất 6,5 độ có biên độ gấp khoảng bao nhiêu lần trận 5 độ (làm tròn đến hàng đơn vị)?", r"a) $5\le\log\dfrac A{A_0}\le6\iff10^5A_0\le A\le10^6A_0$.<br>b) Biên độ lần lượt là $10^{6,5}A_0$ và $10^5A_0$. Tỉ số bằng $10^{1,5}\approx32$ (lần)."),
  ]),
 ]

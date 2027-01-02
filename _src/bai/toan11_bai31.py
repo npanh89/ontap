@@ -67,16 +67,16 @@ BAI_TAP = [
   S(r"Một vật rơi theo $s(t)=4,9t^2$ (mét). Vận tốc tức thời tại thời điểm vật rơi được 44,1 m là bao nhiêu m/s?", 29.4, r"$4,9t^2=44,1\iff t=3$; $v=9,8t=29,4$.", "m/s"),
  ], es=[
   E(r"Dùng định nghĩa, tìm đạo hàm của hàm số $y=x^3$ tại $x_0$ bất kì. Viết phương trình tiếp tuyến của đồ thị tại điểm có hoành độ $-1$.", r"$\dfrac{x^3-x_0^3}{x-x_0}=x^2+xx_0+x_0^2\to3x_0^2$.<br>$y(-1)=-1$, $y'(-1)=3$. Tiếp tuyến: $y=3(x+1)-1=3x+2$."),
-  E(r"Cho hàm số $f(x)=\begin{cases}x^2&\text{khi }x\le1\\ax+b&\text{khi }x>1\end{cases}$. Tìm $a$, $b$ để hàm số có đạo hàm tại $x=1$.", r"Hàm số phải liên tục tại 1: $a+b=1$.<br>Khi $x\to1^-$: $\dfrac{x^2-1}{x-1}\to2$. Khi $x\to1^+$: $\dfrac{ax+b-1}{x-1}=\dfrac{a(x-1)}{x-1}\to a$.<br>Vậy $a=2$, $b=-1$."),
+  E(r"Cho hàm số $f(x)=x^2-4x+1$.<br>a) Dùng định nghĩa, tính $f'(x_0)$ với $x_0$ bất kì.<br>b) Tìm $x_0$ để $f'(x_0)=2$ và viết phương trình tiếp tuyến của đồ thị tại điểm có hoành độ đó.", r"a) $\dfrac{f(x)-f(x_0)}{x-x_0}=\dfrac{(x-x_0)(x+x_0-4)}{x-x_0}=x+x_0-4\to2x_0-4$. Vậy $f'(x_0)=2x_0-4$.<br>b) $2x_0-4=2\iff x_0=3$, $f(3)=-2$. Tiếp tuyến: $y=2(x-3)-2=2x-8$."),
  ]),
  bo(KEY, "vd", "Bài tập vận dụng", "Nâng cao", 45, mc=[
-  C(r"Tiếp tuyến của parabol $y=x^2$ đi qua điểm $A(0;-4)$ là", "$y=4x-4$ và $y=-4x-4$", ["$y=2x-4$ và $y=-2x-4$", "$y=4x-4$", "$y=x-4$ và $y=-x-4$"], r"Tiếp tuyến tại $x_0$: $y=2x_0x-x_0^2$. Qua $A$: $x_0^2=4$."),
+  C(r"Hai tiếp tuyến của parabol $y=x^2$ tại các điểm có hoành độ $-1$ và $1$ cắt nhau tại điểm", "$(0;-1)$", ["$(0;0)$", "$(0;1)$", "$(0;-2)$"], r"Hai tiếp tuyến: $y=-2x-1$ và $y=2x-1$."),
   C(r"Điện lượng truyền trong dây dẫn là $Q(t)=2t^2+t$ (culông, giây). Cường độ dòng điện tức thời tại $t=3$, biết $I(t)=Q'(t)$, là", "$13$ A", ["$21$ A", "$7$ A", "$12$ A"], r"$\dfrac{2t^2+t-21}{t-3}=2t+7\to13$."),
-  C(r"Một chiếc cầu trượt có mặt cắt là một phần parabol $y=\dfrac14x^2$. Độ dốc (hệ số góc tiếp tuyến) tại điểm có hoành độ 2 là", "$1$", [r"$\dfrac12$", "$2$", r"$\dfrac14$"], r"$y'=\dfrac x2$."),
+  C(r"Một chiếc cầu trượt có mặt cắt là một phần parabol $y=\dfrac14x^2$. Độ dốc (hệ số góc tiếp tuyến) tại điểm có hoành độ 2 là", "$1$", [r"$\dfrac12$", "$2$", r"$\dfrac14$"], r"$\dfrac{\frac14x^2-1}{x-2}=\dfrac{x+2}4\to1$ khi $x\to2$."),
  ], tf=[
-  F(r"Một quả bóng được ném thẳng đứng lên, độ cao sau $t$ giây là $h(t)=20t-5t^2$ (mét).", (r"Vận tốc ban đầu là 20 m/s.", 1, r"$\dfrac{h(t)-h(0)}t=20-5t\to20$."), (r"Vận tốc tại $t=1$ là 10 m/s.", 1, r"$\dfrac{20t-5t^2-15}{t-1}=15-5t\to10$."), (r"Bóng đạt độ cao lớn nhất tại $t=2$, khi đó vận tốc bằng 0.", 1, r"$h'(2)=20-20=0$."), (r"Độ cao lớn nhất là 40 m.", 0, r"$h(2)=40-20=20$ m.")),
+  F(r"Một quả bóng được ném thẳng đứng lên, độ cao sau $t$ giây là $h(t)=20t-5t^2$ (mét).", (r"Vận tốc ban đầu là 20 m/s.", 1, r"$\dfrac{h(t)-h(0)}t=20-5t\to20$."), (r"Vận tốc tại $t=1$ là 10 m/s.", 1, r"$\dfrac{20t-5t^2-15}{t-1}=15-5t\to10$."), (r"Bóng đạt độ cao lớn nhất tại $t=2$, khi đó vận tốc bằng 0.", 1, r"$\dfrac{h(t)-h(2)}{t-2}=-5(t-2)\to0$."), (r"Độ cao lớn nhất là 40 m.", 0, r"$h(2)=40-20=20$ m.")),
  ], sa=[
-  S(r"Chi phí sản xuất $x$ sản phẩm là $C(x)=0,01x^2+5x+200$ (nghìn đồng). Tốc độ tăng chi phí tại $x=100$, tức là $C'(100)$, bằng bao nhiêu nghìn đồng/sản phẩm?", 7, r"$C'(x)=0,02x+5$.", "nghìn đồng"),
+  S(r"Chi phí sản xuất $x$ sản phẩm là $C(x)=0,01x^2+5x+200$ (nghìn đồng). Tốc độ tăng chi phí tại $x=100$, tức là $C'(100)$, bằng bao nhiêu nghìn đồng/sản phẩm?", 7, r"$\dfrac{C(x)-C(100)}{x-100}=0,01(x+100)+5\to7$ khi $x\to100$.", "nghìn đồng"),
   S(r"Tiếp tuyến của đồ thị $y=\dfrac1x$ tại điểm có hoành độ dương bất kì tạo với hai trục tọa độ một tam giác có diện tích bằng bao nhiêu?", 2, r"Tiếp tuyến tại $a$: cắt hai trục tại $(2a;0)$, $\left(0;\dfrac2a\right)$, diện tích $\dfrac12\cdot2a\cdot\dfrac2a=2$."),
  ], es=[
   E(r"Một người lái xe đạp phanh. Từ lúc phanh, quãng đường đi được là $s(t)=12t-2t^2$ (mét, giây) đến khi dừng.<br>a) Tính vận tốc tại thời điểm $t$.<br>b) Sau bao lâu xe dừng và quãng đường phanh là bao nhiêu?", r"a) $\dfrac{s(t)-s(t_0)}{t-t_0}=12-2(t+t_0)\to12-4t_0$. Vậy $v(t)=12-4t$ (m/s).<br>b) $v=0\iff t=3$ (giây). $s(3)=36-18=18$ (m)."),

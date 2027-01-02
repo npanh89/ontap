@@ -66,13 +66,13 @@ BAI_TAP = [
   S(r"Cho $f(x)=(x-1)^4$. Có bao nhiêu số nguyên $x$ thỏa mãn $f''(x)\le48$?", 5, r"$12(x-1)^2\le48\iff-1\le x\le3$."),
   S(r"Vật chuyển động theo $s(t)=\dfrac{t^4}{12}-t^3+4t^2$ (mét, giây). Gia tốc nhỏ nhất của vật là bao nhiêu m/s²?", -1, r"$a=t^2-6t+8=(t-3)^2-1$.", "m/s²"),
  ], es=[
-  E(r"Cho $y=\sqrt{2x-x^2}$ với $0<x<2$. Chứng minh $y^3\cdot y''+1=0$.", r"$y'=\dfrac{1-x}y$. $y''=\dfrac{-y-(1-x)y'}{y^2}=\dfrac{-y^2-(1-x)^2}{y^3}=\dfrac{-(2x-x^2)-(1-2x+x^2)}{y^3}=-\dfrac1{y^3}$.<br>Vậy $y^3y''+1=0$."),
+  E(r"Cho hàm số $y=xe^{-x}$. Chứng minh $y''+2y'+y=0$.", r"$y'=(1-x)e^{-x}$; $y''=-e^{-x}-(1-x)e^{-x}=(x-2)e^{-x}$.<br>$y''+2y'+y=(x-2+2-2x+x)e^{-x}=0$."),
   E(r"Tìm các số $a$, $b$ để hàm số $y=a\sin x+b\cos x$ thỏa mãn $y(0)=2$ và $y''\left(\dfrac\pi2\right)=3$.", r"$y(0)=b=2$. $y''=-a\sin x-b\cos x$, $y''\left(\dfrac\pi2\right)=-a=3$ nên $a=-3$."),
  ]),
  bo(KEY, "vd", "Bài tập vận dụng", "Nâng cao", 45, mc=[
   C(r"Một chất điểm chuyển động theo $s(t)=-\dfrac13t^3+4t^2$ (mét, giây). Vận tốc lớn nhất của chất điểm là", "$16$ m/s", ["$8$ m/s", "$4$ m/s", r"$\dfrac{128}3$ m/s"], r"$v=-t^2+8t=-(t-4)^2+16$."),
   C(r"Một vật nặng rơi theo $s(t)=\dfrac12gt^2$ với $g=9,8$ m/s². Gia tốc của vật", "luôn bằng 9,8 m/s²", ["tăng dần theo thời gian", "bằng 4,9 m/s²", "giảm dần theo thời gian"], r"$s''=g$."),
-  C(r"Cho $y=\sin x$. Đạo hàm cấp hai của $y'$ bằng", r"$-\cos x$", [r"$\cos x$", r"$\sin x$", r"$-\sin x$"], r"$y'=\cos x$, $(\cos x)''=-\cos x$."),
+  C(r"Cho $f(x)=\ln x+x^2$. Giá trị $f''(1)$ bằng", "$1$", ["$3$", "$-1$", "$2$"], r"$f''(x)=-\dfrac1{x^2}+2$."),
  ], tf=[
   F(r"Một xe chạy thử có quãng đường $s(t)=2t^3-15t^2+48t$ (mét, giây, $0\le t\le5$).", (r"Vận tốc ban đầu là 48 m/s.", 1, r"$v=6t^2-30t+48$."), (r"Gia tốc tại $t=1$ là $-18$ m/s².", 1, r"$a=12t-30$."), (r"Trong 2 giây đầu xe giảm tốc.", 1, r"$a<0$ khi $t<2,5$, mà $v>0$."), (r"Vận tốc nhỏ nhất là 12 m/s.", 0, r"$v(2,5)=37,5-75+48=10,5$ m/s.")),
  ], sa=[
@@ -80,6 +80,6 @@ BAI_TAP = [
   S(r"Một vật dao động theo $x(t)=3\sin(4t)$ (cm, giây). Độ lớn cực đại của gia tốc là bao nhiêu cm/s²?", 48, r"$x''=-48\sin4t$.", "cm/s²"),
  ], es=[
   E(r"Một tàu lượn chạy trên đoạn ray thẳng, $s(t)=t^3-9t^2+24t$ (mét, giây, $0\le t\le5$).<br>a) Khi nào vận tốc bằng 0?<br>b) Khi nào gia tốc bằng 0?<br>c) Trong khoảng thời gian nào tàu chạy lùi?", r"$v=3t^2-18t+24=3(t-2)(t-4)$; $a=6t-18$.<br>a) $t=2$ và $t=4$.<br>b) $t=3$.<br>c) $v<0$ khi $2<t<4$ nên tàu chạy lùi trong khoảng từ giây thứ 2 đến giây thứ 4."),
-  E(r"Cho $f(x)=\cos2x$. Tính $f''(x)$, rồi tính đạo hàm của $f''(x)$ hai lần nữa. Em có nhận xét gì về đạo hàm sau mỗi hai lần lấy?", r"$f''(x)=-4\cos2x$. Lấy đạo hàm hai lần nữa: $16\cos2x$.<br>Cứ sau hai lần lấy đạo hàm, hàm số được nhân với $-4$."),
+  E(r"Cho hàm số $f(x)=\cos2x$.<br>a) Tính $f''(x)$ và $f''\left(\dfrac\pi2\right)$.<br>b) Chứng minh $f''(x)+4f(x)=0$ với mọi $x$.", r"a) $f'(x)=-2\sin2x$, $f''(x)=-4\cos2x$. $f''\left(\dfrac\pi2\right)=-4\cos\pi=4$.<br>b) $f''(x)+4f(x)=-4\cos2x+4\cos2x=0$."),
  ]),
 ]

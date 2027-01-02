@@ -86,7 +86,7 @@ BAI_TAP = [
   C(r"Mức cường độ âm tính theo công thức $L=10\log\dfrac I{I_0}$ (dB), với $I_0=10^{-12}$ W/m². Âm thanh có cường độ $I=10^{-5}$ W/m² có mức cường độ là", "70 dB", ["7 dB", "50 dB", "17 dB"], r"$L=10\log10^{7}=70$ (dB)."),
   C(r"Khi cường độ âm tăng gấp 100 lần thì mức cường độ âm $L=10\log\dfrac I{I_0}$ (dB)", "tăng thêm 20 dB", ["tăng gấp 100 lần", "tăng thêm 2 dB", "tăng gấp 20 lần"], r"$10\log\dfrac{100I}{I_0}=10\log100+10\log\dfrac I{I_0}=20+L$."),
   C(r"Số chữ số của $2^{100}$ khi viết trong hệ thập phân là (biết $\log2\approx0,30103$)", "$31$", ["$30$", "$100$", "$32$"], r"$\log2^{100}\approx30,103$ nên $10^{30}<2^{100}<10^{31}$, tức là có 31 chữ số."),
-  C(r"Cho $\log_{12}27=a$. Khi đó $\log_616$ bằng", r"$\dfrac{4(3-a)}{3+a}$", [r"$\dfrac{4(3+a)}{3-a}$", r"$\dfrac{2(3-a)}{3+a}$", r"$\dfrac{3-a}{4(3+a)}$"], r"Đặt $t=\log_23$: $a=\dfrac{3t}{2+t}$ nên $t=\dfrac{2a}{3-a}$. $\log_616=\dfrac4{1+t}=\dfrac{4(3-a)}{3+a}$."),
+  C(r"Cho $\log2=a$. Khi đó $\log25$ bằng", "$2-2a$", ["$2-a$", "$1-2a$", "$2+2a$"], r"$\log25=2\log5=2\log\dfrac{10}2=2(1-a)$."),
  ], tf=[
   F(r"Độ lớn động đất theo thang Richter là $M=\log\dfrac A{A_0}$, với $A$ là biên độ rung chấn tối đa và $A_0$ là biên độ chuẩn không đổi.", (r"Nếu $A=1000A_0$ thì $M=3$.", 1, r"$\log1000=3$."), (r"Trận động đất 7 độ có biên độ $A=10^7A_0$.", 1, r"$\dfrac A{A_0}=10^M$."), (r"Trận 8 độ có biên độ gấp 2 lần trận 6 độ.", 0, r"Gấp $10^{8-6}=100$ lần."), (r"Biên độ tăng gấp đôi thì độ lớn tăng thêm khoảng 0,3 độ.", 1, r"Tăng thêm $\log2\approx0,301$.")),
  ], sa=[

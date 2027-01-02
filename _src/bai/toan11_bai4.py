@@ -63,7 +63,7 @@ BAI_TAP = [
   C(r"Nghiệm của phương trình $(\sin x-2)(\tan x-1)=0$ là ($k\in\mathbb Z$)", r"$x=\dfrac\pi4+k\pi$", [r"$x=\dfrac\pi4+k2\pi$", r"$x=\dfrac\pi2+k\pi$", "Vô nghiệm"], r"$\sin x=2$ vô nghiệm."),
  ], tf=[
   F(r"Xét phương trình $\sin\left(2x-\dfrac\pi4\right)=\sin\left(x+\dfrac{3\pi}4\right)$.", (r"$x=\pi+k2\pi$ là một họ nghiệm.", 1, r"$2x-\dfrac\pi4=x+\dfrac{3\pi}4+k2\pi$."), (r"Họ nghiệm còn lại là $x=\dfrac\pi6+k\dfrac{2\pi}3$.", 1, r"$2x-\dfrac\pi4=\pi-x-\dfrac{3\pi}4+k2\pi\iff3x=\dfrac\pi2+k2\pi$."), (r"Phương trình có 3 nghiệm trên $(0;\pi)$.", 0, r"$\dfrac\pi6$; $\dfrac{5\pi}6$: 2 nghiệm."), (r"Tổng các nghiệm trên $(0;\pi)$ bằng $\pi$.", 1, r"$\dfrac\pi6+\dfrac{5\pi}6$.")),
-  F(r"Xét phương trình $2\sin^2x-3\sin x+1=0$.", (r"Đặt $t=\sin x$, $|t|\le1$ thì $2t^2-3t+1=0$.", 1, r"Đặt ẩn phụ."), (r"$t=1$ hoặc $t=\dfrac12$.", 1, r"$2-3+1=0$."), (r"Phương trình có nghiệm $x=-\dfrac\pi2$.", 0, r"$\sin\left(-\dfrac\pi2\right)=-1$."), (r"Trên $[0;\pi]$ phương trình có 3 nghiệm.", 1, r"$\dfrac\pi6$; $\dfrac\pi2$; $\dfrac{5\pi}6$.")),
+  F(r"Xét phương trình $\cos2x=\sin x$.", (r"Phương trình tương đương với $\cos2x=\cos\left(\dfrac\pi2-x\right)$.", 1, r"$\sin x=\cos\left(\dfrac\pi2-x\right)$."), (r"$x=\dfrac\pi6$ là một nghiệm.", 1, r"$\cos\dfrac\pi3=\sin\dfrac\pi6=\dfrac12$."), (r"$x=\dfrac\pi2$ là một nghiệm.", 0, r"$\cos\pi=-1$ còn $\sin\dfrac\pi2=1$."), (r"Trên $[0;2\pi]$ phương trình có 3 nghiệm.", 1, r"$2x=\pm\left(\dfrac\pi2-x\right)+k2\pi$: các nghiệm là $\dfrac\pi6$; $\dfrac{5\pi}6$; $\dfrac{3\pi}2$.")),
  ], sa=[
   S(r"Phương trình $\cos\left(2x+\dfrac\pi3\right)=1$ có bao nhiêu nghiệm trên $[0;4\pi]$?", 4, r"$x=-\dfrac\pi6+k\pi$, $k=1;2;3;4$."),
   S(r"Nghiệm lớn nhất thuộc $(0^\circ;360^\circ)$ của phương trình $\sin x=-\dfrac12$ bằng bao nhiêu độ?", 330, r"$210^\circ$ và $330^\circ$.", "độ"),
@@ -75,14 +75,14 @@ BAI_TAP = [
  bo(KEY, "vd", "Bài tập vận dụng", "Nâng cao", 45, mc=[
   C(r"Một quả đạn bắn với vận tốc $v_0=500$ m/s, tầm xa $d=\dfrac{v_0^2\sin2\alpha}{10}$ (m). Để trúng đích cách 12,5 km, góc bắn $\alpha$ là", r"$15^\circ$ hoặc $75^\circ$", [r"$30^\circ$ hoặc $150^\circ$", r"$15^\circ$", r"$45^\circ$"], r"$\sin2\alpha=\dfrac{12500}{25000}=0,5$ nên $2\alpha=30^\circ$ hoặc $150^\circ$."),
   C(r"Số nghiệm của phương trình $\dfrac{\sin2x}{1+\cos x}=0$ trên $[0;2\pi]$ là", "$4$", ["$5$", "$3$", "$2$"], r"$x=k\dfrac\pi2$, loại $x=\pi$ vì mẫu bằng 0: còn $0;\dfrac\pi2;\dfrac{3\pi}2;2\pi$."),
-  C(r"Tìm $m$ để phương trình $\sin x+\sqrt3\cos x=m$ có nghiệm.", r"$-2\le m\le2$", [r"$-1\le m\le1$", r"$-4\le m\le4$", r"$m\ge2$"], r"$2\sin\left(x+\dfrac\pi3\right)=m$."),
+  C(r"Tìm $m$ để phương trình $\sin\left(x-\dfrac\pi6\right)=m-1$ có nghiệm.", r"$0\le m\le2$", [r"$-1\le m\le1$", r"$-2\le m\le0$", r"$m\ge0$"], r"$-1\le m-1\le1$."),
  ], tf=[
   F(r"Mực nước ở một cảng là $h(t)=12+3\cos\left(\dfrac{\pi t}6\right)$ (mét, $t$ giờ, $0\le t\le24$). Tàu chỉ vào cảng được khi nước sâu từ 13,5 m.", (r"$h(t)=13,5$ tương đương $\cos\left(\dfrac{\pi t}6\right)=\dfrac12$.", 1, r"$3\cos\left(\dfrac{\pi t}6\right)=1,5$."), (r"Lúc 2 giờ nước sâu 13,5 m.", 1, r"$\cos\dfrac\pi3=\dfrac12$."), (r"Lúc 6 giờ tàu vào được cảng.", 0, r"$h(6)=9$ m."), (r"Trong một ngày, tổng thời gian tàu có thể vào cảng là 8 giờ.", 1, r"$[0;2]$, $[10;14]$, $[22;24]$: $2+4+2$.")),
  ], sa=[
   S(r"Một vật dao động theo $x=6\cos\left(\pi t-\dfrac\pi2\right)$ (cm, giây). Trong 6 giây đầu ($0\le t\le6$), vật đi qua vị trí $x=3$ bao nhiêu lần?", 6, r"$\sin\pi t=\dfrac12$: mỗi chu kì 2 giây có 2 lần, 3 chu kì có 6 lần.", "lần"),
-  S(r"Phương trình $\cos2x-3\cos x+2=0$ có bao nhiêu nghiệm trên $[0;2\pi]$?", 4, r"$2t^2-3t+1=0$: $t=1$ (0; $2\pi$), $t=\dfrac12$ ($\dfrac\pi3$; $\dfrac{5\pi}3$)."),
+  S(r"Độ cao của một ghế trên vòng quay sau $t$ phút là $h(t)=15-12\cos\left(\dfrac{\pi t}6\right)$ (mét). Sau bao nhiêu phút kể từ lúc bắt đầu quay thì ghế lần đầu đạt độ cao 21 m?", 4, r"$\cos\left(\dfrac{\pi t}6\right)=-\dfrac12$. Nghiệm dương nhỏ nhất: $\dfrac{\pi t}6=\dfrac{2\pi}3\iff t=4$.", "phút"),
  ], es=[
-  E(r"Khi Mặt Trăng quay quanh Trái Đất, tỉ lệ $F$ phần bề mặt được chiếu sáng nhìn từ Trái Đất là $F=\dfrac12(1-\cos\alpha)$, $0^\circ\le\alpha<360^\circ$. Tìm $\alpha$ khi: a) $F=0$ (trăng mới); b) $F=0,25$; c) $F=1$ (trăng tròn).", r"a) $\cos\alpha=1\iff\alpha=0^\circ$.<br>b) $\cos\alpha=\dfrac12\iff\alpha=60^\circ$ hoặc $\alpha=300^\circ$.<br>c) $\cos\alpha=-1\iff\alpha=180^\circ$."),
-  E(r"Giải phương trình $\sin x+\sin2x+\sin3x=0$.", r"$2\sin2x\cos x+\sin2x=0\iff\sin2x(2\cos x+1)=0$.<br>$\sin2x=0\iff x=k\dfrac\pi2$; $\cos x=-\dfrac12\iff x=\pm\dfrac{2\pi}3+k2\pi$."),
+  E(r"Khi Mặt Trăng quay quanh Trái Đất, tỉ lệ $F$ phần bề mặt được chiếu sáng nhìn từ Trái Đất là $F=\dfrac12(1-\cos\alpha)$, $0^\circ\le\alpha<360^\circ$. Tìm $\alpha$ khi: a) $F=0,5$ (bán nguyệt); b) $F=0,75$; c) $F=1$ (trăng tròn).", r"a) $\cos\alpha=0\iff\alpha=90^\circ$ hoặc $\alpha=270^\circ$.<br>b) $\cos\alpha=-\dfrac12\iff\alpha=120^\circ$ hoặc $\alpha=240^\circ$.<br>c) $\cos\alpha=-1\iff\alpha=180^\circ$."),
+  E(r"a) Giải phương trình $\sin3x=\cos\left(x+\dfrac\pi4\right)$.<br>b) Dùng máy tính cầm tay, giải phương trình $\tan x=2,5$ theo đơn vị độ (làm tròn đến độ).", r"a) $\cos\left(x+\dfrac\pi4\right)=\sin\left(\dfrac\pi4-x\right)$ nên $3x=\dfrac\pi4-x+k2\pi$ hoặc $3x=\pi-\dfrac\pi4+x+k2\pi$.<br>Vậy $x=\dfrac\pi{16}+k\dfrac\pi2$ hoặc $x=\dfrac{3\pi}8+k\pi$.<br>b) $x\approx68^\circ+k180^\circ$.<br>($k\in\mathbb Z$.)"),
  ]),
 ]

@@ -50,7 +50,7 @@ BAI_TAP = [
   S(r"Giá trị lớn nhất của hàm số $y=5-2\cos^2x$ là bao nhiêu?", 5, r"$\cos^2x\ge0$."),
  ], es=[
   E(r"Tìm tập xác định của các hàm số: a) $y=\dfrac{1+\cos x}{\sin x}$; &nbsp; b) $y=\tan2x$; &nbsp; c) $y=\sqrt{1-\sin x}$.", r"a) $x\ne k\pi$.<br>b) $2x\ne\dfrac\pi2+k\pi\iff x\ne\dfrac\pi4+k\dfrac\pi2$.<br>c) $1-\sin x\ge0$ với mọi $x$: $D=\mathbb R$.<br>($k\in\mathbb Z$.)"),
-  E(r"Tìm tập giá trị của: a) $y=2\sin\left(x-\dfrac\pi4\right)-1$; &nbsp; b) $y=\sqrt{1+\cos x}-2$.", r"a) $[-3;1]$.<br>b) $0\le1+\cos x\le2$ nên tập giá trị là $[-2;\sqrt2-2]$."),
+  E(r"Tìm tập giá trị của: a) $y=3\cos\left(x+\dfrac\pi6\right)+1$; &nbsp; b) $y=\sqrt{1+\sin x}+1$.", r"a) $[-2;4]$.<br>b) $0\le1+\sin x\le2$ nên tập giá trị là $[1;1+\sqrt2]$."),
  ]),
  bo(KEY, "lt", "Bài tập luyện thêm", "Vừa", 45, mc=[
   C(r"Hàm số $y=\sin2x$ tuần hoàn với chu kì", r"$\pi$", [r"$2\pi$", r"$4\pi$", r"$\dfrac\pi2$"], r"$\sin2(x+\pi)=\sin(2x+2\pi)$."),
@@ -73,16 +73,16 @@ BAI_TAP = [
   E(r"Tìm giá trị lớn nhất và nhỏ nhất của $y=\cos^2x-2\cos x+3$.", r"$t=\cos x\in[-1;1]$: $y=(t-1)^2+2$.<br>$t=1$: $y=2$ (nhỏ nhất). $t=-1$: $y=6$ (lớn nhất)."),
  ]),
  bo(KEY, "vd", "Bài tập vận dụng", "Nâng cao", 45, mc=[
-  C(r"Huyết áp của một người là $p(t)=115+25\sin(160\pi t)$ (mmHg, $t$ tính bằng phút). Số nhịp tim mỗi phút (số chu kì trong 1 phút) là", "$80$", ["$160$", "$25$", "$115$"], r"Chu kì $\dfrac{2\pi}{160\pi}=\dfrac1{80}$ phút."),
-  C(r"Huyết áp của một người là $p(t)=115+25\sin(160\pi t)$ (mmHg, $t$ tính bằng phút). Chỉ số huyết áp (tâm thu/tâm trương, tức giá trị lớn nhất/nhỏ nhất) là", "$140/90$", ["$115/25$", "$140/115$", "$115/90$"], r"$115\pm25$."),
+  C(r"Huyết áp của một người là $p(t)=110+20\sin(150\pi t)$ (mmHg, $t$ tính bằng phút). Số nhịp tim mỗi phút (số chu kì trong 1 phút) là", "$75$", ["$150$", "$20$", "$110$"], r"Chu kì $\dfrac{2\pi}{150\pi}=\dfrac1{75}$ phút."),
+  C(r"Huyết áp của một người là $p(t)=110+20\sin(150\pi t)$ (mmHg, $t$ tính bằng phút). Chỉ số huyết áp (tâm thu/tâm trương, tức giá trị lớn nhất/nhỏ nhất) là", "$130/90$", ["$110/20$", "$130/110$", "$110/90$"], r"$110\pm20$."),
   C(r"Hàm số $y=\dfrac1{\cos x+m}$ xác định trên $\mathbb R$ khi", "$m<-1$ hoặc $m>1$", ["$-1<m<1$", r"$m\ne0$", r"$m\ge1$"], r"$\cos x\ne-m$ với mọi $x$."),
  ], tf=[
-  F(r"Số giờ có ánh sáng ở một thành phố trong ngày thứ $t$ của năm là $d(t)=3\sin\left[\dfrac\pi{182}(t-80)\right]+12$, $1\le t\le365$.", (r"Ngày có nhiều giờ sáng nhất là 15 giờ.", 1, r"$3+12$."), (r"Ngày thứ 80 có 12 giờ sáng.", 1, r"$\sin0=0$."), (r"Ngày nhiều ánh sáng nhất là ngày thứ 171.", 1, r"$\dfrac\pi{182}(t-80)=\dfrac\pi2\iff t=171$."), (r"Ngày ít ánh sáng nhất có 8 giờ.", 0, r"$12-3=9$ giờ.")),
+  F(r"Số giờ có ánh sáng ở một thành phố trong ngày thứ $t$ của năm là $d(t)=2\sin\left[\dfrac\pi{182}(t-80)\right]+12$, $1\le t\le365$.", (r"Ngày có nhiều giờ sáng nhất là 14 giờ.", 1, r"$2+12$."), (r"Ngày thứ 80 có 12 giờ sáng.", 1, r"$\sin0=0$."), (r"Ngày nhiều ánh sáng nhất là ngày thứ 171.", 1, r"$\dfrac\pi{182}(t-80)=\dfrac\pi2\iff t=171$."), (r"Ngày ít ánh sáng nhất có 9 giờ.", 0, r"$12-2=10$ giờ.")),
  ], sa=[
   S(r"Nhiệt độ trong ngày là $T(t)=29+4\sin\left[\dfrac\pi{12}(t-9)\right]$ (°C, $0\le t\le24$). Nhiệt độ cao nhất vào lúc mấy giờ?", 15, r"$\dfrac\pi{12}(t-9)=\dfrac\pi2\iff t=15$.", "giờ"),
-  S(r"Giá trị lớn nhất của $y=\dfrac{\sin x+2}{\cos x+2}$ là $M$. Tính $3M-\sqrt7$.", 4, r"$\sin x-y\cos x=2y-2$ có nghiệm khi $1+y^2\ge(2y-2)^2\iff3y^2-8y+3\le0$: $M=\dfrac{4+\sqrt7}3$."),
+  S(r"Mực nước ở một bến cảng lúc $t$ giờ là $h(t)=1,5\sin\left(\dfrac{\pi t}6\right)+4$ (mét). Trong một ngày ($0\le t<24$), mực nước đạt mức cao nhất bao nhiêu lần?", 2, r"Mực nước cao nhất khi $\sin\left(\dfrac{\pi t}6\right)=1$. Hàm số có chu kì 12 giờ, mỗi chu kì đạt một lần: lúc $t=3$ và $t=15$.", "lần"),
  ], es=[
-  E(r"Một guồng nước bán kính 2,5 m, tâm cao hơn mặt nước 2 m. Một gàu có khoảng cách tới mặt nước là $|h|$, với $h=2+2,5\sin\left[2\pi\left(t-\dfrac14\right)\right]$ ($t$ phút).<br>a) Khi nào gàu ở vị trí cao nhất trong phút đầu tiên?<br>b) Gàu có lúc nào chìm dưới nước không? Độ sâu lớn nhất là bao nhiêu?", r"a) $2\pi\left(t-\dfrac14\right)=\dfrac\pi2\iff t=\dfrac12$ phút, độ cao 4,5 m.<br>b) Có. $h$ nhỏ nhất bằng $2-2,5=-0,5$ nên gàu chìm sâu nhất 0,5 m."),
+  E(r"Một guồng nước bán kính 3 m, tâm cao hơn mặt nước 2 m. Một gàu có khoảng cách tới mặt nước là $|h|$, với $h=2+3\sin\left[2\pi\left(t-\dfrac14\right)\right]$ ($t$ phút).<br>a) Khi nào gàu ở vị trí cao nhất trong phút đầu tiên?<br>b) Gàu có lúc nào chìm dưới nước không? Độ sâu lớn nhất là bao nhiêu?", r"a) $2\pi\left(t-\dfrac14\right)=\dfrac\pi2\iff t=\dfrac12$ phút, độ cao 5 m.<br>b) Có. $h$ nhỏ nhất bằng $2-3=-1$ nên gàu chìm sâu nhất 1 m."),
   E(r"Tìm $m$ để hàm số $y=\sqrt{m-3\sin x}$ xác định với mọi $x$.", r"Cần $m\ge3\sin x$ với mọi $x$, tức là $m\ge3$."),
  ]),
 ]

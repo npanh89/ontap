@@ -50,7 +50,7 @@ BAI_TAP = [
   S(r"Tính $\lim\limits_{x\to1}\dfrac{x^2+3x-4}{x-1}$.", 5, r"$\dfrac{(x-1)(x+4)}{x-1}$."),
  ], es=[
   E(r"Tính: a) $\lim\limits_{x\to-2}\dfrac{x^2+5x+6}{x+2}$; &nbsp; b) $\lim\limits_{x\to1}\dfrac{\sqrt{x+3}-2}{x-1}$; &nbsp; c) $\lim\limits_{x\to+\infty}\dfrac{x+2}{x^2+1}$.", r"a) $\lim\limits_{x\to-2}(x+3)=1$.<br>b) $\lim\limits_{x\to1}\dfrac1{\sqrt{x+3}+2}=\dfrac14$.<br>c) $0$."),
-  E(r"Tính: a) $\lim\limits_{x\to1^+}\dfrac{x-2}{x-1}$; &nbsp; b) $\lim\limits_{x\to1^-}\dfrac{x-2}{x-1}$; &nbsp; c) $\lim\limits_{x\to-\infty}(-x^4+3x)$.", r"a) Tử dần tới $-1<0$, mẫu dương dần tới 0: $-\infty$.<br>b) Mẫu âm dần tới 0: $+\infty$.<br>c) $x^4\left(-1+\dfrac3{x^3}\right)\to-\infty$."),
+  E(r"Tính: a) $\lim\limits_{x\to1^+}\dfrac{x-3}{x-1}$; &nbsp; b) $\lim\limits_{x\to1^-}\dfrac{x-3}{x-1}$; &nbsp; c) $\lim\limits_{x\to-\infty}(-x^4+3x)$.", r"a) Tử dần tới $-2<0$, mẫu dương dần tới 0: $-\infty$.<br>b) Mẫu âm dần tới 0: $+\infty$.<br>c) $x^4\left(-1+\dfrac3{x^3}\right)\to-\infty$."),
  ]),
  bo(KEY, "lt", "Bài tập luyện thêm", "Vừa", 45, mc=[
   C(r"$\lim\limits_{x\to1}\dfrac{x^3-1}{x^2-1}$ bằng", r"$\dfrac32$", ["$1$", "$3$", r"$\dfrac12$"], r"$\dfrac{x^2+x+1}{x+1}$."),

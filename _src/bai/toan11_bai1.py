@@ -11,7 +11,9 @@ PHIEU = [
   $\dfrac{5\pi}6$ => [[150°|120°|210°]]
   $-\dfrac\pi4$ => [[−45°|45°|−90°]]
   b) Kim phút quay đúng một vòng thì quét được góc lượng giác có số đo [[−360°|360°|−180°]].
-  c) Cung có số đo $\alpha$ rad trên đường tròn bán kính $R$ có độ dài [[l = Rα|l = R/α|l = 2πRα]].""", phan=I),
+  c) Cung có số đo $\alpha$ rad trên đường tròn bán kính $R$ có độ dài [[l = Rα|l = R/α|l = 2πRα]].
+  d) Hệ thức Chasles: với ba tia $Ou$, $Ov$, $Ow$ bất kì, sđ$(Ou,Ov)\;+\;$sđ$(Ov,Ow)=$ sđ$(Ou,Ow)+k360^\circ$.
+  Nếu sđ$(Ou,Ov)=45^\circ$ và sđ$(Ov,Ow)=-75^\circ$ thì một số đo của góc $(Ou,Ow)$ là [[−30°|120°|30°]].""", phan=I),
  chon("gt", "Hoạt động 2. Giá trị lượng giác", r"Trên đường tròn lượng giác, gọi $M(x;y)$ là điểm biểu diễn góc $\alpha$." + D1, r"""
   a) $\cos\alpha=$ [[x|y|y/x]], $\sin\alpha=$ [[y|x|x/y]], $\tan\alpha=$ [[y/x|x/y|x·y]] (khi $x\ne0$), $\cot\alpha=$ [[x/y|y/x|x·y]] (khi $y\ne0$).
   b) Nếu $M$ ở góc phần tư thứ II thì $\sin\alpha$ [[dương|âm]], $\cos\alpha$ [[âm|dương]], $\tan\alpha$ [[âm|dương]].
@@ -30,8 +32,8 @@ PHIEU = [
       r"$\cos^2\alpha=1-\dfrac9{25}=\dfrac{16}{25}$. Vì $\dfrac\pi2<\alpha<\pi$ nên $\cos\alpha<0$, $\cos\alpha=-\dfrac45$.<br>$\tan\alpha=-\dfrac34$, $\cot\alpha=-\dfrac43$.", phan=II),
  viet("b2", "Bài 2. Rút gọn", r"Rút gọn biểu thức $A=\sin(\pi-x)+\cos\left(\dfrac\pi2-x\right)+\sin(-x)-\sin(\pi+x)$.",
       r"$A=\sin x+\sin x-\sin x+\sin x=2\sin x$."),
- viet("vd", "Bài 3. Bánh xe đạp", r"Một bánh xe đạp có bán kính 34 cm quay được 11 vòng trong 5 giây.<br>a) Tính góc (theo radian) mà bánh xe quay được trong 1 giây.<br>b) Tính quãng đường xe đi được trong 1 phút (làm tròn đến mét).",
-      r"a) 5 giây quay $11\cdot2\pi=22\pi$ rad, mỗi giây $\dfrac{22\pi}5$ rad.<br>b) Một phút quay $\dfrac{22\pi}5\cdot60=264\pi$ rad. Quãng đường $l=R\alpha=0,34\cdot264\pi\approx282$ (m).", phan=III),
+ viet("vd", "Bài 3. Bánh xe đạp", r"Một bánh xe đạp có bán kính 30 cm quay được 12 vòng trong 5 giây.<br>a) Tính góc (theo radian) mà bánh xe quay được trong 1 giây.<br>b) Tính quãng đường xe đi được trong 1 phút (làm tròn đến mét).",
+      r"a) 5 giây quay $12\cdot2\pi=24\pi$ rad, mỗi giây $\dfrac{24\pi}5$ rad.<br>b) Một phút quay $\dfrac{24\pi}5\cdot60=288\pi$ rad. Quãng đường $l=R\alpha=0,3\cdot288\pi\approx271$ (m).", phan=III),
 ]
 BAI_TAP = [
  bo(KEY, "cb", "Bài tập cơ bản", "Cơ bản", 40, mc=[
@@ -42,7 +44,7 @@ BAI_TAP = [
   C(r"Giá trị của $\cos\dfrac{3\pi}4$ là", r"$-\dfrac{\sqrt2}2$", [r"$\dfrac{\sqrt2}2$", r"$-\dfrac12$", r"$-\dfrac{\sqrt3}2$"], r"$\cos\left(\pi-\dfrac\pi4\right)=-\cos\dfrac\pi4$."),
   C(r"Khẳng định nào <b>sai</b>?", r"$\cos(-\alpha)=-\cos\alpha$", [r"$\sin(-\alpha)=-\sin\alpha$", r"$\sin(\pi-\alpha)=\sin\alpha$", r"$\tan(\pi+\alpha)=\tan\alpha$"], r"$\cos(-\alpha)=\cos\alpha$."),
   C(r"Giá trị của $\sin^2 20^\circ+\cos^2 20^\circ$ là", "$1$", ["$0$", "$2$", r"$\sin40^\circ$"], r"Hệ thức cơ bản."),
-  C(r"Cung có số đo 1,5 rad trên đường tròn bán kính 20 cm có độ dài", "$30$ cm", ["$13,3$ cm", "$40$ cm", "$21,5$ cm"], r"$l=R\alpha=20\cdot1,5$."),
+  C(r"Cung có số đo 1,2 rad trên đường tròn bán kính 25 cm có độ dài", "$30$ cm", ["$20,8$ cm", "$60$ cm", "$37,7$ cm"], r"$l=R\alpha=25\cdot1,2$."),
   C(r"Giá trị lượng giác nào <b>không</b> xác định?", r"$\tan\dfrac\pi2$", [r"$\cot\dfrac\pi2$", r"$\tan\pi$", r"$\sin\dfrac{3\pi}2$"], r"$\cos\dfrac\pi2=0$."),
   C(r"Với mọi $\alpha$, khẳng định nào đúng?", r"$-1\le\sin\alpha\le1$", [r"$-1\le\tan\alpha\le1$", r"$0\le\cos\alpha\le1$", r"$\sin\alpha+\cos\alpha=1$"], r"Tung độ của điểm trên đường tròn đơn vị."),
   C(r"$\cos\left(\dfrac\pi2-\alpha\right)$ bằng", r"$\sin\alpha$", [r"$\cos\alpha$", r"$-\sin\alpha$", r"$-\cos\alpha$"], r"Hai góc phụ nhau."),
@@ -74,6 +76,7 @@ BAI_TAP = [
   S(r"Tính $\sin^2\dfrac\pi8+\sin^2\dfrac{3\pi}8+\sin^2\dfrac{5\pi}8+\sin^2\dfrac{7\pi}8$.", 2, r"$\sin\dfrac{3\pi}8=\cos\dfrac\pi8$, tương tự; tổng gồm hai cặp bằng 1."),
   S(r"Cho $\cot\alpha=3$. Tính $\dfrac{\sin\alpha+2\cos\alpha}{2\sin\alpha-\cos\alpha}$.", -7, r"Chia cho $\sin\alpha$: $\dfrac{1+6}{2-3}$."),
   S(r"Cho $\tan\alpha+\cot\alpha=3$. Tính $\tan^2\alpha+\cot^2\alpha$.", 7, r"$9-2$."),
+  S(r"Cho ba tia $Ou$, $Ov$, $Ow$ với sđ$(Ou,Ov)=240^\circ$ và sđ$(Ou,Ow)=-30^\circ$. Số đo dương nhỏ nhất của góc lượng giác $(Ov,Ow)$ là bao nhiêu độ?", 90, r"Theo hệ thức Chasles, sđ$(Ov,Ow)=-30^\circ-240^\circ+k360^\circ$ $=-270^\circ+k360^\circ$. Với $k=1$ được $90^\circ$.", "độ"),
  ], es=[
   E(r"Chứng minh các đẳng thức (khi các biểu thức có nghĩa):<br>a) $\sin^4x+\cos^4x=1-2\sin^2x\cos^2x$; &nbsp; b) $\dfrac{1+\cos x}{\sin x}+\dfrac{\sin x}{1+\cos x}=\dfrac2{\sin x}$.", r"a) $(\sin^2x+\cos^2x)^2-2\sin^2x\cos^2x=1-2\sin^2x\cos^2x$.<br>b) Vế trái: $\dfrac{(1+\cos x)^2+\sin^2x}{\sin x(1+\cos x)}=\dfrac{2+2\cos x}{\sin x(1+\cos x)}=\dfrac2{\sin x}$."),
   E(r"Rút gọn $B=\cos\left(\dfrac{3\pi}2-x\right)+\sin(x-\pi)+\tan(\pi-x)\cdot\cot(-x)$.", r"$\cos\left(\dfrac{3\pi}2-x\right)=-\sin x$; $\sin(x-\pi)=-\sin x$; $\tan(\pi-x)\cot(-x)=(-\tan x)(-\cot x)=1$.<br>$B=1-2\sin x$."),

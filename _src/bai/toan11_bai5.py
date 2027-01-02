@@ -20,8 +20,8 @@ PHIEU = [
       r"a) $\dfrac12;\dfrac23;\dfrac34;\dfrac45;\dfrac56$.<br>b) $1;4;9;16;25$. Dự đoán $u_n=n^2$.", phan=II),
  viet("b2", "Bài 2. Xét tính tăng, giảm và bị chặn", r"Cho dãy số $(u_n)$ với $u_n=\dfrac{2n+1}{n+1}$.<br>a) Xét tính tăng, giảm của dãy số.<br>b) Chứng minh dãy số bị chặn.",
       r"a) $u_n=2-\dfrac1{n+1}$ nên $u_{n+1}-u_n=\dfrac1{n+1}-\dfrac1{n+2}=\dfrac1{(n+1)(n+2)}>0$: dãy tăng.<br>b) Vì $0<\dfrac1{n+1}\le\dfrac12$ nên $\dfrac32\le u_n<2$ với mọi $n$: dãy bị chặn."),
- viet("vd", "Bài 3. Tiền gửi ngân hàng", r"Gửi 100 triệu đồng, lãi suất 6%/năm theo hình thức lãi kép. Gọi $A_n$ là số tiền (triệu đồng) có được sau $n$ năm.<br>a) Viết hệ thức truy hồi của $(A_n)$.<br>b) Tính $A_1$, $A_2$, $A_3$ và viết công thức của $A_n$.",
-      r"a) $A_1=106$, $A_{n}=1,06A_{n-1}$ với $n\ge2$.<br>b) $A_1=106$; $A_2=112,36$; $A_3=119,1016$.<br>$A_n=100\cdot1,06^n$.", phan=III),
+ viet("vd", "Bài 3. Tiền gửi ngân hàng", r"Gửi 50 triệu đồng, lãi suất 7%/năm theo hình thức lãi kép. Gọi $A_n$ là số tiền (triệu đồng) có được sau $n$ năm.<br>a) Viết hệ thức truy hồi của $(A_n)$.<br>b) Tính $A_1$, $A_2$, $A_3$ và viết công thức của $A_n$.",
+      r"a) $A_1=53,5$, $A_{n}=1,07A_{n-1}$ với $n\ge2$.<br>b) $A_1=53,5$; $A_2=57,245$; $A_3=61,25215$.<br>$A_n=50\cdot1,07^n$.", phan=III),
 ]
 BAI_TAP = [
  bo(KEY, "cb", "Bài tập cơ bản", "Cơ bản", 40, mc=[
@@ -73,7 +73,7 @@ BAI_TAP = [
   C(r"Dân số một thành phố năm 2025 là 2 triệu người, mỗi năm tăng 30 nghìn người. Dân số sau $n$ năm (triệu người) là", "$2+0,03n$", ["$2+0,3n$", r"$2\cdot1,03^n$", "$2+30n$"], r"30 nghìn người bằng 0,03 triệu người."),
   C(r"Số đường chéo của đa giác lồi $n+3$ cạnh là $u_n$ ($n\ge1$). Số hạng $u_3$ bằng", "$9$", ["$5$", "$6$", "$14$"], r"Lục giác: $\dfrac{6\cdot3}2=9$."),
  ], tf=[
-  F(r"Chị Hương vay 100 triệu đồng, lãi 0,8%/tháng, mỗi tháng trả 2 triệu đồng. $A_n$ là số tiền còn nợ sau $n$ tháng (triệu đồng), $A_0=100$.", (r"$A_{n+1}=1,008A_n-2$.", 1, r"Cộng lãi rồi trừ tiền trả."), (r"$A_1=98,8$.", 1, r"$100,8-2$."), (r"$A_2=97,6$.", 0, r"$98,8\cdot1,008-2=97,5904$."), (r"Trong các tháng đầu, dãy $(A_n)$ giảm.", 1, r"Tiền lãi 0,8 triệu ít hơn tiền trả 2 triệu.")),
+  F(r"Chị Hương vay 200 triệu đồng, lãi 0,7%/tháng, mỗi tháng trả 5 triệu đồng. $A_n$ là số tiền còn nợ sau $n$ tháng (triệu đồng), $A_0=200$.", (r"$A_{n+1}=1,007A_n-5$.", 1, r"Cộng lãi rồi trừ tiền trả."), (r"$A_1=196,4$.", 1, r"$201,4-5$."), (r"$A_2=191,4$.", 0, r"$196,4\cdot1,007-5=192,7748$."), (r"Trong các tháng đầu, dãy $(A_n)$ giảm.", 1, r"Tiền lãi 1,4 triệu ít hơn tiền trả 5 triệu.")),
  ], sa=[
   S(r"Người ta xếp các quả bóng thành hình tam giác: hàng 1 có 1 quả, hàng 2 có 2 quả, …, hàng $n$ có $n$ quả. Có 120 quả thì xếp được đúng bao nhiêu hàng?", 15, r"$\dfrac{n(n+1)}2=120\iff n=15$.", "hàng"),
   S(r"Một ô tô mới giá 800 triệu đồng, mỗi năm giá trị giảm 10% so với năm trước. Sau 3 năm xe còn giá bao nhiêu triệu đồng?", 583.2, r"$800\cdot0,9^3$.", "triệu đồng"),

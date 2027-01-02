@@ -24,8 +24,8 @@ PHIEU = [
       r"$\lim\limits_{x\to2}f(x)=\lim\limits_{x\to2}(x+2)=4=f(2)$. Vậy hàm số liên tục tại $x=2$.", phan=II),
  viet("b2", "Bài 2. Tìm tham số", r"Tìm $a$ để hàm số $f(x)=\begin{cases}x^2+a&\text{khi }x\ge1\\3x-1&\text{khi }x<1\end{cases}$ liên tục trên $\mathbb R$.",
       r"Trên $(-\infty;1)$ và $(1;+\infty)$ hàm số là đa thức nên liên tục.<br>Tại $x=1$: $\lim\limits_{x\to1^+}f(x)=f(1)=1+a$; $\lim\limits_{x\to1^-}f(x)=2$. Cần $1+a=2\iff a=1$."),
- viet("vd", "Bài 3. Tốc độ trên đường", r"Một người lái xe đi 180 km từ A đến B trong 3 giờ. Lúc xuất phát và lúc dừng lại vận tốc đều bằng 0. Giải thích vì sao có ít nhất một thời điểm xe chạy với vận tốc đúng 60 km/h (coi vận tốc $v(t)$ là hàm số liên tục).",
-      r"Vận tốc trung bình là 60 km/h. Nếu lúc nào vận tốc cũng nhỏ hơn 60 km/h thì quãng đường đi được nhỏ hơn 180 km, vô lí. Vậy có thời điểm $t_1$ mà $v(t_1)\ge60$.<br>Nếu $v(t_1)=60$ thì xong. Nếu $v(t_1)>60$ thì vì $v(0)=0<60$ và $v$ liên tục nên có thời điểm thuộc $(0;t_1)$ mà vận tốc bằng 60 km/h.", phan=III),
+ viet("vd", "Bài 3. Tốc độ trên đường", r"Một người lái xe đi 200 km từ A đến B trong 4 giờ. Lúc xuất phát và lúc dừng lại vận tốc đều bằng 0. Giải thích vì sao có ít nhất một thời điểm xe chạy với vận tốc đúng 50 km/h (coi vận tốc $v(t)$ là hàm số liên tục).",
+      r"Vận tốc trung bình là 50 km/h. Nếu lúc nào vận tốc cũng nhỏ hơn 50 km/h thì quãng đường đi được nhỏ hơn 200 km, vô lí. Vậy có thời điểm $t_1$ mà $v(t_1)\ge50$.<br>Nếu $v(t_1)=50$ thì xong. Nếu $v(t_1)>50$ thì vì $v(0)=0<50$ và $v$ liên tục nên có thời điểm thuộc $(0;t_1)$ mà vận tốc bằng 50 km/h.", phan=III),
 ]
 BAI_TAP = [
  bo(KEY, "cb", "Bài tập cơ bản", "Cơ bản", 40, mc=[

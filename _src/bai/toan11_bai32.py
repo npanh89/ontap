@@ -9,6 +9,7 @@ PHIEU = [
   $(\sin x)'$ => [[cos x|−cos x|sin x]]
   $(\cos x)'$ => [[−sin x|sin x|−cos x]]
   $(\tan x)'$ => [[1/cos²x|−1/sin²x|1/sin²x]]
+  $(\cot x)'$ => [[−1/sin²x|1/sin²x|−1/cos²x]]
   $(e^x)'$ => [[eˣ|x·eˣ⁻¹|eˣ·ln x]]
   $(a^x)'$ => [[aˣ·ln a|aˣ|x·aˣ⁻¹]]
   $(\ln x)'$ => [[1/x|eˣ|−1/x²]]
@@ -84,20 +85,20 @@ BAI_TAP = [
  ], es=[
   E(r"Tính đạo hàm:<br>a) $y=x\sqrt{x^2+1}$; &nbsp; b) $y=\dfrac{\sin x}{1+\cos x}$; &nbsp; c) $y=e^{-x}(x^2-2)$; &nbsp; d) $y=\cos^3x$.", r"a) $\sqrt{x^2+1}+\dfrac{x^2}{\sqrt{x^2+1}}=\dfrac{2x^2+1}{\sqrt{x^2+1}}$.<br>b) $\dfrac{\cos x(1+\cos x)+\sin^2x}{(1+\cos x)^2}=\dfrac1{1+\cos x}$.<br>c) $e^{-x}(-x^2+2x+2)$.<br>d) $-3\cos^2x\sin x$."),
   E(r"Cho hàm số $y=x^3-3x^2+2$. Viết phương trình tiếp tuyến của đồ thị biết tiếp tuyến: a) có hệ số góc bằng 9; b) song song với trục hoành.", r"$y'=3x^2-6x$.<br>a) $3x^2-6x=9\iff x=-1$ hoặc $x=3$. $y(-1)=-2$, $y(3)=2$. Hai tiếp tuyến: $y=9x+7$ và $y=9x-25$.<br>b) $y'=0\iff x=0$ hoặc $x=2$: $y=2$ và $y=-2$."),
-  E(r"Cho hàm số $y=\dfrac13x^3-mx^2+(m+2)x-1$. Tìm $m$ để $y'\ge0$ với mọi $x$.", r"$y'=x^2-2mx+m+2$. Cần $\Delta'=m^2-m-2\le0\iff-1\le m\le2$."),
+  E(r"Cho hàm số $f(x)=xe^{-x}$.<br>a) Tính $f'(x)$ và giải phương trình $f'(x)=0$.<br>b) Viết phương trình tiếp tuyến của đồ thị tại gốc tọa độ.", r"a) $f'(x)=e^{-x}-xe^{-x}=(1-x)e^{-x}$. $f'(x)=0\iff x=1$.<br>b) $f(0)=0$, $f'(0)=1$. Tiếp tuyến: $y=x$."),
  ]),
  bo(KEY, "vd", "Bài tập vận dụng", "Nâng cao", 50, mc=[
   C(r"Nhiệt độ cơ thể một người bệnh sau $t$ giờ là $T(t)=-0,1t^2+1,2t+37$ (°C). Tốc độ thay đổi nhiệt độ tại $t=2$ là", "$0,8$ °C/giờ", ["$39$ °C/giờ", "$1,2$ °C/giờ", "$-0,4$ °C/giờ"], r"$T'(t)=-0,2t+1,2$."),
   C(r"Khối lượng chất phóng xạ còn lại là $m(t)=100e^{-0,02t}$ (gam, năm). Tốc độ phân rã tại $t=0$ (giá trị $m'(0)$) là", "$-2$ gam/năm", ["$100$ gam/năm", "$-0,02$ gam/năm", "$2$ gam/năm"], r"$m'(t)=-2e^{-0,02t}$."),
-  C(r"Cho $f(x)=x(x-1)(x-2)\ldots(x-10)$. $f'(0)$ bằng", "$10!$", ["$0$", "$-10!$", "$11!$"], r"$f'(0)=(-1)(-2)\ldots(-10)=10!$."),
-  C(r"Số tiếp tuyến của đồ thị $y=x^3-3x$ đi qua điểm $A(0;2)$ là", "$1$", ["$2$", "$3$", "$0$"], r"Tiếp tuyến tại $a$ qua $A$: $2=-a(3a^2-3)+a^3-3a=-2a^3$ nên $a=-1$."),
+  C(r"Cho hàm số $f(x)$ có $f(2)=3$, $f'(2)=-1$ và $g(x)=x\cdot f(x)$. Giá trị $g'(2)$ bằng", "$1$", ["$-1$", "$5$", "$-2$"], r"$g'(x)=f(x)+xf'(x)$ nên $g'(2)=3+2\cdot(-1)=1$."),
+  C(r"Tiếp tuyến của đồ thị hàm số $y=\sqrt x$ tại điểm có hoành độ 4 là", r"$y=\dfrac14x+1$", [r"$y=\dfrac14x+2$", r"$y=\dfrac12x$", r"$y=\dfrac14x-1$"], r"$y'(4)=\dfrac1{2\sqrt4}=\dfrac14$, $y=\dfrac14(x-4)+2$."),
  ], tf=[
   F(r"Một quần thể vi khuẩn có số lượng $N(t)=\dfrac{1000}{1+9e^{-t}}$ (con, $t$ tính bằng giờ).", (r"Ban đầu có 100 con.", 1, r"$\dfrac{1000}{10}$."), (r"$N'(t)=\dfrac{9000e^{-t}}{(1+9e^{-t})^2}$.", 1, r"$-\dfrac{1000\cdot(-9e^{-t})}{(1+9e^{-t})^2}$."), (r"Tốc độ tăng ban đầu là 90 con/giờ.", 1, r"$N'(0)=\dfrac{9000}{100}$."), (r"Số lượng có lúc giảm.", 0, r"$N'(t)>0$ với mọi $t$.")),
  ], sa=[
   S(r"Vật chuyển động theo $s(t)=t^3-6t^2+9t$ (mét, giây). Vật đổi chiều lần đầu tại thời điểm $t$ bằng bao nhiêu giây?", 1, r"$v=3t^2-12t+9=0\iff t=1$ hoặc $t=3$.", "giây"),
   S(r"Lợi nhuận khi bán $x$ sản phẩm là $L(x)=-0,5x^2+60x-400$ (nghìn đồng). Tìm $x$ để $L'(x)=0$.", 60, r"$L'(x)=-x+60$."),
   S(r"Bán kính quả bóng đang bơm là $r(t)=2t$ (cm, giây). Thể tích $V=\dfrac43\pi r^3$. Tốc độ tăng thể tích tại $t=1$ là $k\pi$ (cm³/giây). Tìm $k$.", 32, r"$V=\dfrac{32}3\pi t^3$, $V'(1)=32\pi$."),
-  S(r"Một cái thang dài 5 m dựa tường, chân thang trượt ra xa tường với tốc độ 0,5 m/s. Khi chân thang cách tường 3 m, đỉnh thang trượt xuống với tốc độ bao nhiêu m/s?", 0.375, r"$x=3+0,5t$, $y=\sqrt{25-x^2}$, $y'=-\dfrac{x\cdot x'}{y}=-\dfrac{3\cdot0,5}4=-0,375$.", "m/s"),
+  S(r"Nhiệt độ của một cốc cà phê sau $t$ phút là $T(t)=25+60e^{-0,05t}$ (°C). Tại thời điểm $t=0$, nhiệt độ giảm với tốc độ bao nhiêu °C/phút?", 3, r"$T'(t)=-3e^{-0,05t}$, $T'(0)=-3$: nhiệt độ giảm 3 °C mỗi phút.", "°C/phút"),
  ], es=[
   E(r"Mực nước ở một cảng trong ngày là $h(t)=3+1,5\sin\left(\dfrac{\pi t}6\right)$ (mét, $t$ tính bằng giờ, $0\le t\le24$).<br>a) Tính $h'(t)$.<br>b) Lúc 2 giờ nước đang lên hay đang xuống, với tốc độ bao nhiêu (làm tròn đến hàng phần trăm)?", r"a) $h'(t)=1,5\cdot\dfrac\pi6\cos\left(\dfrac{\pi t}6\right)=\dfrac\pi4\cos\left(\dfrac{\pi t}6\right)$.<br>b) $h'(2)=\dfrac\pi4\cos\dfrac\pi3=\dfrac\pi8\approx0,39$ (m/giờ). Nước đang lên."),
   E(r"Cho hàm số $y=\dfrac x{x+1}$. Viết phương trình tiếp tuyến của đồ thị tại hai điểm có hệ số góc bằng 1, rồi tính khoảng cách giữa hai tiếp tuyến đó.", r"$y'=\dfrac1{(x+1)^2}=1\iff x=0$ hoặc $x=-2$. Hai điểm $(0;0)$, $(-2;2)$.<br>Tiếp tuyến: $y=x$ và $y=x+4$. Khoảng cách: $\dfrac4{\sqrt2}=2\sqrt2$."),

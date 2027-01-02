@@ -69,16 +69,16 @@ BAI_TAP = [
   E(r"Cho ba số $a^2;b^2;c^2$ (với $a,b,c>0$) lập thành cấp số cộng. Chứng minh $\dfrac1{b+c};\dfrac1{c+a};\dfrac1{a+b}$ cũng lập thành cấp số cộng.", r"Cần chứng minh $\dfrac1{c+a}-\dfrac1{b+c}=\dfrac1{a+b}-\dfrac1{c+a}$.<br>Vế trái $=\dfrac{b-a}{(c+a)(b+c)}$, vế phải $=\dfrac{c-b}{(a+b)(c+a)}$.<br>Hai vế bằng nhau $\iff(b-a)(b+a)=(c-b)(c+b)\iff b^2-a^2=c^2-b^2$, đúng theo giả thiết."),
  ]),
  bo(KEY, "vd", "Bài tập vận dụng", "Nâng cao", 45, mc=[
-  C(r"Một hội trường có 25 hàng ghế, hàng đầu có 16 ghế, mỗi hàng sau nhiều hơn hàng trước 2 ghế. Số ghế của hội trường là", "$1000$", ["$800$", "$1025$", "$900$"], r"$\dfrac{25}2(32+48)$."),
+  C(r"Một hội trường có 20 hàng ghế, hàng đầu có 18 ghế, mỗi hàng sau nhiều hơn hàng trước 2 ghế. Số ghế của hội trường là", "$740$", ["$720$", "$760$", "$560$"], r"$\dfrac{20}2(36+38)$."),
   C(r"Khoan giếng: mét đầu giá 80 nghìn đồng, mỗi mét sau tăng thêm 5 nghìn đồng. Khoan 50 m hết", "$10,125$ triệu đồng", ["$4$ triệu đồng", "$10,25$ triệu đồng", "$8,125$ triệu đồng"], r"$25(160+245)=10125$ nghìn đồng."),
   C(r"Một chồng gỗ hình thang: lớp dưới cùng 20 khúc, mỗi lớp trên ít hơn 1 khúc, lớp trên cùng 8 khúc. Số khúc gỗ là", "$182$", ["$168$", "$196$", "$208$"], r"13 lớp: $\dfrac{13\cdot28}2$."),
  ], tf=[
   F(r"Bạn Lan để dành tiền: ngày đầu 5 nghìn đồng, mỗi ngày sau nhiều hơn ngày trước 1 nghìn đồng.", (r"Ngày thứ 10 Lan để dành 14 nghìn đồng.", 1, r"$5+9$."), (r"Sau 10 ngày Lan có 95 nghìn đồng.", 1, r"$5(10+9)$."), (r"Sau 20 ngày Lan có gấp đôi số tiền sau 10 ngày.", 0, r"$10(10+19)=290$ nghìn đồng."), (r"Cần ít nhất 41 ngày để có 1 triệu đồng.", 1, r"$\dfrac{n(n+9)}2$: $n=40$ được 980, $n=41$ được 1025 nghìn đồng.")),
  ], sa=[
-  S(r"Giá một chiếc máy là 680 triệu đồng, mỗi năm giảm đều 55 triệu đồng. Sau 5 năm máy còn giá bao nhiêu triệu đồng?", 405, r"$680-5\cdot55$.", "triệu đồng"),
+  S(r"Giá một chiếc máy là 720 triệu đồng, mỗi năm giảm đều 60 triệu đồng. Sau 4 năm máy còn giá bao nhiêu triệu đồng?", 480, r"$720-4\cdot60$.", "triệu đồng"),
   S(r"Đồng hồ đánh chuông đúng số giờ vào mỗi giờ (từ 1 đến 12 tiếng, hai lượt một ngày). Một ngày đồng hồ đánh bao nhiêu tiếng chuông?", 156, r"$2\cdot\dfrac{12\cdot13}2$.", "tiếng"),
  ], es=[
-  E(r"Một kiến trúc sư thiết kế hội trường với 15 ghế ở hàng đầu, mỗi hàng sau nhiều hơn hàng trước 3 ghế. Cần ít nhất bao nhiêu hàng để có ít nhất 870 ghế?", r"$S_n=\dfrac n2[30+3(n-1)]=\dfrac{n(3n+27)}2\ge870\iff n^2+9n-580\ge0\iff n\ge20$.<br>Cần ít nhất 20 hàng ghế."),
+  E(r"Một kiến trúc sư thiết kế hội trường với 12 ghế ở hàng đầu, mỗi hàng sau nhiều hơn hàng trước 2 ghế. Cần ít nhất bao nhiêu hàng để có ít nhất 400 ghế?", r"$S_n=\dfrac n2[24+2(n-1)]=n(n+11)\ge400$.<br>Với $n=15$: $15\cdot26=390<400$. Với $n=16$: $16\cdot27=432\ge400$. $S_n$ tăng theo $n$ nên cần ít nhất 16 hàng ghế."),
   E(r"Một người thợ nhận hai phương án lương trong 3 năm: (A) 36 triệu đồng quý đầu, mỗi quý sau tăng 1,5 triệu đồng; (B) 145 triệu đồng năm đầu, mỗi năm sau tăng 20 triệu đồng. Phương án nào có tổng lương cao hơn?", r"(A) 12 quý: $6(72+11\cdot1,5)=531$ (triệu đồng).<br>(B) 3 năm: $145+165+185=495$ (triệu đồng).<br>Phương án A có tổng lương cao hơn."),
  ]),
 ]
