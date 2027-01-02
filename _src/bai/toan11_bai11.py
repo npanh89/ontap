@@ -55,7 +55,7 @@ BAI_TAP = [
  ]),
  bo(KEY, "lt", "Bài tập luyện thêm", "Vừa", 45, mc=[
   C(r"Cho hình chóp $S.ABCD$ có đáy là hình bình hành, $M$ là trung điểm $SD$. Mặt phẳng $(ABM)$ cắt $SC$ tại $N$. Khi đó", "$N$ là trung điểm $SC$", ["$SN=\\dfrac13SC$", "$SN=\\dfrac23SC$", "$N$ trùng $C$"], r"Giao tuyến qua $M$ song song với $CD$."),
-  C(r"Với giả thiết câu trên, tứ giác $ABNM$ là", "hình thang", ["hình bình hành", "hình thoi", "hình chữ nhật"], r"$MN$ // $AB$, $MN=\dfrac12AB$."),
+  C(r"Cho hình chóp $S.ABCD$ có đáy là hình bình hành, $M$ là trung điểm $SD$. Mặt phẳng $(ABM)$ cắt $SC$ tại $N$. Tứ giác $ABNM$ là", "hình thang", ["hình bình hành", "hình thoi", "hình chữ nhật"], r"$MN$ // $AB$, $MN=\dfrac12AB$."),
   C(r"Cho tứ diện $ABCD$; $M$, $N$ là trung điểm $BC$, $BD$; $P$ thuộc $AD$. Giao tuyến của $(MNP)$ và $(ACD)$ là đường thẳng qua $P$ và song song với", "$CD$", ["$BC$", "$AC$", "$BD$"], r"$MN$ // $CD$."),
   C(r"Cho tứ diện $ABCD$; $M$, $N$, $P$, $Q$ là trung điểm của $AB$, $BC$, $CD$, $DA$. $MNPQ$ là hình thoi khi", "$AC=BD$", [r"$AC\perp BD$", "$AB=CD$", "$AD=BC$"], r"$MN=\dfrac12AC$, $NP=\dfrac12BD$."),
   C(r"Hai đường thẳng $a$, $b$ chéo nhau. Lấy $A$, $B$ thuộc $a$ và $C$, $D$ thuộc $b$ (phân biệt). Khẳng định nào đúng?", "$AC$ và $BD$ chéo nhau", ["$AC$ và $BD$ cắt nhau", "$AC$ // $BD$", "$AC$ và $BD$ trùng nhau"], r"Nếu $AC$, $BD$ đồng phẳng thì $a$, $b$ đồng phẳng, vô lí."),

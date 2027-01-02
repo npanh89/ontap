@@ -71,7 +71,7 @@ BAI_TAP = [
   C(r"Hệ số góc của tiếp tuyến với đồ thị $y=x^3-3x^2$ tại điểm có hoành độ 1 là", "$-3$", ["$3$", "$-2$", "$0$"], r"$y'=3x^2-6x$."),
   C(r"Cho $f(x)=x^3-3x^2-9x$. Tập nghiệm của bất phương trình $f'(x)<0$ là", "$(-1;3)$", ["$(-3;1)$", r"$(-\infty;-1)\cup(3;+\infty)$", "$[-1;3]$"], r"$3(x^2-2x-3)<0$."),
   C(r"Đạo hàm của hàm số $y=\tan3x$ là", r"$\dfrac3{\cos^23x}$", [r"$\dfrac1{\cos^23x}$", r"$-\dfrac3{\sin^23x}$", r"$\dfrac3{\cos^2x}$"], r"$\dfrac{u'}{\cos^2u}$."),
-  C(r"Cho $y=\dfrac{x^2+1}x$. $y'$ bằng", r"$1-\dfrac1{x^2}$", [r"$1+\dfrac1{x^2}$", "$2x$", r"$\dfrac{2x}{1}-1$"], r"$y=x+\dfrac1x$."),
+  C(r"Cho $y=\dfrac{x^2+1}x$. $y'$ bằng", r"$1-\dfrac1{x^2}$", [r"$1+\dfrac1{x^2}$", "$2x$", r"$x-\dfrac1{x^2}$"], r"$y=x+\dfrac1x$."),
   C(r"Tiếp tuyến của đồ thị $y=\ln x$ tại điểm có hoành độ $e$ là", r"$y=\dfrac xe$", [r"$y=\dfrac xe+1$", "$y=x-e$", "$y=ex$"], r"$y'(e)=\dfrac1e$, $y=\dfrac1e(x-e)+1$."),
  ], tf=[
   F(r"Cho hàm số $y=\dfrac{2x+1}{x-1}$ có đồ thị $(C)$.", (r"$y'=\dfrac{-3}{(x-1)^2}$ với $x\ne1$.", 1, r"$2(x-1)-(2x+1)=-3$."), (r"Tiếp tuyến tại điểm có hoành độ 2 có hệ số góc $-3$.", 1, r"$y'(2)=-3$."), (r"Có tiếp tuyến của $(C)$ có hệ số góc dương.", 0, r"$y'<0$ với mọi $x\ne1$."), (r"Có hai tiếp tuyến của $(C)$ song song với đường thẳng $y=-3x$.", 1, r"$(x-1)^2=1\iff x=0$ hoặc $x=2$; hai tiếp tuyến $y=-3x-1$ và $y=-3x+11$.")),

@@ -69,7 +69,7 @@ BAI_TAP = [
   S(r"Phương trình $x^3-6x+2=0$ có bao nhiêu nghiệm thực?", 3, r"$f(-3)=-7$, $f(0)=2$, $f(1)=-3$, $f(3)=11$."),
  ], es=[
   E(r"Tìm $a$, $b$ để $f(x)=\begin{cases}x^2&\text{khi }x\le1\\ax+b&\text{khi }1<x<3\\x+6&\text{khi }x\ge3\end{cases}$ liên tục trên $\mathbb R$.", r"Tại $x=1$: $a+b=1$. Tại $x=3$: $3a+b=9$.<br>Suy ra $a=4$, $b=-3$."),
-  E(r"Chứng minh phương trình $(m^2+1)x^3-2x-1=0$ luôn có nghiệm với mọi $m$… trên khoảng $(0;2)$.", r"$f(x)=(m^2+1)x^3-2x-1$ liên tục trên $[0;2]$.<br>$f(0)=-1<0$; $f(2)=8(m^2+1)-5=8m^2+3>0$.<br>Vậy phương trình luôn có ít nhất một nghiệm thuộc $(0;2)$."),
+  E(r"Chứng minh với mọi $m$, phương trình $(m^2+1)x^3-2x-1=0$ luôn có nghiệm thuộc khoảng $(0;2)$.", r"$f(x)=(m^2+1)x^3-2x-1$ liên tục trên $[0;2]$.<br>$f(0)=-1<0$; $f(2)=8(m^2+1)-5=8m^2+3>0$.<br>Vậy phương trình luôn có ít nhất một nghiệm thuộc $(0;2)$."),
  ]),
  bo(KEY, "vd", "Bài tập vận dụng", "Nâng cao", 40, mc=[
   C(r"Giá cước taxi: 10 nghìn đồng cho 1 km đầu (đi không đủ 1 km vẫn tính 10 nghìn đồng), từ km thứ hai trở đi 14 nghìn đồng mỗi km, tính theo quãng đường thực đi. Hàm số giá cước theo quãng đường $x>0$", r"liên tục trên $(0;+\infty)$", ["gián đoạn tại $x=1$", "gián đoạn tại mọi số nguyên dương", "không liên tục tại điểm nào"], r"$T(x)=10$ khi $0<x\le1$, $T(x)=10+14(x-1)$ khi $x>1$; tại $x=1$ hai giá trị bằng nhau."),

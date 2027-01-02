@@ -54,7 +54,7 @@ BAI_TAP = [
  ]),
  bo(KEY, "lt", "Bài tập luyện thêm", "Vừa", 45, mc=[
   C(r"Cho tứ diện $ABCD$; $G_1$, $G_2$, $G_3$ là trọng tâm các tam giác $ABC$, $ACD$, $ADB$. $(G_1G_2G_3)$ song song với", "$(BCD)$", ["$(ABC)$", "$(ACD)$", "$(ABD)$"], r"Tỉ số $\dfrac23$ trên ba trung tuyến kẻ từ $A$."),
-  C(r"Với giả thiết câu trên, biết diện tích tam giác $BCD$ bằng 36. Diện tích tam giác $G_1G_2G_3$ là", "$4$", ["$9$", "$16$", "$12$"], r"$G_1G_2=\dfrac23\cdot\dfrac12=\dfrac13$ cạnh tương ứng, diện tích bằng $\dfrac19$."),
+  C(r"Cho tứ diện $ABCD$; $G_1$, $G_2$, $G_3$ là trọng tâm các tam giác $ABC$, $ACD$, $ADB$. Biết diện tích tam giác $BCD$ bằng 36. Diện tích tam giác $G_1G_2G_3$ là", "$4$", ["$9$", "$16$", "$12$"], r"$G_1G_2=\dfrac23\cdot\dfrac12=\dfrac13$ cạnh tương ứng, diện tích bằng $\dfrac19$."),
   C(r"Cho hình chóp $S.ABCD$, $(P)$ // $(ABCD)$ cắt $SA$ tại $M$ với $SM=\dfrac13SA$. Tứ giác giao tuyến có diện tích bằng bao nhiêu phần diện tích $ABCD$?", r"$\dfrac19$", [r"$\dfrac13$", r"$\dfrac23$", r"$\dfrac49$"], r"Đồng dạng tỉ số $\dfrac13$."),
   C(r"Cho hai hình bình hành $ABCD$, $ABEF$ không đồng phẳng. $(ADF)$ song song với", "$(BCE)$", ["$(ABCD)$", "$(ABEF)$", "$(CDF)$"], r"$AD$ // $BC$, $AF$ // $BE$."),
   C(r"Cho hình hộp $ABCD.A'B'C'D'$. Mặt phẳng $(AB'D')$ song song với", "$(BC'D)$", ["$(A'BD)$", "$(BCA')$", "$(ACC'A')$"], r"$AB'$ // $DC'$, $B'D'$ // $BD$."),

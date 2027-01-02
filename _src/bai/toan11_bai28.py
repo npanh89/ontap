@@ -30,9 +30,9 @@ BAI_TAP = [
   C(r"Hai biến cố $A$, $B$ độc lập khi", "việc xảy ra của biến cố này không ảnh hưởng tới xác suất của biến cố kia", ["chúng không thể cùng xảy ra", "chúng luôn cùng xảy ra", "$A$ là biến cố đối của $B$"], r"Theo định nghĩa."),
   C(r"Gieo đồng xu và xúc xắc cùng lúc. $A$: “Đồng xu sấp”, $B$: “Xúc xắc ra mặt 6”. Hai biến cố $A$ và $B$", "độc lập", ["không độc lập", "là hai biến cố đối", "không thể cùng xảy ra"], r"Kết quả đồng xu không ảnh hưởng xúc xắc."),
   C(r"Rút ngẫu nhiên một thẻ từ các thẻ đánh số 1 đến 10. $A$: “Số chẵn”, $B$: “Số lớn hơn 7”. Số phần tử của $A\cup B$ là", "$6$", ["$8$", "$2$", "$5$"], r"$A\cup B=\{2;4;6;8;9;10\}$."),
-  C(r"Với hai biến cố ở câu trên: $A=\{2;4;6;8;10\}$, $B=\{8;9;10\}$. Số phần tử của $AB$ là", "$2$", ["$6$", "$3$", "$1$"], r"$AB=\{8;10\}$."),
+  C(r"Rút ngẫu nhiên một thẻ từ các thẻ đánh số 1 đến 10. Cho $A=\{2;4;6;8;10\}$, $B=\{8;9;10\}$. Số phần tử của $AB$ là", "$2$", ["$6$", "$3$", "$1$"], r"$AB=\{8;10\}$."),
   C(r"Hai xạ thủ cùng bắn. $A$: “Người thứ nhất bắn trúng”, $B$: “Người thứ hai bắn trúng”. Biến cố “Cả hai bắn trượt” là", r"$\overline A\,\overline B$", [r"$\overline{AB}$", r"$A\cup B$", r"$\overline A\cup\overline B$"], r"Cả hai biến cố $\overline A$, $\overline B$ cùng xảy ra."),
-  C(r"Với hai xạ thủ trên, biến cố “Có ít nhất một người bắn trúng” là", r"$A\cup B$", ["$AB$", r"$\overline A\,\overline B$", r"$A\overline B$"], r"$A$ hoặc $B$ xảy ra."),
+  C(r"Hai xạ thủ cùng bắn. $A$: “Người thứ nhất bắn trúng”, $B$: “Người thứ hai bắn trúng”. Biến cố “Có ít nhất một người bắn trúng” là", r"$A\cup B$", ["$AB$", r"$\overline A\,\overline B$", r"$A\overline B$"], r"$A$ hoặc $B$ xảy ra."),
   C(r"Biến cố đối của biến cố $A\cup B$ là", r"$\overline A\,\overline B$", [r"$\overline A\cup\overline B$", r"$AB$", r"$A\overline B$"], r"Không có biến cố nào xảy ra."),
   C(r"Lấy lần lượt hai viên bi không trả lại từ hộp có 4 bi đỏ, 3 bi vàng. $A$: “Lần đầu lấy bi đỏ”, $B$: “Lần hai lấy bi đỏ”. Khẳng định nào đúng?", "$A$ và $B$ không độc lập", ["$A$ và $B$ độc lập", "$A$ và $B$ là hai biến cố đối", r"$AB=\varnothing$"], r"Xác suất của $B$ phụ thuộc vào màu bi ở lần đầu: $\dfrac36$ hoặc $\dfrac46$."),
  ], tf=[
@@ -40,7 +40,7 @@ BAI_TAP = [
   F(r"Chọn ngẫu nhiên một học sinh trong lớp. $A$: “Bạn đó thích bóng đá”, $B$: “Bạn đó thích bơi”.", (r"$A\cup B$: “Bạn đó thích ít nhất một trong hai môn”.", 1, r"Nghĩa của biến cố hợp."), (r"$AB$: “Bạn đó chỉ thích một môn”.", 0, r"$AB$: thích cả hai môn."), (r"$\overline AB$: “Bạn đó thích bơi nhưng không thích bóng đá”.", 1, r"$\overline A$ và $B$ cùng xảy ra."), (r"$\overline A\cup\overline B$: “Bạn đó không thích môn nào”.", 0, r"Đó là $\overline A\,\overline B$; còn $\overline A\cup\overline B$ là “không thích ít nhất một môn”.")),
  ], sa=[
   S(r"Rút một thẻ từ các thẻ đánh số 1 đến 30. $A$: “Số chia hết cho 2”, $B$: “Số chia hết cho 5”. Biến cố $AB$ có bao nhiêu kết quả thuận lợi?", 3, r"Chia hết cho 10: $10;20;30$."),
-  S(r"Với đề bài trên, biến cố $A\cup B$ có bao nhiêu kết quả thuận lợi?", 18, r"$15+6-3=18$."),
+  S(r"Rút một thẻ từ các thẻ đánh số 1 đến 30. $A$: “Số chia hết cho 2”, $B$: “Số chia hết cho 5”. Biến cố $A\cup B$ có bao nhiêu kết quả thuận lợi?", 18, r"$15+6-3=18$."),
   S(r"Gieo một đồng xu ba lần. $A$: “Lần đầu ra mặt sấp”, $B$: “Lần cuối ra mặt sấp”. Biến cố $A\cup B$ có bao nhiêu kết quả thuận lợi?", 6, r"$n(A)=4$, $n(B)=4$, $n(AB)=2$: $4+4-2=6$."),
  ], es=[
   E(r"Gieo một con xúc xắc hai lần. $A$: “Lần đầu ra số chấm nhỏ hơn 3”, $B$: “Tổng số chấm hai lần bằng 6”.<br>a) Viết $B$ và $AB$ dưới dạng tập hợp.<br>b) Tính $n(A\cup B)$.", r"a) $B=\{(1;5);(2;4);(3;3);(4;2);(5;1)\}$; $AB=\{(1;5);(2;4)\}$.<br>b) $n(A)=2\cdot6=12$, $n(A\cup B)=12+5-2=15$."),
@@ -54,7 +54,7 @@ BAI_TAP = [
   C(r"Gieo hai đồng xu. $A$: “Có ít nhất một mặt sấp”, $B$: “Hai mặt giống nhau”. Biến cố $AB$ là", r"$\{SS\}$", [r"$\{SS;NN\}$", r"$\{SN;NS\}$", r"$\{SS;SN;NS\}$"], r"$A=\{SS;SN;NS\}$, $B=\{SS;NN\}$."),
   C(r"Nếu $A$ và $B$ độc lập thì cặp biến cố nào <b>chưa chắc</b> độc lập?", r"$A$ và $AB$", [r"$A$ và $\overline B$", r"$\overline A$ và $B$", r"$\overline A$ và $\overline B$"], r"$AB$ chỉ xảy ra khi $A$ xảy ra nên phụ thuộc $A$."),
   C(r"Hộp I có 3 bi đỏ 2 bi xanh, hộp II có 4 bi đỏ 1 bi xanh. Lấy mỗi hộp một bi. $A$: “Bi từ hộp I màu đỏ”, $B$: “Bi từ hộp II màu đỏ”. Biến cố “Hai bi khác màu” là", r"$A\overline B\cup\overline AB$", [r"$AB\cup\overline A\,\overline B$", r"$A\cup B$", r"$\overline{AB}$"], r"Một bi đỏ và một bi xanh."),
-  C(r"Với hai hộp ở trên, lấy mỗi hộp một bi. $n(A\cup B)$ bằng", "$23$", ["$7$", "$12$", "$25$"], r"$25-2\cdot1=23$."),
+  C(r"Hộp I có 3 bi đỏ 2 bi xanh, hộp II có 4 bi đỏ 1 bi xanh. Lấy mỗi hộp một bi. $A$: “Bi từ hộp I màu đỏ”, $B$: “Bi từ hộp II màu đỏ”. Khi đó $n(A\cup B)$ bằng", "$23$", ["$7$", "$12$", "$25$"], r"$25-2\cdot1=23$."),
  ], tf=[
   F(r"Khảo sát 100 hộ dân: 60 hộ dùng internet của nhà mạng X, 45 hộ dùng truyền hình cáp, 25 hộ dùng cả hai. Chọn ngẫu nhiên một hộ. $A$: “Hộ dùng internet mạng X”, $B$: “Hộ dùng truyền hình cáp”.", (r"$n(A\cup B)=80$.", 1, r"$60+45-25$."), (r"Có 20 hộ không dùng dịch vụ nào.", 1, r"$100-80$."), (r"$n(A\overline B)=60$.", 0, r"$60-25=35$."), (r"Có 55 hộ dùng đúng một dịch vụ.", 1, r"$35+20=55$.")),
   F(r"Một hộp có 5 quả bóng trắng và 3 quả bóng đen. Xét các cách lấy bóng.", (r"Lấy lần lượt hai quả có trả lại: “Lần 1 trắng” và “Lần 2 trắng” độc lập.", 1, r"Hộp trở về như cũ."), (r"Lấy lần lượt hai quả không trả lại: hai biến cố trên độc lập.", 0, r"Xác suất lần 2 là $\dfrac47$ hoặc $\dfrac57$."), (r"Lấy không trả lại, lần 1 trắng thì xác suất lần 2 đen là $\dfrac37$.", 1, r"Còn 7 quả, trong đó 3 đen."), (r"Lấy có trả lại, lần 1 trắng thì xác suất lần 2 đen là $\dfrac37$.", 0, r"Bằng $\dfrac38$.")),

@@ -38,7 +38,7 @@ BAI_TAP = [
   C(r"Khoảng bao nhiêu phần trăm số liệu nhỏ hơn tứ phân vị thứ ba?", r"$75\%$", [r"$25\%$", r"$50\%$", r"$30\%$"], r"Ý nghĩa của $Q_3$."),
   C(r"Mẫu có cỡ 60. Để tìm nhóm chứa $Q_1$, ta so sánh tổng tần số với", "$15$", ["$30$", "$45$", "$20$"], r"$\dfrac{60}4$."),
  ], tf=[
-  F(r"Cho bảng điểm của 50 học sinh." + bang("Điểm", 0, 2, [3, 7, 15, 20, 5], "Số học sinh"), (r"Giá trị đại diện của nhóm $[6;8)$ là 7.", 1, r"$\dfrac{6+8}2$."), (r"Số trung bình là 5,68.", 1, r"$\dfrac{3+21+75+140+45}{50}$."), (r"Nhóm chứa trung vị là $[6;8)$.", 0, r"$3+7+15=25=\dfrac n2$ nên nhóm chứa trung vị là $[4;6)$, $M_e=6$."), (r"Mốt của mẫu là 6,5.", 1, r"$6+\dfrac5{5+15}\cdot2$.")),
+  F(r"Cho bảng điểm của 50 học sinh." + bang("Điểm", 0, 2, [3, 7, 15, 20, 5], "Số học sinh"), (r"Giá trị đại diện của nhóm $[6;8)$ là 7.", 1, r"$\dfrac{6+8}2$."), (r"Số trung bình là 5,68.", 1, r"$\dfrac{3+21+75+140+45}{50}$."), (r"Trung vị của mẫu là 7.", 0, r"$3+7+15=25=\dfrac n2$ nên $M_e=4+\dfrac{25-10}{15}\cdot2=6$."), (r"Mốt của mẫu là 6,5.", 1, r"$6+\dfrac5{5+15}\cdot2$.")),
   F(r"Xét các số đặc trưng của mẫu ghép nhóm.", (r"Số trung bình tính theo giá trị đại diện của các nhóm.", 1, r"Công thức."), (r"Khoảng 50% số liệu nhỏ hơn trung vị.", 1, r"Ý nghĩa trung vị."), (r"Mốt luôn bằng giá trị đại diện của nhóm chứa mốt.", 0, r"Tính theo công thức, phụ thuộc hai nhóm bên cạnh."), (r"Các số này là giá trị chính xác của mẫu số liệu gốc.", 0, r"Chỉ là giá trị gần đúng.")),
  ], sa=[
   S(r"Với bảng điện năng sau, trung vị bằng bao nhiêu?" + D, 167.5, r"$150+\dfrac{25-18}{20}\cdot50$.", "kWh"),
@@ -46,7 +46,7 @@ BAI_TAP = [
   S(r"Với bảng chiều cao sau, tứ phân vị thứ nhất là bao nhiêu?" + B, 158, r"$155+\dfrac{10-4}{10}\cdot5$.", "cm"),
  ], es=[
   E(r"Cho bảng khối lượng của 40 quả xoài." + bang("Khối lượng (g)", 250, 50, [5, 9, 14, 8, 4], "Số quả") + r"Tính số trung bình, trung vị và mốt (làm tròn đến hàng phần mười).", r"$\overline x=\dfrac1{40}(5\cdot275+9\cdot325+14\cdot375+8\cdot425+4\cdot475)=371,25\approx371,3$ (g).<br>$M_e=350+\dfrac{20-14}{14}\cdot50\approx371,4$ (g).<br>$M_o=350+\dfrac5{5+6}\cdot50\approx372,7$ (g)."),
-  E(r"Với bảng ở câu trên, tính $Q_1$ và $Q_3$." + bang("Khối lượng (g)", 250, 50, [5, 9, 14, 8, 4], "Số quả"), r"$Q_1=300+\dfrac{10-5}9\cdot50\approx327,8$ (g).<br>$Q_3=400+\dfrac{30-28}8\cdot50=412,5$ (g)."),
+  E(r"Cho bảng khối lượng của 40 quả xoài. Tính $Q_1$ và $Q_3$." + bang("Khối lượng (g)", 250, 50, [5, 9, 14, 8, 4], "Số quả"), r"$Q_1=300+\dfrac{10-5}9\cdot50\approx327,8$ (g).<br>$Q_3=400+\dfrac{30-28}8\cdot50=412,5$ (g)."),
  ]),
  bo(KEY, "lt", "Bài tập luyện thêm", "Vừa", 45, mc=[
   C(r"Mẫu ghép nhóm có các nhóm $[0;10)$, $[10;20)$, $[20;30)$ với tần số $5;x;5$. Số trung bình bằng", "$15$ với mọi $x$", ["$10$ với mọi $x$", "phụ thuộc $x$", "$x$"], r"Bảng đối xứng quanh 15."),
@@ -66,7 +66,7 @@ BAI_TAP = [
   S(r"Với bảng sau, số trung bình bằng bao nhiêu phút?" + bang("Thời gian (phút)", 5, 5, [3, 9, 15, 11, 2], "Số khách"), 17.5, r"Bảng có tổng lệch: $17,5+5\cdot\dfrac{-6-9+11+4}{40}=17,5$.", "phút"),
  ], es=[
   E(r"Lương tháng (triệu đồng) của nhân viên một công ty." + bang("Lương", 5, 5, [20, 15, 8, 4, 3], "Số nhân viên") + r"a) Tính số trung bình và trung vị.<br>b) Số nào phản ánh tốt hơn mức lương của đa số nhân viên? Vì sao?", r"a) $\overline x=\dfrac1{50}(20\cdot7,5+15\cdot12,5+8\cdot17,5+4\cdot22,5+3\cdot27,5)=13$.<br>$M_e=10+\dfrac{25-20}{15}\cdot5\approx11,67$.<br>b) Trung vị, vì số trung bình bị kéo lên bởi một số ít người lương cao."),
-  E(r"Với bảng lương ở trên, 25% nhân viên có lương cao nhất nhận từ khoảng bao nhiêu triệu đồng?" + bang("Lương", 5, 5, [20, 15, 8, 4, 3], "Số nhân viên"), r"$Q_3=15+\dfrac{37,5-35}8\cdot5\approx16,56$.<br>Khoảng từ 16,6 triệu đồng trở lên."),
+  E(r"Lương tháng (triệu đồng) của nhân viên một công ty được cho trong bảng sau. Khoảng 25% nhân viên có lương cao nhất nhận từ khoảng bao nhiêu triệu đồng?" + bang("Lương", 5, 5, [20, 15, 8, 4, 3], "Số nhân viên"), r"$Q_3=15+\dfrac{37,5-35}8\cdot5\approx16,56$.<br>Khoảng từ 16,6 triệu đồng trở lên."),
  ]),
  bo(KEY, "vd", "Bài tập vận dụng", "Nâng cao", 40, mc=[
   C(r"Một trường muốn trao học bổng cho 25% học sinh có điểm cao nhất. Ngưỡng điểm nên lấy là", "$Q_3$", ["$Q_1$", "$M_e$", "$M_o$"], r"Khoảng 25% số liệu lớn hơn $Q_3$."),

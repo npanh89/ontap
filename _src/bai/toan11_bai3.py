@@ -74,7 +74,7 @@ BAI_TAP = [
  ]),
  bo(KEY, "vd", "Bài tập vận dụng", "Nâng cao", 45, mc=[
   C(r"Huyết áp của một người là $p(t)=115+25\sin(160\pi t)$ (mmHg, $t$ tính bằng phút). Số nhịp tim mỗi phút (số chu kì trong 1 phút) là", "$80$", ["$160$", "$25$", "$115$"], r"Chu kì $\dfrac{2\pi}{160\pi}=\dfrac1{80}$ phút."),
-  C(r"Với người ở câu trên, chỉ số huyết áp (tâm thu/tâm trương, tức giá trị lớn nhất/nhỏ nhất) là", "$140/90$", ["$115/25$", "$140/115$", "$115/90$"], r"$115\pm25$."),
+  C(r"Huyết áp của một người là $p(t)=115+25\sin(160\pi t)$ (mmHg, $t$ tính bằng phút). Chỉ số huyết áp (tâm thu/tâm trương, tức giá trị lớn nhất/nhỏ nhất) là", "$140/90$", ["$115/25$", "$140/115$", "$115/90$"], r"$115\pm25$."),
   C(r"Hàm số $y=\dfrac1{\cos x+m}$ xác định trên $\mathbb R$ khi", "$m<-1$ hoặc $m>1$", ["$-1<m<1$", r"$m\ne0$", r"$m\ge1$"], r"$\cos x\ne-m$ với mọi $x$."),
  ], tf=[
   F(r"Số giờ có ánh sáng ở một thành phố trong ngày thứ $t$ của năm là $d(t)=3\sin\left[\dfrac\pi{182}(t-80)\right]+12$, $1\le t\le365$.", (r"Ngày có nhiều giờ sáng nhất là 15 giờ.", 1, r"$3+12$."), (r"Ngày thứ 80 có 12 giờ sáng.", 1, r"$\sin0=0$."), (r"Ngày nhiều ánh sáng nhất là ngày thứ 171.", 1, r"$\dfrac\pi{182}(t-80)=\dfrac\pi2\iff t=171$."), (r"Ngày ít ánh sáng nhất có 8 giờ.", 0, r"$12-3=9$ giờ.")),
