@@ -1,6 +1,10 @@
 # Danh sach cac bai Toan 11 soan bang t11.py: so bai, ten, 3 muc "Trong bai nay". build.py doc BAI o day
 _MAU = ["rgba(139,92,246,.25)", "rgba(34,211,238,.2)", "rgba(244,114,182,.22)"]
 DS = [
+ (1, "Giá trị lượng giác của góc lượng giác", [("🔄", "Góc lượng giác, radian", "Đổi đơn vị, độ dài cung tròn"), ("⭕", "Giá trị lượng giác", "Đường tròn lượng giác, dấu, giá trị đặc biệt"), ("🔗", "Hệ thức cơ bản", "Các góc có liên quan đặc biệt")]),
+ (2, "Công thức lượng giác", [("➕", "Công thức cộng", "sin, cos, tan của tổng và hiệu"), ("✌️", "Nhân đôi, hạ bậc", "Từ góc a sang góc 2a"), ("🔀", "Tích và tổng", "Biến đổi tích thành tổng, tổng thành tích")]),
+ (3, "Hàm số lượng giác", [("🪞", "Chẵn, lẻ, tuần hoàn", "Tính đối xứng và chu kì"), ("🌊", "Đồ thị", "y = sin x, cos x, tan x, cot x"), ("🎡", "Bài toán thực tế", "Thủy triều, nhiệt độ, guồng nước")]),
+ (4, "Phương trình lượng giác cơ bản", [("🟰", "sin x = m, cos x = m", "Điều kiện có nghiệm, công thức nghiệm"), ("📐", "tan x = m, cot x = m", "Luôn có nghiệm, chu kì π"), ("🎡", "Bài toán thực tế", "Đu quay, tầm bắn, thủy triều")]),
  (19, "Lôgarit", [("🔎", "Khái niệm lôgarit", "Định nghĩa, tính giá trị"), ("🧮", "Tính chất", "Lôgarit của tích, thương, lũy thừa; đổi cơ số"), ("🧪", "Ứng dụng", "Độ pH, mức cường độ âm, độ Richter")]),
  (20, "Hàm số mũ và hàm số lôgarit", [("📈", "Hàm số mũ", "Tập xác định, tính đồng biến, đồ thị"), ("📉", "Hàm số lôgarit", "Tập xác định, tính đồng biến, đồ thị"), ("🏙️", "Ứng dụng", "Dân số, lãi kép, phóng xạ, nhiệt độ")]),
  (21, "Phương trình, bất phương trình mũ và lôgarit", [("🟰", "Phương trình mũ, lôgarit", "Đưa về cùng cơ số, đặt ẩn phụ"), ("⚖️", "Bất phương trình mũ, lôgarit", "Chú ý cơ số và điều kiện"), ("🏦", "Bài toán thực tế", "Tìm thời gian gửi tiền, phân rã, nguội dần")]),

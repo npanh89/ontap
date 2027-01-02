@@ -18,6 +18,10 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 | `/lop10/toan/ck1/` | Toán 10 – Cuối HK1 (Đề 1–4) |
 | `/lop10/toan/baiN/` | Toán 10 – từng bài theo SGK (phiếu học tập + 3 bộ bài tập); danh sách ở `_src/bai/toan10_ds.py`, cách viết câu hỏi và vẽ hình ở `_src/bai/toan10_chung.py` |
 | `/lop11/toan/ck1/` | Toán 11 – Cuối HK1 (Đề 1–11 và Đề cơ bản) |
+| `/lop11/toan/bai1/` | Toán 11 – Bài 1 (phiếu học tập + bài tập) |
+| `/lop11/toan/bai2/` | Toán 11 – Bài 2 (phiếu học tập + bài tập) |
+| `/lop11/toan/bai3/` | Toán 11 – Bài 3 (phiếu học tập + bài tập) |
+| `/lop11/toan/bai4/` | Toán 11 – Bài 4 (phiếu học tập + bài tập) |
 | `/lop11/toan/bai7/` | Toán 11 – Bài 7 (phiếu học tập + bài tập) |
 | `/lop11/toan/bai15/` | Toán 11 – Bài 15 (phiếu học tập + bài tập) |
 | `/lop11/toan/bai18/` | Toán 11 – Bài 18 (phiếu học tập + bài tập) |
