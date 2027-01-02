@@ -7,6 +7,8 @@ DS = [
  (4, "Phương trình lượng giác cơ bản", [("🟰", "sin x = m, cos x = m", "Điều kiện có nghiệm, công thức nghiệm"), ("📐", "tan x = m, cot x = m", "Luôn có nghiệm, chu kì π"), ("🎡", "Bài toán thực tế", "Đu quay, tầm bắn, thủy triều")]),
  (5, "Dãy số", [("🔢", "Dãy số và cách cho", "Số hạng tổng quát, hệ thức truy hồi"), ("📈", "Tăng, giảm, bị chặn", "Xét hiệu hai số hạng liên tiếp"), ("🏦", "Bài toán thực tế", "Lãi kép, trả góp, xếp hình")]),
  (6, "Cấp số cộng", [("➕", "Định nghĩa", "Công sai, nhận biết cấp số cộng"), ("🔢", "Số hạng tổng quát", "Tìm số hạng đầu, công sai"), ("Σ", "Tổng n số hạng đầu", "Hàng ghế, lương, khoan giếng")]),
+ (8, "Mẫu số liệu ghép nhóm", [("📊", "Nhóm và tần số", "Đầu mút, độ dài nhóm, cỡ mẫu"), ("🗂️", "Ghép nhóm", "Chia nhóm, lập bảng tần số"), ("🔍", "Đọc bảng", "Tỉ lệ phần trăm, nhận xét")]),
+ (9, "Các số đặc trưng đo xu thế trung tâm", [("⚖️", "Số trung bình", "Dùng giá trị đại diện của nhóm"), ("✂️", "Trung vị, tứ phân vị", "Chia mẫu thành hai, bốn phần"), ("🏆", "Mốt", "Giá trị xuất hiện nhiều nhất")]),
  (19, "Lôgarit", [("🔎", "Khái niệm lôgarit", "Định nghĩa, tính giá trị"), ("🧮", "Tính chất", "Lôgarit của tích, thương, lũy thừa; đổi cơ số"), ("🧪", "Ứng dụng", "Độ pH, mức cường độ âm, độ Richter")]),
  (20, "Hàm số mũ và hàm số lôgarit", [("📈", "Hàm số mũ", "Tập xác định, tính đồng biến, đồ thị"), ("📉", "Hàm số lôgarit", "Tập xác định, tính đồng biến, đồ thị"), ("🏙️", "Ứng dụng", "Dân số, lãi kép, phóng xạ, nhiệt độ")]),
  (21, "Phương trình, bất phương trình mũ và lôgarit", [("🟰", "Phương trình mũ, lôgarit", "Đưa về cùng cơ số, đặt ẩn phụ"), ("⚖️", "Bất phương trình mũ, lôgarit", "Chú ý cơ số và điều kiện"), ("🏦", "Bài toán thực tế", "Tìm thời gian gửi tiền, phân rã, nguội dần")]),
