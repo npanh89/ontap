@@ -29,7 +29,7 @@ PHIEU = [
 
 # ---------- BAI TAP ----------
 BAI_TAP = [
- dict(id="toan12-bai8-bt", subj="toan", title="Bài tập Bài 8", level="Vừa", time=60, note="10 câu tự luận — có lời giải từng câu", mc=[], tf=[], es=[
+ dict(id="toan12-bai8-bt", subj="toan", title="Bài tập tự luận", level="Vừa", time=60, note="10 câu tự luận — có lời giải từng câu", mc=[], tf=[], es=[
    dict(q=r"Trong không gian $Oxyz$, cho $\vec a=(3;-1;2)$ và $\vec b=(-1;4;0)$. Tìm tọa độ của các vectơ $\vec a+\vec b$, $\vec a-\vec b$, $-2\vec a$ và $3\vec a+2\vec b$.",
         e=r"$\vec a+\vec b=(2;3;2)$; $\vec a-\vec b=(4;-5;2)$; $-2\vec a=(-6;2;-4)$;<br>$3\vec a+2\vec b=(9;-3;6)+(-2;8;0)=(7;5;6)$."),
    dict(q=r"Trong không gian $Oxyz$, cho hai điểm $A(2;-3;1)$ và $B(4;1;-5)$. Tìm tọa độ vectơ $\overrightarrow{AB}$, tọa độ trung điểm $I$ của đoạn thẳng $AB$ và tính độ dài đoạn thẳng $AB$ (làm tròn đến hàng phần trăm).",
@@ -51,3 +51,6 @@ BAI_TAP = [
    dict(q=r"Chọn hệ trục $Oxyz$ có gốc $O$ tại một góc sân, mặt sân nằm trong mặt phẳng $(Oxy)$, đơn vị trên mỗi trục là mét. Một camera an ninh đặt tại điểm $C(0;0;6)$ cần theo dõi hai điểm $M(4;0;0)$ và $N(0;3;0)$ trên mặt sân.<br>a) Tính khoảng cách từ camera đến $M$ và đến $N$ (làm tròn đến hàng phần trăm).<br>b) Tính góc $\widehat{MCN}$ (làm tròn đến độ).<br>c) Camera có góc nhìn tối đa $45^\circ$. Camera có thể bao quát được cả hai điểm $M$, $N$ cùng lúc (khi góc $\widehat{MCN}$ không vượt quá góc nhìn) hay không? Vì sao?",
         e=r"$\overrightarrow{CM}=(4;0;-6)$, $\overrightarrow{CN}=(0;3;-6)$.<br>a) $CM=\sqrt{16+36}=\sqrt{52}=2\sqrt{13}\approx7{,}21$ (m); $CN=\sqrt{9+36}=\sqrt{45}=3\sqrt5\approx6{,}71$ (m).<br>b) $\overrightarrow{CM}\cdot\overrightarrow{CN}=0+0+36=36$; $\cos\widehat{MCN}=\dfrac{36}{\sqrt{52}\cdot\sqrt{45}}=\dfrac{6}{\sqrt{65}}\approx0{,}744\Rightarrow\widehat{MCN}\approx42^\circ$.<br>c) Vì $\widehat{MCN}\approx42^\circ\lt45^\circ$ nên camera (khi được chỉnh hướng phù hợp) có thể bao quát cả $M$ và $N$ cùng lúc.")]),
 ]
+
+from toan12_bai8b import TN
+BAI_TAP = TN + BAI_TAP

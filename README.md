@@ -51,6 +51,8 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 | `/lop12/toan/bai3/` | Toán 12 – Bài 3 (phiếu học tập + bài tập) |
 | `/lop12/toan/bai4/` | Toán 12 – Bài 4 (phiếu học tập + bài tập) |
 | `/lop12/toan/bai5/` | Toán 12 – Bài 5 (phiếu học tập + bài tập) |
+| `/lop12/toan/bai6/` | Toán 12 – Bài 6 (phiếu học tập + bài tập) |
+| `/lop12/toan/bai7/` | Toán 12 – Bài 7 (phiếu học tập + bài tập) |
 | `/lop12/toan/bai8/` | Toán 12 – Bài 8 (phiếu học tập + bài tập) |
 | `/lop12/toan/bai9/` | Toán 12 – Bài 9 (phiếu học tập + bài tập) |
 | `/lop12/toan/bai11/` | Toán 12 – Bài 11 (phiếu học tập + bài tập) |
