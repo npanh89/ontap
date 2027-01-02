@@ -249,12 +249,12 @@ Trời nắng nóng nên mặc áo màu sáng hay màu tối? Giải thích bằ
 ?tl Sân khấu muốn một chiếc váy trắng đổi màu liên tục và một chiếc váy đỏ bất ngờ biến thành đen. Em sẽ thiết kế ánh sáng thế nào?
 > Chiếu đèn màu lần lượt (đỏ, lam, lục, vàng) vào váy trắng: váy trắng phản xạ mọi màu nên có màu của đèn. Với váy đỏ, tắt đèn trắng, chỉ bật đèn lam hoặc lục: váy đỏ hấp thụ ánh sáng đó nên trông đen.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Chiết suất lăng kính với ánh sáng đỏ là 1,50, với tím là 1,54. Góc tới mặt thứ hai là 30°. Góc giữa tia ló đỏ và tím khoảng
-= 1,8°
-- 0,04°
-- 10°
-- 48,6°
-> Đỏ: sin = 0,75, 48,6°; tím: sin = 0,77, 50,4°; hiệu 1,8°.
+? Chiết suất của thủy tinh làm lăng kính với ánh sáng đỏ là 1,50, với ánh sáng tím là 1,54. Vì vậy khi chiếu ánh sáng trắng qua lăng kính thì
+= tia tím bị lệch nhiều hơn tia đỏ
+- tia đỏ bị lệch nhiều hơn tia tím
+- hai tia bị lệch như nhau
+- chỉ có tia tím ló ra khỏi lăng kính
+> Chiết suất càng lớn, tia sáng càng bị khúc xạ mạnh nên lệch nhiều hơn.
 ? Thấu kính của máy ảnh rẻ tiền tạo viền màu quanh ảnh do
 = tán sắc ánh sáng khi qua thấu kính
 - cảm biến bị bụi bẩn
@@ -278,8 +278,8 @@ Trời nắng nóng nên mặc áo màu sáng hay màu tối? Giải thích bằ
 + Tia bị phản xạ toàn phần ở mặt thứ hai. > 45° lớn hơn 41,8°.
 - Tia ló ra khỏi mặt thứ hai với góc 60°. > Không có tia ló ở mặt này.
 + Nếu lăng kính đặt trong nước (n = 1,33), có tia khúc xạ ở mặt thứ hai. > Góc tới hạn là 62,5°.
-?so Màn đặt sau lăng kính 2 m. Hai tia đỏ và tím ló ra lệch nhau góc 0,03 rad (góc nhỏ). Bề rộng dải màu trên màn khoảng bao nhiêu cm? (bề rộng ≈ khoảng cách × góc theo rad) | 6 | cm
-> 2 m · 0,03 = 0,06 m = 6 cm.
+?so Chiếu tia sáng đơn sắc từ không khí tới mặt bên của một lăng kính có n = √2 với góc tới 45°. Góc khúc xạ tại mặt bên đó là bao nhiêu độ? | 30 | độ
+> sin r = sin 45° : √2 = 0,5 nên r = 30°.
 ?tl Thiết kế một "máy quang phổ" đơn giản bằng hộp giấy và đĩa CD để quan sát ánh sáng đèn. Nêu cách làm và cách so sánh đèn sợi đốt, đèn LED trắng, đèn laser.
 > Dùng hộp giấy kín, rạch khe hẹp ở một đầu, đặt mảnh đĩa CD nghiêng ở đầu kia, khoét lỗ nhìn. Hướng khe về phía đèn, nhìn dải màu trên đĩa.<br>Đèn sợi đốt: dải màu liên tục. Đèn LED trắng: có dải màu, vùng lam thường nổi bật. Laser: chỉ một màu. Không nhìn thẳng vào Mặt Trời hay tia laser, với laser chỉ quan sát ánh sáng hắt từ giấy.
 ?tl Vì sao đèn tín hiệu dừng xe và đèn cảnh báo thường dùng màu đỏ?

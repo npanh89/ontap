@@ -28,7 +28,7 @@ Các phân tử ethylene liên kết với nhau tạo thành polyethylene (PE): 
 @ Hoạt động 4. Rác thải nhựa
 : a) Túi nylon khó phân hủy, có thể tồn tại trong đất tới [[hàng trăm năm|vài ngày|vài tuần]].
 : b) Đốt nhựa bừa bãi sinh ra [[khí độc|khí oxygen|hơi nước sạch]].
-: c) Quy tắc 3R gồm: giảm thiểu (reduce), [[tái sử dụng (reuse)|đốt bỏ]], tái chế (recycle).
+: c) Nguyên tắc 5R gồm: từ chối (refuse), giảm thiểu (reduce), [[tái sử dụng (reuse)|đốt bỏ (burn)]], [[tái chế (recycle)|chôn lấp (bury)]], phân hủy rác hữu cơ (rot).
 ! hạn chế dùng đồ nhựa một lần, phân loại rác, dùng vật liệu dễ phân hủy.
 @@ II. Luyện tập
 @ Bài 1. Polymer thiên nhiên hay tổng hợp?

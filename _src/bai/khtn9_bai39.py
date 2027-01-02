@@ -1,7 +1,7 @@
 from k9 import bai
 B = bai(39, "Tái bản DNA và phiên mã tạo RNA", "🖨️", """
 🖨️ | Tái bản DNA | Một DNA mẹ tạo hai DNA con giống hệt
-⚖️ | Hai nguyên tắc | Bổ sung và bán bảo toàn
+⚖️ | Nguyên tắc | Bổ sung; mỗi DNA con có một mạch cũ, một mạch mới
 📝 | Phiên mã | Tổng hợp RNA từ mạch khuôn của gene
 🔢 | Tính toán | Số DNA con, trình tự mRNA
 """, r"""
@@ -10,7 +10,7 @@ B = bai(39, "Tái bản DNA và phiên mã tạo RNA", "🖨️", """
 : a) Bước 1: hai mạch của DNA mẹ [[tách nhau ra|xoắn chặt lại|bị cắt thành từng nucleotide]].
 : b) Bước 2: các nucleotide tự do trong môi trường liên kết với nucleotide trên [[cả hai mạch khuôn|một mạch khuôn|không mạch nào]] theo nguyên tắc bổ sung: A với [[T|G]], G với [[C|A]].
 : c) Bước 3: tạo thành [[hai|một|bốn]] phân tử DNA con, rồi đóng xoắn.
-: d) Trong mỗi DNA con có [[một mạch của DNA mẹ và một mạch mới|hai mạch hoàn toàn mới|hai mạch của DNA mẹ]]. Đó là nguyên tắc [[bán bảo toàn|phân li độc lập|bổ sung]].
+: d) Trong mỗi DNA con có [[một mạch của DNA mẹ và một mạch mới|hai mạch hoàn toàn mới|hai mạch của DNA mẹ]].
 ! DNA tái bản trước khi tế bào phân chia, nhờ đó thông tin di truyền được truyền nguyên vẹn cho tế bào con.
 @ Hoạt động 2. Thực hành tái bản
 DNA mẹ có trình tự như hình. Hãy xác định hai DNA con.{{dna("ATCGGA")}}
@@ -39,17 +39,18 @@ Mạch khuôn của gene: 3’ – TACGGATTC – 5’
 * Cả hai mạch DNA đều làm khuôn :: Tái bản DNA
 * Diễn ra trước khi tế bào phân chia :: Tái bản DNA
 * Sản phẩm là phân tử một mạch :: Phiên mã
-@ Bài 2. Tính số DNA con
-: a) Từ 1 DNA tái bản 3 lần tạo [[8|6|3]] DNA con.
-: b) Từ 5 DNA tái bản 2 lần tạo [[20|10|25]] DNA con.
-: c) Sau 3 lần tái bản từ 1 DNA mẹ, số DNA con còn chứa mạch của DNA mẹ ban đầu là [[2|8|1]].
+@ Bài 2. Tính toán đơn giản
+Một gene có 1 200 cặp nucleotide.
+: a) Gene tái bản một lần tạo ra 2 gene con, mỗi gene con có [[1 200|600|2 400]] cặp nucleotide.
+: b) Môi trường cung cấp cho lần tái bản đó [[2 400|1 200|4 800]] nucleotide tự do.
+: c) Gene phiên mã một lần tạo phân tử RNA có [[1 200|600|2 400]] nucleotide.
 @w Bài 3. Ý nghĩa
 Nêu ý nghĩa di truyền của quá trình tái bản DNA và quá trình phiên mã.
 > Tái bản DNA: tạo ra các DNA giống nhau để chia đều cho tế bào con, giúp thông tin di truyền được truyền nguyên vẹn qua các thế hệ tế bào và cơ thể.<br>Phiên mã: chuyển thông tin di truyền từ gene sang RNA, là bước đầu để gene biểu hiện thành protein và tính trạng.
 @@ III. Vận dụng
-@w Bài 4. Xét nghiệm PCR
-Xét nghiệm PCR phát hiện virus bằng cách nhân một đoạn DNA lên rất nhiều lần. Nếu mẫu có 10 đoạn DNA của virus thì sau 30 chu kì nhân đôi có khoảng bao nhiêu đoạn? Vì sao cần nhân lên nhiều như vậy?
-> Số đoạn: 10 · 2³⁰ ≈ 10 · 1 073 741 824 ≈ 1,07 · 10¹⁰ (hơn 10 tỉ).<br>Lượng vật chất di truyền của virus trong mẫu ban đầu rất ít, máy không phát hiện được. Sau khi nhân lên, lượng DNA đủ lớn để phát tín hiệu và kết luận có virus hay không.
+@w Bài 4. Nếu không có tái bản DNA
+Khi vết thương ở da liền lại, các tế bào da phân chia liên tục. Điều gì xảy ra nếu tế bào phân chia mà DNA không tái bản?
+> Mỗi lần phân chia, lượng DNA trong tế bào con giảm đi một nửa, tế bào con thiếu gene nên không tạo đủ protein và không hoạt động bình thường được. Nhờ DNA tái bản trước khi phân chia, hai tế bào con đều nhận đủ thông tin di truyền giống tế bào mẹ.
 """, r"""
 # cb | Bài tập cơ bản | Cơ bản | 30
 ? Tái bản DNA là quá trình
@@ -58,13 +59,13 @@ Xét nghiệm PCR phát hiện virus bằng cách nhân một đoạn DNA lên r
 - tạo ra chuỗi polypeptide từ mRNA
 - phân giải DNA thành các nucleotide
 > Hai ý tiếp theo mô tả phiên mã và dịch mã.
-? Quá trình tái bản DNA diễn ra theo các nguyên tắc
-= bổ sung và bán bảo toàn
-- bổ sung và phân li độc lập
-- bán bảo toàn và phân li
-- trội hoàn toàn và bổ sung
-> Nhờ hai nguyên tắc này DNA con giống hệt DNA mẹ.
-? Nguyên tắc bán bảo toàn nghĩa là mỗi DNA con có
+? Khi DNA tái bản, các nucleotide tự do liên kết với nucleotide trên mạch khuôn theo nguyên tắc
+= bổ sung: A với T, G với C
+- bổ sung: A với G, T với C
+- ngẫu nhiên, không theo quy luật
+- các nucleotide cùng loại liên kết với nhau
+> Nhờ nguyên tắc bổ sung, hai DNA con giống nhau và giống DNA mẹ.
+? Sau khi DNA tái bản, mỗi DNA con có
 = một mạch của DNA mẹ và một mạch mới tổng hợp
 - hai mạch mới tổng hợp hoàn toàn
 - hai mạch đều của DNA mẹ
@@ -106,16 +107,16 @@ Xét nghiệm PCR phát hiện virus bằng cách nhân một đoạn DNA lên r
 - 5’…UAC…3’
 - 5’…TAC…3’
 > T–A, A–U, C–G.
-? Enzyme chính tổng hợp mạch DNA mới trong tái bản là
-= DNA polymerase
-- amylase
-- RNA polymerase
-- lipase
-> RNA polymerase tham gia phiên mã.
+? Mạch khuôn của DNA có đoạn …A T G C A… Đoạn tương ứng trên mạch mới được tổng hợp là
+= …T A C G T…
+- …A T G C A…
+- …U A C G U…
+- …T A G C T…
+> A liên kết với T, G liên kết với C.
 ? Enzyme tham gia tổng hợp RNA trong phiên mã là
 = RNA polymerase
-- DNA polymerase
 - amylase
+- lipase
 - pepsin
 > Enzyme này tách mạch gene và nối các nucleotide thành RNA.
 ? Ý nghĩa của tái bản DNA là
@@ -180,24 +181,24 @@ Xét nghiệm PCR phát hiện virus bằng cách nhân một đoạn DNA lên r
 - 6 000
 - 500
 > RNA được tổng hợp từ một mạch của gene nên có 3 000 : 2 = 1 500 nucleotide.
-? Từ một DNA mẹ tái bản 4 lần, số mạch đơn mới hoàn toàn trong tất cả DNA con là
-= 30
-- 32
-- 16
-- 14
-> 2⁴ = 16 DNA có 32 mạch, trừ 2 mạch của DNA mẹ ban đầu còn 30.
+? Phát biểu nào đúng về hai DNA con được tạo ra sau một lần tái bản?
+= Giống nhau và giống DNA mẹ
+- Một DNA gồm hai mạch cũ, một DNA gồm hai mạch mới
+- Mỗi DNA con chỉ có một mạch
+- Mỗi DNA con dài bằng nửa DNA mẹ
+> Mỗi DNA con gồm một mạch cũ và một mạch mới, trình tự giống DNA mẹ.
 ? Đoạn mRNA có trình tự 5’ – AUGCCA – 3’ được phiên mã từ mạch khuôn
 = 3’ – TACGGT – 5’
 - 3’ – ATGCCA – 5’
 - 3’ – UACGGU – 5’
 - 3’ – TACCCA – 5’
 > Mạch khuôn là DNA, bổ sung với mRNA: A–T, U–A, G–C, C–G.
-? Một gene có A = T = 600, G = C = 900. Khi gene tái bản 2 lần, số nucleotide loại A môi trường cung cấp là
-= 1 800
+? Một gene có A = T = 600, G = C = 900. Khi gene tái bản một lần, số nucleotide loại A môi trường cung cấp là
+= 600
 - 1 200
-- 2 400
-- 600
-> A môi trường = 600 · (2² − 1) = 1 800.
+- 900
+- 300
+> Hai mạch mới có tổng số nucleotide mỗi loại bằng gene ban đầu.
 ? Tế bào gan và tế bào cơ của cùng một người có DNA giống nhau nhưng chức năng khác nhau vì
 = các gene khác nhau được phiên mã ở mỗi loại tế bào
 - tế bào gan có số lượng DNA nhiều gấp đôi tế bào cơ
@@ -227,71 +228,71 @@ Xét nghiệm PCR phát hiện virus bằng cách nhân một đoạn DNA lên r
 - hai mạch đỏ
 - hai mạch xanh
 - mỗi mạch đều nửa đỏ nửa xanh
-> Theo nguyên tắc bán bảo toàn.
-? Tiếp tục thí nghiệm trên, sau 2 lần tái bản, tỉ lệ DNA con có hai mạch đều xanh là
-= 1/2
-- 1/4
-- 3/4
-- 0
-> Có 4 DNA con, 2 DNA còn chứa một mạch đỏ, 2 DNA hoàn toàn xanh.
-?ds Một gene dài 306 nm, có A = 20%, tái bản 3 lần liên tiếp. Mỗi cặp nucleotide dài 0,34 nm.
-+ Gene có 1 800 nucleotide. > 306 : 0,34 = 900 (cặp).
-- Số gene con tạo ra là 6. > 2³ = 8.
-+ Gene có 360 nucleotide loại A. > 1 800 · 20% = 360.
-+ Tổng số nucleotide môi trường cung cấp là 12 600. > 1 800 · (8 − 1) = 12 600.
+> Mỗi DNA con giữ lại một mạch của DNA mẹ.
+? Kết quả thí nghiệm trên chứng tỏ
+= mỗi DNA con giữ lại một mạch của DNA mẹ
+- DNA mẹ bị phân hủy hoàn toàn sau tái bản
+- chỉ một mạch của DNA mẹ làm khuôn
+- hai mạch mới liên kết với nhau thành một DNA con
+> Mạch đỏ là mạch cũ, mạch xanh là mạch mới tổng hợp.
+?ds Một gene dài 306 nm, có A = 20%, tái bản một lần. Mỗi cặp nucleotide dài 0,34 nm.
++ Gene có 1 800 nucleotide. > 306 : 0,34 = 900 cặp.
++ Số nucleotide loại G của gene là 540. > G = 30% · 1 800.
+- Môi trường cung cấp 3 600 nucleotide tự do. > Cung cấp 1 800 nucleotide, bằng số nucleotide của hai mạch mới.
++ Mỗi gene con cũng dài 306 nm. > Gene con giống gene mẹ.
 ?ds Một mRNA dài 1 200 nucleotide có A = 20%, U = 30%, G = 35%.
 + C chiếm 15%. > 100% − 20% − 30% − 35% = 15%.
 + mRNA có 180 nucleotide loại C. > 1 200 · 15% = 180.
 - Gene tương ứng có 1 200 nucleotide. > Gene có hai mạch nên có 2 400 nucleotide.
 - Tỉ lệ A của gene là 50%. > (20% + 30%) : 2 = 25%.
-?so Từ 3 DNA ban đầu, mỗi DNA tái bản 4 lần. Tính tổng số DNA con. | 48 | phân tử
-> 3 · 2⁴ = 48.
+?so Có 3 phân tử DNA, mỗi phân tử tái bản một lần. Tính tổng số DNA con tạo thành. | 6 | phân tử
+> 3 · 2 = 6.
 ?so Một DNA tái bản một số lần tạo ra 64 DNA con. Tính số lần tái bản. | 6 | lần
 > 2⁶ = 64 nên số lần tái bản là 6.
 ?so Gene có 1 500 cặp nucleotide phiên mã 4 lần. Môi trường cung cấp bao nhiêu nucleotide? | 6000 | nucleotide
 > Mỗi lần cần 1 500 nucleotide; 4 lần cần 1 500 · 4 = 6000.
-?so Gene có G = 450, tái bản 3 lần. Môi trường cung cấp bao nhiêu nucleotide loại G? | 3150 | nucleotide
-> 450 · (2³ − 1) = 450 · 7 = 3150.
+?so Gene có 450 nucleotide loại G, tái bản một lần. Môi trường cung cấp bao nhiêu nucleotide loại G? | 450 | nucleotide
+> Hai mạch mới có tổng số G bằng số G của gene là 450.
 ?tl Vì sao DNA con giống hệt DNA mẹ?
-> Do hai nguyên tắc: nguyên tắc bổ sung (A chỉ liên kết với T, G chỉ liên kết với C) nên mạch mới có trình tự được quy định chính xác bởi mạch khuôn; nguyên tắc bán bảo toàn nên mỗi DNA con giữ lại một mạch của DNA mẹ làm khuôn. Ngoài ra enzyme còn kiểm tra và sửa các chỗ bắt cặp sai.
-?tl Gene X có 2 400 nucleotide, A = 2G. Gene tái bản 2 lần. Tính số nucleotide mỗi loại của gene và số nucleotide mỗi loại môi trường cung cấp.
-> A + G = 1 200, A = 2G nên G = C = 400, A = T = 800.<br>Môi trường cung cấp: A = T = 800 · (2² − 1) = 2 400; G = C = 400 · 3 = 1 200.
+> Nhờ nguyên tắc bổ sung (A chỉ liên kết với T, G chỉ liên kết với C) nên mạch mới có trình tự được quy định chính xác bởi mạch khuôn. Mỗi DNA con giữ lại một mạch của DNA mẹ, mạch còn lại được tổng hợp đúng theo mạch khuôn đó.
+?tl Gene X có 2 400 nucleotide, A = 2G. Tính số nucleotide mỗi loại của gene và số nucleotide mỗi loại môi trường cung cấp khi gene tái bản một lần.
+> A + G = 1 200 và A = 2G nên G = C = 400, A = T = 800.<br>Tái bản một lần cần cung cấp A = T = 800, G = C = 400.
 # nc | Bài tập vận dụng | Nâng cao | 30
-? Vi khuẩn có DNA đánh dấu `N15` ở cả hai mạch được nuôi trong môi trường chỉ có `N14`. Sau 4 lần tái bản, tỉ lệ DNA con còn chứa `N15` là
-= 1/8
-- 1/16
-- 1/4
-- 1/2
-> 2⁴ = 16 DNA con, trong đó 2 DNA chứa mạch cũ: 2/16 = 1/8.
-? Mạch khuôn của gene có A = 200, T = 300, G = 400, C = 100. Gene phiên mã 3 lần, số U môi trường cung cấp là
-= 600
-- 900
-- 200
+? Một đoạn mRNA có trình tự 5’ – AUGGCU – 3’. Mạch không làm khuôn của gene có trình tự
+= 5’ – ATGGCT – 3’
+- 5’ – TACCGA – 3’
+- 5’ – AUGGCU – 3’
+- 5’ – TCGGTA – 3’
+> Mạch không làm khuôn và mRNA cùng bổ sung với mạch khuôn nên giống nhau, chỉ khác T thay cho U.
+? Mạch khuôn của gene có A = 200, T = 300, G = 400, C = 100. Gene phiên mã một lần, số nucleotide loại U môi trường cung cấp là
+= 200
 - 300
-> Mỗi lần cần U = A khuôn = 200; 3 lần cần 600.
-? Gene tái bản cần môi trường cung cấp tổng 21 000 nucleotide, tạo ra 8 gene con từ 1 gene. Số nucleotide của gene là
+- 400
+- 100
+> U của RNA bổ sung với A trên mạch khuôn.
+? Một gene có 1 500 cặp nucleotide tái bản một lần. Tổng số nucleotide tự do môi trường cung cấp là
 = 3 000
-- 2 625
-- 2 400
+- 1 500
 - 6 000
-> N · (8 − 1) = 21 000 nên N = 3 000.
-? Một phân tử mRNA có tỉ lệ A : U : G : C = 1 : 2 : 3 : 4. Phần trăm nucleotide loại G trong gene tương ứng là
-= 35%
-- 30%
-- 15%
-- 70%
-> G(mRNA) + C(mRNA) = 70% của mRNA; %G của gene = 70% : 2 = 35%.
-?ds Một học sinh dùng mô hình giấy để biểu diễn tái bản DNA: mạch cũ màu vàng, nucleotide mới màu trắng, tái bản 2 lần từ 1 DNA.
-+ Sau lần 1 có 2 DNA, mỗi DNA một mạch vàng, một mạch trắng. > Nguyên tắc bán bảo toàn.
-+ Sau lần 2 có 2 mạch vàng trong tổng số 8 mạch. > 4 DNA có 8 mạch, chỉ 2 mạch của DNA mẹ.
-- Sau lần 2, cả 4 DNA đều có mạch vàng. > Chỉ 2 DNA có mạch vàng.
-- Nếu tái bản nhiều lần, hai mạch vàng sẽ biến mất. > Hai mạch ban đầu luôn được giữ lại trong 2 DNA con.
-?so Gene có 2 000 nucleotide, tái bản 2 lần; mỗi gene con phiên mã 3 lần. Tính tổng số phân tử RNA tạo ra. | 12 | phân tử
-> 2² = 4 gene con, mỗi gene tạo 3 RNA: 4 · 3 = 12.
+- 750
+> Cần đủ để tạo hai mạch mới: 1 500 · 2.
+? Ở giai đoạn mở đầu của phiên mã, enzyme RNA polymerase
+= bám vào vùng điều hòa của gene và làm hai mạch DNA tách nhau
+- nối hai phân tử DNA con lại với nhau
+- mang amino acid tới ribosome
+- cắt RNA thành từng nucleotide
+> Sau đó enzyme di chuyển dọc mạch khuôn để tổng hợp RNA, tới tín hiệu kết thúc thì dừng.
+?ds Một học sinh dùng mô hình giấy biểu diễn một lần tái bản DNA: mạch cũ màu vàng, nucleotide mới màu trắng.
++ Mỗi DNA con có một mạch vàng và một mạch trắng. > Mỗi mạch cũ làm khuôn cho một mạch mới.
+- Có một DNA con gồm hai mạch vàng. > Hai mạch cũ đã tách nhau ra.
++ Hai DNA con có trình tự nucleotide giống nhau. > Do nguyên tắc bổ sung.
+- Trên mô hình, nucleotide A màu vàng được ghép với G màu trắng. > A ghép với T.
+?so Gene có 2 000 nucleotide phiên mã một lần. Phân tử RNA tạo ra có bao nhiêu nucleotide? | 1000 | nucleotide
+> Chỉ một mạch làm khuôn: 2 000 : 2 = 1 000.
 ?tl Nếu trong tái bản DNA, một nucleotide bị lắp sai (ví dụ G bắt cặp với T) và không được sửa, hậu quả có thể là gì ở lần tái bản tiếp theo?
 > Ở lần tái bản sau, mạch chứa nucleotide lắp sai làm khuôn và tạo ra một DNA con có cặp nucleotide khác ban đầu. Ví dụ vị trí vốn là G–C, nếu lắp thành G–T thì lần sau từ mạch T tạo cặp T–A. Cặp G–C đã thay bằng A–T, đó là đột biến gene, có thể làm thay đổi protein và tính trạng.
 ?tl Một gene có mạch khuôn A = 300, T = 200, G = 150, C = 350. a) Tính số nucleotide mỗi loại của mRNA. b) Tính số nucleotide mỗi loại của gene.
 > a) mRNA: U = A khuôn = 300; A = T khuôn = 200; C = G khuôn = 150; G = C khuôn = 350.<br>b) Gene: A = T = 300 + 200 = 500; G = C = 150 + 350 = 500.
-?tl Xét nghiệm PCR cần nhiệt độ khoảng 95 °C ở bước đầu mỗi chu kì. Giải thích vai trò của bước này và vì sao phải dùng DNA polymerase của vi khuẩn sống ở suối nước nóng.
-> Ở 95 °C các liên kết hydrogen giữa hai mạch bị phá vỡ, hai mạch DNA tách ra để làm khuôn. Enzyme thông thường là protein, bị biến tính ở nhiệt độ này. DNA polymerase của vi khuẩn suối nước nóng (enzyme Taq) chịu được nhiệt nên vẫn hoạt động qua nhiều chu kì.
+?tl Trình bày ba giai đoạn của quá trình phiên mã và nêu vai trò của enzyme RNA polymerase.
+> Mở đầu: RNA polymerase bám vào vùng điều hòa của gene, hai mạch DNA tách nhau.<br>Kéo dài: enzyme trượt dọc mạch khuôn theo chiều 3’ – 5’, các nucleotide tự do liên kết bổ sung (A–U, T–A, G–C, C–G) tạo thành mạch RNA.<br>Kết thúc: gặp tín hiệu kết thúc, RNA được giải phóng, hai mạch DNA đóng lại.
 """)

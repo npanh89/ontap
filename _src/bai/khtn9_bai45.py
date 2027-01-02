@@ -258,12 +258,12 @@ Viết sơ đồ lai phân tích ruồi đực F<sub>1</sub> trong thí nghiệm
 ?tl Với các gene như trên, cho cây cao, bầu dục thuần chủng lai với cây thấp, tròn thuần chủng. Xác định tỉ lệ kiểu hình F<sub>2</sub>.
 > P: $\dfrac{Ab}{Ab} \times \dfrac{aB}{aB}$; F<sub>1</sub>: $\dfrac{Ab}{aB}$ (cao, tròn).<br>F<sub>2</sub>: 1 $\dfrac{Ab}{Ab}$ : 2 $\dfrac{Ab}{aB}$ : 1 $\dfrac{aB}{aB}$; kiểu hình 1 cao, bầu dục : 2 cao, tròn : 1 thấp, tròn.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Phép lai nào cho đời con có tỉ lệ kiểu hình 1 : 1 : 1 : 1 dù các gene liên kết hoàn toàn?
-= $\dfrac{Ab}{ab} \times \dfrac{aB}{ab}$
-- $\dfrac{AB}{ab} \times \dfrac{ab}{ab}$
-- $\dfrac{Ab}{aB} \times \dfrac{ab}{ab}$
-- $\dfrac{AB}{ab} \times \dfrac{AB}{ab}$
-> Con: Ab/aB (trội, trội), Ab/ab (trội, lặn), aB/ab (lặn, trội), ab/ab (lặn, lặn), mỗi loại 1/4.
+? Lai phân tích ruồi đực F1 thân xám, cánh dài được 415 con xám, dài và 405 con đen, cụt. Không có ruồi xám, cụt và đen, dài vì
+= hai gene cùng nằm trên một NST nên di truyền cùng nhau
+- ruồi xám, cụt chết trước khi nở
+- hai gene nằm trên hai cặp NST khác nhau
+- ruồi cái đem lai cho bốn loại giao tử
+> Ruồi đực F1 chỉ cho hai loại giao tử BV và bv.
 ? Phép lai $\dfrac{AB}{ab} \times \dfrac{Ab}{aB}$, liên kết hoàn toàn, trội hoàn toàn cho tỉ lệ kiểu hình
 = 1 : 2 : 1
 - 3 : 1
@@ -282,17 +282,17 @@ Viết sơ đồ lai phân tích ruồi đực F<sub>1</sub> trong thí nghiệm
 - 1 : 1 : 1 : 1 : 1 : 1 : 1 : 1
 - 3 : 1
 > Cơ thể cho 2 · 2 = 4 loại giao tử bằng nhau.
-?ds Ở ruồi giấm, lai phân tích ruồi <b>cái</b> F<sub>1</sub> $\dfrac{BV}{bv}$ được 965 xám, dài; 944 đen, cụt; 206 xám, cụt; 185 đen, dài.
-+ Đời con có 4 kiểu hình nên ruồi cái F<sub>1</sub> cho 4 loại giao tử. > Mỗi kiểu hình ứng với một loại giao tử.
-- Tỉ lệ này phù hợp với phân li độc lập. > Phân li độc lập phải là 1 : 1 : 1 : 1.
-+ Hai loại kiểu hình ít hơn được tạo ra do trao đổi chéo ở ruồi cái. > Trao đổi chéo tạo giao tử Bv và bV.
-+ Hai loại ít hơn chiếm khoảng 17% tổng số. > (206 + 185) : 2 300 = 17%.
-?so Cho $\dfrac{AB}{ab}Dd$ tự thụ phấn, liên kết hoàn toàn, trội hoàn toàn. Tỉ lệ (theo %) cây trội về cả ba tính trạng là bao nhiêu? | 56.25 | %
-> 3/4 (trội A, B) · 3/4 (trội D) = 9/16 = 56,25%.
+?ds Ngô có 2n = 20, người ta đã xác định được hàng nghìn gene.
++ Mỗi NST của ngô mang rất nhiều gene. > Số gene lớn hơn nhiều số NST.
++ Ngô có 10 nhóm gene liên kết. > Bằng số NST trong bộ đơn bội.
+- Mọi cặp gene của ngô đều phân li độc lập với nhau. > Các gene trên cùng một NST di truyền cùng nhau.
++ Nhà chọn giống có thể chọn những nhóm tính trạng tốt đi cùng nhau. > Nhờ các gene liên kết.
+?so Cơ thể $\dfrac{AB}{ab}$ giảm phân, hai gene liên kết hoàn toàn. Giao tử AB chiếm bao nhiêu phần trăm? | 50 | %
+> Chỉ có hai loại giao tử AB và ab với tỉ lệ bằng nhau nên mỗi loại chiếm 50%.
 ?tl Một học sinh lai hai cây đậu thân cao, hoa đỏ với nhau, được 302 cây cao, hoa đỏ và 99 cây thấp, hoa trắng. Biện luận và xác định kiểu gene của bố mẹ.
 > Cao : thấp ≈ 3 : 1 nên cao (A) trội, bố mẹ Aa × Aa. Đỏ : trắng ≈ 3 : 1 nên đỏ (B) trội, bố mẹ Bb × Bb.<br>Nếu phân li độc lập, tỉ lệ phải là 9 : 3 : 3 : 1, nhưng đề cho 3 : 1, cao luôn đi cùng đỏ, thấp đi cùng trắng. Vậy hai gene liên kết, A cùng phía B.<br>Bố mẹ đều là $\dfrac{AB}{ab}$.
 ?tl Vì sao Mendel không phát hiện hiện tượng di truyền liên kết khi nghiên cứu đậu hà lan?
 > Các cặp tính trạng ông theo dõi khi lai hai tính do các gene nằm trên các cặp NST khác nhau, hoặc nằm rất xa nhau trên cùng NST nên kết quả giống phân li độc lập. Ngoài ra thời đó chưa biết đến NST và vị trí của gene.
-?tl Ở một loài cây, gene kháng sâu bệnh R liên kết chặt với gene làm quả chua s; quả ngọt là S. Nêu khó khăn của nhà chọn giống và hướng khắc phục.
-> Khi chọn cây kháng bệnh thì thường kèm quả chua vì hai gene đi cùng nhau. Khắc phục: lai và theo dõi số lượng cây rất lớn để tìm cá thể có trao đổi chéo mang NST R cùng với S, hoặc dùng chỉ thị DNA để chọn sớm, hoặc dùng công nghệ gene chuyển gene kháng bệnh vào giống quả ngọt.
+?tl Ở một giống cây, gene kháng bệnh nằm rất gần gene quy định thân màu tím trên cùng một NST. Nhà chọn giống có thể dùng màu thân để chọn cây kháng bệnh từ khi cây còn non như thế nào? Giải thích.
+> Hai gene nằm trên cùng một NST nên thường được di truyền cùng nhau. Cây non có thân màu tím rất có thể mang cả gene kháng bệnh, vì vậy chọn cây thân tím sẽ chọn được cây kháng bệnh mà không cần chờ cây mắc bệnh. Cách này tiết kiệm thời gian, công sức, nhưng vẫn cần kiểm tra lại khả năng kháng bệnh.
 """)

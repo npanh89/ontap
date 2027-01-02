@@ -258,24 +258,24 @@ Một nhà vườn có cây cam rất ngon. Nên nhân giống bằng hạt hay 
 ?tl Một tế bào sinh dục sơ khai của ruồi giấm đực (2n = 8) nguyên phân 4 lần, tất cả tế bào con đều trở thành tế bào sinh tinh và giảm phân. a) Tính số tinh trùng. b) Tính tổng số NST trong số tinh trùng đó.
 > a) Số tế bào con: 2⁴ = 16; số tinh trùng: 16 · 4 = 64.<br>b) Mỗi tinh trùng có 4 NST; tổng 64 · 4 = 256 NST.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Một cơ thể có 2n = 6, mỗi cặp NST đều khác nhau về nguồn gốc, giảm phân không trao đổi chéo. Khi thụ tinh giữa hai cơ thể như vậy, số kiểu tổ hợp giao tử tối đa là
-= 64
-- 8
-- 16
-- 36
-> Mỗi bên có 2³ = 8 loại giao tử; 8 · 8 = 64.
+? Trong kĩ thuật thụ tinh trong ống nghiệm, trứng và tinh trùng kết hợp ở ngoài cơ thể tạo thành
+= hợp tử có bộ NST 2n
+- giao tử có bộ NST n
+- hợp tử có bộ NST n
+- tế bào có bộ NST 4n
+> Hợp tử phát triển thành phôi rồi được chuyển vào tử cung người mẹ.
 ? Từ 1 tế bào sinh dục sơ khai cái nguyên phân 6 lần, tất cả trở thành tế bào sinh trứng, hiệu suất thụ tinh của trứng 25%. Số hợp tử là
 = 16
 - 64
 - 24
 - 4
 > 2⁶ = 64 trứng; 64 · 25% = 16.
-? Hợp tử của loài nguyên phân 3 lần cần môi trường cung cấp 322 NST đơn. Loài đó là
-= người (2n = 46)
-- tinh tinh (2n = 48)
-- ngô (2n = 20)
-- gà (2n = 78)
-> 2n · (8 − 1) = 322 nên 2n = 46.
+? Nuôi cấy mô cho phép tạo ra rất nhiều cây con giống cây mẹ trong thời gian ngắn vì các tế bào
+= nguyên phân nhiều lần, giữ nguyên bộ NST
+- giảm phân nhiều lần, tạo nhiều giao tử
+- thụ tinh với nhau tạo nhiều hợp tử
+- đột biến liên tục tạo nhiều kiểu gene
+> Nguyên phân là cơ sở của sinh sản vô tính.
 ? Hóa chất trị ung thư thường gây rụng tóc vì
 = thuốc ức chế phân bào nên ảnh hưởng cả tế bào chân tóc đang phân chia nhanh
 - thuốc làm tóc bị hòa tan trực tiếp khi tiếp xúc với máu của người bệnh

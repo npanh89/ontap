@@ -13,11 +13,10 @@ Quan sát công thức cấu tạo của methane và propane.{{ct('..H.........H
 : c) Công thức chung của alkane là [[CₙH₂ₙ₊₂|CₙH₂ₙ|CₙH₂ₙ₋₂]] (n là số nguyên dương).
 : d) Methane có 1 nguyên tử C nên có [[4|2|6]] nguyên tử H.
 @ Hoạt động 2. Tên gọi
-% Methane | Ethane | Propane | Butane | Pentane
+% Methane | Ethane | Propane | Butane
 * `CH4` :: Methane
 * `C4H10` :: Butane
 * `C2H6` :: Ethane
-* `C5H12` :: Pentane
 * `C3H8` :: Propane
 ! bốn alkane đầu (từ methane đến butane) là chất khí ở điều kiện thường, không màu, hầu như không tan trong nước, nhẹ hơn nước ở thể lỏng.
 @ Hoạt động 3. Phản ứng cháy
@@ -151,8 +150,8 @@ Gas đun bếp chứa chủ yếu propane và butane. Vì sao gas rò rỉ thư�
 - Khí rò rỉ bay lên trần nhà. > Nặng hơn không khí, lắng xuống.
 + Nên đặt bình ở nơi thoáng khí. > Giảm nguy cơ cháy nổ.
 - Khi ngửi thấy mùi gas nên bật quạt điện ngay. > Tia lửa điện gây nổ.
-?tl Alkane là gì? Viết công thức phân tử, tên của năm alkane đầu tiên.
-> Alkane là hydrocarbon mạch hở, phân tử chỉ có liên kết đơn. `CH4` methane, `C2H6` ethane, `C3H8` propane, `C4H10` butane, `C5H12` pentane.
+?tl Alkane là gì? Viết công thức phân tử, tên của bốn alkane đầu tiên.
+> Alkane là hydrocarbon mạch hở, phân tử chỉ có liên kết đơn. `CH4` methane, `C2H6` ethane, `C3H8` propane, `C4H10` butane.
 ?tl Mô tả thí nghiệm đốt butane và cách nhận biết sản phẩm.
 > Dẫn khí butane từ bật lửa vào đầu ống dẫn, châm lửa. Úp ống nghiệm khô lên ngọn lửa: thành ống mờ do hơi nước. Xoay ống lại, rót nước vôi trong, lắc nhẹ: vẩn đục do CO₂. `2C4H10 + 13O2 ->[t°] 8CO2 + 10H2O`.
 # lt | Luyện tập tổng hợp | Trung bình | 40
@@ -186,12 +185,12 @@ Gas đun bếp chứa chủ yếu propane và butane. Vì sao gas rò rỉ thư�
 - `C3H8`
 - `C4H10`
 > 24 : 30.
-? Đốt alkane X thu được 0,3 mol `CO2` và 0,4 mol `H2O`. Số mol X là
-= 0,1
-- 0,3
-- 0,7
-- 0,05
-> n(alkane) = n(H₂O) − n(CO₂).
+? Đốt cháy hoàn toàn 0,1 mol propane thu được số mol nước là
+= 0,4 mol
+- 0,3 mol
+- 0,8 mol
+- 0,1 mol
+> `C3H8 + 5O2 ->[t°] 3CO2 + 4H2O`.
 ? Trong các khí methane, ethane, propane, butane, số khí nặng hơn không khí (M = 29) là
 = 3
 - 1
@@ -246,10 +245,10 @@ Gas đun bếp chứa chủ yếu propane và butane. Vì sao gas rò rỉ thư�
 > 4 : 16 = 25%.
 ?so Để tỏa 4 450 kJ cần đốt bao nhiêu gam methane, biết 1 mol tỏa 890 kJ? | 80 | g
 > 5 mol · 16 = 80.
-?tl Đốt hoàn toàn 2,2 g alkane X thu được 6,6 g `CO2`. Xác định công thức phân tử của X.
-> n(CO₂) = 0,15 mol. m(C) = 1,8 g nên m(H) = 0,4 g, n(H) = 0,4. C : H = 0,15 : 0,4 = 3 : 8. X là `C3H8`.
-?tl Viết các công thức cấu tạo của `C5H12`.
-> `CH3-CH2-CH2-CH2-CH3`; `CH3-CH(CH3)-CH2-CH3`; `CH3-C(CH3)2-CH3`.
+?tl Đốt cháy hoàn toàn 4,4 g propane. a) Viết phương trình hóa học. b) Tính thể tích khí oxygen (đkc) cần dùng. c) Tính khối lượng CO₂ và nước tạo thành.
+> a) `C3H8 + 5O2 ->[t°] 3CO2 + 4H2O`.<br>b) n(propane) = 0,1 mol; n(O₂) = 0,5 mol; V = 12,395 L.<br>c) m(CO₂) = 0,3 · 44 = 13,2 g; m(nước) = 0,4 · 18 = 7,2 g.
+?tl Viết công thức phân tử, công thức cấu tạo thu gọn của methane, ethane, propane và butane mạch không phân nhánh. Nhận xét sự khác nhau về thành phần phân tử giữa hai alkane liên tiếp.
+> Methane `CH4`; ethane `C2H6`, `CH3-CH3`; propane `C3H8`, `CH3-CH2-CH3`; butane `C4H10`, `CH3-CH2-CH2-CH3`.<br>Hai alkane liên tiếp hơn kém nhau một nhóm `CH2` (1 nguyên tử C và 2 nguyên tử H).
 # nc | Bài tập vận dụng | Nâng cao | 35
 ? Đun 2 kg nước từ 20 °C đến 100 °C cần 672 kJ. Nếu hiệu suất bếp 50% thì cần đốt khối lượng methane (1 mol tỏa 890 kJ) khoảng
 = 24,2 g
@@ -257,12 +256,12 @@ Gas đun bếp chứa chủ yếu propane và butane. Vì sao gas rò rỉ thư�
 - 48,3 g
 - 6,0 g
 > 1 344 : 890 = 1,51 mol; · 16.
-? Đốt hỗn hợp hai alkane kế tiếp nhau, số nguyên tử C trung bình là 2,5. Hai alkane là
-= `C2H6` và `C3H8`
-- `CH4` và `C2H6`
-- `C3H8` và `C4H10`
-- `C4H10` và `C5H12`
-> 2,5 nằm giữa 2 và 3.
+? Đốt cháy hoàn toàn 1 mol mỗi chất, chất tạo ra nhiều CO₂ nhất là
+= butane
+- propane
+- ethane
+- methane
+> Phân tử butane có nhiều nguyên tử C nhất (4 nguyên tử).
 ? Nguyên nhân nổ khí trong mỏ than thường do
 = methane trộn với không khí gặp tia lửa
 - carbon dioxide tích tụ trong hầm lò
@@ -282,8 +281,8 @@ Gas đun bếp chứa chủ yếu propane và butane. Vì sao gas rò rỉ thư�
 - Nếu hiệu suất bếp tăng lên 60% thì bình dùng được ít ngày hơn. > Dùng được lâu hơn (36 ngày).
 ?so Đốt hỗn hợp 0,1 mol `CH4` và 0,2 mol `C4H10`. Khối lượng `CO2` thu được là bao nhiêu gam? | 39.6 | g
 > n(CO₂) = 0,1 + 0,8 = 0,9; 0,9 · 44 = 39,6.
-?tl Đốt 7,437 L (đkc) hỗn hợp `CH4` và `C2H6` thu được 17,6 g `CO2`. Tính phần trăm thể tích mỗi khí.
-> n hỗn hợp = 0,3 mol; n(CO₂) = 0,4 mol. x + y = 0,3; x + 2y = 0,4 nên y = 0,1; x = 0,2. `CH4` chiếm 66,7%, `C2H6` chiếm 33,3%.
+?tl Đốt cháy 1 mol methane tỏa khoảng 890 kJ, 1 mol butane tỏa khoảng 2 880 kJ. Để tỏa 1 000 kJ, mỗi chất thải ra bao nhiêu gam CO₂? Nhiên liệu nào thải ít CO₂ hơn?
+> 1 mol methane tạo 44 g CO₂: 44 · 1 000 : 890 ≈ 49,4 g.<br>1 mol butane tạo 4 · 44 = 176 g CO₂: 176 · 1 000 : 2 880 ≈ 61,1 g.<br>Với cùng nhiệt lượng, methane thải ít CO₂ hơn.
 ?tl Gia đình em muốn lắp hầm biogas từ chất thải chăn nuôi. Nêu lợi ích, rủi ro và cách sử dụng an toàn.
 > Lợi ích: có khí đốt (chủ yếu methane), giảm mùi, giảm phát thải khí nhà kính, bã làm phân bón. Rủi ro: rò rỉ gây cháy nổ, ngạt khí độc (H₂S) khi xuống hầm. An toàn: kiểm tra đường ống, đặt bếp nơi thoáng, lọc H₂S, không hút thuốc gần hầm, không tự ý xuống hầm khi chưa thông khí.
 """)

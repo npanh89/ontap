@@ -7,10 +7,10 @@ B = bai(20, "Tách kim loại và việc sử dụng hợp kim", "🏭", """
 """, r"""
 @@ I. Hình thành kiến thức
 @ Hoạt động 1. Chọn phương pháp tách kim loại
-% Điện phân nóng chảy | Nhiệt luyện | Tách thủ công, hóa học từ dạng đơn chất
+% Điện phân nóng chảy | Nhiệt luyện | Thủy luyện
 * Kim loại hoạt động mạnh: Na, Ca, Mg, Al :: Điện phân nóng chảy
 * Kim loại hoạt động trung bình: Zn, Fe, Pb :: Nhiệt luyện
-* Vàng có sẵn trong cát sông :: Tách thủ công, hóa học từ dạng đơn chất
+* Kim loại hoạt động yếu: Ag, Au (hòa tan quặng bằng dung dịch thích hợp rồi dùng kim loại mạnh hơn như Zn đẩy ra) :: Thủy luyện
 ! nguyên tắc: kim loại càng hoạt động mạnh càng khó tách khỏi hợp chất.
 @ Hoạt động 2. Tách nhôm, sắt, kẽm
 : a) Nhôm: điện phân nóng chảy `Al2O3` (từ quặng [[bauxite|hematite|sphalerite]]) với cryolite: `2Al2O3 ->[đpnc] 4Al + 3O2`.
@@ -254,12 +254,12 @@ Tái chế lon nhôm chỉ tốn khoảng 5% năng lượng so với sản xuấ
 - CuO, `Al2O3`, Fe
 - Cu, Al, `Fe2O3`
 > CO không khử được Al₂O₃.
-? Khử hoàn toàn 24 g hỗn hợp CuO và `Fe2O3` bằng CO thu được 17,6 g kim loại. Khối lượng CO đã dùng là
-= 11,2 g
+? Khử hoàn toàn 16 g CuO bằng khí CO dư. Khối lượng đồng thu được là
+= 12,8 g
+- 16 g
 - 6,4 g
-- 22,4 g
-- 5,6 g
-> O mất 6,4 g = 0,4 mol bằng số mol CO; 0,4 · 28.
+- 3,2 g
+> n(CuO) = 16 : 80 = 0,2 mol; m(Cu) = 0,2 · 64.
 ? Để sản xuất 1 tấn nhôm cần khoảng 14 000 kWh điện. Nếu giá điện 2 000 đồng/kWh thì tiền điện là
 = 28 triệu đồng
 - 2,8 triệu đồng
@@ -277,8 +277,8 @@ Tái chế lon nhôm chỉ tốn khoảng 5% năng lượng so với sản xuấ
 + Khối lượng sắt thu được là 425,6 tấn. > 640 · 0,7 · 0,95.
 + Khối lượng gang là 448 tấn. > 425,6 : 0,95.
 - Lò không thải khí `CO2`. > Thải rất nhiều CO₂.
-?so Hỗn hợp 20 g gồm `Fe2O3` và CuO có tỉ lệ khối lượng 4 : 1, khử hoàn toàn bằng `H2`. Tính khối lượng kim loại thu được. (Cu = 64) | 14.4 | g
-> Fe₂O₃ 16 g cho 11,2 g Fe; CuO 4 g cho 3,2 g Cu; tổng 14,4.
+?so Khử hoàn toàn 8 g `Fe2O3` bằng khí H₂ ở nhiệt độ cao. Tính khối lượng sắt thu được. | 5.6 | g
+> n = 8 : 160 = 0,05 mol; m(Fe) = 0,1 · 56 = 5,6.
 ?tl Nhà máy muốn giảm phát thải `CO2` khi luyện sắt bằng cách dùng khí `H2` thay CO. Viết phương trình, nêu ưu điểm và khó khăn.
 > `Fe2O3 + 3H2 ->[t°] 2Fe + 3H2O`. Ưu điểm: sản phẩm là nước, không thải CO₂. Khó khăn: cần lượng lớn hydrogen sản xuất bằng điện tái tạo (hydrogen xanh) giá còn cao, lưu trữ khó, dễ cháy nổ, phải thay đổi công nghệ lò.
 ?tl Có 100 g hợp kim Cu – Zn (đồng thau). Nêu cách xác định phần trăm khối lượng kẽm bằng dung dịch HCl và tính nếu thu được 12,395 L `H2` (đkc).

@@ -216,13 +216,13 @@ Không có đèn và khe chữ F, em đo gần đúng tiêu cự của thấu k�
 - ảnh vẫn bằng vật, công thức vẫn đúng
 - ảnh là ảnh ảo
 - thấu kính là phân kì
-> Khi đó phải dùng 1/f = 1/d + 1/d'.
-? Đo được d = 15 cm, d' = 30 cm khi ảnh rõ nét. Tiêu cự là
-= 10 cm
-- 11,25 cm
-- 22,5 cm
-- 45 cm
-> 15 · 30 : 45 = 10.
+> Công thức này chỉ đúng khi d = d' = 2f. Cần dịch vật và màn ra xa thấu kính những khoảng bằng nhau.
+? Hai bạn dùng thấu kính f = 10 cm. Khi thu được ảnh rõ nét, cao bằng vật thì vật và màn cách nhau khoảng
+= 40 cm
+- 20 cm
+- 10 cm
+- 80 cm
+> d + d' = 4f = 40 cm.
 ? Khi dùng đèn có kính lọc màu đỏ rồi kính lọc màu lam, tiêu cự đo được hơi khác nhau do
 = chiết suất của thủy tinh khác nhau với mỗi màu
 - kính lọc làm thay đổi hình dạng thấu kính
@@ -250,39 +250,39 @@ Không có đèn và khe chữ F, em đo gần đúng tiêu cự của thấu k�
 ?tl So sánh ưu, nhược điểm của hai cách đo: ảnh bằng vật và hứng ảnh vật ở rất xa.
 > Ảnh bằng vật: chính xác hơn, làm được trong phòng, nhưng cần giá quang học, mất thời gian chỉnh. Hứng ảnh vật ở xa: nhanh, dụng cụ đơn giản, nhưng chỉ gần đúng, cần vật ở xa đủ sáng.
 # nc | Bài tập vận dụng | Nâng cao | 30
-? Giữ vật và màn cách nhau L = 100 cm, thấu kính có hai vị trí cho ảnh rõ, cách nhau ℓ = 20 cm. Tiêu cự $f = \dfrac{L^2 - \ell^2}{4L}$ bằng
-= 24 cm
-- 25 cm
-- 20 cm
-- 96 cm
-> (10 000 − 400) : 400 = 24.
-? Nếu hai vị trí ở phương pháp trên trùng nhau thì
-= L = 4f
-- L = 2f
-- L = f
-- L nhỏ hơn 4f
-> ℓ = 0 nên f = L : 4.
-? Vẽ đồ thị của 1/d' theo 1/d cho các cặp giá trị đo được, ta được đường thẳng cắt trục tung tại
-= 1/f
-- f
-- 2f
-- 4f
-> Vì 1/d' = 1/f − 1/d.
-? Ghép sát hai thấu kính hội tụ giống nhau tiêu cự 20 cm được hệ có tiêu cự khoảng
-= 10 cm
-- 40 cm
-- 20 cm
-- 400 cm
-> Độ hội tụ tăng gấp đôi nên tiêu cự còn một nửa.
-?ds Một nhóm đo các cặp (d; d') khi ảnh rõ nét: (15; 30), (20; 20), (30; 15) cm.
-+ Cả ba cặp đều cho f = 10 cm. > 450 : 45 = 10; 400 : 40 = 10.
-+ Ở cặp (20; 20) ảnh bằng vật. > d = d'.
-- Ở cặp (30; 15) ảnh lớn gấp đôi vật. > Nhỏ bằng nửa vật.
-+ Cặp (15; 30) và (30; 15) cho thấy vị trí vật và ảnh có thể đổi chỗ. > Tính thuận nghịch của ánh sáng.
-?so Khi vật cách thấu kính 36 cm thì ảnh thật cao bằng nửa vật. Tính tiêu cự. | 12 | cm
-> d' = 18; f = 36 · 18 : 54 = 12.
-?tl Đề xuất cách đo tiêu cự của thấu kính phân kì khi có thêm một thấu kính hội tụ. Nêu ý tưởng.
-> Dùng thấu kính hội tụ tạo ảnh thật A₁ trên màn. Đặt thấu kính phân kì giữa thấu kính hội tụ và màn: chùm tia hội tụ bớt lại nên ảnh rõ dịch ra xa đến A₂. Đo khoảng cách a từ thấu kính phân kì đến A₁ và b đến A₂ (b > a). Khi đó $\dfrac{1}{f} = \dfrac{1}{a} - \dfrac{1}{b}$, tính được độ lớn tiêu cự f.
+? Khi đang dịch vật và màn ra xa thấu kính, thấy ảnh trên màn rõ nét nhưng lớn hơn vật, ta cần
+= tiếp tục dịch vật và màn ra xa thấu kính những khoảng bằng nhau
+- dừng lại và ghi ngay số liệu
+- đưa vật vào trong khoảng tiêu cự
+- thay màn bằng tấm kính trong
+> Ảnh lớn hơn vật khi f < d < 2f, tức là vật chưa ra tới vị trí 2f.
+? Cho bảng số liệu: d = 15,1 cm; d' = 14,9 cm; h = h' = 2 cm. Tiêu cự của thấu kính là
+= 7,5 cm
+- 15 cm
+- 30 cm
+- 3,75 cm
+> (15,1 + 14,9) : 4 = 7,5.
+? Khi ảnh vừa rõ nét, đo được h = 20 mm, h' = 26 mm. Nhận xét đúng là
+= chưa đạt yêu cầu vì ảnh chưa cao bằng vật
+- đạt yêu cầu vì ảnh đã rõ nét
+- thấu kính đang dùng là thấu kính phân kì
+- tiêu cự của thấu kính bằng 26 mm
+> Cần điều chỉnh tiếp đến khi h' = h.
+? Hai nhóm đo cùng một thấu kính: nhóm 1 đo một lần được 10,4 cm; nhóm 2 đo ba lần được 9,9; 10,0; 10,1 cm. Kết quả nhóm 2 đáng tin hơn vì
+= đo nhiều lần, các giá trị gần nhau và lấy trung bình
+- giá trị nhỏ hơn luôn chính xác hơn
+- nhóm 2 dùng thấu kính khác
+- nhóm 1 không dùng giá quang học
+> Lặp lại phép đo giúp giảm sai số ngẫu nhiên.
+?ds Bốn nhóm đo cùng loại thấu kính ghi f = 100 mm.{{bang("Nhóm | A | B | C | D;;d + d' (mm) | 402 | 398 | 440 | 400;;h' so với h | bằng | bằng | lớn hơn | bằng")}}
++ Nhóm A được f = 100,5 mm. > 402 : 4.
++ Nhóm C chưa thực hiện đúng yêu cầu của thí nghiệm. > Ảnh chưa cao bằng vật.
+- Kết quả nhóm B là 199 mm. > 398 : 4 = 99,5 mm.
++ Nếu bỏ nhóm C, giá trị trung bình của ba nhóm còn lại là 100 mm. > (100,5 + 99,5 + 100) : 3.
+?so Khi ảnh rõ nét và cao bằng vật, vật cách màn 48 cm. Tính tiêu cự của thấu kính. | 12 | cm
+> 48 : 4 = 12.
+?tl Trong lúc làm thực hành, nhóm em gặp ba tình huống: a) không thu được ảnh dù đã dịch màn; b) ảnh rõ nét nhưng nhỏ hơn vật; c) ảnh bị mờ một bên. Nêu nguyên nhân và cách xử lí.
+> a) Vật có thể đang nằm trong khoảng tiêu cự nên ảnh là ảnh ảo; dịch vật ra xa thấu kính. Cũng cần kiểm tra đèn đã bật, khe chữ F, thấu kính, màn cùng độ cao.<br>b) Vật đang ở xa hơn 2f; đưa vật lại gần thấu kính rồi chỉnh màn, làm đến khi ảnh rõ nét và cao bằng vật.<br>c) Màn hoặc thấu kính chưa vuông góc với trục chính; chỉnh lại trên giá quang học.
 ?tl Lớp em có 8 nhóm, mỗi nhóm đo cùng một loại thấu kính. Hãy đề xuất cách tổng hợp kết quả để biết giá trị đáng tin cậy nhất và phát hiện nhóm đo sai.
 > Lập bảng chung 8 giá trị f, vẽ biểu đồ điểm, tính trung bình và khoảng dao động. Nhóm có giá trị lệch xa các nhóm khác cần kiểm tra lại cách làm (ảnh chưa bằng vật, đọc sai thước) và đo lại. Giá trị trung bình của các nhóm đo đúng là kết quả chung, ghi kèm độ lệch.
 """)

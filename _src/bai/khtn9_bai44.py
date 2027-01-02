@@ -32,6 +32,7 @@ Sơ đồ: P: mẹ 44A + XX, bố 44A + XY.{{bang("Giao tử | 22A + X (tinh tr�
 * Hormone sinh dục :: Yếu tố bên trong
 * Nhiệt độ ấp trứng rùa :: Yếu tố bên ngoài
 * Cường độ ánh sáng khi trồng cây :: Yếu tố bên ngoài
+* Hun khói cho cây dưa chuột để tăng số hoa cái :: Yếu tố bên ngoài
 * NST giới tính :: Yếu tố bên trong
 ! hiểu cơ chế xác định giới tính giúp điều chỉnh tỉ lệ đực, cái ở vật nuôi, cây trồng theo mục đích sản xuất.
 @@ II. Luyện tập
@@ -261,35 +262,35 @@ Trứng rùa biển ấp ở nhiệt độ cao nở ra nhiều con cái. Trái �
 ?tl Vì sao cá rô phi bột được xử lí bằng hormone đực? Nêu cơ sở khoa học và một lưu ý khi áp dụng.
 > Cá rô phi đực lớn nhanh, không tốn năng lượng sinh sản nên năng suất cao. Cơ sở: hormone sinh dục tác động vào giai đoạn sớm làm thay đổi sự phân hóa giới tính, cá mang NST của cá cái vẫn phát triển thành cá đực. Lưu ý: dùng đúng loại, liều, thời điểm, có thời gian ngừng trước thu hoạch và tuân thủ quy định an toàn thực phẩm.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Gene lặn a trên NST X gây bệnh mù màu đỏ – lục, Y không có allele tương ứng. Mẹ $X^AX^a$, bố $X^AY$. Xác suất sinh con trai bị bệnh (trong tổng số con) là
-= 25%
-- 50%
-- 0%
-- 75%
-> Con: $X^AX^A$, $X^AX^a$, $X^AY$, $X^aY$; con trai bệnh $X^aY$ chiếm 1/4.
-? Với gene gây bệnh máu khó đông (lặn, trên X), người bố bị bệnh lấy vợ bình thường không mang gene bệnh. Con của họ
-= đều bình thường, con gái mang gene bệnh
-- con trai đều bị bệnh, con gái bình thường
-- một nửa số con trai bị bệnh
-- tất cả các con đều bị bệnh
-> Con gái nhận $X^a$ từ bố, $X^A$ từ mẹ; con trai nhận Y từ bố, $X^A$ từ mẹ.
-? Vì sao bệnh mù màu đỏ – lục gặp ở nam nhiều hơn nữ?
-= Nam chỉ cần một allele lặn trên X là biểu hiện bệnh
-- Nam có nhiều NST X hơn nữ nên dễ mắc bệnh hơn
-- Gene gây bệnh nằm trên NST Y nên chỉ có ở nam giới
-- Nữ không có gene quy định khả năng nhìn màu sắc
-> Nữ phải có hai allele lặn $X^aX^a$ mới biểu hiện.
+? Người trồng dưa chuột hun khói cho cây ở giai đoạn thích hợp nhằm
+= tăng tỉ lệ hoa cái để có nhiều quả
+- tăng tỉ lệ hoa đực để có nhiều quả
+- làm thay đổi bộ NST của cây
+- làm quả chín nhanh hơn
+> Các khí trong khói là yếu tố môi trường ảnh hưởng đến sự phân hóa giới tính của hoa.
+? Cá vàng cái được xử lí hormone sinh dục đực (methyltestosterone) từ giai đoạn sớm có thể phát triển thành cá đực về kiểu hình. Điều này cho thấy
+= hormone ảnh hưởng đến sự phân hóa giới tính
+- hormone làm thay đổi cặp NST giới tính
+- giới tính không liên quan đến NST
+- cá vàng không có NST giới tính
+> Bộ NST của cá không đổi, chỉ kiểu hình giới tính thay đổi.
+? Ở châu chấu, con cái XX, con đực XO. Giới tính của con được quyết định bởi
+= tinh trùng có mang hay không mang NST X
+- trứng có mang hay không mang NST X
+- số NST thường của trứng
+- kích thước của tinh trùng
+> Con đực cho hai loại tinh trùng: có X và không có X; con cái chỉ cho trứng mang X.
 ? Ở gà, người ta có thể phân biệt trống, mái từ lúc mới nở nhờ màu lông do gene nằm trên
 = NST giới tính Z
 - NST thường số 1
 - DNA của ti thể
 - NST Y
 > Gene trên Z biểu hiện khác nhau ở con ZZ và ZW nếu chọn cặp bố mẹ thích hợp.
-?ds Gene lặn m trên NST X gây mù màu. Một cặp vợ chồng nhìn màu bình thường sinh được con trai bị mù màu.
-+ Người mẹ có kiểu gene $X^MX^m$. > Con trai nhận $X^m$ từ mẹ.
-- Người con trai nhận gene bệnh từ bố. > Bố chỉ cho con trai NST Y.
-- Cặp vợ chồng này có thể sinh con gái bị mù màu. > Bố $X^MY$ luôn cho con gái $X^M$.
-+ Xác suất con gái của họ mang gene bệnh là 50%. > Con gái: $X^MX^M$ hoặc $X^MX^m$.
+?ds Ở gà, con trống có cặp NST giới tính ZZ, con mái ZW.
++ Gà trống chỉ cho một loại tinh trùng mang Z. > Vì có cặp ZZ.
++ Trứng mang W được thụ tinh sẽ phát triển thành gà mái. > Hợp tử ZW.
+- Giới tính của gà con do tinh trùng quyết định. > Do loại trứng (Z hay W) quyết định.
++ Theo lí thuyết, tỉ lệ trống : mái ở đời con là 1 : 1. > Hai loại trứng có tỉ lệ bằng nhau.
 ?so Một trại nuôi bò sữa có 200 bò cái, mỗi con sinh một bê. Dùng tinh trùng đã phân loại giới tính, 90% bê sinh ra là bê cái. So với tinh thường (50%), số bê cái tăng thêm bao nhiêu con? | 80 | con
 > 200 · 90% − 200 · 50% = 180 − 100 = 80.
 ?tl Ở một số nơi, tỉ số giới tính khi sinh lên tới trên 112 bé trai/100 bé gái. Nêu nguyên nhân, hậu quả và hai biện pháp khắc phục.

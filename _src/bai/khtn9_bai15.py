@@ -3,17 +3,18 @@ B = bai(15, "Tác dụng của dòng điện xoay chiều", "🔦", """
 🔥 | Tác dụng nhiệt | Bàn là, bếp điện, nồi cơm
 💡 | Tác dụng phát sáng | Đèn sợi đốt, đèn huỳnh quang, LED
 🧲 | Tác dụng từ | Nam châm điện, chuông, động cơ
-🩺 | Tác dụng sinh lí | Châm cứu điện, máy sốc tim, điện giật
+🩺 | Tác dụng sinh lí | Châm cứu điện, máy khử rung tim, điện giật
 """, r"""
 @@ I. Hình thành kiến thức
 @ Hoạt động 1. Các tác dụng của dòng điện xoay chiều
 % Tác dụng nhiệt | Tác dụng phát sáng | Tác dụng từ | Tác dụng sinh lí
 * Bàn là nóng lên :: Tác dụng nhiệt
 * Đèn LED, đèn huỳnh quang sáng :: Tác dụng phát sáng
-* Cần cẩu điện từ hút sắt vụn :: Tác dụng từ
+* Cần cẩu điện từ hút sắt vụn, tàu đệm từ :: Tác dụng từ
+* Máy chụp cộng hưởng từ trong bệnh viện :: Tác dụng từ
 * Dòng điện làm co cơ, tê liệt thần kinh :: Tác dụng sinh lí
 * Cầu chì đứt khi dòng điện quá lớn :: Tác dụng nhiệt
-* Máy sốc tim cấp cứu người bệnh :: Tác dụng sinh lí
+* Máy khử rung tim cấp cứu người bệnh :: Tác dụng sinh lí
 ! dòng điện xoay chiều có các tác dụng nhiệt, phát sáng, từ, sinh lí như dòng điện một chiều.
 @ Hoạt động 2. Tác dụng từ
 Đặt thanh nam châm vĩnh cửu gần đầu cuộn dây có lõi sắt.
@@ -60,7 +61,7 @@ Nêu thứ tự các việc cần làm khi thấy người bị điện giật.
 - sinh lí
 > Cuộn dây trở thành nam châm điện.
 ? Tác dụng sinh lí của dòng điện được dùng trong
-= máy sốc tim, châm cứu điện
+= máy khử rung tim, châm cứu điện
 - nồi cơm điện
 - đèn bàn
 - quạt điện
@@ -153,7 +154,7 @@ Nêu thứ tự các việc cần làm khi thấy người bị điện giật.
 + Không chơi gần trạm biến áp, đường dây cao thế. > Có thể bị phóng điện.
 - Dây điện hở có thể dùng tạm bằng cách quấn giấy. > Phải quấn băng keo cách điện hoặc thay dây.
 ?tl Nêu bốn tác dụng của dòng điện xoay chiều, mỗi tác dụng hai ứng dụng.
-> Nhiệt: bàn là, ấm điện. Phát sáng: đèn LED, đèn huỳnh quang. Từ: nam châm điện, động cơ quạt. Sinh lí: máy sốc tim, châm cứu điện.
+> Nhiệt: bàn là, ấm điện. Phát sáng: đèn LED, đèn huỳnh quang. Từ: nam châm điện, động cơ quạt. Sinh lí: máy khử rung tim, châm cứu điện.
 ?tl Mô tả thí nghiệm chứng tỏ dòng điện xoay chiều có tác dụng từ và lực từ đổi chiều.
 > Treo nam châm nhẹ gần đầu cuộn dây có lõi sắt. Nối cuộn dây với nguồn xoay chiều điện áp thấp (6 V đến 12 V): nam châm bị hút, đẩy liên tục nên rung (dao động), chứng tỏ có lực từ và lực từ đổi chiều theo chiều dòng điện.
 # lt | Luyện tập tổng hợp | Trung bình | 35
@@ -163,12 +164,12 @@ Nêu thứ tự các việc cần làm khi thấy người bị điện giật.
 - điện trở suất nhỏ, nhẹ
 - điện trở bằng 0
 > Ví dụ nikrom.
-? Cùng giá trị hiệu dụng 12 V, dòng xoay chiều và một chiều làm đèn sợi đốt
-= sáng như nhau
-- xoay chiều sáng gấp đôi
-- một chiều sáng gấp đôi
-- xoay chiều không làm đèn sáng
-> Tác dụng nhiệt như nhau.
+? Bóng đèn sợi đốt 12 V mắc vào acquy 12 V hoặc vào nguồn xoay chiều 12 V thì
+= đèn đều sáng bình thường như nhau
+- chỉ sáng khi mắc vào acquy
+- chỉ sáng khi mắc vào nguồn xoay chiều
+- sáng gấp đôi khi mắc vào nguồn xoay chiều
+> Tác dụng nhiệt không phụ thuộc vào chiều dòng điện.
 ? Một bạn mắc nhầm ampe kế một chiều vào mạch xoay chiều 50 Hz, kim
 = hầu như đứng yên ở vạch 0
 - chỉ đúng giá trị
@@ -262,12 +263,12 @@ Nêu thứ tự các việc cần làm khi thấy người bị điện giật.
 - dây tóc ngừng nóng khi dòng điện đổi chiều
 - đèn có pin dự trữ bên trong
 > Dòng đổi chiều 100 lần mỗi giây.
-? Nam châm điện dùng dòng xoay chiều thường có lõi ghép từ nhiều lá thép mỏng cách điện để
-= giảm dòng điện cảm ứng trong lõi, lõi đỡ nóng
-- tăng khối lượng của nam châm
-- làm dòng điện chuyển thành một chiều
-- cho đẹp hơn
-> Dòng cảm ứng trong lõi (dòng Foucault) gây hao phí.
+? Tàu đệm từ chạy êm và rất nhanh vì
+= lực từ nâng tàu lên khỏi đường ray nên ma sát rất nhỏ
+- dòng điện làm đường ray nóng chảy và trơn hơn
+- tàu được thắp sáng bằng đèn công suất lớn
+- bánh tàu làm bằng chất cách điện
+> Đây là ứng dụng tác dụng từ của dòng điện chạy trong các cuộn dây.
 ? Một người đứng trên ghế nhựa khô chạm một tay vào dây pha, không chạm vật nào khác thì
 = ít bị giật vì mạch điện không kín, nhưng vẫn không được thử
 - chắc chắn bị giật rất mạnh vì điện áp là 220 V

@@ -16,6 +16,7 @@ B = bai(35, "Khai thác nhiên liệu hóa thạch. Nguồn carbon. Chu trình c
 Ghép nơi có carbon với dạng tồn tại chủ yếu.
 % `CO2`, `CH4` | `CaCO3` | Đơn chất | Hợp chất hữu cơ
 * Khí quyển :: `CO2`, `CH4`
+* Băng cháy ở đáy biển sâu :: `CO2`, `CH4`
 * Đá vôi, vỏ sò, san hô :: `CaCO3`
 * Kim cương, than chì :: Đơn chất
 * Cơ thể sinh vật, dầu mỏ :: Hợp chất hữu cơ
@@ -277,12 +278,12 @@ Chăn nuôi trâu bò, bãi rác và ruộng lúa ngập nước thải ra nhi�
 - làm hai khí này nhẹ hơn để bay lên cao
 - làm hai khí này cháy hết trong ống khói
 > Hai khí là oxide acid, phản ứng với `Ca(OH)2` tạo `CaCO3`, `CaSO3`.
-? Đốt V L (đkc) khí thiên nhiên chứa 96% `CH4`, 4% `N2` theo thể tích thu được 4,224 kg `CO2`. Giá trị của V là
-= 2 479
-- 2 379,84
-- 2 582,3
-- 247,9
-> n(`CO2`) = 4 224 : 44 = 96 (mol) = n(`CH4`); n(khí) = 100 mol; V = 100 · 24,79 = 2 479 (L).
+? "Băng cháy" ở đáy biển sâu được coi là nguồn nhiên liệu tiềm năng. Thành phần chính của nó là
+= methane và nước ở dạng rắn
+- than đá và nước biển
+- hydrogen lỏng
+- carbon dioxide đóng băng
+> Khi nhiệt độ tăng hoặc áp suất giảm, băng cháy phân hủy giải phóng khí methane. Cần thận trọng khi khai thác vì methane là khí nhà kính mạnh.
 ?ds So sánh hai bếp: bếp than (1 kg than tỏa 27 MJ, thải 2,6 kg `CO2`, hiệu suất 20%) và bếp gas (1 kg gas tỏa 46 MJ, thải 3,0 kg `CO2`, hiệu suất 60%). Cần 5,4 MJ nhiệt có ích.
 + Khối lượng than cần dùng là 1 kg. > 27 · 20% = 5,4 (MJ).
 - Khối lượng gas cần dùng là 0,5 kg. > 5,4 : (46 · 60%) ≈ 0,196 (kg).

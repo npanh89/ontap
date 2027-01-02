@@ -259,18 +259,18 @@ Bát Tràng, Chu Đậu, Bàu Trúc là các làng gốm nổi tiếng. Nhiều 
 ?tl Khi tôi vôi cần chú ý an toàn gì? Vì sao?
 > Phản ứng của CaO với nước tỏa rất nhiều nhiệt, hỗn hợp sôi bắn ra ngoài, `Ca(OH)2` lại ăn mòn da. Vì vậy cần đeo găng, ủng, kính; cho vôi sống từ từ vào nước, đứng xa; rào chắn hố vôi, không cho trẻ em và gia súc lại gần. Nếu bị bắn vào da hay mắt phải rửa ngay bằng nhiều nước sạch rồi tới cơ sở y tế.
 # nc | Bài tập vận dụng | Nâng cao | 30
-? Nung m gam đá vôi chứa 80% `CaCO3` một thời gian, khối lượng chất rắn giảm 22%. Tỉ lệ `CaCO3` đã bị phân hủy là
-= 62,5%
-- 50%
-- 80%
-- 22%
-> Lấy m = 100 g: có 80 g `CaCO3`; khối lượng giảm 22 g là `CO2`, tức 0,5 mol, ứng với 50 g `CaCO3`. Tỉ lệ 50 : 80 = 62,5%.
-? Một loại thủy tinh chứa 13% `Na2O`, 11,7% CaO, 75,3% `SiO2`. Công thức dưới dạng oxide là
-= `Na2O.CaO.6SiO2`
-- `Na2O.2CaO.6SiO2`
-- `2Na2O.CaO.5SiO2`
-- `Na2O.CaO.4SiO2`
-> (13 : 62) : (11,7 : 56) : (75,3 : 60) ≈ 0,21 : 0,21 : 1,255 ≈ 1 : 1 : 6.
+? Nung 50 g `CaCO3` thu được 22,4 g CaO. Hiệu suất phản ứng là
+= 80%
+- 44,8%
+- 56%
+- 100%
+> Theo lí thuyết thu được 0,5 · 56 = 28 g CaO; 22,4 : 28 = 80%.
+? Khi sản xuất thủy tinh, hỗn hợp cát, đá vôi, soda được nấu chảy ở nhiệt độ khoảng
+= 1 400 °C
+- 140 °C
+- 400 °C
+- 5 000 °C
+> Ở nhiệt độ này hỗn hợp nóng chảy thành thủy tinh lỏng, sau đó làm nguội từ từ đến khi dẻo để tạo hình.
 ? Hòa tan 20 g một mẫu đá vôi bằng dung dịch HCl dư thu được 4,462 L khí `CO2` (đkc). Độ tinh khiết của đá vôi là
 = 90%
 - 80%
@@ -283,11 +283,11 @@ Bát Tràng, Chu Đậu, Bàu Trúc là các làng gốm nổi tiếng. Nhiều 
 - Nâng chiều cao ống khói của nhà máy lên gấp đôi
 - Chỉ hoạt động nhà máy vào ban đêm
 > Giảm lượng clinker thì giảm `CO2` từ nung đá vôi và từ đốt than. Các cách khác không làm giảm lượng `CO2` thải ra.
-?ds Để sản xuất 100 kg thủy tinh `Na2O.CaO.6SiO2` (M = 478) từ `Na2CO3`, `CaCO3`, `SiO2`, hiệu suất 100%.
-+ Khối lượng `Na2CO3` cần dùng khoảng 22,18 kg. > 100 : 478 · 106 ≈ 22,18 (kg).
-+ Khối lượng `CaCO3` cần dùng khoảng 20,92 kg. > 100 : 478 · 100 ≈ 20,92 (kg).
-- Khối lượng `SiO2` cần dùng khoảng 12,55 kg. > 100 : 478 · 360 ≈ 75,31 (kg).
-- Tổng khối lượng nguyên liệu đúng bằng 100 kg. > Tổng khoảng 118,4 kg vì có `CO2` thoát ra.
+?ds Một lò nung hết 100 tấn đá vôi chứa 90% `CaCO3`, phản ứng xảy ra hoàn toàn.
++ Khối lượng `CaCO3` là 90 tấn. > 100 · 90%.
++ Khối lượng CaO thu được là 50,4 tấn. > 90 · 56 : 100.
+- Khối lượng CO₂ thoát ra là 44 tấn. > 90 · 44 : 100 = 39,6 tấn.
++ Trồng cây quanh lò và lọc bụi giúp giảm tác động tới môi trường. > Giảm bụi, hấp thụ một phần CO₂.
 ?so Dẫn 9,916 L khí `CO2` (đkc) vào dung dịch `Ca(OH)2` dư. Tính khối lượng kết tủa. | 40 | g
 > n(`CO2`) = 9,916 : 24,79 = 0,4 (mol); m(`CaCO3`) = 0,4 · 100 = 40 (g).
 ?tl Một lò vôi thủ công nung 10 tấn đá vôi (85% `CaCO3`) với hiệu suất 90%, dùng thêm 1 tấn than chứa 80% C (cháy hết thành `CO2`). Tính tổng khối lượng `CO2` thải ra.

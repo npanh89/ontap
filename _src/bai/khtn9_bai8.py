@@ -41,7 +41,7 @@ Khi vật đặt trong khoảng tiêu cự:{{thau_kinh(80,45,30)}}
 * d < f :: Ảo, cùng chiều, lớn hơn vật
 @w Bài 2. Tính vị trí ảnh
 Vật AB cao 2 cm đặt cách thấu kính hội tụ 30 cm, tiêu cự 10 cm. Dùng tam giác đồng dạng để tính khoảng cách từ ảnh đến thấu kính và chiều cao ảnh.
-> Tam giác OAB đồng dạng với OA'B': $\dfrac{A'B'}{AB} = \dfrac{OA'}{OA}$. Tam giác F'OI đồng dạng với F'A'B' (OI = AB): $\dfrac{A'B'}{AB} = \dfrac{OA' - f}{f}$.<br>$\dfrac{d'}{30} = \dfrac{d' - 10}{10}$ nên d' = 15 cm; A'B' = 2 · 15 : 30 = 1 cm.
+> Tam giác OAB đồng dạng với OA'B': $\dfrac{A'B'}{AB} = \dfrac{OA'}{OA}$. Tam giác F'OI đồng dạng với F'A'B' (OI = AB): $\dfrac{A'B'}{AB} = \dfrac{OA' - f}{f}$.<br>$\dfrac{d'}{30} = \dfrac{d' - 10}{10}$ nên d' = 15 cm; A'B' = 2 · 15 : 30 = 1 cm.<br>Làm tương tự với chữ, ta rút ra cách tính nhanh để kiểm tra kết quả: ảnh thật d' = d·f : (d − f); ảnh ảo của thấu kính hội tụ d' = d·f : (f − d); thấu kính phân kì d' = d·f : (d + f). Khi viết bài tự luận cần trình bày hai cặp tam giác đồng dạng.
 @@ III. Vận dụng
 @w Bài 3. Phân biệt thấu kính
 Nêu hai cách đơn giản để biết một thấu kính là hội tụ hay phân kì.
@@ -242,8 +242,8 @@ Nêu hai cách đơn giản để biết một thấu kính là hội tụ hay p
 + Nếu vật ra rất xa thì ảnh tiến đến cách kính 50 cm. > Tiến đến tiêu điểm.
 ?so Vật cách thấu kính hội tụ 60 cm, f = 20 cm. Ảnh cách thấu kính bao nhiêu cm? | 30 | cm
 > 60 · 20 : 40 = 30.
-?so Vật cao 5 cm, cách thấu kính phân kì 24 cm, f = 12 cm. Ảnh cao bao nhiêu cm? (làm tròn 2 chữ số thập phân) | 1.67 | cm
-> d' = 24 · 12 : 36 = 8; h' = 5 · 8 : 24 ≈ 1,67.
+?so Vật cao 6 cm, cách thấu kính phân kì 24 cm, f = 12 cm. Ảnh cao bao nhiêu cm? | 2 | cm
+> Dùng tam giác đồng dạng được d' = 8 cm; h' = 6 · 8 : 24 = 2.
 ?so Vật và ảnh thật bằng nhau, cách nhau 80 cm. Tính tiêu cự của thấu kính. | 20 | cm
 > d = d' = 2f nên 4f = 80, f = 20.
 ?so Vật cách thấu kính hội tụ 12 cm cho ảnh thật cao gấp đôi vật. Tính tiêu cự. | 8 | cm
@@ -253,39 +253,39 @@ Nêu hai cách đơn giản để biết một thấu kính là hội tụ hay p
 ?tl Vật AB cao 6 cm cách thấu kính phân kì f = 20 cm một khoảng 30 cm. Tính vị trí và chiều cao ảnh bằng tam giác đồng dạng.
 > Tam giác OA'B' đồng dạng OAB: $\dfrac{A'B'}{AB} = \dfrac{d'}{30}$. Tam giác FA'B' đồng dạng FOI: $\dfrac{A'B'}{AB} = \dfrac{20 - d'}{20}$.<br>$\dfrac{d'}{30} = \dfrac{20 - d'}{20}$ nên d' = 12 cm; A'B' = 6 · 12 : 30 = 2,4 cm.
 # nc | Bài tập vận dụng | Nâng cao | 40
-? Vật và màn cố định cách nhau 90 cm. Đặt thấu kính hội tụ f = 20 cm giữa chúng, có hai vị trí cho ảnh rõ nét cách vật
-= 30 cm và 60 cm
-- 20 cm và 70 cm
-- 45 cm và 50 cm
-- 40 cm và 50 cm
-> d + d' = 90 và d·d' = 20 · 90 = 1 800 nên d = 30 hoặc 60.
-? Khoảng cách nhỏ nhất giữa vật và màn để thu được ảnh thật qua thấu kính có tiêu cự f là
+? Một vật đặt cách thấu kính hội tụ (f = 20 cm) 30 cm. Vẽ ảnh theo tỉ lệ 1 ô ứng với 10 cm thì ảnh nằm cách thấu kính
+= 6 ô
+- 3 ô
+- 2 ô
+- 12 ô
+> d' = 30 · 20 : 10 = 60 cm, ứng với 6 ô.
+? Một vật đặt trước thấu kính hội tụ, ảnh hứng được trên màn và cao bằng vật. Khoảng cách từ vật đến màn bằng
 = 4f
 - 2f
 - f
 - 3f
-> Khi d = d' = 2f.
-? Nhúng thấu kính hội tụ bằng thủy tinh (n = 1,5) vào nước (n = 1,33), tiêu cự
-= tăng lên
-- giảm đi
-- không đổi
-- bằng 0
-> Chiết suất tỉ đối nhỏ hơn nên ánh sáng bị khúc xạ ít hơn.
-? Một bọt khí dạng thấu kính hai mặt lồi trong khối thủy tinh có tác dụng như
-= thấu kính phân kì
-- thấu kính hội tụ
-- gương phẳng
-- lăng kính tán sắc
-> Chiết suất bên trong nhỏ hơn bên ngoài nên tác dụng ngược lại.
+> Ảnh thật bằng vật khi d = d' = 2f.
+? Ảnh của ngọn nến qua một thấu kính cùng chiều và nhỏ hơn ngọn nến. Khi đưa ngọn nến ra xa thấu kính thì ảnh
+= vẫn là ảnh ảo, nhỏ hơn vật
+- chuyển thành ảnh thật, hứng được trên màn
+- trở thành ảnh ảo lớn hơn vật
+- đổi chiều so với vật
+> Ảnh cùng chiều, nhỏ hơn vật nên đó là thấu kính phân kì, luôn cho ảnh ảo nhỏ hơn vật.
+? Tia sáng nào sau đây vẽ <b>sai</b> khi qua thấu kính hội tụ?
+= Tia tới qua quang tâm O cho tia ló đi qua tiêu điểm F'
+- Tia tới song song với trục chính cho tia ló đi qua F'
+- Tia tới đi qua F cho tia ló song song với trục chính
+- Tia tới qua quang tâm O cho tia ló truyền thẳng
+> Tia tới quang tâm truyền thẳng, không đổi hướng.
 ?ds Vật sáng AB và ảnh A'B' của nó qua một thấu kính, ảnh cùng chiều và cao bằng 1/3 vật, cách vật 20 cm.
 + Thấu kính là phân kì. > Ảnh cùng chiều, nhỏ hơn vật.
 + Vật cách thấu kính 30 cm. > d' = d/3, d − d' = 20 nên d = 30.
 + Ảnh cách thấu kính 10 cm. > 30 : 3.
 - Tiêu cự là 10 cm. > f = d·d' : (d − d') = 300 : 20 = 15 cm.
-?so Vật đặt trước thấu kính hội tụ cho ảnh thật cao gấp 3 lần vật, vật cách ảnh 160 cm. Tính tiêu cự. | 30 | cm
-> d + 3d = 160, d = 40, d' = 120; f = 40 · 120 : 160 = 30.
-?tl Chứng minh công thức $\dfrac{1}{f} = \dfrac{1}{d} + \dfrac{1}{d'}$ cho trường hợp ảnh thật qua thấu kính hội tụ.
-> Tam giác OAB đồng dạng OA'B': $\dfrac{A'B'}{AB} = \dfrac{d'}{d}$. Tam giác F'OI đồng dạng F'A'B': $\dfrac{A'B'}{AB} = \dfrac{d' - f}{f}$.<br>Suy ra $\dfrac{d'}{d} = \dfrac{d'}{f} - 1$. Chia hai vế cho d': $\dfrac{1}{d} = \dfrac{1}{f} - \dfrac{1}{d'}$, tức $\dfrac{1}{f} = \dfrac{1}{d} + \dfrac{1}{d'}$.
+?so Vật cao 2 cm đặt cách thấu kính hội tụ (f = 10 cm) 15 cm, vuông góc với trục chính. Ảnh thật cao bao nhiêu cm? | 4 | cm
+> d' = 15 · 10 : 5 = 30 cm; h' = 2 · 30 : 15 = 4.
+?tl Vật AB cao 1 cm đặt vuông góc với trục chính của thấu kính hội tụ có f = 2 cm. Nêu cách vẽ ảnh theo đúng tỉ lệ trên giấy kẻ ô và cho biết đặc điểm của ảnh khi vật cách thấu kính a) 6 cm; b) 3 cm; c) 1 cm.
+> Chọn 1 ô ứng với 1 cm. Vẽ thấu kính, trục chính, F và F' cách O 2 ô. Từ B vẽ tia song song trục chính (tia ló qua F') và tia qua O (truyền thẳng), giao điểm là B'.<br>a) Ảnh thật, ngược chiều, cách thấu kính 3 cm, cao 0,5 cm.<br>b) Ảnh thật, ngược chiều, cách thấu kính 6 cm, cao 2 cm.<br>c) Hai tia ló không cắt nhau, kéo dài ngược lại: ảnh ảo, cùng chiều, cách thấu kính 2 cm, cao 2 cm.
 ?tl Cho trục chính, vật AB và ảnh A'B' ngược chiều, nhỏ hơn vật. Trình bày cách xác định quang tâm, tiêu điểm của thấu kính bằng phép vẽ.
 > Ảnh ngược chiều nên là ảnh thật, thấu kính hội tụ. Nối B với B' cắt trục chính tại O. Qua O dựng thấu kính vuông góc trục chính. Từ B vẽ tia song song trục chính tới thấu kính tại I, nối I với B' cắt trục chính tại F'. Lấy F đối xứng với F' qua O.
 """)

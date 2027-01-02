@@ -36,7 +36,8 @@ Gene ban đầu tạo mRNA: AUG – GCU – UUC – GGA – UAA.
 Xét đối với sinh vật mang đột biến hoặc đối với con người khi có ghi rõ.
 % Có lợi | Có hại | Trung tính
 * Hồng cầu hình liềm ở người, gây thiếu máu nặng :: Có hại
-* Lúa đột biến cho năng suất cao hơn (với con người) :: Có lợi
+* Giống lúa đột biến CM5 chịu mặn, năng suất cao (với con người) :: Có lợi
+* Nấm <i>Penicillium</i> đột biến tạo nhiều penicillin hơn (với con người) :: Có lợi
 * Thay một nucleotide nhưng amino acid không đổi :: Trung tính
 * Vi khuẩn kháng kháng sinh (với vi khuẩn) :: Có lợi
 * Cây bạch tạng không có diệp lục, chết sớm :: Có hại
@@ -273,12 +274,12 @@ Nêu bốn việc em có thể làm để giảm nguy cơ đột biến gene gâ
 - bệnh sốt rét do đột biến gene gây ra
 - người đồng hợp về gene này không bị bệnh
 > Ở vùng có sốt rét, allele đột biến trở nên có lợi cho người dị hợp.
-? Gene A bị đột biến thành a. Cặp gene Aa tái bản một lần cần môi trường cung cấp 4 798 nucleotide. Gene A dài 408 nm, đột biến điểm. Dạng đột biến là
-= mất một cặp nucleotide
-- thêm một cặp nucleotide
-- thay thế một cặp nucleotide
-- mất hai cặp nucleotide
-> Gene A có 2 400 nucleotide; gene a có 4 798 − 2 400 = 2 398, ít hơn 2 nucleotide, tức mất một cặp.
+? Người ta chiếu xạ bào tử nấm <i>Penicillium</i> rồi chọn được chủng tạo nhiều penicillin hơn hẳn chủng ban đầu. Đây là ứng dụng của
+= đột biến gene nhân tạo và chọn lọc
+- lai hai dòng thuần chủng
+- nhân bản vô tính
+- phiên mã và dịch mã
+> Tác nhân vật lí gây đột biến tạo nhiều biến dị, con người chọn chủng có lợi.
 ? Một chủng vi khuẩn kháng kháng sinh được nuôi lâu trong môi trường không có kháng sinh, tỉ lệ vi khuẩn kháng thuốc giảm dần. Giải thích hợp lí là
 = khi không có kháng sinh, đột biến này không còn lợi thế, thậm chí bất lợi
 - vi khuẩn tự nhớ lại trạng thái ban đầu nên chủ động sửa lại gene của mình

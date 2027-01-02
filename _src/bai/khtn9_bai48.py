@@ -13,6 +13,8 @@ B = bai(48, "Ứng dụng công nghệ di truyền vào đời sống", "🧪", 
 * So sánh DNA tìm thủ phạm, xác định huyết thống :: Pháp y
 * Vi sinh vật biến đổi gene phân hủy dầu tràn :: Làm sạch môi trường
 * Lúa vàng giàu tiền vitamin A :: Nông nghiệp
+* Cá chép chuyển gene hormone sinh trưởng lớn nhanh :: Nông nghiệp
+* Vaccine RNA phòng bệnh do virus :: Y tế
 * Liệu pháp gene thay gene hỏng bằng gene lành :: Y tế
 ! công nghệ di truyền gồm các kĩ thuật thao tác trên vật chất di truyền để tạo ra sản phẩm phục vụ con người.
 @ Hoạt động 2. Tạo vi khuẩn sản xuất insulin
@@ -221,12 +223,12 @@ Giải thích vì sao có thể dùng DNA để xác định danh tính liệt s
 - đăng kết quả lên mạng xã hội
 - lấy mẫu mà không cần thông báo
 > Nguyên tắc đồng thuận và bảo mật.
-? Kĩ thuật chỉnh sửa gene CRISPR-Cas9 cho phép
-= cắt và sửa DNA tại vị trí chọn trước
-- nhìn thấy tế bào bằng mắt thường
-- tạo ra NST từ protein
-- làm ngừng hoàn toàn sự phân bào của mọi tế bào
-> Công trình được trao giải Nobel Hóa học năm 2020.
+? Vaccine RNA phòng COVID-19 hoạt động bằng cách
+= đưa RNA vào tế bào để tạo protein của virus, kích thích cơ thể sinh kháng thể
+- đưa virus còn sống, độc lực mạnh vào cơ thể
+- thay đổi toàn bộ DNA của người được tiêm
+- diệt trực tiếp mọi vi khuẩn trong máu
+> Cơ thể chỉ tạo một phần protein của virus nên không bị bệnh mà vẫn có miễn dịch.
 ? Ưu điểm của tạo giống bằng chuyển gene so với lai hữu tính là
 = có thể đưa gene của loài khác vào giống cây
 - không cần phòng thí nghiệm và thiết bị
@@ -256,12 +258,12 @@ Giải thích vì sao có thể dùng DNA để xác định danh tính liệt s
 ?tl Người nông dân nói: "Bông Bt tự diệt sâu nên không bao giờ cần lo sâu hại nữa." Em nhận xét thế nào?
 > Chưa đúng. Chất độc Bt chỉ tác dụng với một số loài sâu; các loài khác vẫn gây hại. Sâu có thể xuất hiện cá thể kháng Bt và được chọn lọc giữ lại. Cần trồng xen vùng bông thường, luân canh, theo dõi và phòng trừ tổng hợp.
 # nc | Bài tập vận dụng | Nâng cao | 30
-? Để biết vi khuẩn nào đã nhận plasmid tái tổ hợp, người ta gắn thêm gene kháng ampicillin vào plasmid rồi nuôi vi khuẩn trong môi trường có ampicillin. Vi khuẩn sống sót là
-= vi khuẩn đã nhận plasmid
-- vi khuẩn không nhận plasmid
-- mọi vi khuẩn
-- vi khuẩn đã mất gene insulin
-> Chỉ vi khuẩn mang gene kháng thuốc sống được.
+? Dê được chuyển gene tổng hợp protein tơ nhện cho sữa chứa protein này. Lợi ích chính là
+= thu được lượng lớn protein để làm sợi rất bền
+- làm dê biết dệt lưới
+- sữa dê có thể thay thế nước uống
+- dê không cần ăn cỏ
+> Vật nuôi chuyển gene có thể sản xuất protein quý mà cách thông thường khó thu được nhiều.
 ? Xét nghiệm các đoạn DNA (băng) cho kết quả: mẹ có băng 1, 3, 5, 8; con có băng 1, 4, 5, 9. Người đàn ông nào có thể là bố?
 = Người có băng 2, 4, 7, 9
 - Người có băng 2, 4, 6, 7

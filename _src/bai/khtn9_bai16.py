@@ -7,9 +7,10 @@ B = bai(16, "Vòng năng lượng trên Trái Đất. Năng lượng hóa thạc
 """, r"""
 @@ I. Hình thành kiến thức
 @ Hoạt động 1. Năng lượng từ Mặt Trời đi vào đâu?
-% Gió | Mưa, dòng sông | Sinh vật | Nhiên liệu hóa thạch
+% Gió | Mưa, dòng sông | Dòng biển | Sinh vật | Nhiên liệu hóa thạch
 * Mặt đất nóng không đều làm không khí chuyển động :: Gió
 * Nước bốc hơi, ngưng tụ rồi chảy về biển :: Mưa, dòng sông
+* Nước biển nóng lạnh không đều cùng với gió tạo thành dòng chảy trong đại dương :: Dòng biển
 * Thực vật quang hợp tạo chất hữu cơ, động vật ăn thực vật :: Sinh vật
 * Xác sinh vật bị chôn vùi hàng trăm triệu năm :: Nhiên liệu hóa thạch
 ! năng lượng Mặt Trời là nguồn gốc của hầu hết các dạng năng lượng trên Trái Đất (trừ năng lượng địa nhiệt, hạt nhân, phần lớn năng lượng thủy triều).
@@ -267,12 +268,12 @@ Xe máy đi 100 km hết 2 lít xăng, mỗi lít xăng cháy thải khoảng 2,
 - ánh sáng Mặt Trời không mang năng lượng đáng kể
 - pin mặt trời tạo ra nhiều CO₂ hơn than khi phát điện
 > Cần diện tích lớn và hệ thống lưu trữ.
-? Khai thác dầu ở biển gây rò rỉ 1 tấn dầu, vệt dầu dày 0,1 mm, khối lượng riêng 800 kg/m³. Diện tích vệt dầu là
-= 12 500 m²
-- 1 250 m²
-- 125 m²
-- 125 000 m²
-> V = 1,25 m³; 1,25 : 0,0001.
+? Giá than, dầu mỏ thay đổi theo thời gian. Yếu tố nào làm giá nhiên liệu hóa thạch <b>tăng</b>?
+= Mỏ dễ khai thác cạn dần, chi phí khai thác và thuế bảo vệ môi trường tăng
+- Trữ lượng mỏ dễ khai thác tăng nhanh mỗi năm
+- Nhu cầu sử dụng năng lượng giảm mạnh
+- Chi phí vận chuyển và khai thác giảm
+> Giá nhiên liệu phụ thuộc chi phí khai thác, trữ lượng, nhu cầu và các khoản phí, thuế về môi trường.
 ?ds Hai phương án cho một thành phố: A xây nhà máy điện than, B xây điện Mặt Trời kèm pin lưu trữ.
 + A phát điện ổn định nhưng thải nhiều CO₂. > Đặc điểm nhiệt điện than.
 + B cần diện tích lớn và vốn ban đầu cao. > Tấm pin, pin lưu trữ.

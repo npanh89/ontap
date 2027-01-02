@@ -15,7 +15,7 @@ B = bai(40, "Dịch mã và mối quan hệ từ gene đến tính trạng", "�
 @ Hoạt động 2. Quá trình dịch mã
 Quan sát sơ đồ một ribosome đang trượt trên mRNA.{{svg(430,190,'<ellipse cx="200" cy="112" rx="105" ry="62" fill="#e0e7ff" stroke="#6366f1" stroke-width="2"/>'+"".join(f'<rect x="{30+i*30}" y="130" width="28" height="24" fill="{MAUN[c]}" stroke="#0f172a"/>'+t(44+i*30,147,c,f=14) for i,c in enumerate("AUGGCUUUCGGA"))+t(75,174,"codon 1",f=12)+t(165,186,"codon 2",f=12)+t(255,186,"codon 3",f=12)+t(345,174,"codon 4",f=12)+o(125,84,80,40,"tRNA 2","#fef3c7",fs=12)+o(215,84,80,40,"tRNA 3","#fef3c7",fs=12)+"".join(f'<circle cx="{x}" cy="{y}" r="19" fill="#bbf7d0" stroke="#15803d" stroke-width="2"/>'+t(x,y+5,c,f=12) for x,y,c in ((75,40,"Met"),(125,48,"Ala"),(255,52,"Phe")))+ln(94,43,106,45,"#15803d",3)+ln(140,62,155,84)+ln(255,71,255,84)+t(360,60,"ribosome","#4338ca")+ln(330,64,288,84,"#4338ca",1.5)+t(405,128,"mRNA",f=12))}}
 : a) Dịch mã là quá trình tổng hợp [[chuỗi polypeptide|DNA|RNA]] dựa trên trình tự của mRNA, diễn ra ở [[ribosome|nhân tế bào|không bào]].
-: b) tRNA mang [[amino acid|nucleotide|glucose]] tới ribosome. Bộ ba đối mã (anticodon) trên tRNA bắt cặp bổ sung với [[codon trên mRNA|gene trong nhân|amino acid]].
+: b) tRNA mang [[amino acid|nucleotide|glucose]] tới ribosome. Bộ ba đối mã trên tRNA bắt cặp bổ sung với [[codon trên mRNA|gene trong nhân|amino acid]].
 : c) Ribosome dịch chuyển trên mRNA mỗi bước [[một codon|một nucleotide|hai codon]].
 : d) Quá trình dừng lại khi ribosome gặp [[codon kết thúc|codon mở đầu|tRNA]].
 ! các giai đoạn: mở đầu → kéo dài → kết thúc. Trên một mRNA có thể có nhiều ribosome cùng trượt.
@@ -93,7 +93,7 @@ Người bạch tạng có gene quy định enzyme tổng hợp sắc tố melan
 - rRNA
 - DNA
 > Mỗi tRNA mang một loại amino acid và có bộ ba đối mã phù hợp.
-? Bộ ba đối mã (anticodon) nằm trên
+? Bộ ba đối mã nằm trên
 = tRNA
 - mRNA
 - DNA
@@ -117,7 +117,7 @@ Người bạch tạng có gene quy định enzyme tổng hợp sắc tố melan
 - 64
 - 100
 > 61 codon mã hóa cho 20 loại amino acid phổ biến.
-? Anticodon của tRNA khớp với codon 5’AUG3’ là
+? Bộ ba đối mã của tRNA khớp với codon 5’AUG3’ là
 = 3’UAC5’
 - 3’TAC5’
 - 3’AUG5’
@@ -157,9 +157,9 @@ Người bạch tạng có gene quy định enzyme tổng hợp sắc tố melan
 - Amino acid cuối cùng của chuỗi là Lys. > Amino acid cuối là Ala.
 - Mạch khuôn của gene có bộ ba đầu tiên là AUG. > Bộ ba tương ứng trên mạch khuôn là TAC.
 ?tl Trình bày các giai đoạn của quá trình dịch mã.
-> Mở đầu: ribosome gắn vào mRNA ở codon mở đầu AUG, tRNA mang Met tới khớp anticodon với codon.<br>Kéo dài: các tRNA lần lượt mang amino acid tới, khớp với codon tiếp theo; các amino acid liên kết với nhau bằng liên kết peptide; ribosome dịch chuyển từng codon.<br>Kết thúc: ribosome gặp codon kết thúc, tách khỏi mRNA, giải phóng chuỗi polypeptide.
+> Mở đầu: ribosome gắn vào mRNA ở codon mở đầu AUG, tRNA mang Met tới khớp bộ ba đối mã với codon.<br>Kéo dài: các tRNA lần lượt mang amino acid tới, khớp với codon tiếp theo; các amino acid liên kết với nhau bằng liên kết peptide; ribosome dịch chuyển từng codon.<br>Kết thúc: ribosome gặp codon kết thúc, tách khỏi mRNA, giải phóng chuỗi polypeptide.
 ?tl Nêu vai trò của ba loại RNA trong dịch mã.
-> mRNA làm khuôn, mang thông tin về trình tự amino acid.<br>tRNA vận chuyển amino acid và khớp anticodon với codon.<br>rRNA cùng protein cấu tạo nên ribosome, nơi tổng hợp chuỗi polypeptide.
+> mRNA làm khuôn, mang thông tin về trình tự amino acid.<br>tRNA vận chuyển amino acid và khớp bộ ba đối mã với codon.<br>rRNA cùng protein cấu tạo nên ribosome, nơi tổng hợp chuỗi polypeptide.
 # lt | Luyện tập tổng hợp | Trung bình | 40
 ? Mạch khuôn của gene có bộ ba 3’AAA5’. Codon tương ứng trên mRNA là
 = 5’UUU3’
@@ -221,23 +221,23 @@ Người bạch tạng có gene quy định enzyme tổng hợp sắc tố melan
 - 101
 - 50
 > Mạch thẳng n amino acid có n − 1 liên kết.
-? Trình tự anticodon của các tRNA lần lượt là 3’UAC5’, 3’CCU5’, 3’UUU5’. Đoạn mRNA là
+? Trình tự bộ ba đối mã của các tRNA lần lượt là 3’UAC5’, 3’CCU5’, 3’UUU5’. Đoạn mRNA là
 = 5’AUG GGA AAA3’
 - 5’UAC CCU UUU3’
 - 5’ATG GGA AAA3’
 - 5’AUG CCU AAA3’
-> Codon bổ sung với anticodon.
+> Codon bổ sung với bộ ba đối mã.
 ? Khi so sánh ba quá trình tái bản, phiên mã, dịch mã, điểm chung là
 = đều thực hiện theo nguyên tắc bổ sung
 - đều diễn ra ở ribosome trong tế bào chất
 - đều dùng nguyên liệu là các amino acid
 - đều tạo ra sản phẩm là phân tử DNA
-> Tái bản: A–T, G–C; phiên mã: A–U, T–A, G–C; dịch mã: codon – anticodon.
-?ds Một gene có 1 200 nucleotide, phiên mã 2 lần, mỗi mRNA có 5 ribosome trượt qua một lượt. Toàn bộ gene mã hóa, kể cả codon kết thúc.
-+ Mỗi mRNA có 200 codon. > 600 : 3 = 200.
-+ Mỗi chuỗi polypeptide khi vừa tổng hợp có 199 amino acid. > Trừ codon kết thúc.
-- Tổng số chuỗi polypeptide tạo ra là 7. > 2 · 5 = 10.
-+ Tổng số amino acid cần dùng là 1 990. > 10 · 199 = 1 990.
+> Tái bản: A–T, G–C; phiên mã: A–U, T–A, G–C; dịch mã: codon – bộ ba đối mã.
+?ds Một gene có 1 200 nucleotide, phiên mã một lần tạo mRNA, mRNA được một ribosome dịch mã một lượt. Toàn bộ gene mã hóa, kể cả codon kết thúc.
++ mRNA có 600 nucleotide. > 1 200 : 2.
++ mRNA có 200 codon. > 600 : 3.
+- Chuỗi polypeptide vừa tổng hợp có 200 amino acid. > Codon kết thúc không mã hóa nên có 199.
++ Nguyên liệu để tổng hợp chuỗi polypeptide là các amino acid. > Do tRNA vận chuyển tới ribosome.
 ?ds Gene A quy định enzyme tạo sắc tố tím cho hoa; allele a không tạo được enzyme hoạt động.
 + Cây AA có hoa tím vì có enzyme tạo sắc tố. > Gene → enzyme → sắc tố → màu hoa.
 + Cây aa có hoa trắng vì không có sắc tố. > Không có enzyme hoạt động.
@@ -285,8 +285,8 @@ Người bạch tạng có gene quy định enzyme tổng hợp sắc tố melan
 + Thay đổi một amino acid có thể gây bệnh nặng. > Hemoglobin bất thường làm hồng cầu cong hình liềm.
 - Bộ ba tương ứng trên mạch khuôn của người bình thường là GAG. > Mạch khuôn là CTC.
 - Chuỗi beta của người bệnh ngắn hơn bình thường. > Chỉ thay một amino acid, số amino acid không đổi.
-?so Gene dài 408 nm, toàn bộ mã hóa, tạo mRNA có 4 ribosome trượt qua một lượt. Tính tổng số amino acid cần cung cấp. Mỗi cặp nucleotide dài 0,34 nm. | 1596 | amino acid
-> Số cặp: 408 : 0,34 = 1 200, có 400 codon, mỗi chuỗi cần 399 amino acid; 4 · 399 = 1596.
+?so Một gene dài 408 nm, toàn bộ mã hóa (kể cả codon kết thúc). Mỗi cặp nucleotide dài 0,34 nm. Tính số amino acid của chuỗi polypeptide vừa tổng hợp. | 399 | amino acid
+> 408 : 0,34 = 1 200 cặp; 1 200 : 3 = 400 codon; trừ codon kết thúc còn 399.
 ?tl Nấm độc tán trắng chứa chất ức chế RNA polymerase. Giải thích vì sao người ăn phải nấm này bị suy gan.
 > Khi RNA polymerase bị ức chế, tế bào gan không phiên mã được, không tạo mRNA nên không tổng hợp được protein, kể cả enzyme cần cho sự sống. Tế bào gan hoạt động mạnh, hấp thu nhiều chất độc nên chết hàng loạt, dẫn tới suy gan và có thể tử vong. Tuyệt đối không ăn nấm lạ.
 ?tl Trình bày vì sao các sinh vật dùng chung bộ mã di truyền được coi là bằng chứng về nguồn gốc chung.

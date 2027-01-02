@@ -271,18 +271,18 @@ Một người trồng cà chua muốn có giống quả đỏ luôn cho con qu�
 - 1/3
 - 1/12
 > Chỉ Aa cho hoa trắng: 2/3 · 1/4 = 1/6.
-? Ở người, da bình thường (A) trội hoàn toàn so với bạch tạng (a). Bố mẹ bình thường, sinh con đầu bị bạch tạng. Xác suất để hai người con tiếp theo đều bình thường là
-= 9/16
-- 3/4
+? Ở người, da bình thường (A) trội hoàn toàn so với bạch tạng (a). Bố mẹ bình thường, sinh con đầu bị bạch tạng. Xác suất để người con tiếp theo bình thường là
+= 3/4
+- 1/4
 - 1/2
+- 1
+> Bố mẹ đều Aa nên ở mỗi lần sinh, xác suất con bình thường là 3/4, không phụ thuộc người con trước.
+? Cơ thể AaBb lai phân tích (phân li độc lập, trội hoàn toàn). Tỉ lệ cơ thể mang cả hai tính trạng lặn ở đời con là
+= 1/4
 - 1/16
-> Bố mẹ đều Aa. Mỗi con bình thường có xác suất 3/4; hai con: 3/4 · 3/4 = 9/16.
-? Cơ thể AaBbDd tự thụ phấn (phân li độc lập, trội hoàn toàn). Tỉ lệ kiểu hình trội cả ba tính trạng là
-= 27/64
-- 9/64
+- 1/2
 - 9/16
-- 1/64
-> 3/4 · 3/4 · 3/4 = 27/64.
+> AaBb cho giao tử ab với tỉ lệ 1/4, aabb chỉ cho giao tử ab.
 ?ds Ở lúa, thân cao (A), hạt tròn (B) trội hoàn toàn so với thân thấp (a), hạt dài (b), phân li độc lập. Lai cây thuần chủng cao, dài với cây thuần chủng thấp, tròn.
 + `F1` có kiểu gene AaBb. > AAbb × aaBB cho 100% AaBb.
 + `F2` xuất hiện cây thấp, hạt dài với tỉ lệ 1/16. > aabb = 1/16.

@@ -124,12 +124,12 @@ Viết các công thức cấu tạo có thể có của `C2H6O`.
 - dẫn điện tốt ở thể rắn
 - có nhiệt độ nóng chảy rất cao
 > Khác với nhiều hợp chất ion.
-? Các chất có cùng công thức phân tử nhưng khác công thức cấu tạo là
-= các chất khác nhau
-- cùng một chất
-- hợp chất vô cơ
-- hỗn hợp
-> Ví dụ CH₃–CH₂–OH và CH₃–O–CH₃.
+? `CH3-CH2-OH` và `CH3-O-CH3` có cùng công thức phân tử nhưng là hai chất khác nhau vì
+= trật tự liên kết giữa các nguyên tử khác nhau
+- số nguyên tử carbon khác nhau
+- hóa trị của carbon khác nhau
+- khối lượng phân tử khác nhau
+> Mỗi hợp chất hữu cơ có một trật tự liên kết xác định; thay đổi trật tự đó sẽ tạo ra chất khác.
 ? Số liên kết trong công thức cấu tạo của `CH4` là
 = 4
 - 1
@@ -162,12 +162,12 @@ Viết các công thức cấu tạo có thể có của `C2H6O`.
 - 3
 - 4
 > Mạch thẳng và mạch nhánh.
-? Số công thức cấu tạo của `C5H12` là
-= 3
-- 2
+? Ba nguyên tử C nối với nhau bằng liên kết đơn thành một vòng khép kín, các hóa trị còn lại đều liên kết với H. Số nguyên tử H trong phân tử là
+= 6
+- 8
 - 4
-- 5
-> Một không nhánh, hai phân nhánh.
+- 3
+> Mỗi C đã dùng 2 hóa trị để nối với hai C bên cạnh, còn 2 hóa trị liên kết với H: 3 · 2 = 6.
 ? Công thức cấu tạo nào viết sai hóa trị?
 = `CH3=CH3`
 - `CH2=CH2`
@@ -244,29 +244,29 @@ Viết các công thức cấu tạo có thể có của `C2H6O`.
 > 0,1 mol tạo 0,2 mol CO₂: 0,2 · 44 = 8,8.
 ?so Một hydrocarbon có khối lượng mol 58 g/mol, chứa 4 nguyên tử C. Số nguyên tử H trong phân tử là bao nhiêu? | 10 | nguyên tử
 > 58 − 48 = 10.
-?tl Đốt 4,5 g chất hữu cơ A (C, H, O) thu được 6,6 g `CO2` và 2,7 g `H2O`. Khối lượng mol của A là 60 g/mol. Tìm công thức phân tử.
-> n(CO₂) = 0,15 nên m(C) = 1,8 g; n(H₂O) = 0,15 nên m(H) = 0,3 g; m(O) = 4,5 − 2,1 = 2,4 g, n(O) = 0,15.<br>C : H : O = 0,15 : 0,3 : 0,15 = 1 : 2 : 1. (CH₂O)ₙ = 60 nên n = 2. Công thức `C2H4O2`.
-?tl Viết các công thức cấu tạo của `C4H8` mạch hở (có một liên kết đôi).
-> `CH2=CH-CH2-CH3`; `CH3-CH=CH-CH3`; `CH2=C(CH3)-CH3`.
+?tl Cho các chất: `CH4`, `C2H5OH`, `Na2CO3`, `C6H12O6`, CO, `C3H6`, `CH3Cl`, `CaCO3`. Chất nào là hợp chất hữu cơ? Trong đó chất nào là hydrocarbon, chất nào là dẫn xuất của hydrocarbon?
+> Hợp chất hữu cơ: `CH4`, `C2H5OH`, `C6H12O6`, `C3H6`, `CH3Cl`.<br>Hydrocarbon: `CH4`, `C3H6`. Dẫn xuất của hydrocarbon: `C2H5OH`, `C6H12O6`, `CH3Cl`.<br>CO, `Na2CO3`, `CaCO3` là hợp chất vô cơ dù có chứa carbon.
+?tl Viết công thức cấu tạo thu gọn mạch hở của `C3H8` và `C3H6`. Loại liên kết giữa các nguyên tử C trong hai chất khác nhau thế nào?
+> `C3H8`: `CH3-CH2-CH3`, chỉ có liên kết đơn. `C3H6`: `CH2=CH-CH3`, có một liên kết đôi.<br>`C3H6` ít hơn 2 nguyên tử H nên hai nguyên tử C phải dùng thêm hóa trị để tạo liên kết đôi với nhau.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Số công thức cấu tạo mạch hở của `C3H8O` là
-= 3
-- 1
-- 2
-- 4
-> Hai alcohol và một chất có nhóm –O–.
-? Chất A (C, H) có tỉ khối so với hydrogen là 15. Công thức phân tử của A là
-= `C2H6`
-- `CH4`
-- `C2H4`
+? Công thức phân tử của chất có công thức cấu tạo `CH3-CH(CH3)-CH3` là
+= `C4H10`
 - `C3H8`
-> M = 30 g/mol.
-? Chất hữu cơ X có 40% C, 6,67% H, còn lại là O, khối lượng mol 180 g/mol. Công thức phân tử của X là
-= `C6H12O6`
-- `C2H4O2`
-- `C3H6O3`
-- `C12H22O11`
-> CH₂O = 30; 180 : 30 = 6.
+- `C4H8`
+- `C5H12`
+> Có 4 nguyên tử C và 3 + 1 + 3 + 3 = 10 nguyên tử H.
+? Khối lượng phân tử của `CH3COOH` là
+= 60 amu
+- 46 amu
+- 44 amu
+- 58 amu
+> 2 · 12 + 4 · 1 + 2 · 16.
+? Chất nào vừa là hydrocarbon vừa có mạch phân nhánh?
+= `CH3-CH(CH3)-CH3`
+- `CH3-CH2-CH2-CH3`
+- `CH3-CH2-CH2-OH`
+- `CH3-CH2-Cl`
+> Chất này chỉ chứa C, H và có một nguyên tử C liên kết với ba nguyên tử C khác.
 ? Vì sao có hàng chục triệu hợp chất hữu cơ nhưng hợp chất vô cơ ít hơn nhiều?
 = C liên kết được với nhau thành nhiều mạch và với nhiều nguyên tố khác
 - C là nguyên tố nhiều nhất trong vỏ Trái Đất nên có nhiều chất nhất
@@ -282,6 +282,6 @@ Viết các công thức cấu tạo có thể có của `C2H6O`.
 > 0,05 mol tạo 0,25 mol H₂O: 0,25 · 18 = 4,5.
 ?tl Một mẩu vải có thể là sợi bông (hợp chất hữu cơ) hoặc sợi thủy tinh (vô cơ). Nêu cách phân biệt và giải thích.
 > Đốt đầu sợi trong điều kiện an toàn (kẹp gắp, xa vật cháy): sợi bông cháy, có mùi giấy cháy, tạo tro và than; sợi thủy tinh không cháy, chỉ nóng chảy hoặc mềm ra. Hợp chất hữu cơ thường dễ cháy tạo CO₂ và H₂O.
-?tl Đốt 0,1 mol hydrocarbon X cần vừa đủ 0,35 mol `O2`, tạo 0,2 mol `CO2`. Tìm công thức phân tử và công thức cấu tạo của X.
-> Bảo toàn O: 0,7 = 0,4 + n(H₂O) nên n(H₂O) = 0,3 mol. C = 2; H = 0,6 : 0,1 = 6. X là `C2H6`, cấu tạo `CH3-CH3`.
+?tl Các công thức cấu tạo sau viết sai ở đâu? Hãy sửa lại cho đúng: a) `CH3=CH3`; b) `CH3-CH-CH3`; c) `CH2-CH2-OH`.
+> a) Mỗi C có hóa trị V; sửa thành `CH3-CH3` hoặc `CH2=CH2`.<br>b) Nguyên tử C ở giữa mới có hóa trị III; sửa thành `CH3-CH2-CH3`.<br>c) Nguyên tử C đầu tiên mới có hóa trị III; sửa thành `CH3-CH2-OH`.
 """)

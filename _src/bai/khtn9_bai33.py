@@ -15,12 +15,13 @@ Bảng sau cho biết phần trăm khối lượng gần đúng của một số
 ! gần 3/4 khối lượng vỏ Trái Đất là oxygen và silicon.
 @ Hoạt động 2. Dạng chất chủ yếu
 Ghép mỗi loại khoáng vật, đá với thành phần chính.
-% `SiO2` | `CaCO3` | `Al2O3` | `Fe2O3` | NaCl
+% `SiO2` | `CaCO3` | `Al2O3` | `Fe2O3` | NaCl | Muối silicate
 * Cát trắng, thạch anh :: `SiO2`
 * Đá vôi :: `CaCO3`
 * Quặng bauxite :: `Al2O3`
 * Quặng hematite :: `Fe2O3`
 * Muối mỏ :: NaCl
+* Mica, feldspar trong đá granite :: Muối silicate
 ! các nguyên tố trong vỏ Trái Đất tồn tại chủ yếu ở dạng hợp chất: oxide và muối (silicate, carbonate…).
 @ Hoạt động 3. Khai thác tài nguyên
 : a) Khoáng sản là tài nguyên [[có hạn, không tái tạo trong thời gian ngắn|vô hạn|tái tạo nhanh]].
@@ -267,12 +268,12 @@ Nêu ba việc em có thể làm để góp phần tiết kiệm tài nguyên kh
 - đồng tự tách ra khỏi đất đá khi trời mưa to
 - đồng luôn nằm trên bề mặt nên dễ dàng nhìn thấy
 > Chỉ nơi khoáng vật tập trung với hàm lượng đủ lớn mới khai thác có lợi.
-? Tỉ lệ số nguyên tử O : Si trong vỏ Trái Đất (46,1% O và 28,2% Si theo khối lượng) gần với
-= 2,9 : 1
-- 1,6 : 1
-- 1 : 1
-- 4,5 : 1
-> (46,1 : 16) : (28,2 : 28) ≈ 2,88 : 1,007 ≈ 2,86.
+? Mica, feldspar là các khoáng vật có nhiều trong đá granite, thuộc loại hợp chất
+= silicate
+- carbonate
+- chloride
+- sulfide
+> Silicate chiếm phần lớn khối lượng vỏ Trái Đất.
 ? Một mỏ quặng còn 120 triệu tấn, mỗi năm khai thác 4 triệu tấn. Nếu nhờ tái chế, lượng khai thác giảm 25% thì mỏ dùng thêm được bao nhiêu năm?
 = 10 năm
 - 30 năm
@@ -286,8 +287,8 @@ Nêu ba việc em có thể làm để góp phần tiết kiệm tài nguyên kh
 + Trộn 1 tấn A với 1 tấn B được quặng chứa 47,6% sắt. > (504 + 448) : 2 000 · 100% = 47,6%.
 ?so Từ 10 tấn bauxite chứa 40,8% `Al2O3` sản xuất được bao nhiêu tấn nhôm, biết hiệu suất 95%? Làm tròn đến hàng phần trăm. | 2.05 | tấn
 > m(`Al2O3`) = 4,08 tấn; m(Al) lí thuyết = 4,08 · 54 : 102 = 2,16 (tấn); thực tế 2,16 · 95% = 2,052 ≈ 2,05 (tấn).
-?tl Trộn quặng chứa 60% `Fe2O3` với quặng chứa 69,6% `Fe3O4` theo tỉ lệ khối lượng nào để được quặng chứa 48% sắt?
-> Hàm lượng sắt: quặng 1: 60% · 70% = 42%; quặng 2: 69,6% · 168 : 232 = 50,4%.<br>Gọi khối lượng là a, b: 42a + 50,4b = 48(a + b) nên 2,4b = 6a, a : b = 2 : 5.
+?tl Trong vỏ Trái Đất, các nguyên tố O, Si, Al, Ca tồn tại chủ yếu trong những loại hợp chất nào? Mỗi loại cho một ví dụ khoáng vật hoặc đá và một ứng dụng.
+> Oxide: `SiO2` trong cát, thạch anh, dùng làm thủy tinh; `Al2O3` trong bauxite, dùng sản xuất nhôm.<br>Silicate: feldspar, mica, đất sét, dùng làm gốm, sứ, xi măng.<br>Carbonate: `CaCO3` trong đá vôi, dùng sản xuất vôi, xi măng, làm vật liệu xây dựng.
 ?tl Theo em, có nên dừng hoàn toàn việc khai thác khoáng sản để bảo vệ môi trường không? Nêu quan điểm và lí lẽ.
 > Gợi ý: không nên dừng hoàn toàn vì khoáng sản cần cho xây dựng, giao thông, năng lượng, y tế và việc làm. Nhưng phải khai thác có kế hoạch: đánh giá tác động môi trường, dùng công nghệ ít chất thải, xử lí nước thải, hoàn thổ; chế biến sâu thay vì bán quặng thô; tái chế, tìm vật liệu thay thế. Mục tiêu là phát triển bền vững: đáp ứng nhu cầu hiện tại mà không ảnh hưởng thế hệ sau.
 ?tl Giải thích vì sao bùn đỏ sinh ra khi sản xuất nhôm từ bauxite phải được chứa trong hồ có lớp chống thấm.

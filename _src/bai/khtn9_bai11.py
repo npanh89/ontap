@@ -249,30 +249,30 @@ Nút vặn độ sáng của đèn bàn là một biến trở con chạy. Giả
 ?tl Đường dây điện từ cột vào nhà dài 40 m gồm hai dây đồng, mỗi dây tiết diện 2 mm², ρ = 1,7·10⁻⁸ Ω·m. a) Tính điện trở cả đường dây. b) Khi dòng điện là 10 A, hiệu điện thế giảm trên dây là bao nhiêu?
 > a) Tổng chiều dài 80 m: R = 1,7·10⁻⁸ · 80 : (2·10⁻⁶) = 0,68 Ω.<br>b) U = 10 · 0,68 = 6,8 V.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Kéo dài một dây kim loại đều cho chiều dài tăng gấp đôi (thể tích không đổi). Điện trở
-= tăng 4 lần
-- tăng 2 lần
-- không đổi
-- giảm 2 lần
-> Tiết diện giảm 2 lần, chiều dài tăng 2 lần.
-? Hai dây đồng cùng khối lượng, dây A dài gấp 3 lần dây B. Điện trở dây A so với dây B
-= lớn gấp 9 lần
-- lớn gấp 3 lần
+? Hai dây đồng có cùng tiết diện. Dây 1 dài 20 m, điện trở 0,4 Ω. Dây 2 dài 50 m có điện trở
+= 1 Ω
+- 0,16 Ω
+- 0,8 Ω
+- 2,5 Ω
+> Điện trở tỉ lệ thuận với chiều dài: 0,4 · 50 : 20.
+? Dây A và dây B cùng làm bằng nhôm. Dây A dài gấp 2 lần và có tiết diện gấp 4 lần dây B. Điện trở dây A so với dây B
+= bằng một nửa
+- gấp 2 lần
+- gấp 8 lần
 - bằng nhau
-- nhỏ hơn 9 lần
-> Cùng thể tích nên tiết diện A nhỏ hơn 3 lần.
+> Dài gấp 2 làm R tăng 2 lần, tiết diện gấp 4 làm R giảm 4 lần.
 ? Cảm biến lực căng (dán trên cầu) là dây kim loại mảnh. Khi cầu võng, dây bị kéo dãn thì
 = điện trở tăng, dòng điện giảm
 - điện trở giảm, dòng điện tăng
 - điện trở không đổi
 - dây ngừng dẫn điện ngay
 > Dài hơn và mảnh hơn.
-? Cuộn dây đồng nặng 0,89 kg, tiết diện 1 mm², khối lượng riêng 8 900 kg/m³, ρ = 1,7·10⁻⁸ Ω·m. Điện trở là
+? Cuộn dây đồng dài 100 m, tiết diện 1 mm², ρ = 1,7·10⁻⁸ Ω·m. Điện trở của cuộn dây là
 = 1,7 Ω
 - 17 Ω
 - 0,17 Ω
-- 8,9 Ω
-> V = 10⁻⁴ m³; ℓ = 10⁻⁴ : 10⁻⁶ = 100 m.
+- 170 Ω
+> 1,7·10⁻⁸ · 100 : 10⁻⁶ = 1,7.
 ?ds Một đèn sợi đốt: ở 1 V dòng điện 0,20 A; ở 6 V dòng điện 0,50 A.
 + Điện trở khi U = 1 V là 5 Ω. > 1 : 0,2.
 + Điện trở khi U = 6 V là 12 Ω. > 6 : 0,5.

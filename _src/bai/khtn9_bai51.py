@@ -30,8 +30,9 @@ Các mốc thời gian là gần đúng.
 ! sự sống phát triển từ đơn giản đến phức tạp, từ nhân sơ đến nhân thực, từ đơn bào đến đa bào, từ nước lên cạn.
 @ Hoạt động 4. Sự hình thành loài người
 Sắp xếp theo thứ tự xuất hiện.
-% Xuất hiện thứ 1 | Xuất hiện thứ 2 | Xuất hiện thứ 3 | Xuất hiện thứ 4
-* <i>Homo sapiens</i> (người hiện đại) :: Xuất hiện thứ 4
+% Xuất hiện thứ 1 | Xuất hiện thứ 2 | Xuất hiện thứ 3 | Xuất hiện thứ 4 | Xuất hiện thứ 5
+* <i>Homo sapiens</i> (người hiện đại) :: Xuất hiện thứ 5
+* <i>Homo neanderthalensis</i> (người Neanderthal) :: Xuất hiện thứ 4
 * <i>Australopithecus</i> (vượn người phương Nam) :: Xuất hiện thứ 1
 * <i>Homo erectus</i> (người đứng thẳng) :: Xuất hiện thứ 3
 * <i>Homo habilis</i> (người khéo léo) :: Xuất hiện thứ 2
@@ -48,8 +49,8 @@ Vì sao sinh vật chỉ lên cạn được sau khi khí quyển có nhiều ox
 > Oxygen tạo tầng ozone ngăn phần lớn tia tử ngoại có hại. Trước đó, tia tử ngoại mạnh làm sinh vật chỉ sống được dưới nước. Oxygen còn giúp hô hấp hiếu khí, cung cấp nhiều năng lượng cho sinh vật lớn, hoạt động mạnh.
 @@ III. Vận dụng
 @w Bài 3. Đồng hồ sự sống
-Nếu thu 4,6 tỉ năm lịch sử Trái Đất vào một ngày 24 giờ thì người hiện đại (khoảng 300 nghìn năm trước) xuất hiện cách nửa đêm khoảng bao nhiêu giây?
-> 24 giờ = 86 400 giây ứng với 4 600 000 nghìn năm. 300 nghìn năm ứng với 86 400 · 300 : 4 600 000 ≈ 5,6 giây. Loài người xuất hiện chỉ khoảng 6 giây cuối của ngày.
+Nếu thu 4,6 tỉ năm lịch sử Trái Đất vào một ngày 24 giờ thì người hiện đại (khoảng 150 nghìn năm trước) xuất hiện cách nửa đêm khoảng bao nhiêu giây?
+> 24 giờ = 86 400 giây ứng với 4 600 000 nghìn năm. 150 nghìn năm ứng với 86 400 · 150 : 4 600 000 ≈ 2,8 giây. Người hiện đại chỉ xuất hiện trong khoảng 3 giây cuối của ngày.
 """, r"""
 # cb | Bài tập cơ bản | Cơ bản | 30
 ? Trái Đất hình thành cách đây khoảng
@@ -129,7 +130,7 @@ Nếu thu 4,6 tỉ năm lịch sử Trái Đất vào một ngày 24 giờ thì 
 - <i>Homo erectus</i>
 - <i>Homo habilis</i>
 - <i>Australopithecus</i>
-> Xuất hiện cách đây khoảng 300 nghìn năm ở châu Phi.
+> Xuất hiện cách đây khoảng 100 đến 150 nghìn năm.
 ? Đặc điểm giúp phân biệt người với vượn người là
 = đi thẳng bằng hai chân, não lớn, có tiếng nói
 - có lông mao, nuôi con bằng sữa
@@ -141,7 +142,7 @@ Nếu thu 4,6 tỉ năm lịch sử Trái Đất vào một ngày 24 giờ thì 
 - tinh tinh
 - <i>Homo sapiens</i>
 - đười ươi
-> Sống cách đây khoảng 2,4 đến 1,6 triệu năm.
+> Sống cách đây khoảng 2,5 đến 1,6 triệu năm.
 ?ds Xét sự phát sinh sự sống.
 + Năng lượng cho các phản ứng thời nguyên thủy gồm sấm sét, tia tử ngoại, núi lửa. > Khí quyển chưa có tầng ozone.
 - Ngày nay tế bào vẫn thường xuyên hình thành từ chất vô cơ ngoài tự nhiên. > Chất hữu cơ tự do bị oxygen oxi hóa hoặc vi sinh vật phân hủy.
@@ -255,7 +256,7 @@ Nếu thu 4,6 tỉ năm lịch sử Trái Đất vào một ngày 24 giờ thì 
 ?tl Trình bày vai trò của vi khuẩn lam và thực vật đối với sự phát triển của sự sống trên cạn.
 > Quang hợp tạo oxygen, làm giàu khí quyển, từ đó hình thành tầng ozone ngăn tia tử ngoại; oxygen giúp hô hấp hiếu khí hiệu quả. Thực vật lên cạn cung cấp thức ăn, nơi ở, tạo đất, điều hòa khí hậu, mở đường cho động vật lên cạn.
 ?tl So sánh <i>Homo habilis</i>, <i>Homo erectus</i>, <i>Homo sapiens</i> về não và công cụ.
-> {{bang(" | Homo habilis | Homo erectus | Homo sapiens;;Thời gian xuất hiện | Khoảng 2,4 triệu năm trước | Khoảng 1,9 triệu năm trước | Khoảng 300 nghìn năm trước;;Dung tích não | 500–700 cm³ | 800–1 200 cm³ | Khoảng 1 400 cm³;;Công cụ | Đá đẽo thô sơ | Rìu đá, biết dùng lửa | Tinh xảo, đa dạng; có ngôn ngữ, nghệ thuật")}}
+> {{bang(" | Homo habilis | Homo erectus | Homo sapiens;;Thời gian xuất hiện | Khoảng 2,5 triệu năm trước | Khoảng 1,7 triệu năm trước | Khoảng 100 – 150 nghìn năm trước;;Dung tích não | 500–700 cm³ | 800–1 200 cm³ | Khoảng 1 400 cm³;;Công cụ | Đá đẽo thô sơ | Rìu đá, biết dùng lửa | Tinh xảo, đa dạng; có ngôn ngữ, nghệ thuật")}}
 # nc | Bài tập vận dụng | Nâng cao | 30
 ? Trong lịch sử sự sống, nhiều nhà khoa học cho rằng RNA xuất hiện trước DNA và protein vì RNA
 = vừa lưu giữ thông tin vừa có thể xúc tác phản ứng
@@ -269,18 +270,18 @@ Nếu thu 4,6 tỉ năm lịch sử Trái Đất vào một ngày 24 giờ thì 
 - dưới 64 triệu năm
 - đúng 66 triệu năm
 > Hóa thạch trẻ hơn lớp dưới, cổ hơn lớp trên.
-? Carbon-14 có chu kì bán rã khoảng 5 730 năm (cứ sau thời gian đó lượng còn một nửa). Mẫu xương còn 25% lượng ban đầu có tuổi khoảng
-= 11 460 năm
-- 5 730 năm
-- 17 190 năm
-- 22 920 năm
-> 25% = 1/4, qua 2 chu kì: 2 · 5 730 = 11 460.
-? Không thể dùng carbon-14 để xác định tuổi hóa thạch khủng long vì
-= sau hàng chục triệu năm carbon-14 hầu như đã phân rã hết
-- khủng long không chứa nguyên tố carbon trong cơ thể
-- carbon-14 chỉ có trong các sinh vật sống dưới nước
-- hóa thạch khủng long quá lớn nên không đo được
-> Phương pháp này chỉ dùng cho mẫu dưới khoảng 50 000 năm.
+? <i>Homo neanderthalensis</i> (người Neanderthal) sống cùng thời kì với loài nào sau đây?
+= <i>Homo sapiens</i>
+- <i>Australopithecus</i>
+- <i>Homo habilis</i>
+- khủng long
+> Người Neanderthal xuất hiện khoảng 600 nghìn năm trước, có giai đoạn tồn tại cùng người hiện đại rồi tuyệt chủng.
+? Màng bao bọc tế bào sơ khai hình thành được vì các phân tử phospholipid trong nước
+= tự sắp xếp thành lớp kép bao lấy các đại phân tử hữu cơ
+- tan hoàn toàn và biến mất
+- phản ứng với nhau tạo thành đá
+- tự biến thành DNA
+> Nhờ có màng, bên trong tế bào sơ khai tách biệt với môi trường ngoài.
 ?ds Một nhóm học sinh tranh luận về sự sống trên sao Hỏa.
 + Dấu vết nước lỏng trong quá khứ là điều kiện thuận lợi để tìm dấu hiệu sự sống. > Nước cần cho phản ứng sinh hóa.
 - Tìm thấy chất hữu cơ là chắc chắn có sự sống. > Chất hữu cơ có thể hình thành không cần sinh vật.

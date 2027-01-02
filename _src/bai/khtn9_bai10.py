@@ -32,7 +32,7 @@ B = bai(10, "Kính lúp. Bài tập thấu kính", "🔎", """
 @ Bài 1. Kính lúp 5x
 Vật cao 2 mm đặt cách kính lúp 4 cm, tiêu cự kính 5 cm.
 : a) Ảnh là ảnh [[ảo|thật]] vì d [[nhỏ hơn|lớn hơn]] f.
-: b) Khoảng cách từ ảnh đến kính: d' = d·f : (f − d) = [[20 cm|9 cm|2,2 cm]].
+: b) Từ hai cặp tam giác đồng dạng: d' : 4 = (d' + 5) : 5, suy ra d' = [[20 cm|9 cm|2,2 cm]].
 : c) Chiều cao ảnh: 2 · 20 : 4 = [[10 mm|5 mm|40 mm]].
 @ Bài 2. Chọn thấu kính và ảnh
 % Hội tụ, ảnh thật | Hội tụ, ảnh ảo | Phân kì, ảnh ảo
@@ -250,38 +250,38 @@ Vì sao không nên để quên kính lúp, chai nước trong suốt dưới n�
 > 400 : 40 = 10.
 ?tl Dùng kính lúp f = 10 cm quan sát vật nhỏ cao 0,5 cm. Muốn ảnh ảo cao 2,5 cm thì phải đặt vật cách kính bao nhiêu? Khi đó ảnh cách kính bao nhiêu?
 > $\dfrac{d'}{d} = 5$ nên d' = 5d. $\dfrac{d'}{d} = \dfrac{d' + f}{f}$: 5 = (5d + 10) : 10 nên d = 8 cm, d' = 40 cm.
-?tl Vật sáng AB cách màn 1 m. Đặt thấu kính hội tụ giữa vật và màn, khi thấu kính cách vật 20 cm thì ảnh rõ nét. a) Tính tiêu cự. b) Ảnh lớn gấp mấy lần vật? c) Còn vị trí nào khác cho ảnh rõ nét?
-> a) d = 20, d' = 80; f = 1 600 : 100 = 16 cm.<br>b) 80 : 20 = 4 lần.<br>c) Theo tính thuận nghịch, thấu kính cách vật 80 cm, cách màn 20 cm; ảnh cao bằng 1/4 vật.
+?tl Vật sáng AB cao 1 cm đặt vuông góc với trục chính, cách thấu kính hội tụ 20 cm thì thu được ảnh rõ nét trên màn cách thấu kính 80 cm. a) Tính chiều cao ảnh. b) Dùng tam giác đồng dạng tính tiêu cự. c) Kính này có dùng làm kính lúp được không? Vì sao?
+> a) h' = 1 · 80 : 20 = 4 cm.<br>b) $\dfrac{A'B'}{AB} = \dfrac{d' - f}{f}$: 4 = (80 − f) : f nên f = 16 cm.<br>c) Được, vì là thấu kính hội tụ, nhưng số bội giác chỉ là 25 : 16 ≈ 1,6x nên phóng đại ít.
 # nc | Bài tập vận dụng | Nâng cao | 40
-? Dịch vật lại gần thấu kính hội tụ 5 cm, ảnh thật chuyển từ bằng vật thành cao gấp đôi vật. Tiêu cự là
-= 10 cm
-- 5 cm
-- 15 cm
-- 20 cm
-> Ảnh bằng vật: d = 2f. Ảnh gấp đôi: d = 1,5f. Hiệu 0,5f = 5.
-? Một thấu kính hội tụ cho ảnh cao gấp 2 lần vật ở hai vị trí của vật, cách nhau 12 cm. Tiêu cự là
-= 12 cm
+? Vật cao 2 cm đặt cách thấu kính hội tụ 7,5 cm, f = 5 cm. Ảnh của vật là ảnh thật, cao
+= 4 cm
+- 2 cm
+- 1 cm
 - 6 cm
-- 24 cm
-- 18 cm
-> Ảnh thật: d = 1,5f; ảnh ảo: d = 0,5f; hiệu bằng f.
-? Hai kính lúp 5x ghép sát nhau tương đương kính lúp khoảng
-= 10x
-- 25x
-- 5x
-- 2,5x
-> Tiêu cự còn một nửa: 2,5 cm, G = 25 : 2,5.
+> d' : 7,5 = (d' − 5) : 5 nên d' = 15 cm; h' = 2 · 15 : 7,5 = 4.
+? Dùng kính lúp quan sát vật cao 1 mm thấy ảnh cao 5 mm, vật cách kính 4 cm. Ảnh cách kính
+= 20 cm
+- 5 cm
+- 9 cm
+- 0,8 cm
+> d' : d = h' : h = 5 nên d' = 20.
+? Có hai kính lúp: kính 1 có f = 5 cm, kính 2 có f = 10 cm. Nhận xét đúng là
+= số bội giác của kính 1 gấp đôi kính 2
+- số bội giác của kính 2 gấp đôi kính 1
+- hai kính có số bội giác bằng nhau
+- kính 1 có số bội giác gấp 5 lần kính 2
+> 25 : 5 = 5x; 25 : 10 = 2,5x.
 ? Một người nhìn qua cốc nước hình trụ đặt trước mũi tên vẽ trên giấy ở xa cốc, thấy mũi tên đảo chiều vì
 = cốc nước đóng vai trò thấu kính hội tụ cho ảnh thật ngược chiều
 - cốc nước phản xạ toàn phần như gương phẳng
 - nước hấp thụ ánh sáng từ một nửa mũi tên
 - mắt người luôn nhìn ngược các vật sau cốc nước
 > Mũi tên nằm ngoài tiêu cự của "thấu kính" nước.
-?ds Vật AB đặt vuông góc trục chính thấu kính hội tụ cho ảnh thật A'B' cao gấp 1,5 lần vật. Dịch vật ra xa thêm 8 cm thì ảnh thật cao bằng vật.
-+ Vị trí sau có d = 2f. > Ảnh bằng vật.
-+ Vị trí đầu có d = 5f/3. > d' = 1,5d nên f = 0,6d, d = f/0,6.
-+ Tiêu cự là 24 cm. > 2f − 5f/3 = f/3 = 8.
-- Vị trí đầu vật cách thấu kính 48 cm. > 5 · 24 : 3 = 40 cm.
+?ds Vật AB cao 2 cm đặt vuông góc với trục chính của thấu kính hội tụ có f = 10 cm. Lần 1 vật cách thấu kính 20 cm, lần 2 vật cách thấu kính 5 cm.
++ Lần 1, ảnh cao 2 cm. > d = 2f nên ảnh bằng vật.
++ Lần 2, ảnh là ảnh ảo. > Vật nằm trong khoảng tiêu cự.
+- Lần 2, ảnh cách thấu kính 5 cm. > d' : 5 = (d' + 10) : 10 nên d' = 10 cm.
++ Lần 2, ảnh cao 4 cm. > 2 · 10 : 5.
 ?so Máy ảnh có vật kính f = 5 cm chụp người cao 1,6 m đứng cách 4,05 m. Ảnh trên cảm biến cao bao nhiêu cm? | 2 | cm
 > d' = 405 · 5 : 400 = 5,0625; h' = 160 · 5,0625 : 405 = 2.
 ?tl Một kính thiên văn đơn giản gồm vật kính hội tụ tiêu cự dài và thị kính là kính lúp. Giải thích vai trò của mỗi kính khi quan sát Mặt Trăng.

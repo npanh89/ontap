@@ -199,12 +199,12 @@ Một học sinh 45 kg cần khoảng 1,2 g protein cho mỗi kg cơ thể mỗi
 - Để chất béo của cua bị thủy phân hoàn toàn thành glycerol
 - Để tinh bột trong cua không bị hồ hóa làm nước canh bị đặc
 > Protein của cua tan trong nước, khi đun nóng thì đông tụ và nổi lên.
-? Glycine `H2N-CH2-COOH` tác dụng với NaOH tạo muối nào?
-= `H2N-CH2-COONa`
-- `NaHN-CH2-COOH`
-- `CH3-COONa`
-- `H2N-CH2-ONa`
-> Nhóm –COOH phản ứng với NaOH: `H2N-CH2-COOH + NaOH -> H2N-CH2-COONa + H2O`.
+? Khi làm sữa chua, sữa đông đặc lại chủ yếu do
+= acid sinh ra khi lên men làm protein trong sữa đông tụ
+- chất béo trong sữa bay hơi
+- đường trong sữa biến thành protein
+- nước trong sữa bị đóng băng
+> Protein bị đông tụ khi có acid, tương tự khi nhỏ nước chanh vào sữa.
 ? Khối lượng phân tử của glycine `C2H5NO2` là
 = 75 amu
 - 60 amu
@@ -251,8 +251,8 @@ Một học sinh 45 kg cần khoảng 1,2 g protein cho mỗi kg cơ thể mỗi
 > 42 : 21% = 200 (g).
 ?so Protein chứa trung bình 16% nitrogen về khối lượng. Một mẫu bột đậu 50 g có 2,8 g nitrogen thuộc protein. Tính phần trăm khối lượng protein trong mẫu. | 35 | %
 > m(protein) = 2,8 : 16% = 17,5 (g); 17,5 : 50 · 100% = 35%.
-?so Cho 15 g glycine `H2N-CH2-COOH` tác dụng vừa đủ với NaOH. Tính khối lượng muối thu được. | 19.4 | g
-> n = 15 : 75 = 0,2 (mol); M(muối) = 97 g/mol; m = 0,2 · 97 = 19,4 (g).
+?so Phần ăn được của một quả trứng gà nặng 50 g, chứa 13% protein. Ăn hai quả trứng cung cấp bao nhiêu gam protein? | 13 | g
+> 2 · 50 · 13% = 13.
 ?tl So sánh protein, chất béo, tinh bột về nguyên tố cấu tạo, sản phẩm thủy phân và vai trò chính.
 > {{bang(" | Protein | Chất béo | Tinh bột;;Nguyên tố | C, H, O, N, có thể có S, P | C, H, O | C, H, O;;Sản phẩm thủy phân | Amino acid | Glycerol và acid béo | Glucose;;Vai trò chính | Xây dựng tế bào, xúc tác, bảo vệ, vận chuyển | Dự trữ và cung cấp năng lượng | Cung cấp năng lượng")}}
 ?tl Vì sao không nên pha sữa bột bằng nước đang sôi 100 °C?
@@ -270,12 +270,12 @@ Một học sinh 45 kg cần khoảng 1,2 g protein cho mỗi kg cơ thể mỗi
 - 101
 - 50
 > Mỗi liên kết giữa hai amino acid tách ra 1 phân tử nước. Mạch thẳng 100 đơn vị có 99 liên kết.
-? Từ 2 loại amino acid khác nhau là A và B, có thể tạo ra bao nhiêu đoạn gồm 3 đơn vị có thứ tự khác nhau (mỗi loại dùng bao nhiêu lần cũng được)?
-= 8
-- 6
-- 4
-- 9
-> Mỗi vị trí có 2 cách chọn: 2 · 2 · 2 = 8. Vì vậy với 20 loại amino acid, số protein có thể tạo ra là vô cùng lớn.
+? Hai đoạn protein có trình tự amino acid lần lượt là A–A–B và A–B–A. Nhận xét đúng là
+= hai đoạn khác nhau vì trình tự sắp xếp các amino acid khác nhau
+- hai đoạn giống nhau vì cùng số amino acid
+- hai đoạn giống nhau vì cùng thành phần A, B
+- hai đoạn khác nhau vì số amino acid khác nhau
+> Thay đổi trình tự các đơn vị amino acid sẽ tạo ra protein khác, nhờ vậy protein rất đa dạng.
 ? Sữa giả từng được pha chất melamine `C3H6N6` để đánh lừa phép đo protein vì
 = melamine chứa nhiều nitrogen nên làm kết quả đo nitrogen tăng cao
 - melamine là một loại protein có giá trị dinh dưỡng rất cao
@@ -289,8 +289,8 @@ Một học sinh 45 kg cần khoảng 1,2 g protein cho mỗi kg cơ thể mỗi
 - Thủy phân hoàn toàn X và Y cho cùng sản phẩm. > X cho amino acid, Y cho glucose.
 ?so Một khẩu phần có 75 g protein, 50 g chất béo, 300 g carbohydrate. Protein chiếm bao nhiêu phần trăm tổng năng lượng (1 g protein, carbohydrate: 4 kcal; 1 g chất béo: 9 kcal)? Làm tròn đến hàng phần mười. | 15.4 | %
 > Tổng: 300 + 450 + 1 200 = 1 950 (kcal). Protein: 300 : 1 950 · 100% ≈ 15,4%.
-?tl Amino acid X có công thức dạng `H2N-R-COOH`. Cho 8,9 g X tác dụng vừa đủ với 100 mL dung dịch NaOH 1 M. Tìm công thức của R.
-> n(X) = n(NaOH) = 0,1 mol; M(X) = 89 g/mol.<br>16 + R + 45 = 89 nên R = 28, tức R là `C2H4`.<br>X là `H2N-C2H4-COOH` (alanine nếu có cấu tạo `CH3-CH(NH2)-COOH`).
+?tl Phân biệt sự đông tụ và phản ứng thủy phân của protein (điều kiện, hiện tượng, sản phẩm). Mỗi loại cho hai ví dụ trong nhà bếp.
+> Đông tụ: xảy ra khi đun nóng hoặc thêm acid, base; protein kết tủa, vón cục. Ví dụ: luộc trứng, làm đậu phụ.<br>Thủy phân: xảy ra khi đun với dung dịch acid, base hoặc nhờ enzyme; protein bị cắt thành các amino acid. Ví dụ: ủ cá làm nước mắm, ninh thịt lâu làm nước ngọt hơn.
 ?tl Thiết kế thí nghiệm kiểm tra ảnh hưởng của nhiệt độ tới sự đông tụ của lòng trắng trứng.
 > Chuẩn bị 4 ống nghiệm, mỗi ống 3 mL dung dịch lòng trắng trứng như nhau. Đặt vào 4 cốc nước giữ ở 30 °C, 50 °C, 70 °C, 90 °C trong 5 phút. Quan sát và ghi lại mức độ đông tụ.<br>Dự đoán: ở 30 °C và 50 °C gần như không đổi, từ khoảng 60 °C trở lên bắt đầu đông tụ, nhiệt độ càng cao đông tụ càng nhanh.<br>Cần giữ nguyên lượng trứng, thời gian, loại ống nghiệm để so sánh chính xác.
 ?tl Người ăn chay cần làm gì để không thiếu protein?

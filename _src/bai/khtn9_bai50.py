@@ -165,18 +165,18 @@ Vì sao các loài thú quý hiếm chỉ còn vài chục cá thể rất dễ 
 - con không nhận gene của bố
 - luyện tập làm thay đổi gene trong giao tử
 > Luyện tập không làm thay đổi DNA của tế bào sinh dục theo hướng đó.
-? Quần thể ban đầu có tần số allele A là 0,6. Một nhóm nhỏ 4 cá thể đều aa di cư lập quần thể mới. Ở quần thể mới tần số A là
-= 0
-- 0,6
-- 0,4
-- 1
-> Không cá thể nào mang A. Đây là hiệu ứng kẻ sáng lập, một dạng phiêu bạt di truyền.
-? Một quần thể có 36% AA, 48% Aa, 16% aa. Tần số allele A là
-= 0,6
-- 0,36
-- 0,4
-- 0,84
-> 0,36 + 0,48 : 2 = 0,6.
+? Một cơn bão đưa 4 con chim của đất liền tới một hòn đảo và chúng lập nên quần thể mới. Tần số allele của quần thể đảo khác hẳn quần thể đất liền chủ yếu do
+= phiêu bạt di truyền
+- giao phối không ngẫu nhiên
+- luyện tập của từng cá thể
+- thường biến
+> Nhóm nhỏ chỉ mang ngẫu nhiên một phần vốn gene của quần thể gốc.
+? Vốn gene của quần thể là
+= tập hợp tất cả các allele của mọi gene trong quần thể
+- số lượng cá thể của quần thể
+- kiểu gene của cá thể khỏe nhất
+- tổng số NST trong một tế bào
+> Tiến hóa nhỏ là quá trình biến đổi vốn gene của quần thể.
 ? Nhân tố nào đưa allele hoàn toàn mới từ quần thể khác vào quần thể?
 = Nhập gene
 - Phiêu bạt di truyền
@@ -241,25 +241,25 @@ Vì sao các loài thú quý hiếm chỉ còn vài chục cá thể rất dễ 
 + Ở thế hệ 20, quần thể II mất allele a. > Tần số bằng 0.
 - Allele a chắc chắn là allele có hại. > Ở quần thể I tần số không giảm nên không thấy a có hại.
 + Quần thể I gần như không thay đổi. > Quần thể lớn, ít bị ngẫu nhiên.
-?so Quần thể có 200 cá thể AA, 200 Aa, 100 aa. Tính tần số allele A. | 0.6 | 
-> Số allele A: 200 · 2 + 200 = 600; tổng 1 000 allele; tần số 0,6.
-?so Quần thể có tần số allele a là 0,3. Giao phối ngẫu nhiên, tỉ lệ (%) cá thể aa ở đời sau là bao nhiêu? | 9 | %
-> 0,3 · 0,3 = 0,09 = 9%.
-?so Quần thể 90 con đều BB nhận thêm 10 con bb nhập cư. Tần số allele b sau nhập cư là bao nhiêu? | 0.1 | 
-> 20 allele b trong 200 allele: 20 : 200 = 0,1.
-?so Cây Aa tự thụ phấn liên tiếp 3 thế hệ. Tỉ lệ (%) cây Aa ở thế hệ thứ ba là bao nhiêu? | 12.5 | %
-> Mỗi thế hệ giảm một nửa: 1/2³ = 1/8 = 12,5%.
+?so Cho các yếu tố: đột biến, di – nhập gene, phiêu bạt di truyền, chọn lọc tự nhiên, giao phối không ngẫu nhiên, sự luyện tập của cá thể. Có bao nhiêu yếu tố là nhân tố tiến hóa theo thuyết tiến hóa tổng hợp hiện đại? | 5 | yếu tố
+> Có 5 nhân tố. Trừ sự luyện tập của cá thể, vì thay đổi do luyện tập không di truyền.
+?so Một quần thể bướm có 200 con, trong đó 150 con màu đen. Tỉ lệ bướm đen là bao nhiêu phần trăm? | 75 | %
+> 150 : 200 = 75%.
+?so Quần thể 90 con đều BB nhận thêm 10 con bb nhập cư. Cá thể mang allele b chiếm bao nhiêu phần trăm quần thể mới? | 10 | %
+> 10 : 100 = 10%. Di – nhập gene đã mang allele mới vào quần thể.
+?so Cây Aa tự thụ phấn một thế hệ. Tỉ lệ cây dị hợp ở đời con là bao nhiêu phần trăm? | 50 | %
+> Aa × Aa cho 1 AA : 2 Aa : 1 aa, cây dị hợp chiếm 2/4 = 50%.
 ?tl Nêu ba luận điểm chính trong quan điểm của Darwin về cơ chế tiến hóa.
 > Các cá thể cùng loài mang nhiều biến dị, nhiều biến dị di truyền được. Số con sinh ra nhiều hơn số có thể sống sót nên có đấu tranh sinh tồn. Cá thể mang biến dị thích nghi sống sót, sinh sản nhiều hơn; biến dị có lợi tích lũy qua nhiều thế hệ, tạo đặc điểm thích nghi và loài mới.
 ?tl Vì sao nói đột biến là nguyên liệu sơ cấp, còn chọn lọc tự nhiên là nhân tố định hướng?
 > Đột biến tạo ra allele mới, từ đó qua giao phối tạo nhiều tổ hợp gene, nhưng xuất hiện ngẫu nhiên, không theo hướng thích nghi. Chọn lọc tự nhiên giữ lại kiểu hình thích nghi, loại bỏ kiểu hình kém thích nghi, làm tần số allele thay đổi theo một hướng xác định phù hợp với môi trường.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Quần thể có 36% AA, 48% Aa, 16% aa. Mọi cá thể aa chết trước khi sinh sản. Tần số allele a trong số cá thể còn lại là
-= 0,286
-- 0,4
-- 0,16
-- 0
-> Còn 0,36 AA và 0,48 Aa; tần số a = 0,24 : 0,84 ≈ 0,286.
+? Nhân tố nào làm thay đổi thành phần kiểu gene nhưng <b>không</b> làm thay đổi tần số allele của quần thể?
+= Giao phối không ngẫu nhiên
+- Đột biến
+- Chọn lọc tự nhiên
+- Di – nhập gene
+> Giao phối không ngẫu nhiên làm tăng tỉ lệ thể đồng hợp, giảm tỉ lệ thể dị hợp.
 ? Chọn lọc đào thải allele trội có hại nhanh hơn allele lặn có hại vì
 = allele trội luôn biểu hiện ra kiểu hình
 - allele trội ít hơn trong quần thể
@@ -272,19 +272,19 @@ Vì sao các loài thú quý hiếm chỉ còn vài chục cá thể rất dễ 
 - vi khuẩn có bộ NST lưỡng bội và kích thước lớn
 - vi khuẩn sinh sản chậm nhưng sống lâu
 > Hai yếu tố: biểu hiện ngay và thời gian thế hệ ngắn.
-? Loài cỏ <i>Spartina</i> (2n = 120) hình thành từ lai xa giữa hai loài 2n = 60 rồi đa bội hóa. Con đường hình thành loài này
-= diễn ra tương đối nhanh, không cần cách li địa lí
-- bắt buộc phải qua cách li địa lí hàng triệu năm
-- chỉ xảy ra ở động vật bậc cao
-- là kết quả của thường biến
-> Cây lai đa bội cách li sinh sản ngay với hai loài bố mẹ.
+? Hai quần thể thằn lằn bị sông ngăn cách rất lâu. Khi được đưa về sống chung, chúng không giao phối với nhau. Có thể kết luận
+= hai quần thể đã trở thành hai loài khác nhau
+- hai quần thể vẫn thuộc cùng một loài
+- một trong hai quần thể đã thoái hóa
+- cách li địa lí không có vai trò gì
+> Cách li sinh sản là dấu hiệu cho thấy loài mới đã hình thành.
 ?ds Người ta thả 20 con hươu vào một hòn đảo không có hươu. Sau 30 năm đảo có 2 000 con.
 + Vốn gene của đàn hươu trên đảo có thể nghèo hơn đất liền. > Bắt nguồn từ 20 cá thể.
 - Số cá thể lớn nên đa dạng di truyền chắc chắn cao. > Đa dạng phụ thuộc nhóm ban đầu và đột biến mới.
 + Đàn hươu có thể nhạy cảm với dịch bệnh. > Kiểu gene tương đối giống nhau.
 + Đưa thêm hươu từ đất liền ra có thể tăng đa dạng. > Nhập gene.
-?so Quần thể có 1 000 cá thể: 490 AA, 420 Aa, 90 aa. Dịch bệnh làm chết toàn bộ cá thể aa và 1/3 số Aa. Tính tần số allele A của nhóm sống sót. (làm tròn 2 chữ số thập phân) | 0.82 | 
-> Còn 490 AA, 280 Aa; tần số A = (980 + 280) : (2 · 770) = 1 260 : 1 540 ≈ 0,82.
+?so Một quần thể sâu có 1 000 con, trong đó 20 con kháng thuốc. Phun thuốc làm chết 950 con không kháng, sâu kháng thuốc sống hết. Sâu kháng thuốc chiếm bao nhiêu phần trăm số sâu còn lại? | 40 | %
+> Còn lại 1 000 − 950 = 50 con, trong đó 20 con kháng: 20 : 50 = 40%.
 ?tl Trên quần đảo có 13 loài chim sẻ gần giống nhau, khác nhau ở mỏ; đất liền gần đó có một loài tương tự. Đề xuất giả thuyết về nguồn gốc của 13 loài và chỉ ra hai loại bằng chứng có thể dùng để kiểm tra.
 > Giả thuyết: một nhóm nhỏ chim từ đất liền bay đến, phát tán ra các đảo, cách li địa lí; thức ăn mỗi đảo khác nhau nên chọn lọc theo các hướng khác nhau, dần hình thành 13 loài.<br>Bằng chứng: so sánh DNA (loài có chung tổ tiên gần thì DNA giống nhau nhiều), so sánh hình thái, hóa thạch; quan sát sự cách li sinh sản.
 ?tl Vườn quốc gia có hai khu rừng bị đường cao tốc chia cắt, mỗi khu còn khoảng 30 con voọc. Dựa vào các nhân tố tiến hóa, em hãy đề xuất và giải thích biện pháp bảo tồn.

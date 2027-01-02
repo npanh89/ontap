@@ -16,7 +16,7 @@ Hình 1 là NST đơn, hình 2 là NST kép.{{svg(330,150,nst(80,60,DO,False,42)
 : a) NST kép gồm hai [[chromatid|tế bào|nucleotide]] giống nhau, dính nhau ở [[tâm động|hai đầu mút|màng nhân]].
 : b) Dấu ? trong hình chỉ [[tâm động|đầu mút|chromatid]].
 : c) NST đơn nhân đôi thành NST kép nhờ [[DNA tái bản|phiên mã|dịch mã]] ở kì trung gian.
-! tâm động là nơi NST gắn với sợi thoi phân bào. Tùy vị trí tâm động mà NST có hình chữ X, hình que, hình chữ V…
+! tâm động là nơi NST gắn với sợi thoi phân bào. Tùy vị trí tâm động mà NST được gọi là tâm cân, tâm lệch hay tâm mút; khi co xoắn NST có hình chữ X, hình que, hình chữ V… DNA quấn quanh protein histone tạo thành các nucleosome, xoắn nhiều bậc mới thành NST.
 @ Hoạt động 3. Bộ nhiễm sắc thể
 : a) Trong tế bào sinh dưỡng, NST tồn tại thành từng [[cặp tương đồng|chiếc riêng lẻ|nhóm ba chiếc]]: hai NST giống nhau về hình dạng, kích thước, một chiếc từ [[bố|con]], một chiếc từ mẹ.
 : b) Bộ NST lưỡng bội kí hiệu là [[2n|n|3n]], có ở tế bào sinh dưỡng; bộ NST đơn bội kí hiệu là [[n|2n|4n]], có ở [[giao tử|hợp tử|tế bào da]].
@@ -28,6 +28,13 @@ Bảng sau cho biết bộ NST của một số loài.{{bang("Loài | Người |
 : b) Giao tử của ruồi giấm có [[4|8|16]] NST, của lúa nước có [[12|24|48]] NST.
 : c) Ở đậu hà lan có [[7|14|28]] cặp NST tương đồng.
 ! gà có 78 NST, nhiều hơn người, nhưng không tiến hóa hơn người.
+@ Hoạt động 5. Thực hành quan sát tiêu bản NST
+% Bước 1 | Bước 2 | Bước 3 | Bước 4
+* Đặt tiêu bản cố định lên bàn kính, chỉnh ánh sáng :: Bước 1
+* Quan sát ở vật kính 10× để tìm vùng có nhiều tế bào đang phân chia :: Bước 2
+* Chuyển sang vật kính 40× để tìm tế bào có NST tách rời, rõ :: Bước 3
+* Nhỏ dầu soi, dùng vật kính 100× để quan sát hình dạng, đếm và vẽ NST :: Bước 4
+! dùng xong vật kính 100× phải lau sạch dầu soi bằng giấy mềm thấm cồn 70°.
 @@ II. Luyện tập
 @ Bài 1. 2n hay n?
 % 2n | n
@@ -253,18 +260,18 @@ Ngựa có 2n = 64, lừa có 2n = 62. Con la là con lai giữa ngựa cái và
 ?tl Một bạn nói: “Người có 46 NST nên người có 46 gene.” Em hãy sửa lại cho đúng.
 > Sai. Mỗi NST chứa một phân tử DNA dài, trên đó có rất nhiều gene. Người có 46 NST nhưng có khoảng 20 000 gene mã hóa protein. Trung bình mỗi NST mang hàng trăm đến hàng nghìn gene.
 # nc | Bài tập vận dụng | Nâng cao | 25
-? Một loài có 2n = 6, các cặp NST kí hiệu Aa, Bb, Dd. Số loại giao tử khác nhau về nguồn gốc NST (không có trao đổi đoạn) là
-= 8
-- 6
-- 3
-- 12
-> Mỗi cặp có 2 cách chọn: 2³ = 8.
-? Với n = 23, số loại giao tử khác nhau về nguồn gốc NST ở người (không có trao đổi đoạn) là
-= 2²³, khoảng 8,4 triệu
-- 23², bằng 529
-- 2 · 23, bằng 46
-- 23 loại
-> 2²³ = 8 388 608. Đây là một lí do các con cùng bố mẹ không giống hệt nhau.
+? NST có tâm động nằm ở khoảng giữa, chia NST thành hai cánh dài gần bằng nhau gọi là NST
+= tâm cân
+- tâm lệch
+- tâm mút
+- không có tâm động
+> Tâm lệch có hai cánh dài ngắn khác nhau; tâm mút có tâm động ở gần đầu NST.
+? Đơn vị cấu trúc gồm một đoạn DNA quấn quanh các phân tử protein histone gọi là
+= nucleosome
+- ribosome
+- nucleotide
+- chromatid
+> Nhiều nucleosome nối tiếp nhau tạo thành chuỗi, tiếp tục xoắn để tạo NST.
 ? Tế bào của cơ thể lai giữa loài P (2n = 18) và loài Q (2n = 20) có số NST là
 = 19
 - 38
@@ -277,11 +284,11 @@ Ngựa có 2n = 64, lừa có 2n = 62. Con la là con lai giữa ngựa cái và
 - đậu hà lan (2n = 14)
 - ngô (2n = 20)
 > Số NST kép = 48 : 2 = 24 = 2n.
-?ds Tổng chiều dài DNA trong một tế bào lưỡng bội của người khoảng 2 m. Cơ thể có khoảng 30 nghìn tỉ tế bào có nhân và không nhân, trong đó khoảng 3 nghìn tỉ tế bào có nhân.
-+ Tổng chiều dài DNA của các tế bào có nhân khoảng 6 nghìn tỉ mét. > 3 · 10¹² · 2 = 6 · 10¹² (m).
-- DNA trong mỗi tinh trùng cũng dài khoảng 2 m. > Tinh trùng có n NST nên dài khoảng 1 m.
-+ Hồng cầu trưởng thành của người không có NST. > Hồng cầu trưởng thành không có nhân.
-- DNA duỗi thẳng hoàn toàn trong nhân tế bào. > DNA quấn quanh histone và xoắn cuộn nhiều bậc.
+?ds Một nhóm học sinh quan sát tiêu bản cố định NST châu chấu đực dưới kính hiển vi.
++ Nên quan sát ở vật kính nhỏ trước, sau đó chuyển sang vật kính lớn hơn. > Vật kính nhỏ có trường nhìn rộng, dễ tìm tế bào.
+- Dùng vật kính 100× không cần dầu soi. > Cần dầu soi để ảnh sáng và rõ.
++ Tế bào ở kì giữa giúp đếm NST dễ nhất. > NST co xoắn cực đại.
+- Quan sát xong, để nguyên dầu soi trên vật kính cho lần sau. > Phải lau sạch bằng giấy mềm thấm cồn.
 ?so Một loài có 2n = 16. Hai tế bào sinh dưỡng đang ở kì giữa nguyên phân có tổng số bao nhiêu phân tử DNA trên NST? | 64 | phân tử
 > Mỗi tế bào có 16 NST kép, 32 phân tử DNA; hai tế bào có 64.
 ?tl Người ta nói NST của tinh tinh và người giống nhau nhiều, trong đó NST số 2 của người có trình tự giống hai NST của tinh tinh ghép lại. Điều này gợi ý gì về quan hệ giữa hai loài và sự khác nhau về số lượng NST?

@@ -292,8 +292,8 @@ Hãy đưa ra bốn lời khuyên về việc sử dụng chất béo cho gia đ
 > Công thức phân tử `C57H110O6`, có 57 nguyên tử C nên n(`CO2`) = 0,1 · 57 = 5,7 (mol).
 ?tl Một nhà máy thu gom dầu ăn đã qua sử dụng để sản xuất xà phòng thay vì đổ xuống cống. Em hãy nêu ba lợi ích của việc làm này.
 > 1. Tránh gây tắc cống và ô nhiễm nguồn nước: dầu nổi trên mặt nước ngăn oxygen hòa tan, làm sinh vật dưới nước bị ngạt.<br>2. Tận dụng nguyên liệu bỏ đi để tạo sản phẩm có ích, tiết kiệm tài nguyên.<br>3. Hạn chế việc tái sử dụng dầu cũ để chế biến thức ăn, bảo vệ sức khỏe người dùng.
-?tl Một chất béo X chỉ tạo bởi một loại acid béo RCOOH. Xà phòng hóa 22,1 g X cần vừa đủ 3 g NaOH. Xác định công thức của X, biết R có dạng `C17H`ₓ.
-> n(NaOH) = 3 : 40 = 0,075 (mol); n(X) = 0,075 : 3 = 0,025 (mol).<br>M(X) = 22,1 : 0,025 = 884 (g/mol).<br>`(RCOO)3C3H5`: 3(R + 44) + 41 = 884 nên R = 237.<br>17 · 12 + x = 237 nên x = 33. X là `(C17H33COO)3C3H5`.
+?tl Xà phòng hóa hoàn toàn 88,4 g chất béo `(C17H33COO)3C3H5` (M = 884 g/mol) bằng dung dịch NaOH. a) Viết phương trình hóa học. b) Tính khối lượng NaOH đã phản ứng, khối lượng muối và glycerol thu được.
+> a) `(C17H33COO)3C3H5 + 3NaOH ->[t°] 3C17H33COONa + C3H5(OH)3`.<br>b) n(chất béo) = 0,1 mol. m(NaOH) = 0,3 · 40 = 12 g; m(glycerol) = 0,1 · 92 = 9,2 g; m(muối) = 0,3 · 304 = 91,2 g.<br>Kiểm tra: 88,4 + 12 = 91,2 + 9,2.
 ?tl Vì sao dầu thực vật, mỡ động vật để lâu ngoài không khí có mùi ôi? Nêu hai cách hạn chế.
 > Do chất béo bị oxi hóa bởi oxygen và bị thủy phân bởi hơi nước, vi khuẩn trong không khí, tạo ra các chất có mùi khó chịu.<br>Cách hạn chế: đậy kín, để nơi mát, tránh ánh sáng; mua lượng vừa dùng; không đổ dầu đã chiên lẫn vào dầu mới.
 """)

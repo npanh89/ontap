@@ -23,12 +23,13 @@ Hai đèn LED mắc song song, ngược cực.{{cam_ung(">")}}
 * Cuộn dây kín chuyển động lại gần nam châm đứng yên :: Có
 * Nam châm và cuộn dây cùng chuyển động như nhau :: Không
 * Đóng, ngắt dòng điện của nam châm điện đặt trong cuộn dây kín :: Có
+* Cuộn dây kín mềm đặt trong từ trường đang bị bóp cho diện tích nhỏ lại :: Có
 * Nam châm rất mạnh nằm yên trong cuộn dây :: Không
 @ Hoạt động 4. Dòng điện xoay chiều
 : a) Dòng điện xoay chiều là dòng điện có [[chiều và cường độ|chỉ cường độ|chỉ hiệu điện thế]] biến đổi luân phiên theo thời gian.
 : b) Cách 1: cho [[nam châm|nguồn pin|bóng đèn]] quay trước cuộn dây dẫn kín. Cách 2: cho [[cuộn dây|ampe kế|công tắc]] quay trong từ trường.
 : c) Mạng điện gia đình ở Việt Nam là điện xoay chiều 220 V, tần số [[50 Hz|60 Hz|220 Hz]].
-! máy phát điện xoay chiều có hai bộ phận chính: nam châm và cuộn dây. Bộ phận quay gọi là roto, bộ phận đứng yên gọi là stato.
+! máy phát điện xoay chiều có hai bộ phận chính: nam châm và cuộn dây. Bộ phận quay gọi là roto, bộ phận đứng yên gọi là stato. Nếu cuộn dây quay thì cần thêm vành khuyên và chổi quét để lấy dòng điện ra ngoài.
 @@ II. Luyện tập
 @ Bài 1. Một chiều hay xoay chiều?
 % Một chiều | Xoay chiều
@@ -172,19 +173,19 @@ Dựa vào cảm ứng điện từ, giải thích hoạt động của đế s�
 - không có dòng điện
 - có dòng điện một chiều không đổi
 - chỉ có dòng điện lúc mới cắm điện
-> Từ trường biến thiên liên tục. Đó là nguyên tắc máy biến áp.
-? Quay nam châm trước cuộn dây 25 vòng mỗi giây (nam châm 2 cực). Dòng điện cảm ứng có tần số
-= 25 Hz
-- 50 Hz
-- 12,5 Hz
-- 2 Hz
-> Mỗi vòng quay ứng với một chu kì.
-? Dòng điện tần số 50 Hz có chu kì là
-= 0,02 s
-- 50 s
-- 0,2 s
-- 2 s
-> 1 : 50.
+> Từ trường của nam châm điện biến thiên liên tục nên số đường sức từ qua cuộn dây cũng biến thiên liên tục.
+? Nối cuộn dây dẫn mềm với điện kế rồi đặt trong từ trường của nam châm. Dùng tay bóp cho cuộn dây hẹp lại thì kim điện kế lệch, vì
+= diện tích cuộn dây giảm làm số đường sức từ xuyên qua nó giảm
+- tay người truyền điện sang cuộn dây
+- nam châm mất từ tính khi cuộn dây bị bóp
+- cuộn dây nóng lên do ma sát
+> Số đường sức từ biến thiên thì xuất hiện dòng điện cảm ứng, dù nam châm và cuộn dây không lại gần hay ra xa nhau.
+? Trong máy phát điện có khung dây quay, vành khuyên và chổi quét có vai trò
+= đưa dòng điện từ khung dây đang quay ra mạch ngoài
+- tạo ra từ trường cho máy phát
+- làm khung dây quay nhanh hơn
+- biến dòng điện thành cơ năng
+> Chổi quét luôn tì vào vành khuyên nên mạch vẫn kín khi khung dây quay.
 ? Micro điện động có màng gắn cuộn dây nhỏ nằm trong từ trường. Khi có âm thanh
 = cuộn dây dao động, sinh ra dòng điện cảm ứng theo âm thanh
 - nam châm mất từ tính nên không có dòng điện trong cuộn dây
@@ -215,12 +216,12 @@ Dựa vào cảm ứng điện từ, giải thích hoạt động của đế s�
 - ánh sáng phản xạ khi quẹt
 - thẻ tạo ra dòng điện một chiều mạnh
 > Nếu để yên thẻ thì không có dòng cảm ứng.
-? Một bạn cho nam châm rơi qua ống đồng thẳng đứng, nam châm rơi chậm hơn so với thanh sắt không nhiễm từ. Nguyên nhân là
-= dòng điện cảm ứng trong ống đồng tạo lực cản chuyển động
-- đồng hút nam châm mạnh như sắt
-- không khí trong ống đồng đặc hơn
-- nam châm nhẹ hơn khi ở trong ống đồng
-> Số đường sức từ qua thành ống biến thiên.
+? Hai đèn LED khác màu mắc song song ngược cực vào cuộn dây kín. Quay đều nam châm trước cuộn dây, ta thấy
+= hai đèn luân phiên sáng, tắt
+- chỉ một đèn sáng liên tục
+- hai đèn luôn sáng cùng lúc, cùng tắt
+- không đèn nào sáng
+> Dòng điện cảm ứng đổi chiều liên tục, mỗi chiều chỉ đi qua được một LED.
 ? Dùng dụng cụ nào phân biệt được dòng một chiều và xoay chiều tần số thấp?
 = Hai đèn LED mắc song song ngược cực
 - Bóng đèn sợi đốt
@@ -232,15 +233,15 @@ Dựa vào cảm ứng điện từ, giải thích hoạt động của đế s�
 + Quay nhanh thì mắt thấy cả hai đèn sáng liên tục. > Hiện tượng lưu ảnh của mắt.
 - Đổi cực nam châm thì không có dòng điện. > Vẫn có dòng điện.
 - Thay nam châm bằng thanh gỗ thì kết quả vẫn như cũ. > Gỗ không có từ trường.
-?ds Một máy phát điện đơn giản có cuộn dây 200 vòng, nam châm quay.
-+ Tăng lên 400 vòng thì hiệu điện thế cảm ứng tăng. > Tỉ lệ với số vòng.
-+ Quay nhanh gấp đôi thì tần số dòng điện tăng gấp đôi. > Tần số bằng số vòng quay mỗi giây.
-- Dùng nam châm yếu hơn thì hiệu điện thế tăng. > Giảm.
+?ds Một khung dây dẫn kín quay đều trong từ trường của nam châm, nối với mạch ngoài qua vành khuyên và chổi quét.
++ Số đường sức từ xuyên qua khung dây luân phiên tăng, giảm. > Do vị trí của khung thay đổi.
++ Dòng điện trong khung là dòng điện xoay chiều. > Chiều dòng điện thay đổi luân phiên.
+- Khung dây quay tạo ra dòng điện, nam châm quay thì không. > Cả hai cách đều được.
 - Máy tự quay mãi mà không cần cung cấp năng lượng. > Cần cơ năng từ bên ngoài.
-?so Dòng điện xoay chiều tần số 50 Hz đổi chiều bao nhiêu lần trong 1 giây? | 100 | lần
-> Mỗi chu kì đổi chiều 2 lần: 2 · 50 = 100.
-?so Roto nam châm 2 cực quay 3 000 vòng/phút. Tần số dòng điện là bao nhiêu? | 50 | Hz
-> 3 000 : 60 = 50.
+?so Nam châm điện đặt trong cuộn dây kín nối với điện kế. Đóng rồi ngắt công tắc của nam châm điện 4 lần. Kim điện kế lệch tất cả bao nhiêu lần? | 8 | lần
+> Mỗi lần đóng hoặc ngắt, kim lệch một lần: 4 · 2 = 8.
+?so Cuộn dây kín nối với hai LED mắc song song ngược cực. Đưa nhanh nam châm vào rồi rút nhanh ra, làm như vậy 5 lần. Mỗi đèn LED lóe sáng bao nhiêu lần? | 5 | lần
+> Mỗi lần đưa vào một đèn sáng, mỗi lần rút ra đèn kia sáng, nên mỗi đèn sáng 5 lần.
 ?so Máy phát điện nhận cơ năng 500 J mỗi giây, hiệu suất 84%. Công suất điện phát ra là bao nhiêu? | 420 | W
 > 500 · 84% = 420.
 ?tl Mô tả thí nghiệm dùng nam châm điện để tạo dòng điện cảm ứng mà không có bộ phận nào chuyển động.
@@ -260,12 +261,12 @@ Dựa vào cảm ứng điện từ, giải thích hoạt động của đế s�
 - khung ở hoàn toàn bên ngoài vùng từ trường
 - khung dừng lại ở giữa vùng từ trường
 > Lúc đó số đường sức từ qua khung thay đổi.
-? Máy biến áp không hoạt động với dòng điện một chiều không đổi vì
-= từ trường trong lõi không biến thiên
-- dòng điện một chiều không tạo ra từ trường
-- dòng điện một chiều luôn có điện áp thấp
-- lõi sắt không dẫn được dòng điện một chiều
-> Không có cảm ứng điện từ ở cuộn thứ cấp.
+? Kim điện kế lệch sang phải khi đưa cực Bắc của nam châm lại gần một đầu cuộn dây kín. Khi đưa cực Bắc ra xa đầu đó, kim điện kế
+= lệch sang trái
+- vẫn lệch sang phải
+- đứng yên ở vạch 0
+- lệch sang phải nhiều hơn
+> Số đường sức từ chuyển từ tăng sang giảm nên dòng điện cảm ứng đổi chiều.
 ? Ghi-ta điện có các cuộn dây quấn quanh nam châm đặt dưới dây đàn bằng thép. Khi gảy đàn
 = dây đàn bị nhiễm từ dao động làm từ trường qua cuộn dây biến thiên
 - dây đàn phát ra dòng điện từ tay người chơi
@@ -277,8 +278,8 @@ Dựa vào cảm ứng điện từ, giải thích hoạt động của đế s�
 + Năng lượng thắp sáng lấy từ cơ bắp của người lắc. > Cơ năng thành điện năng.
 - Dùng 50 vòng dây đèn sẽ sáng hơn 500 vòng. > Hiệu điện thế giảm 10 lần.
 - Khi ngừng lắc, đèn vẫn sáng mãi. > Cần có bộ phận tích điện mới sáng thêm được một lúc.
-?so Nam châm có 4 cực (2 cặp cực) quay 1 500 vòng/phút trước cuộn dây. Tần số dòng điện là bao nhiêu? (f = số cặp cực × số vòng mỗi giây) | 50 | Hz
-> 1 500 : 60 = 25 vòng/giây; 2 · 25 = 50.
+?so Máy phát điện gia đình có công suất phát điện 2 kW chạy liên tục 3 giờ. Điện năng máy cung cấp là bao nhiêu kWh? | 6 | kWh
+> 2 · 3 = 6.
 ?tl Thiết kế mô hình máy phát điện gió mini từ vật liệu dễ kiếm: nêu vật liệu, các bước và cách kiểm tra.
 > Vật liệu: nam châm viên, dây đồng tráng men (khoảng 400 vòng), ống giấy, trục que tre, cánh quạt bìa cứng, 2 đèn LED.<br>Các bước: quấn dây quanh khung, gắn nam châm vào trục quay trong lòng khung, gắn cánh quạt vào trục, cạo men hai đầu dây và nối hai LED ngược cực.<br>Kiểm tra: dùng quạt điện thổi, quan sát đèn. Nếu không sáng: tăng số vòng, dùng nam châm mạnh hơn, cho quay nhanh hơn, kiểm tra mối nối.
 ?tl Khi mất điện, gia đình dùng máy phát chạy xăng đặt trong phòng kín. Nêu nguyên tắc hoạt động của máy và cảnh báo an toàn.

@@ -288,8 +288,8 @@ Cơ thể người không tiêu hóa được cellulose, vậy tại sao vẫn c
 + Trồng nấm trên rơm rạ giúp tăng thu nhập cho nông dân. > Nấm sử dụng chất hữu cơ từ rơm rạ.
 ?so Từ 10 tấn sắn chứa 25% tinh bột sản xuất được bao nhiêu tấn ethylic alcohol nếu hiệu suất là 81%? | 1.15 | tấn
 > m(tinh bột) = 2,5 tấn; lí thuyết 2,5 · 92 : 162 tấn; nhân 81%: 2,5 · 92 · 0,81 : 162 = 1,15 (tấn).
-?tl Thủy phân m gam tinh bột (hiệu suất 80%), lên men toàn bộ glucose (hiệu suất 90%), dẫn hết `CO2` vào nước vôi trong dư thu được 144 g kết tủa. Tính m.
-> n(`CO2`) = 144 : 100 = 1,44 (mol).<br>n(glucose) theo lí thuyết = 0,72 mol; thực tế lấy lên men: 0,72 : 90% = 0,8 (mol).<br>n(mắt xích) cần: 0,8 : 80% = 1 (mol).<br>m = 1 · 162 = 162 (g).
+?tl Thủy phân 162 g tinh bột với hiệu suất 80%. a) Tính khối lượng glucose thu được. b) Lên men toàn bộ lượng glucose đó với hiệu suất 90% thu được bao nhiêu gam ethylic alcohol?
+> a) 162 g tinh bột tạo tối đa 180 g glucose; thực tế 180 · 0,8 = 144 g.<br>b) n(glucose) = 0,8 mol tạo tối đa 1,6 mol ethylic alcohol; thực tế 1,6 · 0,9 · 46 = 66,24 g.
 ?tl Thiết kế thí nghiệm chứng minh lá cây tạo ra tinh bột khi có ánh sáng.
 > Đặt chậu cây trong bóng tối 2 ngày để lá dùng hết tinh bột. Dùng băng giấy đen bịt một phần lá ở cả hai mặt, đưa cây ra ánh sáng 4 – 6 giờ.<br>Ngắt lá, bỏ băng giấy; đun cách thủy lá trong cồn để tẩy chất diệp lục, rửa bằng nước ấm; nhỏ dung dịch iodine.<br>Kết quả: phần lá không bị bịt có màu xanh tím (có tinh bột), phần bị bịt không có màu này. Vậy lá chỉ tạo tinh bột khi có ánh sáng.
 ?tl Một gia đình ba người ăn mỗi ngày 0,9 kg gạo chứa 80% tinh bột. Biết 1 g tinh bột cho khoảng 4 kcal. Tính năng lượng mỗi người nhận từ gạo trong một ngày và nhận xét, biết nhu cầu năng lượng mỗi người khoảng 2 000 kcal/ngày, nên có 55% – 65% từ chất đường bột.

@@ -24,6 +24,7 @@ NST ban đầu mang các đoạn ABCDE, tâm động, FGH. Hình 1 đến hình 
 % Có lợi | Có hại
 * Mất đoạn NST số 5 gây hội chứng tiếng mèo kêu :: Có hại
 * Ba NST số 21 gây hội chứng Down :: Có hại
+* Chuyển đoạn giữa NST số 9 và số 22 gây một dạng ung thư máu :: Có hại
 * Dưa hấu tam bội không hạt, quả to :: Có lợi
 * Lặp đoạn làm tăng hoạt tính enzyme amylase ở lúa mạch :: Có lợi
 ! phần lớn đột biến NST có hại vì phá vỡ sự cân bằng của hệ gene; một số có lợi, là nguyên liệu cho tiến hóa và chọn giống.
@@ -253,18 +254,18 @@ Nêu ba việc làm giúp hạn chế phát sinh đột biến NST ở người.
 ?tl Vì sao cây tam bội thường không có hạt? Làm thế nào nhân giống cây tam bội?
 > Mỗi nhóm có 3 NST tương đồng nên khi giảm phân chúng không phân li đều, giao tử hầu hết bất thường, không thụ tinh được nên không tạo hạt. Nhân giống bằng giâm, chiết, ghép, nuôi cấy mô (sinh sản vô tính), hoặc mỗi vụ lai lại cây 4n với cây 2n để có hạt 3n.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Hai loài có bộ NST $2n_A = 18$ và $2n_B = 18$ lai với nhau tạo con lai bất thụ. Xử lí colchicine được cây hữu thụ (song nhị bội) có số NST là
-= 36
-- 18
-- 27
-- 72
-> Con lai có 9 + 9 = 18 NST, nhân đôi thành 36. Đây là cách tạo cây lai cải củ – cải bắp.
-? Cây tứ bội AAaa giảm phân cho giao tử 2n. Giao tử nào <b>không</b> thể tạo ra?
-= AAA
-- AA
-- Aa
-- aa
-> Giao tử 2n chỉ có 2 allele.
+? Tôm tam bội (3n) được nuôi vì
+= lớn nhanh và hầu như không sinh sản
+- có bộ NST nhỏ hơn tôm thường
+- sinh sản rất nhanh
+- luôn mang gene của loài khác
+> Năng lượng dùng cho sinh trưởng thay vì sinh sản nên tôm lớn nhanh hơn.
+? Lúa mì trồng phổ biến hiện nay có bộ NST 6n = 42. Nhận xét nào đúng?
+= Đây là thể đa bội, n = 7
+- Đây là thể lệch bội, n = 21
+- Đây là thể lưỡng bội, n = 21
+- Đây là thể tam bội, n = 14
+> 42 : 6 = 7. Thể đa bội thường có cơ quan sinh dưỡng to, năng suất cao.
 ? Dòng ruồi (1) có trật tự gene trên NST là ABCDEF, dòng (2) có trật tự ABEDCF. Dòng (2) được tạo ra từ dòng (1) do đảo đoạn
 = CDE
 - BCD

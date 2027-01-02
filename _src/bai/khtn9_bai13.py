@@ -196,12 +196,12 @@ Nêu bốn biện pháp tiết kiệm điện năng ở nhà và trường em.
 - 220 W
 - 22 000 W
 > 220 · 10.
-? Để giảm nhiệt tỏa ra trên dây tải điện (P = I²R) khi truyền cùng công suất, người ta
-= tăng hiệu điện thế để giảm cường độ dòng điện
-- giảm hiệu điện thế để tăng cường độ dòng điện
-- dùng dây dẫn nhỏ hơn
-- dùng dây sắt thay dây đồng
-> I giảm 10 lần thì hao phí giảm 100 lần.
+? Bếp từ 2 000 W và nồi cơm điện 800 W cùng hoạt động ở 220 V. Cường độ dòng điện mạch chính khoảng
+= 12,7 A
+- 9,1 A
+- 3,6 A
+- 5,5 A
+> (2 000 + 800) : 220.
 ? Mạch gồm R₁ = 6 Ω, R₂ = 3 Ω mắc song song vào 6 V. Công suất toàn mạch là
 = 18 W
 - 4 W
@@ -231,11 +231,11 @@ Nêu bốn biện pháp tiết kiệm điện năng ở nhà và trường em.
 + Hiệu suất của ấm khoảng 91%. > 672 : 739,2.
 - Điện trở của ấm là 8 Ω. > 220² : 1 760 = 27,5 Ω.
 + Cường độ dòng điện qua ấm là 8 A. > 1 760 : 220.
-?ds Hai đèn Đ₁ 6 V – 3 W và Đ₂ 6 V – 6 W mắc nối tiếp vào 12 V (coi điện trở không đổi).
-+ R₁ = 12 Ω và R₂ = 6 Ω. > 36 : 3; 36 : 6.
-- Hai đèn đều sáng bình thường. > U₁ = 8 V, U₂ = 4 V.
-+ Đèn Đ₁ có nguy cơ cháy. > 8 V lớn hơn 6 V.
-+ Đèn Đ₁ sáng hơn Đ₂. > P₁ = 64 : 12 ≈ 5,3 W; P₂ = 16 : 6 ≈ 2,7 W.
+?ds Đèn Đ₁ ghi 6 V – 3 W, đèn Đ₂ ghi 6 V – 6 W mắc song song vào 6 V.
++ Cả hai đèn đều sáng bình thường. > Hiệu điện thế mỗi đèn bằng hiệu điện thế định mức.
++ Cường độ dòng điện qua Đ₂ là 1 A. > 6 : 6.
+- Điện trở của Đ₁ nhỏ hơn điện trở của Đ₂. > R₁ = 36 : 3 = 12 Ω; R₂ = 36 : 6 = 6 Ω.
++ Công suất của cả mạch là 9 W. > 3 + 6.
 ?so Đèn 220 V – 44 W. Tính điện trở của đèn khi sáng bình thường. | 1100 | Ω
 > 220² : 44 = 1100.
 ?so Gia đình dùng 180 kWh/tháng, giá trung bình 2 100 đồng/kWh. Tính tiền điện (nghìn đồng). | 378 | nghìn đồng
@@ -249,24 +249,24 @@ Nêu bốn biện pháp tiết kiệm điện năng ở nhà và trường em.
 ?tl Cho mạch gồm R₁ = 8 Ω nối tiếp với (R₂ = 6 Ω song song R₃ = 12 Ω), U = 24 V. Tính công suất toàn mạch và công suất tiêu thụ của mỗi điện trở.
 > R₂₃ = 4 Ω; Rtđ = 12 Ω; I = 2 A. P = 24 · 2 = 48 W.<br>P₁ = 4 · 8 = 32 W. U₂₃ = 8 V: P₂ = 64 : 6 ≈ 10,7 W; P₃ = 64 : 12 ≈ 5,3 W. Tổng 48 W.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Bếp có hai dây điện trở. Dùng dây 1 đun sôi ấm nước mất 15 phút, dây 2 mất 10 phút. Dùng hai dây song song thì mất (bỏ qua hao phí)
-= 6 phút
-- 12,5 phút
-- 25 phút
-- 5 phút
-> 1/t = 1/15 + 1/10.
-? Bếp có hai dây điện trở, dùng riêng dây 1 đun sôi ấm nước mất 15 phút, dùng riêng dây 2 mất 10 phút. Nếu mắc nối tiếp hai dây (bỏ qua hao phí) thì thời gian đun là
-= 25 phút
-- 6 phút
-- 12,5 phút
-- 30 phút
-> R cộng lại nên thời gian cộng lại.
-? Tăng hiệu điện thế truyền tải từ 22 kV lên 110 kV, cùng công suất truyền, hao phí trên dây giảm
-= 25 lần
-- 5 lần
-- 10 lần
-- 50 lần
-> I giảm 5 lần.
+? Ấm điện dùng dòng điện 5 A ở 220 V trong 10 phút tiêu thụ điện năng
+= 660 kJ
+- 11 kJ
+- 66 kJ
+- 1 100 kJ
+> W = UIt = 220 · 5 · 600 = 660 000 J.
+? Nồi cơm điện 220 V – 700 W hoạt động bình thường. Cường độ dòng điện qua nồi khoảng
+= 3,2 A
+- 0,31 A
+- 7 A
+- 154 A
+> I = 700 : 220.
+? Đèn LED 10 W sáng tương đương đèn sợi đốt 75 W. Thay đèn sợi đốt bằng đèn LED, dùng 4 giờ mỗi ngày thì sau 30 ngày tiết kiệm
+= 7,8 kWh
+- 1,2 kWh
+- 9 kWh
+- 0,26 kWh
+> (75 − 10) W · 120 h = 7 800 Wh.
 ? Biến trở R nối tiếp điện trở r = 4 Ω vào U = 12 V. Công suất trên R khi R = 4 Ω là
 = 9 W
 - 36 W
@@ -278,8 +278,8 @@ Nêu bốn biện pháp tiết kiệm điện năng ở nhà và trường em.
 + Sau 3 năm, tổng chi phí hai loại bằng nhau. > Chênh 1,5 triệu.
 - Dùng 10 năm, loại A rẻ hơn. > A: 6 + 12,5 = 18,5 triệu; B: 7,5 + 7,5 = 15 triệu.
 + Nhãn năng lượng nhiều sao giúp tiết kiệm lâu dài. > Hiệu suất cao hơn.
-?so Đường dây có điện trở 5 Ω truyền công suất 100 kW ở 10 kV. Tính công suất hao phí trên dây. | 500 | W
-> I = 100 000 : 10 000 = 10 A; 100 · 5 = 500.
+?so Một bóng đèn dùng ở hiệu điện thế 220 V, tiêu thụ 79 200 J trong 1 giờ. Tính công suất của đèn. | 22 | W
+> 79 200 : 3 600 = 22.
 ?tl Ấm điện 220 V – 1 500 W có hiệu suất 90% dùng để đun 1,5 kg nước từ 25 °C. Nhiệt dung riêng của nước 4 200 J/(kg·K). a) Tính thời gian đun sôi. b) Nếu điện áp chỉ còn 200 V, thời gian thay đổi thế nào?
 > a) Q = 1,5 · 4 200 · 75 = 472 500 J; điện năng 472 500 : 0,9 = 525 000 J; t = 525 000 : 1 500 = 350 s (5 phút 50 giây).<br>b) P = 1 500 · (200 : 220)² ≈ 1 240 W; t ≈ 525 000 : 1 240 ≈ 423 s, lâu hơn khoảng 73 s.
 ?tl Lập kế hoạch "Tuần lễ tiết kiệm điện" cho gia đình em: cách đo, biện pháp, cách đánh giá.

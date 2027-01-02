@@ -9,7 +9,7 @@ B = bai(21, "Sự khác nhau cơ bản giữa phi kim và kim loại", "⚖️",
 @ Hoạt động 1. Ứng dụng của một số phi kim
 % Carbon | Sulfur | Chlorine
 * Ruột bút chì, mũi khoan kim cương, than hoạt tính :: Carbon
-* Khử trùng nước sinh hoạt, sản xuất nhựa PVC :: Chlorine
+* Khử trùng nước sinh hoạt, sản xuất nước Javel tẩy trắng vải sợi, nhựa PVC :: Chlorine
 * Lưu hóa cao su, sản xuất sulfuric acid, diêm :: Sulfur
 @ Hoạt động 2. So sánh tính chất vật lí
 % Kim loại | Phi kim
@@ -252,24 +252,24 @@ Nước máy đôi khi có mùi chlorine. Vì sao người ta cho chlorine vào 
 ?tl Cho ba chất bột màu đen: than, CuO, Fe. Nêu cách nhận biết.
 > Cho từng chất vào dung dịch HCl: Fe tan, có khí không màu; CuO tan tạo dung dịch xanh lam; than không tan. `Fe + 2HCl -> FeCl2 + H2`; `CuO + 2HCl -> CuCl2 + H2O`.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Nguyên tố silicon, germanium có tính chất trung gian, gọi là
-= á kim, dùng làm chất bán dẫn
-- kim loại kiềm, dùng làm pin
-- khí hiếm, dùng trong đèn
-- halogen, dùng khử trùng
-> Ứng dụng trong vi mạch, pin mặt trời.
+? Nước Javel được sản xuất từ chlorine, thường dùng để
+= tẩy trắng vải sợi và khử trùng
+- lưu hóa cao su
+- làm ruột bút chì
+- làm chất hấp phụ trong mặt nạ phòng độc
+> Nước Javel có tính tẩy màu và sát khuẩn. Không trộn với chất tẩy rửa có acid vì sinh ra khí chlorine độc.
 ? Đốt hỗn hợp 2,8 g Fe và 1,6 g S trong bình kín không có oxygen. Khối lượng FeS tối đa là
 = 4,4 g
 - 2,8 g
 - 1,6 g
 - 8,8 g
 > Cả hai đều 0,05 mol, phản ứng vừa đủ.
-? Cho 0,1 mol Cu và 0,1 mol Mg tác dụng với `Cl2` dư. Khối lượng `Cl2` phản ứng là
-= 14,2 g
-- 7,1 g
-- 28,4 g
+? Đốt 0,1 mol Cu trong khí chlorine dư. Khối lượng Cl₂ đã phản ứng là
+= 7,1 g
+- 14,2 g
 - 3,55 g
-> 0,2 mol · 71.
+- 35,5 g
+> `Cu + Cl2 ->[t°] CuCl2`: 0,1 mol Cl₂, 0,1 · 71.
 ? Đốt than chứa 2% sulfur. Đốt 1 tấn than thải ra khối lượng `SO2` là
 = 40 kg
 - 20 kg

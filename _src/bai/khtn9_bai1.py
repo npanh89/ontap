@@ -11,7 +11,7 @@ B = bai(1, "Nhận biết một số dụng cụ, hóa chất. Thuyết trình m
 * Đèn tạo chùm sáng hẹp, bản bán trụ, bảng chia độ :: Quang học
 * Thấu kính hội tụ, màn chắn, giá quang học :: Quang học
 * Cuộn dây dẫn có hai đèn LED mắc song song ngược cực :: Điện từ
-* Đồng hồ đo điện đa năng :: Điện từ
+* Đồng hồ đo điện đa năng, điện kế :: Điện từ
 * Phễu chiết, bình cầu, lưới tản nhiệt :: Hóa học
 * Kính hiển vi, tiêu bản nhiễm sắc thể :: Sinh học
 ! mỗi dụng cụ có công dụng riêng, cần đọc kĩ hướng dẫn trước khi dùng.
@@ -19,7 +19,8 @@ B = bai(1, "Nhận biết một số dụng cụ, hóa chất. Thuyết trình m
 : a) Phễu chiết dùng để [[tách hai chất lỏng không tan vào nhau|đo thể tích chính xác|đun nóng chất rắn]].
 : b) Lưới tản nhiệt đặt dưới cốc thủy tinh khi đun giúp [[nhiệt phân bố đều, tránh vỡ cốc|đun nhanh gấp đôi|cốc đẹp hơn]].
 : c) Hai đèn LED mắc song song ngược cực nối với cuộn dây giúp nhận biết [[dòng điện cảm ứng đổi chiều|nhiệt độ của cuộn dây|khối lượng cuộn dây]].
-: d) Đồng hồ đo điện đa năng có thể đo [[hiệu điện thế, cường độ dòng điện, điện trở|khối lượng, thể tích|nhiệt độ sôi]].
+: d) Điện kế có vạch 0 ở giữa thang đo, dùng để [[phát hiện dòng điện cảm ứng|đo khối lượng|đo góc khúc xạ]].
+: e) Đồng hồ đo điện đa năng có thể đo [[hiệu điện thế, cường độ dòng điện, điện trở|khối lượng, thể tích|nhiệt độ sôi]].
 @ Hoạt động 3. Hóa chất
 Xếp các hóa chất thường dùng trong phòng thí nghiệm lớp 9.
 % Kim loại | Acid | Base | Muối | Chất hữu cơ

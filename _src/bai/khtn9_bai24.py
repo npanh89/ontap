@@ -240,23 +240,23 @@ Vì sao để chuối xanh cạnh quả chín trong túi kín thì chuối chín
 > 28 · 0,85 = 23,8.
 ?so Alkene X cháy tạo 0,4 mol `CO2` từ 0,1 mol X. Số nguyên tử H trong phân tử X là bao nhiêu? | 8 | nguyên tử
 > n = 4, số H = 2 · 4 = 8.
-?tl Đốt 4,958 L hỗn hợp `CH4` và `C2H4` (đkc) thu được 13,2 g `CO2`. Tính phần trăm thể tích mỗi khí và khối lượng bromine phản ứng nếu dẫn hỗn hợp qua nước bromine.
-> n = 0,2; n(CO₂) = 0,3. x + y = 0,2; x + 2y = 0,3 nên x = y = 0,1. Mỗi khí 50%. m(Br₂) = 0,1 · 160 = 16 g.
-?tl Viết công thức cấu tạo các alkene `C4H8` và cho biết chúng có làm mất màu nước bromine không.
-> `CH2=CH-CH2-CH3`; `CH3-CH=CH-CH3`; `CH2=C(CH3)2`. Cả ba đều có liên kết đôi nên đều làm mất màu nước bromine.
+?tl Đốt cháy hoàn toàn 2,8 g ethylene. a) Viết phương trình hóa học. b) Tính thể tích O₂ (đkc) cần dùng. c) Tính khối lượng CO₂ tạo thành.
+> a) `C2H4 + 3O2 ->[t°] 2CO2 + 2H2O`.<br>b) n = 0,1 mol; n(O₂) = 0,3 mol; V = 7,437 L.<br>c) m(CO₂) = 0,2 · 44 = 8,8 g.
+?tl Propylene `CH2=CH-CH3` có tính chất tương tự ethylene. Viết phương trình hóa học khi propylene cháy, tác dụng với bromine và trùng hợp.
+> Cháy: `2C3H6 + 9O2 ->[t°] 6CO2 + 6H2O`.<br>Với bromine: `CH2=CH-CH3 + Br2 -> CH2Br-CHBr-CH3`.<br>Trùng hợp: nhiều phân tử propylene liên kết với nhau tạo polypropylene (PP), mắt xích là `-CH2-CH(CH3)-`.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Alkene X phản ứng với bromine theo tỉ lệ mol 1 : 1, 4,2 g X làm mất màu 16 g bromine. X là
-= `C3H6`
-- `C2H4`
-- `C4H8`
-- `C5H10`
-> n = 0,1; M = 42.
-? Hỗn hợp `CH4` và `C2H4` có tỉ khối so với hydrogen là 10. Phần trăm thể tích `C2H4` là
-= 33,3%
-- 66,7%
-- 50%
-- 25%
-> M trung bình 20: 16 + 12x = 20.
+? Một lượng ethylene phản ứng vừa đủ với 16 g bromine. Khối lượng ethylene là
+= 2,8 g
+- 1,4 g
+- 5,6 g
+- 28 g
+> n(Br₂) = 0,1 mol = n(`C2H4`); 0,1 · 28.
+? Tính chất nào có ở ethylene mà không có ở methane?
+= Làm mất màu nước bromine
+- Cháy tạo ra CO₂ và nước
+- Là chất khí ở điều kiện thường
+- Hầu như không tan trong nước
+> Phân tử ethylene có liên kết đôi, trong đó có một liên kết kém bền.
 ? Từ 1 tấn ethylene điều chế ethylic alcohol (hiệu suất 70%) thu được khối lượng khoảng
 = 1,15 tấn
 - 1,64 tấn
@@ -269,15 +269,15 @@ Vì sao để chuối xanh cạnh quả chín trong túi kín thì chuối chín
 - Ethylene làm tăng khối lượng chuối sau khi vận chuyển
 - Quả xanh không hô hấp nên không bao giờ hỏng
 > Ethylene là hormone thực vật dạng khí.
-?ds Đốt hỗn hợp gồm 0,1 mol `C2H6` và 0,2 mol `C2H4`.
-+ Số mol `CO2` là 0,6. > 0,3 · 2.
-+ Số mol `H2O` là 0,7. > 0,3 + 0,4.
-+ Hiệu số mol `H2O` và `CO2` bằng số mol alkane. > 0,1.
-- Hỗn hợp làm mất màu tối đa 48 g bromine. > 0,2 · 160 = 32 g.
+?ds Dẫn từ từ khí methane vào ống (1), khí ethylene vào ống (2), cả hai ống đều đựng nước bromine như nhau.
++ Ống (2) mất màu dần. > Ethylene phản ứng với bromine.
+- Ống (1) mất màu nhanh hơn ống (2). > Methane không làm mất màu nước bromine.
++ Phản ứng ở ống (2) tạo `CH2Br-CH2Br`. > `CH2=CH2 + Br2 -> CH2Br-CH2Br`.
++ Nếu thay ethylene bằng propylene thì nước bromine cũng mất màu. > Propylene cũng có liên kết đôi.
 ?so Khối lượng ethylene cần để sản xuất 1,4 tấn PE với hiệu suất 80% là bao nhiêu tấn? | 1.75 | tấn
 > 1,4 : 0,8 = 1,75.
 ?tl Em hãy đề xuất ba biện pháp giảm rác thải nhựa PE ở trường học và giải thích cơ sở khoa học.
 > Dùng bình nước cá nhân, túi vải thay túi nylon; phân loại để tái chế; không đốt nhựa tùy tiện. Cơ sở: PE là polymer bền, rất khó phân hủy sinh học, tồn tại hàng trăm năm, vỡ thành vi nhựa; đốt không kiểm soát sinh khí độc và CO₂. Tái chế giúp tiết kiệm dầu mỏ.
-?tl Dẫn 6,1975 L (đkc) hỗn hợp `C2H4` và `C3H6` qua nước bromine dư thấy bình tăng 8,4 g. Tính số mol mỗi khí.
-> n = 0,25 mol. x + y = 0,25; 28x + 42y = 8,4. Từ 28 · 0,25 = 7 nên 14y = 1,4, y = 0,1; x = 0,15. Vậy 0,15 mol `C2H4` và 0,1 mol `C3H6`.
+?tl Một nhà máy cần sản xuất 560 kg PE từ ethylene với hiệu suất 80%. Tính khối lượng và thể tích (đkc) ethylene cần dùng.
+> Khối lượng ethylene: 560 : 0,8 = 700 kg.<br>n = 700 000 : 28 = 25 000 mol; V = 25 000 · 24,79 = 619 750 L ≈ 620 m³.
 """)

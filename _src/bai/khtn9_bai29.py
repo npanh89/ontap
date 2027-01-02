@@ -254,12 +254,12 @@ Một lon nước ngọt 330 mL chứa khoảng 35 g đường. Tổ chức Y t�
 ?tl Khi làm siro dâu, người ta ngâm dâu với nhiều đường. Vì sao đường giúp bảo quản dâu lâu hỏng?
 > Dung dịch đường đặc có nồng độ cao hơn trong tế bào vi sinh vật, làm nước từ tế bào vi sinh vật đi ra ngoài. Vi sinh vật bị mất nước nên không phát triển được, vì thế dâu lâu hỏng.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Thủy phân hoàn toàn 17,1 g saccharose, trung hòa acid rồi cho toàn bộ sản phẩm tráng bạc. Biết fructose trong điều kiện này cũng tráng bạc như glucose. Khối lượng Ag thu được là
-= 21,6 g
-- 10,8 g
-- 43,2 g
-- 5,4 g
-> n(saccharose) = 0,05 mol tạo 0,05 mol glucose và 0,05 mol fructose, tổng 0,1 mol; n(Ag) = 0,2 mol; m = 21,6 g.
+? Thủy phân hoàn toàn 17,1 g saccharose thu được khối lượng fructose là
+= 9 g
+- 18 g
+- 4,5 g
+- 17,1 g
+> n(saccharose) = 0,05 mol tạo 0,05 mol fructose: 0,05 · 180.
 ? Lượng glucose trong máu của một người lúc đói là 7,8 mmol/L. Biết mức bình thường lúc đói khoảng 3,9 – 5,6 mmol/L. Nhận định đúng là
 = chỉ số này cao hơn bình thường, người đó cần đi khám
 - chỉ số này thấp hơn bình thường, nên uống nước đường
@@ -272,12 +272,12 @@ Một lon nước ngọt 330 mL chứa khoảng 35 g đường. Tổ chức Y t�
 - 40
 - 18
 > n(`CO2`) = 36 : 100 = 0,36 (mol); n(glucose) phản ứng = 0,18 mol, m = 32,4 g; thực tế 32,4 : 90% = 36 (g).
-? Hỗn hợp X gồm glucose và saccharose. Cho 52,2 g X tráng bạc thu được 21,6 g Ag. Phần trăm khối lượng saccharose trong X là
-= 65,5%
-- 34,5%
-- 50,0%
-- 31,0%
-> n(Ag) = 0,2 mol; n(glucose) = 0,1 mol, m = 18 g; m(saccharose) = 34,2 g; 34,2 : 52,2 · 100% ≈ 65,5%.
+? Có ba cốc đựng nước cất, dung dịch glucose, dung dịch saccharose. Cốc nào tạo lớp bạc khi đun nhẹ với dung dịch `AgNO3` trong `NH3`?
+= Chỉ cốc glucose
+- Chỉ cốc saccharose
+- Cốc glucose và cốc saccharose
+- Cả ba cốc
+> Saccharose chỉ cho phản ứng này sau khi đã bị thủy phân.
 ?ds Cây xanh quang hợp theo phương trình `6CO2 + 6H2O -> C6H12O6 + 6O2`. Một cây trong một ngày tạo ra 90 g glucose.
 + Số mol glucose tạo ra là 0,5 mol. > 90 : 180 = 0,5 (mol).
 + Khối lượng `CO2` cây hấp thụ là 132 g. > n = 3 mol; m = 3 · 44 = 132 (g).

@@ -222,12 +222,12 @@ Vì sao người dùng xiên bắt cá phải nhắm thấp hơn vị trí nhìn
 - Do ánh trăng phản xạ lên các ngôi sao
 - Mắt người nhấp nháy liên tục
 > Chiết suất của không khí thay đổi theo nhiệt độ, mật độ.
-? Một bể nước có độ sâu thực 2 m. Nhìn từ trên thẳng xuống, đáy bể dường như ở độ sâu khoảng (n = 4/3)
-= 1,5 m
-- 2,67 m
-- 2 m
-- 0,67 m
-> Khi nhìn gần vuông góc, độ sâu biểu kiến bằng h : n = 2 : 4/3.
+? Chiết suất của nước là 1,33, của thủy tinh là 1,5. Chiết suất tỉ đối của thủy tinh đối với nước là
+= 1,13
+- 0,89
+- 2,00
+- 0,17
+> Lấy chiết suất của môi trường chứa tia khúc xạ chia cho chiết suất của môi trường chứa tia tới: 1,5 : 1,33 ≈ 1,13.
 ?ds Chiếu tia sáng từ không khí vào khối nhựa trong suốt: i = 50°, r = 30°.
 + Chiết suất của nhựa khoảng 1,53. > 0,766 : 0,5.
 + Góc lệch giữa tia khúc xạ và phương tia tới là 20°. > 50° − 30°.
@@ -251,30 +251,30 @@ Vì sao người dùng xiên bắt cá phải nhắm thấp hơn vị trí nhìn
 ?tl Nêu các bước làm thí nghiệm xác định chiết suất của một khối nhựa bán trụ.
 > Đặt bản bán trụ lên bảng chia độ sao cho tâm trùng tâm bảng. Chiếu tia sáng hẹp tới tâm mặt phẳng với i = 20°, 30°, 40°, 50°, đọc góc r tương ứng. Lập bảng, tính sin i, sin r, tỉ số. Chiết suất là giá trị trung bình của các tỉ số.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Ánh sáng từ không khí vào chất có n = √3. Tia phản xạ vuông góc với tia khúc xạ khi góc tới bằng
-= 60°
-- 30°
+? Chiếu tia sáng từ không khí vào chất có n = √3 với góc tới 60°. Góc khúc xạ là
+= 30°
+- 60°
 - 45°
 - 90°
-> r = 90° − i nên tan i = √3.
+> sin r = sin 60° : √3 = 0,5 nên r = 30°.
 ? Ánh sáng truyền từ môi trường 1 sang 2 với i = 60°, r = 45°; từ 2 sang 3 với góc tới 45°, góc khúc xạ 30° (các mặt song song). Sắp xếp chiết suất
 = n₁ < n₂ < n₃
 - n₁ > n₂ > n₃
 - n₂ < n₁ < n₃
 - n₁ < n₃ < n₂
 > Góc càng nhỏ dần thì chiết suất càng lớn: n·sin không đổi.
-? Một cây cọc dài 1,5 m cắm thẳng đứng trong hồ, phần nhô lên khỏi mặt nước 0,5 m. Nắng chiếu với góc tới 53° (sin 53° ≈ 0,8, n = 4/3). Bóng của cọc trên mặt nước dài khoảng
-= 0,67 m
-- 0,5 m
-- 1,42 m
-- 2,0 m
-> Trên mặt nước: 0,5 · tan 53° ≈ 0,5 · 1,33 = 0,67 m.
-? Trong không khí có lớp nóng sát mặt đường nhựa. Ảo ảnh "vũng nước" trên đường xuất hiện vì
-= ánh sáng bị khúc xạ liên tiếp rồi phản xạ toàn phần ở lớp không khí nóng
-- đường nhựa chảy ra thành nước và phản chiếu bầu trời phía trên
-- hơi nước bốc lên từ mặt đường tạo thành vũng nước thật
-- mắt người bị chói nên nhìn mọi vật thành màu xanh
-> Không khí nóng có chiết suất nhỏ hơn không khí lạnh ở trên.
+? Chiếu tia sáng từ không khí vào thủy tinh và ghi bốn lần đo.{{bang("Lần | 1 | 2 | 3 | 4;;i | 20° | 40° | 60° | 80°;;r | 13° | 25° | 35° | 50°")}} Lần đo nào có khả năng đọc sai góc khúc xạ?
+= Lần 4
+- Lần 1
+- Lần 2
+- Lần 3
+> sin i : sin r ở ba lần đầu đều khoảng 1,5; lần 4 chỉ được 0,985 : 0,766 ≈ 1,29. Giá trị đúng của r khoảng 41°.
+? Chiếu tia sáng từ không khí với cùng góc tới 45° lần lượt vào nước (n = 1,33), thủy tinh (n = 1,5), kim cương (n = 2,42). Góc khúc xạ nhỏ nhất khi tia sáng đi vào
+= kim cương
+- thủy tinh
+- nước
+- cả ba chất, vì góc tới như nhau
+> sin r = sin i : n, chiết suất càng lớn thì góc khúc xạ càng nhỏ.
 ?ds Tia sáng đi từ không khí qua tấm kính dày 6 cm (n = 1,5) với i = 60°.
 + Góc khúc xạ trong kính khoảng 35,3°. > sin r = 0,866 : 1,5 = 0,577.
 + Góc ló ra khỏi kính là 60°. > Hai mặt song song.

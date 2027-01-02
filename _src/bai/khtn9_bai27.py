@@ -263,12 +263,12 @@ a) Vì sao có thể dùng giấm để làm sạch cặn vôi trong ấm đun n
 ?tl Cho 200 g dung dịch acetic acid 6% tác dụng vừa đủ với CuO. Tính khối lượng CuO đã phản ứng và nồng độ phần trăm của dung dịch muối thu được.
 > n(`CH3COOH`) = 200 · 6% : 60 = 0,2 (mol).<br>`2CH3COOH + CuO -> (CH3COO)2Cu + H2O`<br>m(CuO) = 0,1 · 80 = 8 (g).<br>m(muối) = 0,1 · 182 = 18,2 (g); m(dung dịch) = 200 + 8 = 208 (g).<br>C% = 18,2 : 208 · 100% = 8,75%.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Hỗn hợp X gồm ethylic alcohol và acetic acid. Cho X tác dụng với Na dư thu được 0,15 mol `H2`; cho X tác dụng với NaOH thì cần 0,1 mol NaOH. Số mol ethylic alcohol trong X là
-= 0,2 mol
+? Cho 0,1 mol acetic acid phản ứng hết với sodium. Số mol khí H₂ thu được là
+= 0,05 mol
 - 0,1 mol
-- 0,05 mol
-- 0,3 mol
-> n(acid) = n(NaOH) = 0,1 mol. Tổng số mol hai chất = 2 · 0,15 = 0,3 (mol) nên n(alcohol) = 0,2 mol.
+- 0,2 mol
+- 0,025 mol
+> `2CH3COOH + 2Na -> 2CH3COONa + H2^`.
 ? Trứng gà ngâm trong giấm vài ngày thì vỏ cứng biến mất, trứng vẫn nguyên hình nhờ lớp màng. Giải thích đúng là
 = `CaCO3` trong vỏ trứng phản ứng với acetic acid tạo muối tan
 - protein trong vỏ trứng hòa tan hoàn toàn trong nước
@@ -281,12 +281,12 @@ a) Vì sao có thể dùng giấm để làm sạch cặn vôi trong ấm đun n
 - chỉ ống HCl sủi bọt khí
 - chỉ ống `CH3COOH` sủi bọt khí
 > Cả hai đều là acid nên đều phản ứng với Mg. HCl là acid mạnh nên phản ứng nhanh hơn.
-? Chất hữu cơ Y có khối lượng phân tử 60 amu, chứa 40% C, 6,67% H, còn lại là O. Dung dịch Y làm đỏ quỳ tím. Y là
+? Chất lỏng Y phản ứng được với Na, dung dịch NaOH và làm sủi bọt đá vôi. Y là
 = `CH3COOH`
-- `C3H7OH`
-- `HCOOCH3`
 - `C2H5OH`
-> Số C = 60 · 40% : 12 = 2; số H = 60 · 6,67% : 1 ≈ 4; số O = 32 : 16 = 2. Y là `C2H4O2` và có tính acid nên là `CH3COOH`.
+- `CH3COOC2H5`
+- `H2O`
+> Chỉ acetic acid có nhóm –COOH nên có đủ ba tính chất này.
 ?ds Lên men 500 mL rượu 9,2° thành giấm với hiệu suất 80%. Biết D(`C2H5OH`) = 0,8 g/mL.
 + Khối lượng ethylic alcohol ban đầu là 36,8 g. > V = 500 · 9,2% = 46 (mL); m = 46 · 0,8 = 36,8 (g).
 + Số mol acetic acid thu được là 0,64 mol. > n(alcohol) = 0,8 mol; 0,8 · 80% = 0,64 (mol).
@@ -296,8 +296,8 @@ a) Vì sao có thể dùng giấm để làm sạch cặn vôi trong ấm đun n
 > n(acid) = n(NaOH) = 0,18 mol; m(acid) = 10,8 g; 10,8 : 20 · 100% = 54%.
 ?so Cặn trong một ấm đun nước chứa 15 g `CaCO3`. Cần ít nhất bao nhiêu gam giấm 5% để hòa tan hết? | 360 | g
 > n(`CaCO3`) = 0,15 mol; n(`CH3COOH`) = 0,3 mol; m = 18 g; khối lượng giấm = 18 : 5% = 360 (g).
-?tl Cho 15,2 g hỗn hợp A gồm ethylic alcohol và acetic acid tác dụng với Na dư thu được 3,7185 L `H2` (đkc). Tính khối lượng mỗi chất trong A.
-> Gọi x, y là số mol `C2H5OH` và `CH3COOH`. n(`H2`) = 3,7185 : 24,79 = 0,15 (mol).<br>46x + 60y = 15,2 và x + y = 0,3.<br>Giải hệ: 14y = 15,2 − 13,8 = 1,4 nên y = 0,1; x = 0,2.<br>m(`C2H5OH`) = 9,2 g; m(`CH3COOH`) = 6 g.
+?tl Cho 6 g acetic acid phản ứng hết với dung dịch `Na2CO3` dư. a) Viết phương trình hóa học. b) Tính thể tích khí CO₂ (đkc). c) Tính khối lượng muối sodium acetate tạo thành.
+> a) `2CH3COOH + Na2CO3 -> 2CH3COONa + CO2^ + H2O`.<br>b) n(acid) = 0,1 mol; n(CO₂) = 0,05 mol; V = 1,2395 L.<br>c) m = 0,1 · 82 = 8,2 g.
 ?tl Thiết kế thí nghiệm dùng giấm và baking soda để thổi phồng một quả bóng bay. Nêu dụng cụ, các bước, phương trình hóa học và giải thích.
 > Dụng cụ: chai nhựa nhỏ, bóng bay, phễu, giấm, baking soda.<br>Các bước: rót khoảng 100 mL giấm vào chai; cho 2 thìa baking soda vào quả bóng; chụp miệng bóng vào miệng chai; dốc bóng lên cho bột rơi vào giấm.<br>Giải thích: `CH3COOH + NaHCO3 -> CH3COONa + CO2 + H2O`. Khí `CO2` sinh ra nhiều làm áp suất trong chai tăng, khí đi vào bóng và làm bóng phồng lên.
 ?tl Đun 18 g acetic acid với 18,4 g ethylic alcohol (`H2SO4` đặc xúc tác) thu được 17,6 g ethyl acetate. Tính hiệu suất phản ứng.

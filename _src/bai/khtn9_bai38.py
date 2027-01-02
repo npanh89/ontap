@@ -286,12 +286,12 @@ Vì sao phân tích DNA có thể tìm được thân nhân của liệt sĩ t�
 + Số nucleotide loại A của cả đoạn là 500. > A = A1 + T1 = 500.
 - Số nucleotide loại G của mạch 2 là 350. > G2 = C1 = 150.
 + Đoạn DNA có 2 500 liên kết hydrogen. > 2 · 500 + 3 · 500 = 2 500.
-?so Một gene có tỉ lệ A : G = 2 : 3 và có 3 900 liên kết hydrogen. Tính số nucleotide loại A. | 600 | nucleotide
-> A = 2k, G = 3k; 2 · 2k + 3 · 3k = 13k = 3 900 nên k = 300, A = 600.
+?so Một đoạn DNA có 1 000 cặp nucleotide, số nucleotide loại A là 600. Tính số nucleotide loại G. | 400 | nucleotide
+> A + G = 1 000 nên G = 400.
 ?tl Người ta tách chiết DNA từ dâu tây bằng nước rửa bát, muối và cồn lạnh. Giải thích vai trò của từng chất.
 > Nghiền dâu để phá vỡ thành tế bào. Nước rửa bát hòa tan lipid của màng tế bào và màng nhân, giải phóng DNA. Muối giúp DNA tách khỏi protein và dễ kết tụ lại. Cồn lạnh làm DNA kết tủa vì DNA không tan trong cồn; ta thấy các sợi trắng đục nổi lên giữa lớp cồn và dịch lọc.
-?tl Một gene dài 510 nm, có số nucleotide loại G bằng 2/3 số nucleotide loại A. Mạch 1 có A1 = 400, G1 = 250. Tính số nucleotide mỗi loại của gene và của từng mạch.
-> Số cặp: 510 : 0,34 = 1 500, tổng 3 000 nucleotide.<br>A + G = 1 500, G = 2A : 3 nên A = T = 900, G = C = 600.<br>Mạch 1: A1 = 400; T1 = A − A1 = 500; G1 = 250; C1 = G − G1 = 350.<br>Mạch 2: T2 = 400; A2 = 500; C2 = 250; G2 = 350.
+?tl Một gene dài 340 nm, có 400 nucleotide loại G. Mỗi cặp nucleotide dài 0,34 nm. a) Tính số cặp nucleotide của gene. b) Tính số nucleotide mỗi loại. c) Tính số liên kết hydrogen.
+> a) 340 : 0,34 = 1 000 cặp.<br>b) G = C = 400; A = T = 1 000 − 400 = 600.<br>c) 2 · 600 + 3 · 400 = 2 400 liên kết.
 ?tl Sinh đôi cùng trứng có DNA gần như giống nhau. Nếu chỉ dựa vào DNA, cảnh sát có dễ phân biệt hai anh em sinh đôi cùng trứng không? Còn cách nào khác?
 > Rất khó phân biệt bằng xét nghiệm DNA thông thường vì trình tự gần như giống hệt. Có thể dùng dấu vân tay (hình thành chịu ảnh hưởng của môi trường trong bụng mẹ nên khác nhau), vết sẹo, lời khai, camera hoặc giải trình tự toàn bộ hệ gene để tìm vài khác biệt rất nhỏ.
 """)

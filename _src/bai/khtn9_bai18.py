@@ -58,7 +58,7 @@ Khi nhiệt kế thủy ngân vỡ, người ta rắc bột sulfur lên chỗ th
 ? Kim loại nào ở thể lỏng ở điều kiện thường?
 = Thủy ngân (Hg)
 - Chì (Pb)
-- Thiếc (Sn)
+- Sắt (Fe)
 - Nhôm (Al)
 > Dùng trong nhiệt kế, rất độc.
 ? Kim loại dẻo nhất là
@@ -195,12 +195,12 @@ Khi nhiệt kế thủy ngân vỡ, người ta rắc bột sulfur lên chỗ th
 - 16 g
 - 4,6 g
 > 0,2 mol · 40.
-? Hỗn hợp Cu và Fe cho vào dung dịch HCl dư, phần chất rắn còn lại là
-= Cu
-- Fe
-- Cu và Fe
-- không còn chất rắn
-> Chỉ Fe phản ứng.
+? Thả lần lượt ba mẩu Cu, Ag, Fe vào ba ống nghiệm đựng dung dịch HCl loãng. Ống nghiệm có bọt khí thoát ra là ống chứa
+= Fe
+- Cu
+- Ag
+- cả ba kim loại
+> Chỉ Fe phản ứng: `Fe + 2HCl -> FeCl2 + H2^`.
 ? Kim loại M hóa trị II, 2,4 g M tác dụng hết với HCl được 2,479 L H₂ (đkc). M là
 = Mg
 - Ca
@@ -219,23 +219,23 @@ Khi nhiệt kế thủy ngân vỡ, người ta rắc bột sulfur lên chỗ th
 - Ag, Mg, Al, Zn
 - Au, Fe, Mg, Cu
 > Đứng trước H.
-? Dùng nồi nhôm đựng nước vôi trong lâu ngày sẽ
-= làm nồi bị ăn mòn vì nhôm phản ứng với dung dịch kiềm
-- làm nồi sáng bóng và bền hơn
-- không ảnh hưởng vì nhôm trơ với mọi chất
-- làm nước vôi chuyển sang màu xanh
-> Lớp Al₂O₃ bảo vệ bị kiềm hòa tan.
+? Đồ dùng bằng nhôm bền trong không khí vì
+= bề mặt nhôm có lớp oxide mỏng, bền bảo vệ
+- nhôm không phản ứng với oxygen ở mọi nhiệt độ
+- nhôm là kim loại nhẹ
+- nhôm có ánh kim
+> Lớp `Al2O3` rất mỏng ngăn nhôm bên trong tiếp xúc với không khí và nước.
 ? Để làm sạch bột bạc có lẫn bột kẽm, dùng
 = dung dịch HCl dư, rồi lọc, rửa
 - nước nóng
 - nam châm
 - đốt trong oxygen
 > Zn tan, Ag không tan.
-?ds Cho 12 g hỗn hợp Mg và Cu vào dung dịch HCl dư được 7,437 L H₂ (đkc).
-+ Số mol H₂ là 0,3 mol. > 7,437 : 24,79.
-+ Khối lượng Mg là 7,2 g. > 0,3 · 24.
-- Khối lượng Cu là 7,2 g. > 12 − 7,2 = 4,8 g.
-+ Phần trăm khối lượng Mg là 60%. > 7,2 : 12.
+?ds Cho 7,2 g Mg phản ứng hết với dung dịch HCl dư.
++ Số mol Mg là 0,3 mol. > 7,2 : 24.
++ Thể tích khí H₂ (đkc) là 7,437 L. > 0,3 · 24,79.
+- Khối lượng muối `MgCl2` là 19 g. > 0,3 · 95 = 28,5 g.
++ Số mol HCl đã phản ứng là 0,6 mol. > `Mg + 2HCl -> MgCl2 + H2^`.
 ?ds Có bốn kim loại X, Y, Z, T: X phản ứng với nước ở nhiệt độ thường; Y tan trong HCl nhưng không phản ứng với nước lạnh; Z không tan trong HCl nhưng đẩy được Ag khỏi `AgNO3`; T không đẩy được Ag.
 + X hoạt động mạnh nhất. > Phản ứng với nước.
 + Z có thể là Cu. > Cu đẩy được Ag, không tan trong HCl.
@@ -249,35 +249,35 @@ Khi nhiệt kế thủy ngân vỡ, người ta rắc bột sulfur lên chỗ th
 > n = 0,2; 0,2 · 24 = 4,8.
 ?so Nung 6,4 g Cu trong oxygen dư. Khối lượng CuO là bao nhiêu gam? | 8 | g
 > 0,1 · 80 = 8.
-?tl Cho 8,3 g hỗn hợp Al và Fe tác dụng với dung dịch HCl dư, thu được 6,1975 L khí H₂ (đkc). Tính khối lượng mỗi kim loại.
-> n(H₂) = 0,25 mol. Gọi x, y là số mol Al, Fe: 27x + 56y = 8,3; 1,5x + y = 0,25.<br>Giải được x = 0,1; y = 0,1. Khối lượng Al 2,7 g; Fe 5,6 g.
-?tl Có ba lọ bột kim loại mất nhãn: Al, Fe, Ag. Nêu cách nhận biết bằng phương pháp hóa học.
-> Cho mỗi mẫu vào dung dịch NaOH: mẫu tan, có khí là Al. Hai mẫu còn lại cho vào dung dịch HCl: có khí là Fe, không hiện tượng là Ag. (Có thể dùng nam châm hút Fe.)<br>`Fe + 2HCl -> FeCl2 + H2`.
+?tl Cho 2,7 g nhôm phản ứng hết với dung dịch `H2SO4` loãng dư. a) Viết phương trình hóa học. b) Tính thể tích khí H₂ (đkc). c) Tính khối lượng muối tạo thành.
+> a) `2Al + 3H2SO4 -> Al2(SO4)3 + 3H2^`.<br>b) n(Al) = 0,1 mol nên n(H₂) = 0,15 mol; V = 0,15 · 24,79 = 3,7185 L.<br>c) n(muối) = 0,05 mol; m = 0,05 · 342 = 17,1 g.
+?tl Có ba lọ bột kim loại mất nhãn: Al, Fe, Ag. Dùng nam châm và dung dịch HCl, nêu cách nhận biết.
+> Đưa nam châm lại gần từng mẫu: mẫu bị hút là Fe. Cho hai mẫu còn lại vào dung dịch HCl: mẫu tan, có khí thoát ra là Al; mẫu không có hiện tượng là Ag.<br>`2Al + 6HCl -> 2AlCl3 + 3H2^`.
 # nc | Bài tập vận dụng | Nâng cao | 35
 ? Hòa tan 3,9 g kim loại kiềm M (hóa trị I) vào nước được 1,2395 L H₂ (đkc). M là
 = K
 - Na
 - Li
-- Ba
+- Cu
 > n(H₂) = 0,05; n(M) = 0,1; M = 39.
-? Nhúng thanh sắt 50 g vào 400 mL dung dịch `CuSO4`, lấy ra cân được 51,2 g. Khối lượng đồng bám vào là
-= 9,6 g
-- 1,2 g
-- 8,4 g
-- 6,4 g
-> 8 g tăng ứng với 1 mol; 1,2 g ứng với 0,15 mol; 0,15 · 64.
-? Hỗn hợp Na và Al (tỉ lệ mol 1 : 1) cho vào nước dư thì
-= tan hết vì NaOH sinh ra hòa tan Al
-- chỉ Na tan, Al còn nguyên
-- không chất nào tan
-- chỉ Al tan
-> Na + H₂O tạo NaOH; Al tan trong NaOH.
-? Để hàn đường ray, người ta dùng phản ứng của Al với `Fe2O3` ở nhiệt độ cao vì
-= tỏa nhiệt rất mạnh, tạo ra sắt nóng chảy
-- tạo ra nhiều khí đẩy hai thanh ray dính vào nhau
-- phản ứng xảy ra được ở nhiệt độ thường
-- nhôm nóng chảy bám vào đường ray thay sắt
-> Phản ứng nhiệt nhôm: 2Al + Fe₂O₃ → Al₂O₃ + 2Fe.
+? Cho 5,6 g Fe phản ứng hết với dung dịch `CuSO4` dư. Khối lượng Cu thu được là
+= 6,4 g
+- 5,6 g
+- 3,2 g
+- 12,8 g
+> 0,1 mol Fe tạo 0,1 mol Cu: 0,1 · 64.
+? Cho 7,8 g K phản ứng hết với nước. Thể tích khí H₂ (đkc) là
+= 2,479 L
+- 4,958 L
+- 1,2395 L
+- 24,79 L
+> 0,2 mol K tạo 0,1 mol H₂: `2K + 2H2O -> 2KOH + H2^`.
+? Bình chứa dung dịch HCl trong phòng thí nghiệm nên làm bằng
+= thủy tinh
+- sắt
+- kẽm
+- nhôm
+> Sắt, kẽm, nhôm đều phản ứng với dung dịch HCl.
 ?ds Ngâm một lá đồng 10 g trong dung dịch `AgNO3`, sau thời gian lấy ra thấy khối lượng 11,52 g.
 + Khối lượng lá đồng tăng 1,52 g. > 11,52 − 10.
 + Số mol Cu phản ứng là 0,01 mol. > Mỗi mol Cu làm tăng 2 · 108 − 64 = 152 g.
@@ -285,8 +285,8 @@ Khi nhiệt kế thủy ngân vỡ, người ta rắc bột sulfur lên chỗ th
 - Khối lượng Cu đã tan là 1,28 g. > 0,64 g.
 ?so Đốt m gam bột Fe trong oxygen thu được 23,2 g `Fe3O4`. Tính m. (Fe = 56, O = 16) | 16.8 | g
 > n(Fe₃O₄) = 23,2 : 232 = 0,1; 0,3 · 56 = 16,8.
-?tl Cho 10 g hỗn hợp Cu, Fe, Al vào dung dịch HCl dư thu được 6,1975 L khí H₂ (đkc) và còn lại 1,7 g chất rắn. Tính phần trăm khối lượng mỗi kim loại.
-> n(H₂) = 0,25 mol. Chất rắn là Cu: 1,7 g (17%). Khối lượng Al và Fe: 8,3 g. 27x + 56y = 8,3; 1,5x + y = 0,25 nên x = y = 0,1.<br>Al: 2,7 g (27%); Fe: 5,6 g (56%).
+?tl Một nhóm học sinh cần điều chế 250 mL khí H₂ (đkc) từ kẽm và dung dịch HCl 1 M. a) Viết phương trình hóa học. b) Tính khối lượng kẽm và thể tích dung dịch HCl tối thiểu cần dùng. c) Vì sao thực tế nên lấy dư một chút?
+> a) `Zn + 2HCl -> ZnCl2 + H2^`.<br>b) n(H₂) = 0,25 : 24,79 ≈ 0,0101 mol. m(Zn) ≈ 0,0101 · 65 ≈ 0,66 g. n(HCl) ≈ 0,0202 mol nên V ≈ 20,2 mL.<br>c) Vì có khí bị mất khi thu, kẽm có thể lẫn tạp chất và phản ứng chậm dần khi acid loãng đi.
 ?tl Giải thích vì sao thùng chứa dung dịch `CuSO4` (thuốc trừ nấm) không nên làm bằng sắt hoặc kẽm, nên dùng vật liệu gì?
 > Sắt, kẽm hoạt động mạnh hơn đồng nên phản ứng với CuSO₄, làm thủng thùng và làm giảm nồng độ thuốc: `Fe + CuSO4 -> FeSO4 + Cu`. Nên dùng thùng nhựa, gỗ hoặc thủy tinh.
 """)

@@ -3,7 +3,7 @@ B = bai(6, "Phản xạ toàn phần", "💎", """
 🔦 | Hiện tượng | Toàn bộ ánh sáng phản xạ trở lại
 📐 | Góc tới hạn | sin của góc bằng n₂/n₁
 ✅ | Điều kiện | n₁ lớn hơn n₂ và i lớn hơn hoặc bằng góc tới hạn
-🌐 | Ứng dụng | Cáp quang, kim cương, nội soi
+🌐 | Trong đời sống | Ảo ảnh trên đường nhựa, cáp quang, kim cương, nội soi
 """, r"""
 @@ I. Hình thành kiến thức
 @ Hoạt động 1. Tăng dần góc tới
@@ -28,6 +28,7 @@ Công thức $\sin i_{th} = \dfrac{n_2}{n_1}$.
 % Dựa vào phản xạ toàn phần | Không dựa vào phản xạ toàn phần
 * Cáp quang truyền Internet :: Dựa vào phản xạ toàn phần
 * Kim cương lấp lánh :: Dựa vào phản xạ toàn phần
+* Ảo ảnh "vũng nước" trên mặt đường nhựa trưa nắng :: Dựa vào phản xạ toàn phần
 * Ống nội soi dạ dày :: Dựa vào phản xạ toàn phần
 * Soi gương phẳng tráng bạc :: Không dựa vào phản xạ toàn phần
 * Lăng kính trong ống nhòm :: Dựa vào phản xạ toàn phần
@@ -252,24 +253,24 @@ Giải thích vì sao ánh sáng đi được trong sợi quang bị uốn cong 
 ?tl So sánh phản xạ toàn phần và phản xạ thông thường.
 > Giống: tia sáng trở lại môi trường cũ, tuân theo định luật phản xạ.<br>Khác: phản xạ thông thường xảy ra ở mọi góc tới, mọi môi trường, thường kèm khúc xạ hoặc hấp thụ nên tia phản xạ yếu hơn tia tới; phản xạ toàn phần chỉ xảy ra khi $n_1 > n_2$, $i \ge i_{th}$, tia phản xạ mạnh gần bằng tia tới.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Một đèn nhỏ ở độ sâu 1 m trong nước (n = 4/3). Vùng mặt nước có ánh sáng ló ra là hình tròn bán kính khoảng
-= 1,13 m
-- 0,75 m
-- 1,33 m
-- 1 m
-> sin góc tới hạn = 0,75, tan = 0,75 : 0,661 = 1,134; R = 1 · 1,134.
+? Trưa nắng, nhìn xa trên đường nhựa khô ta thấy như có "vũng nước". Ảo ảnh này xuất hiện vì
+= ánh sáng bị phản xạ toàn phần ở lớp không khí nóng sát mặt đường
+- đường nhựa chảy ra thành nước và phản chiếu bầu trời phía trên
+- hơi nước bốc lên từ mặt đường tạo thành vũng nước thật
+- mắt người bị chói nên nhìn mọi vật thành màu xanh
+> Không khí sát mặt đường nóng hơn nên có chiết suất nhỏ hơn lớp không khí phía trên. Ánh sáng từ bầu trời đi xuống với góc tới lớn bị phản xạ toàn phần rồi tới mắt.
 ? Lăng kính tam giác vuông cân trong nước (n = 1,33), lăng kính có n = 1,5, góc tới ở cạnh huyền là 45° thì
 = không phản xạ toàn phần vì góc tới hạn là 62,5°
 - vẫn phản xạ toàn phần vì góc tới hạn là 41,8°
 - tia sáng đi vuông góc với cạnh huyền ra ngoài
 - tia sáng bị lăng kính hấp thụ hoàn toàn
 > Góc tới hạn thủy tinh, nước lớn hơn 45°.
-? Người lặn nhìn lên mặt nước thấy toàn bộ cảnh vật trên bờ nằm trong một hình nón có góc ở đỉnh khoảng
-= 97,5°
-- 48,8°
-- 180°
-- 41,5°
-> Gấp đôi góc tới hạn: 2 · 48,75°.
+? Ảo ảnh trên mặt đường nhựa chỉ thấy được khi nhìn ra xa, lại gần thì biến mất, vì khi lại gần
+= góc tới của ánh sáng tới mắt nhỏ hơn góc tới hạn nên không còn phản xạ toàn phần
+- vũng nước đã bốc hơi hết trước khi ta đi tới
+- lớp không khí sát mặt đường lạnh đi ngay lập tức
+- chiết suất của mặt đường tăng lên khi có người đi tới
+> Nhìn ở xa, tia sáng gần như là là mặt đường, góc tới rất lớn nên thỏa mãn điều kiện i ≥ góc tới hạn.
 ? Cảm biến gạt mưa tự động chiếu tia hồng ngoại vào kính xe để phản xạ toàn phần. Khi có giọt nước trên kính
 = góc tới hạn tăng, một phần tia lọt ra, cảm biến thu ít ánh sáng hơn
 - góc tới hạn giảm, cảm biến thu được nhiều ánh sáng hơn
@@ -283,8 +284,8 @@ Giải thích vì sao ánh sáng đi được trong sợi quang bị uốn cong 
 + Nhỏ giọt nước vào O, tia 42° sẽ khúc xạ ra nước. > Góc tới hạn thủy tinh, nước là 62,5°.
 ?so Một khối nhựa có n = 1,25 đặt trong không khí. Sin của góc tới hạn là bao nhiêu? | 0.8 | 
 > 1 : 1,25 = 0,8.
-?tl Thả một tấm gỗ mỏng hình tròn bán kính 8 cm nổi trên mặt nước (n = 4/3), ở tâm gắn một cây kim thẳng đứng chìm trong nước. Tính chiều dài lớn nhất của phần kim để người ở trên không nhìn thấy kim.
-> Ánh sáng từ mũi kim tới mép gỗ phải có góc tới ≥ góc tới hạn: sin = 3/4, cos ≈ 0,661, tan ≈ 1,134.<br>tan i = R : h ≥ 1,134 nên h ≤ 8 : 1,134 ≈ 7,1 cm.
+?tl Vào trưa nắng, người đi xe trên đường nhựa khô thường thấy phía trước như có vũng nước loang loáng. Hãy giải thích hiện tượng dựa vào hai điều kiện xảy ra phản xạ toàn phần.
+> Điều kiện 1: mặt đường nóng làm lớp không khí sát đường nóng hơn, chiết suất nhỏ hơn các lớp phía trên, nên ánh sáng từ bầu trời đi xuống là đi từ nơi có chiết suất lớn sang nơi có chiết suất nhỏ hơn.<br>Điều kiện 2: khi nhìn ra xa, góc tới rất lớn, vượt quá góc tới hạn.<br>Ánh sáng bị phản xạ toàn phần rồi truyền tới mắt, ta thấy ảnh của bầu trời trên mặt đường, giống như nhìn vào vũng nước.
 ?tl Đề xuất một thí nghiệm đơn giản tại nhà cho thấy dòng nước "dẫn" ánh sáng, và giải thích.
 > Đục lỗ nhỏ gần đáy chai nhựa trong đựng đầy nước, chiếu đèn laser (loại công suất thấp, không chiếu vào mắt) từ phía đối diện qua lỗ. Mở lỗ cho nước chảy thành vòi cong, đặt tay ở cuối vòi thấy điểm sáng. Ánh sáng đi trong nước, tới mặt phân cách nước, không khí với góc tới lớn hơn góc tới hạn nên phản xạ toàn phần nhiều lần, đi theo dòng nước cong giống sợi quang.
 """)

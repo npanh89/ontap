@@ -74,7 +74,7 @@ Nước thải phòng tráng phim chứa muối bạc `AgNO3`. Đề xuất các
 = Fe
 - Ag
 - Au
-- Hg
+- Cu
 > Fe đứng trước Cu.
 ? Phản ứng nào xảy ra?
 = `Cu + 2AgNO3 -> Cu(NO3)2 + 2Ag`
@@ -180,18 +180,18 @@ Nước thải phòng tráng phim chứa muối bạc `AgNO3`. Đề xuất các
 - 0,3 mol
 - 0,05 mol
 > Fe + 2AgNO₃ → Fe(NO₃)₂ + 2Ag.
-? Cho hỗn hợp Mg, Zn, Fe (Mg, Zn hết; Fe dư) vào dung dịch `CuSO4`. Chất rắn sau phản ứng gồm
-= Cu và Fe
-- chỉ Cu
-- Cu và Mg
-- Zn và Fe
-> Kim loại mạnh phản ứng trước, Fe còn dư.
-? Cho Zn vào dung dịch chứa `CuSO4` và `FeSO4`, muối phản ứng trước là
-= `CuSO4`
-- `FeSO4`
-- cả hai cùng lúc
-- không muối nào
-> Kim loại yếu hơn bị đẩy ra trước.
+? Nhúng bốn lá kẽm vào bốn dung dịch `MgCl2`, `FeSO4`, `CuSO4`, `AgNO3`. Số dung dịch có phản ứng là
+= 3
+- 1
+- 2
+- 4
+> Kẽm đứng trước Fe, Cu, Ag nhưng đứng sau Mg.
+? Kim loại nào phản ứng được với dung dịch `FeSO4` nhưng không phản ứng với dung dịch `MgSO4`?
+= Zn
+- Cu
+- Ag
+- Pb
+> Zn đứng sau Mg và đứng trước Fe trong dãy hoạt động hóa học.
 ? Hòa tan 6,5 g Zn vào dung dịch `CuSO4` dư, khối lượng Cu sinh ra là
 = 6,4 g
 - 6,5 g
@@ -204,18 +204,18 @@ Nước thải phòng tráng phim chứa muối bạc `AgNO3`. Đề xuất các
 - 21,6 g
 - 2,8 g
 > 0,05 mol Fe tạo 0,1 mol Ag.
-? Ngâm 21,6 g hỗn hợp Zn, Fe, Cu vào `H2SO4` loãng dư được 0,3 mol H₂ và còn 3 g chất rắn. Khối lượng Cu là
-= 3 g
-- 18,6 g
-- 21,6 g
-- 6,4 g
-> Cu không phản ứng.
-? Hòa tan hết 18,6 g hỗn hợp Zn và Fe trong `H2SO4` loãng được 0,3 mol H₂. Số mol Zn là
-= 0,2
-- 0,1
-- 0,15
-- 0,25
-> 65x + 56y = 18,6; x + y = 0,3.
+? Cho 9,75 g Zn phản ứng hết với dung dịch `H2SO4` loãng. Thể tích khí H₂ (đkc) là
+= 3,7185 L
+- 2,479 L
+- 7,437 L
+- 1,8593 L
+> n(Zn) = 0,15 mol = n(H₂); 0,15 · 24,79.
+? Cho 4 g Ca phản ứng hết với nước. Khối lượng `Ca(OH)2` tạo thành là
+= 7,4 g
+- 5,6 g
+- 3,7 g
+- 14,8 g
+> 0,1 mol Ca tạo 0,1 mol `Ca(OH)2`: 0,1 · 74.
 ? Người ta gắn tấm kẽm vào vỏ tàu biển bằng thép vì
 = kẽm hoạt động mạnh hơn sắt nên bị ăn mòn trước
 - kẽm làm tàu nhẹ hơn và chạy nhanh hơn
@@ -228,11 +228,11 @@ Nước thải phòng tráng phim chứa muối bạc `AgNO3`. Đề xuất các
 - Zn
 - Mg
 > Đẩy được Pb, không mạnh hơn Fe.
-?ds Cho bột Mg dư vào dung dịch chứa `CuSO4` và `FeSO4`.
-+ Sau phản ứng, dung dịch chỉ còn `MgSO4`. > Mg dư đẩy hết Cu, Fe.
-+ Chất rắn gồm Cu, Fe và Mg dư. > Theo phản ứng.
-- Fe được đẩy ra trước Cu. > Cu được đẩy ra trước.
-+ Cho chất rắn vào HCl dư thì còn lại Cu. > Mg, Fe tan.
+?ds Thả bốn mẩu Mg, Zn, Fe, Cu có kích thước gần như nhau vào bốn ống nghiệm đựng dung dịch HCl loãng như nhau.
++ Ống chứa Mg có khí thoát ra nhanh nhất. > Mg hoạt động mạnh nhất trong bốn kim loại.
+- Ống chứa Fe có khí thoát ra nhanh hơn ống chứa Zn. > Zn đứng trước Fe.
++ Ống chứa Cu không có hiện tượng gì. > Cu đứng sau H.
++ Khí thoát ra là hydrogen. > Kim loại đứng trước H phản ứng với acid tạo muối và H₂.
 ?ds Cho 1,12 g Fe vào 200 mL dung dịch `CuSO4` 0,2 M.
 + Số mol Fe là 0,02. > 1,12 : 56.
 + `CuSO4` dư 0,02 mol. > 0,04 − 0,02.
@@ -246,44 +246,44 @@ Nước thải phòng tráng phim chứa muối bạc `AgNO3`. Đề xuất các
 > 0,2 mol · 24,79 = 4,958 ≈ 4,96.
 ?so Cần bao nhiêu mL dung dịch `CuSO4` 0,5 M để phản ứng hết với 5,6 g Fe? | 200 | mL
 > 0,1 : 0,5 = 0,2 L = 200 mL.
-?tl Cho 10 g hỗn hợp Cu và Fe vào dung dịch `CuSO4` dư, sau phản ứng được 10,8 g chất rắn. Tính phần trăm khối lượng mỗi kim loại ban đầu.
-> Khối lượng tăng 0,8 g ứng với 0,1 mol Fe (1 mol tăng 8 g). m(Fe) = 5,6 g (56%); m(Cu) = 4,4 g (44%).
+?tl Cho 2,8 g bột Fe vào 200 mL dung dịch `CuSO4` 0,5 M. a) Chất nào còn dư? b) Tính khối lượng Cu sinh ra. c) Tính nồng độ mol của `FeSO4` sau phản ứng (coi thể tích dung dịch không đổi).
+> `Fe + CuSO4 -> FeSO4 + Cu`.<br>a) n(Fe) = 0,05 mol; n(`CuSO4`) = 0,1 mol. Fe phản ứng hết, `CuSO4` dư 0,05 mol.<br>b) m(Cu) = 0,05 · 64 = 3,2 g.<br>c) 0,05 : 0,2 = 0,25 M.
 ?tl Có ba kim loại X, Y, Z. Chỉ dùng dung dịch HCl và dung dịch muối của chúng, thiết kế thí nghiệm để xếp thứ tự hoạt động.
 > Bước 1: cho từng kim loại vào dung dịch HCl cùng nồng độ, quan sát có khí không, nhanh hay chậm. Bước 2: cho X vào dung dịch muối của Y, Z; Y vào muối của X, Z; Z vào muối của X, Y. Kim loại nào đẩy được kim loại khác thì mạnh hơn. Lập bảng có (+), không (−) phản ứng rồi xếp thứ tự.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Cho 2,4 g Mg vào 200 mL dung dịch chứa `CuSO4` 0,2 M và `FeSO4` 0,5 M. Khối lượng chất rắn thu được là
-= 5,92 g
+? Cho 2,4 g Mg vào 200 mL dung dịch `CuSO4` 1 M. Khi phản ứng kết thúc, khối lượng Cu thu được là
+= 6,4 g
+- 12,8 g
+- 3,2 g
+- 2,4 g
+> n(Mg) = 0,1 mol, n(`CuSO4`) = 0,2 mol nên `CuSO4` dư; n(Cu) = 0,1 mol.
+? Cho 2,7 g Al phản ứng hết với dung dịch `CuSO4` dư. Khối lượng Cu sinh ra là
+= 9,6 g
 - 6,4 g
-- 8,16 g
-- 5,6 g
-> Mg 0,1: 0,04 Cu (2,56 g) và 0,06 Fe (3,36 g).
-? Cho 10 g hỗn hợp Al và Cu vào dung dịch `CuSO4` dư, sau phản ứng được 23,8 g chất rắn. Khối lượng Al ban đầu là
-= 5,4 g
-- 2,7 g
-- 4,6 g
-- 13,8 g
-> 2 mol Al (54 g) tạo 3 mol Cu (192 g), tăng 138 g. Tăng 13,8 g ứng với 0,2 mol Al.
-? Kim loại M (hóa trị II) 10 g ngâm trong `CuSO4`, sau phản ứng thanh M giảm 0,1 g khi có 0,1 mol M phản ứng. M là
-= Zn
-- Fe
+- 3,2 g
+- 19,2 g
+> `2Al + 3CuSO4 -> Al2(SO4)3 + 3Cu`: 0,1 mol Al tạo 0,15 mol Cu.
+? Có bốn mẩu kim loại Na, Mg, Fe, Cu. Chỉ dùng nước ở nhiệt độ thường, ta nhận ra được ngay
+= Na
 - Mg
-- Ni
-> 0,1M − 6,4 = 0,1 nên M = 65.
-? Trộn bột Fe với dung dịch chứa `AgNO3` và `Cu(NO3)2`. Sau phản ứng chất rắn gồm 3 kim loại, đó là
-= Ag, Cu, Fe
-- Ag, Cu và muối sắt
-- Fe, Ag và muối đồng
-- Cu, Fe và muối bạc
-> Fe dư, cả hai muối phản ứng hết.
+- Fe
+- Cu
+> Na phản ứng mạnh với nước, chạy trên mặt nước và có khí thoát ra.
+? Nhúng bốn đinh sắt sạch vào bốn dung dịch `CuSO4`, `MgSO4`, `ZnSO4`, `AgNO3`. Đinh sắt có kim loại khác bám vào khi nhúng trong dung dịch
+= `CuSO4` và `AgNO3`
+- `MgSO4` và `ZnSO4`
+- `CuSO4` và `ZnSO4`
+- cả bốn dung dịch
+> Fe chỉ đẩy được kim loại đứng sau nó là Cu, Ag.
 ?ds Nhúng hai thanh Zn và Fe cùng khối lượng vào hai cốc dung dịch `CuSO4`, số mol phản ứng bằng nhau.
 + Thanh Fe tăng khối lượng. > 64 lớn hơn 56.
 + Thanh Zn giảm khối lượng. > 64 nhỏ hơn 65.
 - Sau phản ứng, hai thanh có khối lượng bằng nhau. > Thanh Fe nặng hơn.
 + Lượng đồng bám vào hai thanh bằng nhau. > Cùng số mol.
-?so Cho hỗn hợp 0,1 mol Mg và 0,1 mol Fe vào dung dịch chứa 0,15 mol `CuSO4`. Khối lượng chất rắn sau phản ứng là bao nhiêu gam? | 12.4 | g
-> Mg hết 0,1; Fe phản ứng 0,05, dư 0,05 (2,8 g); Cu 0,15 (9,6 g); tổng 12,4.
+?so Cho 3,6 g Mg phản ứng hết với dung dịch `CuSO4` dư. Khối lượng Cu thu được là bao nhiêu gam? | 9.6 | g
+> n(Mg) = 0,15 mol; 0,15 · 64 = 9,6.
 ?tl Một mẫu đất ở khu công nghiệp nhiễm ion `Cu^2+`. Đề xuất phương pháp dùng phoi sắt để xử lí nước rửa đất, giải thích bằng dãy hoạt động hóa học và nêu việc cần làm tiếp theo.
 > Cho nước rửa chảy qua cột chứa phoi sắt: `Fe + CuSO4 -> FeSO4 + Cu`, đồng bám lên sắt và được thu hồi, vì Fe đứng trước Cu. Nước ra chứa ion sắt, cần sục không khí và thêm vôi để kết tủa hydroxide sắt, lọc, kiểm tra nồng độ trước khi thải.
-?tl Cho 5,6 g Fe và 2,7 g Al vào dung dịch chứa 0,25 mol `CuSO4`. Tính khối lượng chất rắn sau phản ứng.
-> Al phản ứng trước: 0,1 mol Al cần 0,15 mol CuSO₄, tạo 0,15 mol Cu. Còn 0,1 mol CuSO₄ phản ứng vừa đủ 0,1 mol Fe, tạo 0,1 mol Cu. Chất rắn chỉ có 0,25 mol Cu = 16 g.
+?tl Có bốn kim loại A, B, C, D. Biết: A phản ứng mạnh với nước ở nhiệt độ thường; B không phản ứng với nước lạnh nhưng phản ứng với dung dịch HCl; C và D không phản ứng với dung dịch HCl; C đẩy được D ra khỏi dung dịch muối của D. Sắp xếp bốn kim loại theo chiều mức độ hoạt động giảm dần, giải thích và cho ví dụ.
+> Thứ tự: A, B, C, D.<br>A phản ứng với nước ở nhiệt độ thường nên hoạt động mạnh nhất (ví dụ K, Na). B đứng trước H nhưng yếu hơn A (ví dụ Zn, Fe). C, D đứng sau H; C đẩy được D khỏi dung dịch muối nên C đứng trước D (ví dụ Cu và Ag).
 """)

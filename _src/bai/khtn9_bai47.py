@@ -19,7 +19,8 @@ B = bai(47, "Di truyền học với con người", "👨‍👩‍👧", """
 % Đột biến gene | Đột biến NST
 * Hội chứng Down :: Đột biến NST
 * Bệnh bạch tạng :: Đột biến gene
-* Hội chứng Turner :: Đột biến NST
+* Hội chứng Turner (nữ, chỉ có một NST X) :: Đột biến NST
+* Hội chứng Klinefelter (nam, XXY) và hội chứng siêu nữ (XXX) :: Đột biến NST
 * Bệnh máu khó đông :: Đột biến gene
 * Bệnh mù màu đỏ – lục :: Đột biến gene
 @ Hoạt động 3. Đọc sơ đồ phả hệ
@@ -30,9 +31,10 @@ Sơ đồ về bệnh bạch tạng (gene lặn a trên NST thường) trong m�
 ! bố mẹ bình thường sinh con bị bệnh chứng tỏ gene gây bệnh là gene lặn.
 @ Hoạt động 4. Di truyền học với hôn nhân
 : a) Luật Hôn nhân và gia đình Việt Nam cấm kết hôn giữa những người có họ trong phạm vi [[ba đời|một đời|bảy đời]].
-: b) Kết hôn gần làm tăng khả năng các gene [[lặn có hại|trội có lợi]] gặp nhau ở thể [[đồng hợp|dị hợp]], con dễ mắc bệnh di truyền.
-: c) Mỗi người chỉ được kết hôn một vợ một chồng; về mặt sinh học, tỉ lệ nam : nữ ở tuổi trưởng thành xấp xỉ [[1 : 1|2 : 1|1 : 3]].
-: d) Cấm [[lựa chọn giới tính thai nhi|khám thai định kì]] để tránh mất cân bằng giới tính.
+: b) Tuổi kết hôn theo luật: nam từ đủ [[20|18|22]] tuổi, nữ từ đủ [[18|16|20]] tuổi.
+: c) Kết hôn gần làm tăng khả năng các gene [[lặn có hại|trội có lợi]] gặp nhau ở thể [[đồng hợp|dị hợp]], con dễ mắc bệnh di truyền.
+: d) Mỗi người chỉ được kết hôn một vợ một chồng; về mặt sinh học, tỉ lệ nam : nữ ở tuổi trưởng thành xấp xỉ [[1 : 1|2 : 1|1 : 3]].
+: e) Cấm [[lựa chọn giới tính thai nhi|khám thai định kì]] để tránh mất cân bằng giới tính.
 @@ II. Luyện tập
 @ Bài 1. Nên hay không nên?
 % Nên | Không nên
@@ -175,30 +177,30 @@ Nêu tác hại lâu dài của chất độc da cam (dioxin) đối với di tr
 - một nửa bị bệnh
 - đều bình thường và không mang gene bệnh
 > Tất cả con là Aa.
-? Người có nhóm máu O (ii) kết hôn với người nhóm máu AB ($I^AI^B$). Con có nhóm máu
+? Người có nhóm máu O ($I^OI^O$) kết hôn với người nhóm máu AB ($I^AI^B$). Con có nhóm máu
 = A hoặc B
 - O hoặc AB
 - chỉ A
 - A, B, AB hoặc O
-> Con $I^Ai$ hoặc $I^Bi$.
+> Con $I^AI^O$ hoặc $I^BI^O$.
 ? Bố nhóm máu A, mẹ nhóm máu B sinh con nhóm máu O. Kiểu gene bố mẹ là
-= $I^Ai$ và $I^Bi$
+= $I^AI^O$ và $I^BI^O$
 - $I^AI^A$ và $I^BI^B$
-- $I^Ai$ và $I^BI^B$
-- $I^AI^B$ và $ii$
-> Con ii nhận i từ cả bố và mẹ.
+- $I^AI^O$ và $I^BI^B$
+- $I^AI^B$ và $I^OI^O$
+> Con $I^OI^O$ nhận $I^O$ từ cả bố và mẹ.
 ? Hai người đều bị câm điếc bẩm sinh do cùng một gene lặn (bb) kết hôn. Con của họ
 = đều bị câm điếc bẩm sinh
 - đều bình thường
 - 50% bị bệnh
 - 25% bị bệnh
 > bb × bb chỉ cho bb.
-? Mẹ mù màu ($X^mX^m$), bố bình thường ($X^MY$). Con của họ
-= con trai đều mù màu, con gái đều bình thường
-- con gái đều mù màu, con trai đều bình thường
-- tất cả đều bình thường
-- tất cả đều mù màu
-> Con trai nhận $X^m$ từ mẹ; con gái nhận $X^M$ từ bố.
+? Người nam có bộ NST 47, cặp NST giới tính là XXY, mắc hội chứng
+= Klinefelter
+- Turner
+- Down
+- siêu nữ
+> Turner: nữ chỉ có một X; siêu nữ: XXX; Down: ba NST số 21.
 ? Phả hệ cho thấy bố mẹ đều bị bệnh nhưng sinh con bình thường. Gene gây bệnh là
 = gene trội
 - gene lặn
@@ -217,12 +219,12 @@ Nêu tác hại lâu dài của chất độc da cam (dioxin) đối với di tr
 - kì cuối của nguyên phân
 - lúc tế bào không phân chia
 > NST co xoắn cực đại, hình dạng rõ nhất.
-? Người chồng và người vợ cùng có em ruột bị bạch tạng nhưng cả hai và bố mẹ hai bên đều bình thường. Xác suất người chồng mang gene bệnh là
-= 2/3
-- 1/2
-- 1/4
-- 1
-> Bố mẹ chồng là Aa × Aa; trong số con bình thường (1 AA : 2 Aa) tỉ lệ Aa là 2/3.
+? Theo Luật Hôn nhân và gia đình Việt Nam, tuổi được kết hôn là
+= nam từ đủ 20 tuổi, nữ từ đủ 18 tuổi
+- nam từ đủ 18 tuổi, nữ từ đủ 16 tuổi
+- nam và nữ đều từ đủ 18 tuổi
+- nam từ đủ 22 tuổi, nữ từ đủ 20 tuổi
+> Quy định này nhằm bảo đảm sức khỏe, sự trưởng thành của vợ chồng và con cái.
 ? Ở nước ta, trẻ sơ sinh được lấy máu gót chân nhằm
 = sàng lọc sớm một số bệnh bẩm sinh, di truyền
 - xác định chiều cao khi trưởng thành
@@ -240,11 +242,11 @@ Nêu tác hại lâu dài của chất độc da cam (dioxin) đối với di tr
 + Gene gây bệnh nằm trên NST thường. > Nếu nằm trên X thì bố bình thường không thể có con gái bị bệnh.
 - Người số 4 chắc chắn không mang gene bệnh. > Có thể là AA hoặc Aa.
 + Cặp vợ chồng 1 và 2 đều dị hợp. > Cùng truyền gene lặn cho người số 3.
-?ds Gene h trên NST X gây máu khó đông. Một người phụ nữ bình thường có bố bị máu khó đông, chồng bình thường.
-+ Người phụ nữ có kiểu gene $X^HX^h$. > Nhận $X^h$ từ bố.
-- Tất cả con trai của họ đều bị bệnh. > Một nửa số con trai bị bệnh.
-+ Con gái của họ đều không bị bệnh. > Đều nhận $X^H$ từ bố.
-+ Xác suất sinh con bị bệnh là 25%. > Chỉ con trai $X^hY$.
+?ds Xét các tác nhân gây bệnh, tật di truyền ở người.
++ Tia phóng xạ, tia tử ngoại là tác nhân vật lí. > Chúng có thể gây tổn thương DNA.
++ Dioxin và một số thuốc trừ sâu là tác nhân hóa học. > Có thể gây đột biến gene, đột biến NST.
+- Virus không thể gây ra đột biến. > Một số virus là tác nhân sinh học gây đột biến.
++ Phụ nữ sinh con sau 35 tuổi có nguy cơ sinh con mắc hội chứng Down cao hơn. > Khả năng NST phân li bất thường tăng theo tuổi mẹ.
 ?so Một cặp vợ chồng đều Aa. Tính xác suất (%) sinh con gái bị bạch tạng. | 12.5 | %
 > 1/4 · 1/2 = 1/8 = 12,5%.
 ?so Trong 20 000 trẻ sơ sinh có 1 trẻ bị bạch tạng. Ở tỉnh có 60 000 trẻ sinh mỗi năm, theo tỉ lệ đó có khoảng bao nhiêu trẻ bị bệnh? | 3 | trẻ
@@ -258,24 +260,24 @@ Nêu tác hại lâu dài của chất độc da cam (dioxin) đối với di tr
 ?tl Vì sao bệnh do gene lặn vẫn tồn tại lâu dài trong quần thể dù người bệnh ít sinh con?
 > Gene lặn tồn tại ở người dị hợp (Aa). Những người này khỏe mạnh, sinh con bình thường và truyền gene lặn cho thế hệ sau. Chỉ khi hai gene lặn gặp nhau mới biểu hiện bệnh nên gene không bị loại bỏ hoàn toàn. Ngoài ra đột biến mới vẫn phát sinh.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Người chồng có xác suất 2/3 mang gene Aa, người vợ cũng 2/3 mang gene Aa, cả hai bình thường. Xác suất con đầu lòng bị bạch tạng là
-= 1/9
-- 1/4
-- 4/9
-- 1/6
-> 2/3 · 2/3 · 1/4 = 1/9.
+? Trường hợp nào sau đây là <b>tật</b> di truyền?
+= Khoèo chân
+- Máu khó đông
+- Câm điếc bẩm sinh
+- Bạch tạng
+> Tật di truyền là những bất thường về hình thái của cơ thể, như khoèo chân, hở khe môi, thừa ngón, dính ngón.
 ? Một người phụ nữ nhóm máu O sinh con nhóm máu O. Người đàn ông nào sau đây chắc chắn <b>không</b> thể là bố đứa trẻ?
 = Người có nhóm máu AB
 - Người có nhóm máu A
 - Người có nhóm máu B
 - Người có nhóm máu O
 > Người AB không có allele i.
-? Hai anh em họ (con cô, con cậu) có chung nhau khoảng bao nhiêu phần gene từ ông bà chung?
-= 1/8
-- 1/2
-- 1/4
-- 1/100
-> Anh em ruột chung 1/2, chú cháu chung 1/4, anh em họ đời thứ ba chung 1/8.
+? Hội chứng di truyền là
+= tập hợp nhiều triệu chứng cùng xuất hiện ở người bệnh do bất thường trong bộ máy di truyền
+- một triệu chứng duy nhất xuất hiện sau khi bị thương
+- bệnh truyền từ người này sang người khác qua không khí
+- bất thường chỉ về chiều cao của cơ thể
+> Ví dụ hội chứng Down, Turner, Klinefelter.
 ? Nhận định nào đúng về người mang gene bệnh dị hợp (gene lặn)?
 = Khỏe mạnh bình thường nhưng có thể truyền gene bệnh cho con
 - Chắc chắn phát bệnh khi về già và lây bệnh cho con cháu
@@ -288,9 +290,9 @@ Nêu tác hại lâu dài của chất độc da cam (dioxin) đối với di tr
 + Số liệu ủng hộ quy định cấm kết hôn trong phạm vi ba đời. > Nguy cơ bệnh tăng rõ rệt.
 - Nhóm không kết hôn gần hoàn toàn không có nguy cơ. > Vẫn có 1/10 000.
 ?so Bố nhóm máu AB, mẹ nhóm máu O dự định sinh 1 con. Tính xác suất (%) con có nhóm máu A. | 50 | %
-> Con: 1 $I^Ai$ : 1 $I^Bi$ nên nhóm A chiếm 50%.
+> Con: 1 $I^AI^O$ : 1 $I^BI^O$ nên nhóm A chiếm 50%.
 ?tl Cho phả hệ về bệnh bạch tạng (gene lặn a trên NST thường).{{pha_he("1:60,0,m 2:150,0,f 3:250,0,m* 4:340,0,f 5:60,1,f* 6:150,1,m 7:250,1,f 8:200,2,f*","1+2=5,6 3+4=7 6+7=8")}}a) Xác định kiểu gene của người 1, 2, 3, 5, 6, 7, 8. b) Cặp 6 và 7 sinh thêm con, xác suất con bị bệnh là bao nhiêu?
 > a) 3, 5, 8 bị bệnh: aa. 5 là aa nên 1 và 2 đều Aa. 8 là aa nên 6 và 7 đều mang a, hai người bình thường nên là Aa (7 cũng nhận a từ bố số 3).<br>b) Aa × Aa: xác suất con bị bệnh là 25%.
-?tl Một người có anh trai bị máu khó đông, bố mẹ bình thường, hỏi về nguy cơ của mình khi sinh con. Người hỏi là nữ, bình thường, chồng bình thường. Em hãy tính xác suất người này mang gene bệnh và xác suất sinh con bị bệnh.
-> Anh trai $X^hY$ nhận $X^h$ từ mẹ nên mẹ là $X^HX^h$, bố $X^HY$. Con gái của họ: 1/2 $X^HX^H$ : 1/2 $X^HX^h$ nên xác suất mang gene bệnh là 50%.<br>Nếu mang gene, xác suất sinh con bị bệnh là 1/4 (chỉ con trai). Xác suất chung: 1/2 · 1/4 = 1/8 = 12,5%. Nên xét nghiệm gene để tư vấn chính xác.
+?tl Một phụ nữ 40 tuổi dự định sinh con và nhờ em tư vấn. Dựa vào kiến thức di truyền học người, hãy nêu nguy cơ và những việc người đó nên làm.
+> Nguy cơ: tuổi mẹ càng cao, khả năng rối loạn phân li NST khi tạo trứng càng lớn, nguy cơ sinh con mắc hội chứng Down và các hội chứng khác tăng.<br>Nên làm: đến cơ sở y tế để tư vấn di truyền trước khi mang thai, sàng lọc và chẩn đoán trước sinh theo chỉ định của bác sĩ, sàng lọc sơ sinh cho bé, tránh tiếp xúc với hóa chất, phóng xạ, không hút thuốc, uống rượu, bia.
 """)

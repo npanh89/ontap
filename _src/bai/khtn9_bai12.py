@@ -245,8 +245,8 @@ Vì sao cắm quá nhiều thiết bị công suất lớn vào một ổ cắm 
 - Điện trở của đèn nhỏ hơn điện trở của ấm. > Đèn: 220 : 0,2 = 1 100 Ω.
 ?so R₁ = 40 Ω, R₂ = 60 Ω mắc song song vào 12 V. Tính cường độ dòng điện mạch chính. | 0.5 | A
 > Rtđ = 24 Ω; 12 : 24 = 0,5.
-?so Hai điện trở mắc nối tiếp có Rtđ = 25 Ω, mắc song song có Rtđ = 6 Ω. Tính giá trị điện trở lớn hơn. | 15 | Ω
-> R₁ + R₂ = 25, R₁·R₂ = 150 nên hai điện trở là 10 và 15.
+?so Hai điện trở mắc song song, cường độ dòng điện qua R₁ là 0,3 A, mạch chính là 0,8 A. Biết R₂ = 24 Ω. Tính hiệu điện thế hai đầu đoạn mạch. | 12 | V
+> I₂ = 0,8 − 0,3 = 0,5 A; U = 0,5 · 24 = 12.
 ?so Ba điện trở 3 Ω, 6 Ω, 2 Ω mắc song song. Tính điện trở tương đương. | 1 | Ω
 > 1/3 + 1/6 + 1/2 = 1 nên Rtđ = 1.
 ?so Mắc nối tiếp R₁ = 7 Ω, R₂ = 8 Ω, R₃ = 9 Ω vào 12 V. Tính hiệu điện thế hai đầu R₂. | 4 | V
@@ -256,37 +256,37 @@ Vì sao cắm quá nhiều thiết bị công suất lớn vào một ổ cắm 
 ?tl Hai đèn Đ₁ (6 V – 0,5 A) và Đ₂ (6 V – 0,3 A). Mắc nối tiếp vào 12 V thì hai đèn có sáng bình thường không? Giải thích bằng tính toán.
 > R₁ = 12 Ω; R₂ = 20 Ω; Rtđ = 32 Ω; I = 12 : 32 = 0,375 A. Dòng này nhỏ hơn 0,5 A nên Đ₁ sáng yếu, lớn hơn 0,3 A nên Đ₂ sáng quá mức, có thể cháy. Không nên mắc như vậy.
 # nc | Bài tập vận dụng | Nâng cao | 35
-? Có một số điện trở loại 5 Ω. Cần ít nhất bao nhiêu chiếc để được điện trở tương đương 7,5 Ω?
-= 3
-- 2
-- 4
-- 5
-> Hai chiếc song song (2,5 Ω) nối tiếp một chiếc (5 Ω).
-? Đèn 6 V – 0,5 A mắc song song với R, cả cụm nối tiếp điện trở 4 Ω vào 9 V. Để đèn sáng bình thường, R bằng
-= 24 Ω
-- 12 Ω
-- 6 Ω
-- 48 Ω
-> I = 3 : 4 = 0,75 A; I qua R = 0,25 A; 6 : 0,25.
-? Một dây dẫn đều điện trở 16 Ω được uốn thành vòng tròn. Điện trở giữa hai đầu một đường kính là
-= 4 Ω
-- 8 Ω
+? Có hai điện trở 4 Ω và 12 Ω. Điện trở tương đương nhỏ nhất có thể có khi mắc cả hai là
+= 3 Ω
 - 16 Ω
-- 32 Ω
-> Hai nửa 8 Ω mắc song song.
-? Vôn kế có điện trở không quá lớn mắc song song với R sẽ làm số đo
-= nhỏ hơn hiệu điện thế thật khi chưa mắc vôn kế
-- lớn hơn hiệu điện thế thật
-- luôn bằng 0
-- không ảnh hưởng gì
-> Rtđ của cụm giảm nên phần hiệu điện thế chia cho cụm giảm. Vì vậy vôn kế cần điện trở rất lớn.
-?ds Hai điện trở R₁, R₂ mắc nối tiếp vào 18 V thì I = 0,4 A; mắc song song vào 18 V thì I = 1,8 A.
-+ R₁ + R₂ = 45 Ω. > 18 : 0,4.
-+ Rtđ song song = 10 Ω. > 18 : 1,8.
-+ Hai điện trở là 15 Ω và 30 Ω. > Tích 450, tổng 45.
-- Khi mắc song song, dòng qua điện trở 30 Ω là 1,2 A. > 18 : 30 = 0,6 A.
-?so Mạch gồm R₁ = 2 Ω nối tiếp với cụm n điện trở 12 Ω mắc song song, U = 6 V, I = 1 A. Tính n. | 3 | điện trở
-> Rtđ = 6; cụm 4 Ω; 12 : 4 = 3.
+- 8 Ω
+- 4 Ω
+> Mắc song song: 4 · 12 : 16 = 3.
+? Đèn 6 V – 0,5 A mắc song song với điện trở R = 24 Ω vào nguồn 6 V. Cường độ dòng điện mạch chính là
+= 0,75 A
+- 0,25 A
+- 0,5 A
+- 1,25 A
+> Qua R: 6 : 24 = 0,25 A; mạch chính: 0,5 + 0,25.
+? Hai điện trở R₁ = R và R₂ = 3R mắc nối tiếp vào hiệu điện thế 12 V. Hiệu điện thế hai đầu R₂ là
+= 9 V
+- 3 V
+- 4 V
+- 12 V
+> Trong mạch nối tiếp, U tỉ lệ thuận với R: 12 · 3 : 4.
+? Mạch gồm hai đèn mắc song song, mỗi đèn có một công tắc riêng. Khi tắt một đèn thì
+= đèn còn lại vẫn sáng bình thường, dòng điện mạch chính giảm
+- cả hai đèn cùng tắt
+- đèn còn lại sáng gấp đôi
+- dòng điện mạch chính tăng lên
+> Hiệu điện thế hai đầu đèn còn lại không đổi; mạch chính mất đi phần dòng điện của nhánh đã tắt.
+?ds Hai điện trở R₁ = 15 Ω, R₂ = 30 Ω được mắc vào hiệu điện thế 18 V, lúc đầu nối tiếp, sau đó song song.
++ Khi mắc nối tiếp, cường độ dòng điện là 0,4 A. > 18 : 45.
++ Khi mắc song song, điện trở tương đương là 10 Ω. > 15 · 30 : 45.
+- Khi mắc song song, dòng điện mạch chính là 0,6 A. > 18 : 10 = 1,8 A.
+- Khi mắc song song, hiệu điện thế hai đầu R₂ gấp đôi hai đầu R₁. > Bằng nhau, đều là 18 V.
+?so Mắc song song ba điện trở giống nhau, mỗi điện trở 12 Ω, vào hiệu điện thế 6 V. Tính cường độ dòng điện mạch chính. | 1.5 | A
+> Rtđ = 12 : 3 = 4 Ω; 6 : 4 = 1,5.
 ?tl Một phòng có 3 đèn, 1 quạt, 1 ổ cắm. Vẽ (mô tả) sơ đồ mắc điện để mỗi đèn, quạt có công tắc riêng và cả phòng có một cầu dao tổng.
 > Từ nguồn: dây pha qua cầu dao tổng rồi chia nhánh. Mỗi nhánh: công tắc nối tiếp với đèn (hoặc quạt); các nhánh mắc song song giữa dây pha và dây trung tính. Ổ cắm mắc song song trực tiếp sau cầu dao. Công tắc đặt trên dây pha để an toàn.
 ?tl Người ta muốn dùng nguồn 12 V thắp 3 đèn loại 6 V – 1 A sáng bình thường và được phép dùng thêm một điện trở. Đề xuất một cách mắc và tính điện trở cần thêm.

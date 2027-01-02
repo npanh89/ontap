@@ -205,12 +205,12 @@ Nêu ít nhất ba tác hại của việc lạm dụng rượu, bia. Vì sao ng
 - 3,5 mol
 - 1 mol
 > Theo phương trình `C2H5OH + 3O2 -> 2CO2 + 3H2O`, 1 mol ethylic alcohol cần 3 mol `O2`.
-? Để phân biệt hai lọ mất nhãn chứa ethylic alcohol khan và benzene (chất lỏng không tan trong nước), cách đơn giản nhất là
-= cho từng chất vào nước rồi lắc nhẹ
-- nhúng quỳ tím vào từng chất
-- quan sát màu của từng chất
-- cho dung dịch NaCl rồi đun nóng
-> Ethylic alcohol tan vô hạn trong nước tạo hỗn hợp đồng nhất, benzene không tan nên tách lớp. Cả hai đều không màu, không làm đổi màu quỳ tím.
+? Có hai cốc mất nhãn đựng ethylic alcohol và nước. Cách đơn giản để phân biệt là
+= lấy vài giọt mỗi chất ra đĩa sứ rồi đốt thử
+- quan sát màu sắc
+- hòa thêm muối ăn vào cả hai cốc
+- nếm thử
+> Ethylic alcohol cháy với ngọn lửa xanh mờ, nước không cháy. Không nếm hóa chất.
 ? Cho Na dư vào cồn 90°. Số phản ứng hóa học xảy ra là
 = 2
 - 1
@@ -264,12 +264,12 @@ Nêu ít nhất ba tác hại của việc lạm dụng rượu, bia. Vì sao ng
 - 60°
 - 25°
 > Thể tích ethylic alcohol: 20 + 120 = 140 (mL) trong 400 mL; độ cồn = 140 : 400 · 100 = 35 (độ).
-? Đốt cháy hoàn toàn m gam một hợp chất hữu cơ X (chứa C, H, O) được 0,2 mol `CO2` và 0,3 mol `H2O`. Biết phân tử X có 2 nguyên tử C và X phản ứng với Na. X là
-= `C2H5OH`
-- `CH3COOH`
-- `CH3-O-CH3`
-- `C2H4`
-> Phân tử có 2 C nên n(X) = 0,1 mol, số H = 0,6 : 0,1 = 6. X là `C2H6O` và phản ứng với Na nên có nhóm –OH: `C2H5OH`.
+? Đốt cháy hoàn toàn 0,1 mol ethylic alcohol thu được
+= 0,2 mol CO₂ và 0,3 mol nước
+- 0,1 mol CO₂ và 0,3 mol nước
+- 0,2 mol CO₂ và 0,2 mol nước
+- 0,3 mol CO₂ và 0,2 mol nước
+> `C2H5OH + 3O2 ->[t°] 2CO2 + 3H2O`.
 ? Cho cùng số mol mỗi chất tác dụng với Na dư: nước, ethylic alcohol. So sánh thể tích `H2` thu được (cùng điều kiện).
 = Bằng nhau
 - Nước cho gấp đôi ethylic alcohol
@@ -295,7 +295,7 @@ Nêu ít nhất ba tác hại của việc lạm dụng rượu, bia. Vì sao ng
 > V(`C2H5OH`) = 1 000 · 96% = 960 (lít); m = 960 · 0,8 = 768 (kg).<br>Khối lượng tinh bột theo lí thuyết: 768 · 162 : 92 ≈ 1 352,35 (kg).<br>Khối lượng tinh bột thực tế cần: 1 352,35 : 80% ≈ 1 690,43 (kg).<br>Khối lượng sắn khô: 1 690,43 : 60% ≈ 2 817 (kg).
 ?tl Máy đo nồng độ cồn ở hơi thở giúp cảnh sát giao thông phát hiện người uống rượu, bia. Em hãy viết một đoạn ngắn (4–5 câu) vận động người thân “Đã uống rượu, bia thì không lái xe”, trong đó có giải thích bằng kiến thức đã học.
 > Ý chính cần có: ethylic alcohol ngấm nhanh vào máu, theo máu tới não, làm giảm khả năng tập trung, phản xạ chậm, nhìn kém. Vì vậy người lái xe dễ gây tai nạn cho mình và cho người khác. Hơi thở của người đã uống có chứa ethylic alcohol nên máy đo phát hiện được, người vi phạm bị xử phạt. Nếu đã uống, nên đi taxi, xe công nghệ hoặc nhờ người khác chở.
-?tl Hỗn hợp A gồm ethylic alcohol và nước. Cho 10,1 g A tác dụng với Na dư thu được 3,09875 L khí `H2` (đkc). Tính phần trăm khối lượng ethylic alcohol trong A.
-> n(`H2`) = 3,09875 : 24,79 = 0,125 (mol). Gọi x, y là số mol `C2H5OH` và `H2O`.<br>46x + 18y = 10,1 và (x + y) : 2 = 0,125, tức x + y = 0,25.<br>Giải hệ: x = 0,2; y = 0,05.<br>m(`C2H5OH`) = 0,2 · 46 = 9,2 (g), chiếm 9,2 : 10,1 · 100% ≈ 91,1% khối lượng A.
+?tl Một lon bia 330 mL có độ cồn 5°. Biết khối lượng riêng của ethylic alcohol là 0,789 g/mL. a) Tính thể tích và khối lượng ethylic alcohol trong lon bia. b) Một đơn vị cồn ứng với 10 g ethylic alcohol. Uống hai lon là bao nhiêu đơn vị cồn?
+> a) V = 330 · 5 : 100 = 16,5 mL; m = 16,5 · 0,789 ≈ 13 g.<br>b) Hai lon có khoảng 26 g, tức khoảng 2,6 đơn vị cồn. Đã uống rượu, bia thì không lái xe.
 """
 )
