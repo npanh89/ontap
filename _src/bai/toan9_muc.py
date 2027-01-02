@@ -13,6 +13,8 @@ MUC = {
  28: ("Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác", "⭕", [("⭕", "Đường tròn ngoại tiếp", "Giao điểm ba đường trung trực"), ("🔵", "Đường tròn nội tiếp", "Giao điểm ba đường phân giác"), ("🔺", "Tam giác vuông, tam giác đều", "Công thức tính R và r")]),
  29: ("Tứ giác nội tiếp", "🔶", [("🔶", "Tứ giác nội tiếp", "Bốn đỉnh cùng nằm trên một đường tròn"), ("➕", "Tổng hai góc đối", "Bằng 180°, áp dụng tính góc"), ("🟦", "Hình chữ nhật, hình vuông", "Tâm và bán kính đường tròn ngoại tiếp")]),
  30: ("Đa giác đều", "⬡", [("⬡", "Đa giác đều", "Các cạnh bằng nhau, các góc bằng nhau"), ("📐", "Số đo góc", "Góc trong và góc ở tâm của đa giác đều"), ("🔄", "Phép quay", "Các góc quay giữ nguyên đa giác đều")]),
+ 31: ("Hình trụ và hình nón", "🥫", [("🥫", "Hình trụ", "Diện tích xung quanh, toàn phần, thể tích"), ("🍦", "Hình nón", "Đường sinh, diện tích xung quanh, thể tích"), ("🏕️", "Bài toán thực tế", "Bể nước, nón lá, lều trại")]),
+ 32: ("Hình cầu", "🌏", [("🌏", "Hình cầu, mặt cầu", "Tâm, bán kính, mặt cắt là hình tròn"), ("🎨", "Diện tích mặt cầu", "S = 4πR²"), ("🎱", "Thể tích hình cầu", "V = 4πR³/3 và bài toán thực tế")]),
 }
 MAU = ["rgba(139,92,246,.25)", "rgba(34,211,238,.2)", "rgba(244,114,182,.22)", "rgba(251,191,36,.2)"]
 LN = ["Tân binh", "Thợ giải hệ phương trình", "Cao thủ căn thức", "Người đo bóng nắng", "Hiệp sĩ đường tròn", "Bậc thầy parabol", "Thám tử số liệu", "Chuyên gia Toán 9", "Nhà toán học nhí", "Huyền thoại lớp 9"]
