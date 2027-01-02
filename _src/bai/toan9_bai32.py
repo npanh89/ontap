@@ -54,7 +54,7 @@ BAI_TAP = [
   tl("Một hình cầu bán kính 13 cm bị cắt bởi một mặt phẳng, mặt cắt là hình tròn có chu vi $10\\pi$ cm. Tính khoảng cách từ tâm hình cầu đến mặt phẳng cắt.", r"Bán kính mặt cắt: $10\pi:(2\pi)=5$ (cm).<br>Khoảng cách: $\sqrt{13^2-5^2}=12$ (cm)."),
   tl("Người ta sơn mặt ngoài 20 quả cầu trang trí đường kính 30 cm. Biết 1 kg sơn phủ được 8 m². Cần ít nhất bao nhiêu kilôgam sơn (làm tròn đến hàng phần mười)?", r"Diện tích mỗi quả: $4\pi\cdot 0{,}15^2=0{,}09\pi$ (m²). 20 quả: $1{,}8\pi\approx 5{,}65$ (m²).<br>Khối lượng sơn: $1{,}8\pi:8\approx 0{,}707$ (kg). Cần ít nhất khoảng 0,8 kg sơn (làm tròn lên để đủ dùng).")),
  bo(32, "nc",
-  tn("Hình lập phương cạnh $a$ nội tiếp mặt cầu (8 đỉnh thuộc mặt cầu). Diện tích mặt cầu là", "$3\\pi a^2$", "$4\\pi a^2$", "$\\pi a^2$", "$6\\pi a^2$", r"Đường kính bằng đường chéo $a\sqrt3$, $S=\pi d^2=3\pi a^2$."),
+  tn("Hình lập phương cạnh $a$ có 8 đỉnh cùng thuộc một mặt cầu. Diện tích mặt cầu là", "$3\\pi a^2$", "$4\\pi a^2$", "$\\pi a^2$", "$6\\pi a^2$", r"Đường kính bằng đường chéo $a\sqrt3$, $S=\pi d^2=3\pi a^2$."),
   tn("Hình trụ ngoại tiếp hình cầu bán kính $R$ (đáy bán kính $R$, cao $2R$). Tỉ số diện tích mặt cầu và diện tích toàn phần hình trụ là", r"$\dfrac23$", r"$1$", r"$\dfrac34$", r"$\dfrac12$", r"$S_{tp}=4\pi R^2+2\pi R^2=6\pi R^2$; tỉ số $\dfrac46=\dfrac23$."),
   tn("Bơm thêm khí, thể tích quả bóng hình cầu tăng gấp 8 lần. Diện tích mặt bóng tăng", "gấp 4 lần", "gấp 8 lần", "gấp 2 lần", "gấp 16 lần", "Bán kính tăng $2$ lần nên diện tích tăng $2^2=4$ lần."),
   tn("Một vỏ cầu rỗng bằng thép có bán kính ngoài 5 cm, bán kính trong 4 cm. Thể tích thép là", r"$\dfrac{244\pi}3$ cm³", r"$\dfrac{4\pi}3$ cm³", r"$36\pi$ cm³", r"$\dfrac{61\pi}3$ cm³", r"$\dfrac43\pi(125-64)=\dfrac{244\pi}3$."),
