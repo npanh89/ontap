@@ -147,7 +147,7 @@ Vì sao các loài thú quý hiếm chỉ còn vài chục cá thể rất dễ 
 ?ds Xét quan điểm của Lamarck.
 + Ông thừa nhận sinh vật có biến đổi. > Đây là tiến bộ so với quan niệm loài bất biến.
 + Ông cho rằng ngoại cảnh thay đổi làm sinh vật thay đổi. > Theo hướng thích nghi.
-- Cơ bắp to do tập luyện được truyền cho con. > Đây là điểm sai, đặc điểm thu được không di truyền.
+- Khoa học ngày nay đã xác nhận quan điểm của ông rằng cơ bắp to do tập luyện được truyền cho con. > Đây là điểm sai trong học thuyết của ông, đặc điểm thu được do tập luyện không di truyền.
 - Ông phát hiện ra DNA. > DNA được hiểu rõ ở thế kỉ XX.
 ?ds Xét tiến hóa nhỏ và tiến hóa lớn.
 + Tiến hóa nhỏ diễn ra trong quần thể, loài. > Có thể nghiên cứu bằng thực nghiệm.

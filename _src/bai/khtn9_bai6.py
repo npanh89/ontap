@@ -275,7 +275,7 @@ Giải thích vì sao ánh sáng đi được trong sợi quang bị uốn cong 
 - góc tới hạn giảm, cảm biến thu được nhiều ánh sáng hơn
 - tia hồng ngoại bị đổi thành ánh sáng nhìn thấy
 - kính xe trở nên không trong suốt với mọi ánh sáng
-> Thủy tinh, nước có góc tới hạn lớn hơn thủy tinh, không khí.
+> Góc tới hạn khi tia sáng đi từ thủy tinh sang nước lớn hơn khi đi từ thủy tinh sang không khí.
 ?ds Khối thủy tinh bán trụ n = 1,5 đặt trong không khí. Tia sáng vào qua mặt cong hướng tới tâm O của mặt phẳng.
 + Tia không bị lệch khi qua mặt cong. > Đi theo bán kính.
 + Với góc tới ở O là 40°, góc khúc xạ khoảng 74,6°. > sin r = 1,5 · 0,643 = 0,964.
