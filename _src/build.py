@@ -121,6 +121,7 @@ BAI = [dict(module="khtn8_bai22", lop="8", mon="khtn", so=22, ten="Mạch điệ
             PANEL=struct([("📏", "rgba(139,92,246,.25)", "Định nghĩa tích phân", "Tính hiệu F(b) − F(a)"), ("🧮", "rgba(34,211,238,.2)", "Tính chất của tích phân", "Tách cận, dấu giá trị tuyệt đối"),
                           ("🛵", "rgba(244,114,182,.22)", "Bài toán thực tế", "Quãng đường phanh, nhiệt độ trung bình")]))]
 import khtn9_ds; BAI += khtn9_ds.ds(struct)  # KHTN 9: moi bai mot file _src/bai/khtn9_bai*.py
+import khtn8_lib; BAI += khtn8_lib.ds_bai(LN_KHTN, struct)  # cac bai KHTN 8 soan bang khtn8_lib tu khai bao
 for b in BAI:
     m = importlib.import_module(b["module"]) if isinstance(b["module"], str) else b["module"]; SETS += m.BAI_TAP; n = f"Bài {b['so']}"
     from mach import mach  # chi dung cho phieu co muc "thu" (bam cong tac de dong, mo mach)
@@ -153,7 +154,7 @@ def redirect(target, note):
 '''
 
 # 1. Menu
-w("index.html", open(W + "menu_tpl.html", encoding="utf-8").read().replace("/*T12CSS*/", css).replace("/*BAI_KHTN9*/[]", khtn9_ds.menu()))
+w("index.html", open(W + "menu_tpl.html", encoding="utf-8").read().replace("/*T12CSS*/", css).replace("/*BAI_KHTN9*/[]", khtn9_ds.menu()).replace("/*KHTN8_BAI*/", khtn8_lib.menu_bai(BAI)))
 # 2. Trang lop/mon/dot
 tpl = open(W + "page_tpl.html", encoding="utf-8").read()
 for p in PAGES:
