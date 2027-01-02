@@ -10,7 +10,7 @@ def nlk():
     g = hcn(20, 20, 90, 60, "#e2e8f0", r=6) + chu(65, 42, "Nguồn", s=13) + chu(65, 60, "điện", s=13) + hcn(150, 20, 100, 60, "#dcfce7", r=6) + chu(200, 44, "1 260 J", "#166534", 17) + chu(200, 66, "joulemeter", s=12)
     g += duong("M110 35H150M110 65H150") + duong("M250 35H345V130M250 65H325V130") + '<rect x="284" y="135" width="112" height="75" fill="#bfdbfe"/>' + duong("M270 105V220H410V105", w=5) + duong("M284 112V210H396V112")
     g += duong("M325 130V165l5 -6 5 12 5 -12 5 6V130", "#dc2626", 2.5) + hcn(375, 60, 7, 120, "#fff", dw=1.5) + duong("M378.5 176V120", "#dc2626", 3) + duong("M300 90V190H312", w=3)
-    return svg(430, 250, g + chu(340, 240, "nhiệt lượng kế", s=13) + chu(392, 76, "nhiệt kế", s=12, a="start") + chu(292, 86, "que khuấy", s=12, a="end"))
+    return svg(460, 250, g + chu(340, 240, "nhiệt lượng kế", s=13) + chu(392, 76, "nhiệt kế", s=12, a="start") + chu(255, 128, "que khuấy", s=12, a="end") + duong("M258 124L298 118", w=1))
 META, KEY, PHIEU, BAI_TAP = doc(27, r"""
 TEN Thực hành đo năng lượng nhiệt bằng joulemeter | 🔥
 IC 🧰 | Dụng cụ | Joulemeter, nhiệt lượng kế, nhiệt kế, cân

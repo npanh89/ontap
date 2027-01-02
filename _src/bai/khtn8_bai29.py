@@ -5,7 +5,7 @@ def bk(cong=0, w=230):
     f = lambda y, d: f"M40 {y}Q170 {y} 290 {y + d}"
     d = 70 * cong; y = 60 if cong >= 0 else 110
     g = hcn(18, y - 22, 22, 50, "#94a3b8") + duong(f(y - 3, d), "#d97706", 9).replace('round"/>', 'butt"/>') + duong(f(y + 6, d), "#475569", 9).replace('round"/>', 'butt"/>')
-    return svg(320, 160, g + chu(120, y - 16, "đồng", "#b45309", 13) + chu(120, y + 28, "thép", "#334155", 13), w)
+    return svg(320, 160, g + chu(105, y - 16 + 4 * cong, "đồng", "#b45309", 13) + chu(95, y + 30 + 6 * max(cong, 0), "thép", "#334155", 13), w)
 def binh(ds, w=420):
     g = ""
     for i, (t, h, m) in enumerate(ds):
