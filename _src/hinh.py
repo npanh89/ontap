@@ -42,3 +42,19 @@ def lang_tru(MNP="", them=None):
 def hop():
     P = dict(A=(0, 0), B=(1.1, -1.1), C=(4.1, -1.1), D=(3, 0))
     P.update({k + "'": (x, y + 2.5) for k, (x, y) in list(P.items())}); return P
+def truc(ds, kx, ky, nhan=(), dac=(), rong=(), doan=(), s=38, cham=True):
+    """He truc Oxy. ds: [(f, a, b)]; kx, ky: khoang truc; nhan: [(x, y, chu)]; dac/rong: diem to dac/rong; doan: [(x1, y1, x2, y2, net dut)]; cham=False: bo so tren truc."""
+    (x0, x1), (y0, y1) = kx, ky; w, h = (x1 - x0) * s + 50, (y1 - y0) * s + 50
+    X, Y = lambda x: (x - x0) * s + 22, lambda y: (y1 - y) * s + 28; mt = 'stroke="#111" stroke-width="1.4"'; f1 = lambda p: str(p).replace(".", ",")
+    b = f'<line x1="6" y1="{Y(0):.1f}" x2="{w - 8}" y2="{Y(0):.1f}" {mt}/><path d="M{w - 4} {Y(0):.1f}l-8 -4v8z"/><line x1="{X(0):.1f}" y1="{h - 6}" x2="{X(0):.1f}" y2="8" {mt}/><path d="M{X(0):.1f} 4l-4 8h8z"/>'
+    b += f'<text x="{w - 12}" y="{Y(0) - 8:.1f}" font-style="italic">x</text><text x="{X(0) + 9:.1f}" y="15" font-style="italic">y</text><text x="{X(0) - 7:.1f}" y="{Y(0) + 16:.1f}" text-anchor="end" font-style="italic" font-size="14">O</text>'
+    if cham:
+        b += "".join(f'<line x1="{X(i)}" y1="{Y(0) - 3}" x2="{X(i)}" y2="{Y(0) + 3}" {mt}/><text x="{X(i)}" y="{Y(0) + 17}" text-anchor="middle" font-size="12">{str(i).replace("-", "−")}</text>' for i in range(math.ceil(x0), math.floor(x1) + 1) if i)
+        b += "".join(f'<line x1="{X(0) - 3}" y1="{Y(i)}" x2="{X(0) + 3}" y2="{Y(i)}" {mt}/><text x="{X(0) - 7}" y="{Y(i) + 4}" text-anchor="end" font-size="12">{str(i).replace("-", "−")}</text>' for i in range(math.ceil(y0), math.floor(y1) + 1) if i)
+    b += "".join(_ln((X(a), Y(c)), (X(d), Y(e)), k) for a, c, d, e, k in doan)
+    for f, p, q in ds:
+        pt = [p + (q - p) * k / 80 for k in range(81)]
+        b += f'<polyline points="{" ".join(f"{X(x):.1f},{Y(f(x)):.1f}" for x in pt)}" fill="none" stroke="{K}" stroke-width="2.4"/>'
+    b += "".join(f'<circle cx="{X(x):.1f}" cy="{Y(y):.1f}" r="4" fill="#fff" stroke="{K}" stroke-width="2"/>' for x, y in rong) + "".join(f'<circle cx="{X(x):.1f}" cy="{Y(y):.1f}" r="4" fill="{K}"/>' for x, y in dac)
+    b += "".join(f'<text x="{X(x):.1f}" y="{Y(y):.1f}" font-size="15" font-style="italic">{t}</text>' for x, y, t in nhan)
+    return _svg(round(w), round(h), b)

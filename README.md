@@ -19,6 +19,9 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 | `/lop11/toan/bai7/` | Toán 11 – Bài 7 (phiếu học tập + bài tập) |
 | `/lop11/toan/bai15/` | Toán 11 – Bài 15 (phiếu học tập + bài tập) |
 | `/lop11/toan/bai18/` | Toán 11 – Bài 18 (phiếu học tập + bài tập) |
+| `/lop11/toan/bai19/` | Toán 11 – Bài 19 (phiếu học tập + bài tập) |
+| `/lop11/toan/bai20/` | Toán 11 – Bài 20 (phiếu học tập + bài tập) |
+| `/lop11/toan/bai21/` | Toán 11 – Bài 21 (phiếu học tập + bài tập) |
 | `/lop12/toan/ck1/` | Toán 12 – Cuối HK1 (luyện theo dạng, làm riêng) |
 | `/lop12/toan/ck1/de/` | Toán 12 – Cuối HK1 (Đề 1–7, bài tập luyện thêm) |
 | `/lop12/toan/bai8/` | Toán 12 – Bài 8 (phiếu học tập + bài tập) |
@@ -35,3 +38,4 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 - KHTN 8: bài mới chỉ cần tạo `_src/bai/khtn8_bai<N>.py` gọi `doc()` trong `_src/khtn8_lib.py` (cú pháp ghi ở đầu file đó); `BAI` và Menu tự nhận, không phải khai báo thêm.
 - Nộp bài gõ chữ: phiếu học tập có nút "Nộp cho cô", câu tự luận trong Thi thử có ô gõ; tất cả trang dùng chung `nopBai()` trong `_src/page_tpl.html`, Apps Script ghi vào trang tính `BaiLam`. Trang chỉ báo "đã nộp" khi script trả về đúng mã nộp; chưa được thì bài nằm trong `localStorage` (`ontap_cho_nop`) và tự gửi lại.
 - Video bài giảng (kênh YouTube "Học cùng cô Lily"): danh sách nằm ở `video.js`, Menu và các trang ôn tập cùng đọc file này. Thêm video chỉ cần thêm một dòng `{ id, ten, luc }`, không phải dựng lại trang. `luc` là giờ lên sóng (giờ Việt Nam); trước giờ đó trang không hiện video. Đổi lịch trên YouTube thì sửa cả `luc`. Trang nào muốn hiện video của một bài thì đặt `<div data-video="lớp-môn-mã bài">`; trang theo bài tự có sẵn theo số bài, trang đợt ôn tập khai báo `video="mã bài"` trong `PAGES`.
+- Các bài Toán 11: khai báo trong `_src/bai/toan11_ds.py` (build.py tự đọc), viết gọn bằng hàm trong `_src/bai/t11.py` (tự xáo đáp án, tự đổi dấu `<`, `>` và dấu phẩy thập phân trong công thức).
