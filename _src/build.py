@@ -93,12 +93,6 @@ BAI = [dict(module="khtn8_bai22", lop="8", mon="khtn", so=22, ten="Mạch điệ
        dict(module="khtn8_bai23", lop="8", mon="khtn", so=23, ten="Tác dụng của dòng điện", MON_NAME="Khoa học tự nhiên 8", MON_SHORT="KHTN 8", MON_EMOJI="💡", LN=LN_KHTN,
             PANEL=struct([("🔥", "rgba(139,92,246,.25)", "Tác dụng nhiệt", "Bàn là, ấm điện, đèn sợi đốt"), ("💡", "rgba(34,211,238,.2)", "Tác dụng phát sáng", "Đèn LED chỉ cho dòng điện đi một chiều"),
                           ("🧪", "rgba(244,114,182,.22)", "Tác dụng hóa học", "Tách đồng khỏi dung dịch, mạ kim loại"), ("⚠️", "rgba(251,191,36,.2)", "Tác dụng sinh lí", "Điện giật, điện châm, an toàn điện")])),
-       dict(module="toan8_bai21", lop="8", mon="toan", so=21, ten="Phân thức đại số", MON_NAME="Toán 8", MON_SHORT="Toán 8", MON_EMOJI="📐", LN=LN_TOAN,
-            PANEL=struct([("➗", "rgba(139,92,246,.25)", "Phân thức đại số", "Nhận biết phân thức, tử thức và mẫu thức"), ("⚖️", "rgba(34,211,238,.2)", "Hai phân thức bằng nhau", "Kiểm tra bằng cách so sánh hai tích A·D và B·C"),
-                          ("🔑", "rgba(244,114,182,.22)", "Điều kiện xác định, giá trị", "Mẫu thức khác 0, thay số để tính giá trị")])),
-       dict(module="toan8_bai22", lop="8", mon="toan", so=22, ten="Tính chất cơ bản của phân thức đại số", MON_NAME="Toán 8", MON_SHORT="Toán 8", MON_EMOJI="📐", LN=LN_TOAN,
-            PANEL=struct([("🟰", "rgba(139,92,246,.25)", "Tính chất cơ bản", "Nhân, chia cả tử và mẫu; quy tắc đổi dấu"), ("✂️", "rgba(34,211,238,.2)", "Rút gọn phân thức", "Phân tích thành nhân tử, chia cho nhân tử chung"),
-                          ("🔗", "rgba(244,114,182,.22)", "Quy đồng mẫu thức", "Tìm mẫu thức chung và nhân tử phụ")])),
        dict(module="toan11_bai7", lop="11", mon="toan", so=7, ten="Cấp số nhân", MON_NAME="Toán 11", MON_SHORT="Toán 11", MON_EMOJI="∞", LN=LN_T11,
             PANEL=struct([("✖️", "rgba(139,92,246,.25)", "Cấp số nhân", "Nhận biết, tìm công bội, chứng minh"), ("🔢", "rgba(34,211,238,.2)", "Số hạng tổng quát", "Tính số hạng bất kì từ số hạng đầu và công bội"),
                           ("➕", "rgba(244,114,182,.22)", "Tổng n số hạng đầu", "Công thức và các bài toán thực tế")])),
@@ -122,6 +116,8 @@ BAI = [dict(module="khtn8_bai22", lop="8", mon="khtn", so=22, ten="Mạch điệ
                           ("🛵", "rgba(244,114,182,.22)", "Bài toán thực tế", "Quãng đường phanh, nhiệt độ trung bình")]))]
 import khtn9_ds; BAI += khtn9_ds.ds(struct)  # KHTN 9: moi bai mot file _src/bai/khtn9_bai*.py
 import khtn8_lib; BAI += khtn8_lib.ds_bai(LN_KHTN, struct)  # cac bai KHTN 8 soan bang khtn8_lib tu khai bao
+import toan8_ds  # Toan 8: them bai vao _src/bai/toan8_ds.py
+BAI += toan8_ds.BAI(struct, lop="8", mon="toan", MON_NAME="Toán 8", MON_SHORT="Toán 8", MON_EMOJI="📐", LN=LN_TOAN, SCORE_NOTE=NOTE_DEFAULT.replace("mỗi câu trắc nghiệm và mỗi câu Đúng/Sai", "mỗi câu trắc nghiệm, Đúng/Sai và trả lời ngắn"))
 for b in BAI:
     m = importlib.import_module(b["module"]) if isinstance(b["module"], str) else b["module"]; SETS += m.BAI_TAP; n = f"Bài {b['so']}"
     from mach import mach  # chi dung cho phieu co muc "thu" (bam cong tac de dong, mo mach)
@@ -154,7 +150,8 @@ def redirect(target, note):
 '''
 
 # 1. Menu
-w("index.html", open(W + "menu_tpl.html", encoding="utf-8").read().replace("/*T12CSS*/", css).replace("/*BAI_KHTN9*/[]", khtn9_ds.menu()).replace("/*KHTN8_BAI*/", khtn8_lib.menu_bai(BAI)))
+w("index.html", open(W + "menu_tpl.html", encoding="utf-8").read().replace("/*T12CSS*/", css).replace("/*BAI_KHTN9*/[]", khtn9_ds.menu()).replace("/*KHTN8_BAI*/", khtn8_lib.menu_bai(BAI))
+  .replace("/*BAI_TOAN8*/", ",\n            ".join(f'{{ url: "lop8/toan/bai{so}/", ten: "Bài {so}. {ten}", mo: "Phiếu học tập · bài tập có lời giải" }}' for so, ten, *_ in toan8_ds.DS)))
 # 2. Trang lop/mon/dot
 tpl = open(W + "page_tpl.html", encoding="utf-8").read()
 for p in PAGES:
