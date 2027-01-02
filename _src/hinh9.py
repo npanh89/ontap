@@ -44,3 +44,38 @@ def dna(m1, m2=None, nhan=("Mạch 1", "Mạch 2")):
         if i < len(m1) and i < len(m2) and " " not in (m1[i], m2[i]):
             for dx in ((9, 17) if m1[i] + m2[i] in ("AT", "TA", "AU", "UA") else (7, 13, 19)): b += ln(x0 + i * 30 + dx, 56, x0 + i * 30 + dx, 74, "#64748b", 1.5, "3 2")
     return svg(x0 + n * 30 + 12, 118, b)
+DO, XA = "#dc2626", "#2563eb"
+def nst(x, y, c=DO, kep=True, h=15, v=0):
+    """Mot nhiem sac the: kep = hinh chu X co tam dong; don = hinh chu V, v = -1/1 la canh huong trai/phai (dang ve cuc)."""
+    st = f'stroke="{c}" stroke-width="5" stroke-linecap="round" fill="none"'
+    if kep: p = f'<path d="M{x-5} {y-h}Q{x} {y} {x-5} {y+h}M{x+5} {y-h}Q{x} {y} {x+5} {y+h}" {st}/>'
+    elif v: p = f'<path d="M{x+v*h} {y-h*.6}L{x} {y}L{x+v*h} {y+h*.6}" {st}/>'
+    else: p = f'<path d="M{x} {y-h}V{y+h}" {st}/>'
+    return p + f'<circle cx="{x}" cy="{y}" r="3" fill="{M}"/>'
+def te_bao(ki, ten="", x0=0):
+    """Te bao 2n = 4 (2 cap: dai h=17, ngan h=10; do = tu me, xanh = tu bo). ki: nguyen phan "dau","giua","sau","cuoi"; giam phan "giua1","sau1","cuoi1","giua2","sau2"."""
+    vo = lambda cx, cy, rx, ry, d="": f'<ellipse cx="{cx}" cy="{cy}" rx="{rx}" ry="{ry}" fill="#f8fafc" stroke="#0f766e" stroke-width="2"' + (f' stroke-dasharray="{d}"' if d else "") + "/>"
+    thoi = '<path d="M14 75Q80 -5 146 75M14 75Q80 155 146 75M14 75Q80 35 146 75M14 75Q80 115 146 75" stroke="#94a3b8" fill="none"/>'
+    A, Bb, C, D = (DO, 17), (XA, 17), (DO, 10), (XA, 10); b = vo(80, 75, 72, 62)
+    if ki == "dau": b += vo(80, 75, 46, 42, "5 4") + nst(60, 62, *A[:1], h=17) + nst(98, 66, XA, h=17) + nst(66, 98, XA, h=10) + nst(94, 102, DO, h=10)
+    elif ki == "giua": b += thoi + "".join(nst(80, y, c, h=h) for y, (c, h) in zip((32, 64, 93, 117), (A, Bb, C, D))).replace("", "")
+    elif ki == "sau": b += thoi + "".join(nst(80 + s * 34, y, c, False, h, -s) for s in (-1, 1) for y, (c, h) in zip((42, 66, 88, 108), (A, Bb, C, D)))
+    elif ki == "cuoi": b = "".join(vo(cx, 75, 36, 52) + "".join(nst(cx + dx, y, c, False, h) for dx, y, (c, h) in ((-12, 55, A), (10, 58, Bb), (-10, 95, C), (12, 98, D))) for cx in (40, 120))
+    elif ki == "giua1": b += thoi + nst(68, 50, *A[:1], h=17) + nst(92, 50, XA, h=17) + nst(68, 100, DO, h=10) + nst(92, 100, XA, h=10)
+    elif ki == "sau1": b += thoi + nst(44, 55, DO, h=17) + nst(116, 55, XA, h=17) + nst(44, 98, DO, h=10) + nst(116, 98, XA, h=10)
+    elif ki == "giua2": b += thoi + nst(80, 55, DO, h=17) + nst(80, 98, XA, h=10)
+    elif ki == "sau2": b += thoi + "".join(nst(80 + s * 34, y, c, False, h, -s) for s in (-1, 1) for y, (c, h) in ((55, A), (95, D)))
+    return f'<g transform="translate({x0} 0)">{b}{t(80, 158, ten)}</g>'
+def cac_ki(*ds):
+    """Nhieu te bao canh nhau: ("giua", "Hinh 1"), ..."""
+    return svg(165 * len(ds), 168, "".join(te_bao(k, n, 165 * i) for i, (k, n) in enumerate(ds)))
+MAU_DOAN = dict(zip("ABCDEFGHMNOPQR", ["#fca5a5", "#fdba74", "#fde047", "#bef264", "#86efac", "#67e8f9", "#93c5fd", "#c4b5fd", "#e2e8f0", "#cbd5e1", "#e2e8f0", "#cbd5e1", "#e2e8f0", "#cbd5e1"]))
+def doan(*ds):
+    """NST ve theo doan gene: ("Ban đầu", "ABC*DEF"), ... ; * la tam dong."""
+    b = ""
+    for j, (ten, s) in enumerate(ds):
+        y = 14 + 44 * j; x = 120; b += t(8, y + 19, ten, a="start", f=13)
+        for k in s:
+            if k == "*": b += f'<circle cx="{x+8}" cy="{y+14}" r="9" fill="{M}"/>'; x += 16
+            else: b += f'<rect x="{x}" y="{y}" width="30" height="28" fill="{MAU_DOAN[k]}" stroke="{M}"/>' + t(x + 15, y + 19, k); x += 30
+    return svg(140 + 30 * max(len(s) for _, s in ds), 14 + 44 * len(ds), b)
