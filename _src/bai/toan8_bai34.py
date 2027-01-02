@@ -17,6 +17,12 @@ Tam giác $ABC$ có $∠A=60°$, $∠B=50°$. Tam giác $DEF$ có $∠D=60°$, $
 | a) $∠E=$ [[50°|60°|70°]].
 | b) $∠A=∠D$, $∠B=$ [[góc E|góc F|góc D]] nên $△ABC∽△$ [[DEF|DFE|EDF]] theo trường hợp [[g.g|c.g.c|c.c.c]].
 ! Trường hợp 3 (g.g): hai góc của tam giác này lần lượt bằng hai góc của tam giác kia. Đây là trường hợp hay dùng nhất.
+# c tt Hoạt động 4. Tỉ số hai đường trung tuyến tương ứng
+Cho $△MNP∽△ABC$ với tỉ số $k$, $AD$ và $MQ$ là hai đường trung tuyến ($D$ thuộc $BC$, $Q$ thuộc $NP$).
+| a) $\f{NP}{BC}=k$, mà $NQ=\f{1}{2}NP$, $BD=\f{1}{2}BC$ nên $\f{NQ}{BD}=$ [[k|k/2|2k]].
+| b) $∠N=∠B$ và $\f{MN}{AB}=\f{NQ}{BD}$ nên $△MNQ∽△ABD$ theo trường hợp [[c.g.c|c.c.c|g.g]].
+| c) Suy ra $\f{MQ}{AD}=$ [[k|k/2|1]].
+! Hai tam giác đồng dạng với tỉ số $k$ thì tỉ số hai đường trung tuyến tương ứng, hai đường phân giác tương ứng cũng bằng $k$.
 == II. Luyện tập
 # c b1 Bài 1. Chọn trường hợp đồng dạng
 Hai tam giác $ABC$ và $MNP$ đồng dạng theo trường hợp nào?
@@ -151,7 +157,7 @@ Cho tam giác $ABC$ có $AB=8$ cm, $AC=12$ cm. Trên $AB$ lấy $E$, trên $AC$ 
 ?= Tam giác $ABC$ có $AB=6$, $BC=9$, $D$ thuộc $BC$ với $BD=4$. Biết $AC=7,5$. Tính $AD$. :: 5
 = $\f{BD}{BA}=\f{4}{6}=\f{2}{3}$; $\f{BA}{BC}=\f{6}{9}=\f{2}{3}$; góc $B$ chung nên $△BDA∽△BAC$. $AD=7,5*\f{2}{3}=5$.
 ?= Hai tam giác đồng dạng có chu vi 15 cm và 20 cm. Diện tích tam giác nhỏ là 27 cm². Tính diện tích tam giác lớn. :: 48 :: cm²
-= Tỉ số đồng dạng $\f{15}{20}=\f{3}{4}$, tỉ số diện tích $\f{9}{16}$. Diện tích tam giác lớn: $27:\f{9}{16}=48$ (cm²).
+= Tỉ số đồng dạng $\f{15}{20}=\f{3}{4}$; cạnh đáy và chiều cao tương ứng cùng theo tỉ số đó nên tỉ số diện tích là $\f{3}{4}*\f{3}{4}=\f{9}{16}$. Diện tích tam giác lớn: $27:\f{9}{16}=48$ (cm²).
 ?= Hình thang $ABCD$ ($AB // CD$), $∠A=∠CBD$, $AB=9$, $CD=16$. Tính $BD$. :: 12
 = $△ABD∽△BDC$ (g.g) nên $BD^2=AB*CD=9*16=144$, $BD=12$.
 ?! Cho tam giác $ABC$, $D$ thuộc $BC$ sao cho $∠DAC=∠ABC$.<br>a) Chứng minh $AC^2=CD*CB$.<br>b) Biết $AC=6$ cm, $CD=3$ cm, $AB=8$ cm. Tính $BD$ và $AD$.
@@ -178,13 +184,13 @@ Cho tam giác $ABC$ có $AB=8$ cm, $AC=12$ cm. Trên $AB$ lấy $E$, trên $AC$ 
 = $∠BMD+∠DME+∠EMC=180°$, $∠BMD+∠B+∠BDM=180°$ nên $∠EMC=∠BDM$. $△BDM∽△CME$, $BD*CE=BM*CM=BM^2$.
 ? Cho tam giác $ABC$ có $G$ là trọng tâm, đường thẳng qua $G$ song song với $BC$ chia tam giác thành hai phần. Tỉ số diện tích phần chứa $A$ và cả tam giác là
 > $\f{4}{9}$ | $\f{2}{3}$ | $\f{1}{2}$ | $\f{5}{9}$
-= Tỉ số đồng dạng là $\f{2}{3}$ nên tỉ số diện tích là $\f{4}{9}$.
+= Tỉ số đồng dạng là $\f{2}{3}$; cạnh đáy và chiều cao tương ứng cùng theo tỉ số đó nên tỉ số diện tích là $\f{2}{3}*\f{2}{3}=\f{4}{9}$.
 ? Tam giác $ABC$ có $∠A=120°$, $AD$ là phân giác, $AB=3$, $AC=6$. Độ dài $AD$ là
 > $2$ | $3$ | $2,5$ | $1,5$
 = Kẻ $DE // AB$ ($E$ thuộc $AC$). $∠ADE=∠BAD=60°=∠DAE$ nên tam giác $ADE$ đều, $AD=DE=AE=x$. $\f{DE}{AB}=\f{CE}{CA}$: $\f{x}{3}=\f{6-x}{6}$, $6x=18-3x$, $x=2$.
 ? Hai tam giác đồng dạng có diện tích $16$ cm² và $49$ cm². Một cạnh của tam giác nhỏ dài 12 cm. Cạnh tương ứng của tam giác lớn dài
 > 21 cm | 36,75 cm | 19 cm | 28 cm
-= Tỉ số diện tích $\f{16}{49}$ nên tỉ số đồng dạng $\f{4}{7}$. Cạnh tương ứng: $12*\f{7}{4}=21$ cm.
+= Gọi tỉ số đồng dạng là $k$; cạnh đáy và chiều cao tương ứng cùng theo tỉ số $k$ nên $k^2=\f{16}{49}$, $k=\f{4}{7}$. Cạnh tương ứng: $12*\f{7}{4}=21$ cm.
 ?? Cho hình bình hành $ABCD$, $AC>BD$. Kẻ $CE ⊥ AB$ tại $E$, $CF ⊥ AD$ tại $F$, $BH ⊥ AC$ tại $H$.
 + $△ABH∽△ACE$. :: Góc $A$ chung, hai góc vuông tại $H$, $E$.
 + $AB*AE=AC*AH$. :: Từ $\f{AB}{AC}=\f{AH}{AE}$.

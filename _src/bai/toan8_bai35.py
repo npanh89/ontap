@@ -14,6 +14,7 @@ Chọn kết quả đúng ($BC$ là cạnh huyền của tam giác $ABC$ vuông 
 - c) $AB=1$, $AC=2$ thì $BC$ bằng :: [[√5|3|5]]
 - d) $BC=7$, $AC=4$ thì $AB$ bằng :: [[√33|3|√65]]
 ! Tìm cạnh huyền thì cộng hai bình phương, tìm cạnh góc vuông thì lấy bình phương cạnh huyền trừ bình phương cạnh kia, sau đó lấy căn bậc hai.
+! Khi cần tính đường cao $AH$ ứng với cạnh huyền, viết diện tích tam giác theo hai cách: $\f{1}{2}AB*AC=\f{1}{2}BC*AH$, suy ra $AB*AC=BC*AH$.
 # c dd Hoạt động 3. Định lí Pythagore đảo
 Nếu một tam giác có bình phương của một cạnh bằng tổng các bình phương của hai cạnh kia thì tam giác đó là tam giác vuông. Tam giác có ba cạnh sau có vuông không?
 - a) 9 cm, 12 cm, 15 cm :: [[Vuông|Không vuông]]

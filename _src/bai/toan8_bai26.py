@@ -200,8 +200,8 @@ Bác Hòa chia 200 triệu đồng thành hai khoản gửi ở hai ngân hàng,
 ?? Một ca nô và một bè gỗ cùng xuất phát từ A xuôi theo dòng sông. Ca nô đi 48 km đến B rồi quay lại ngay, gặp bè ở điểm cách A 12 km. Tốc độ dòng nước là 3 km/h, bè trôi theo dòng nước.
 + Từ lúc xuất phát đến lúc gặp nhau là 4 giờ. :: Bè trôi 12 km với tốc độ 3 km/h hết $12:3=4$ giờ.
 - Ca nô ngược dòng được 48 km. :: Ca nô chỉ quay lại $48-12=36$ km.
-+ Gọi $x$ là tốc độ ca nô khi nước lặng thì $\f{48}{x+3}+\f{36}{x-3}=4$. :: Tổng thời gian xuôi và ngược dòng bằng 4 giờ.
-- Tốc độ ca nô khi nước lặng là 24 km/h. :: Thử $x=24$: $\f{48}{27}+\f{36}{21}$ không bằng 4. Với $x=21$: $\f{48}{24}+\f{36}{18}=2+2=4$, đúng.
++ Gọi $x$ (km/h) là tốc độ ca nô khi nước lặng thì thời gian xuôi dòng là $\f{48}{x+3}$ giờ. :: Tốc độ xuôi dòng là $x+3$ (km/h).
+- Tốc độ ca nô khi nước lặng là 24 km/h. :: Với $x=24$, tổng thời gian $\f{48}{27}+\f{36}{21}$ không bằng 4 giờ. Với $x=21$: $\f{48}{24}+\f{36}{18}=2+2=4$, đúng.
 ?= Một công việc, người thứ nhất làm một mình xong trong 15 giờ, người thứ hai trong 10 giờ. Người thứ nhất làm một mình 5 giờ rồi người thứ hai vào làm cùng. Hỏi họ làm chung mấy giờ nữa thì xong? :: 4 :: giờ
 = $\f{5}{15}+\f{x}{15}+\f{x}{10}=1$. Nhân với 30: $10+2x+3x=30$, $x=4$.
 ?= Tìm số tự nhiên, biết rằng nếu viết thêm chữ số 5 vào bên phải số đó thì được số mới lớn hơn số ban đầu 1 283 đơn vị. :: 142

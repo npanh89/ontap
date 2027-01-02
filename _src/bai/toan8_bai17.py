@@ -167,9 +167,9 @@ Mảnh đất hình tam giác $ABC$ có $AB=20$ m, $AC=30$ m, $BC=40$ m. Ngườ
 ? Tam giác $ABC$ có phân giác $AD$, trung tuyến $AM$, $AB=m$, $AC=n$ ($m<n$). Tỉ số $\f{DM}{BC}$ bằng
 > $\f{n-m}{2(m+n)}$ | $\f{n-m}{m+n}$ | $\f{m}{m+n}$ | $\f{n+m}{2(n-m)}$
 = $\f{1}{2}-\f{m}{m+n}=\f{n-m}{2(m+n)}$.
-? Tam giác $ABC$ có $AB=4$, $AC=6$, phân giác góc ngoài tại $A$ cắt đường thẳng $BC$ tại $E$, $\f{EB}{EC}=\f{AB}{AC}$, $BC=5$. Độ dài $EB$ là
-> 10 | 2 | 15 | 7,5
-= $\f{EB}{EB+5}=\f{2}{3}$ nên $EB=10$.
+? Tam giác $ABC$ có phân giác $AD$, $AB=8$, $AC=12$ và $DC-DB=2$. Độ dài $BC$ là
+> 10 | 8 | 12 | 14
+= $\f{DB}{DC}=\f{8}{12}=\f{2}{3}$ nên $DB=2k$, $DC=3k$, hiệu bằng $k=2$; $BC=5k=10$.
 ? Tam giác $ABC$ có ba phân giác cắt nhau tại $I$, $AD$ là phân giác. Tỉ số $\f{IA}{ID}$ bằng
 > $\f{AB+AC}{BC}$ | $\f{BC}{AB+AC}$ | $\f{AB}{AC}$ | $\f{AB+BC}{AC}$
 = $\f{IA}{ID}=\f{AB}{BD}=\f{AC}{DC}=\f{AB+AC}{BC}$.
@@ -196,8 +196,8 @@ Mảnh đất hình tam giác $ABC$ có $AB=20$ m, $AC=30$ m, $BC=40$ m. Ngườ
 = $DB=4$, $\f{AE}{AC}=\f{BD}{BC}=\f{2}{5}$, $AE=4,8$; tam giác $AED$ cân tại $E$ nên $DE=4,8$.
 ?= Tam giác $ABC$ có diện tích 66, $AB=15$, $AC=18$, $AD$ là phân giác, $E$ là trung điểm của $AD$. Tính diện tích $BED$. :: 15
 = $S_{ABD}=66*\f{5}{11}=30$; $BE$ là trung tuyến của tam giác $ABD$ nên $S_{BED}=15$.
-?= Tam giác $ABC$ có $BC=24$, $AB=2AC$; phân giác trong và phân giác góc ngoài tại $A$ cắt đường thẳng $BC$ tại $D$, $E$ (biết $\f{EB}{EC}=\f{AB}{AC}$). Tính $DE$. :: 32
-= $DC=8$; $\f{EB}{EC}=2$ nên $C$ là trung điểm của $EB$, $EC=24$; $DE=8+24=32$.
+?= Tam giác $ABC$ có chu vi 45, phân giác $AD$ với $DB=6$, $DC=9$. Tính $AB$. :: 12
+= $AB+AC=45-15=30$ và $\f{AB}{AC}=\f{6}{9}=\f{2}{3}$ nên $AB=30*\f{2}{5}=12$ ($AC=18$).
 ?! Tam giác $ABC$ có $AB<AC$, phân giác $AD$, $M$ là trung điểm của $BC$. Qua $M$ kẻ đường thẳng song song với $AD$, cắt $AC$ tại $E$, cắt đường thẳng $AB$ tại $F$. Chứng minh:<br>a) Tam giác $AEF$ cân. &nbsp; b) $BF=CE$.
 = a) $∠AFE=∠BAD$ (đồng vị), $∠AEF=∠DAC$ (so le trong), hai góc $BAD$, $DAC$ bằng nhau nên tam giác $AEF$ cân tại $A$.<br>b) $AD // MF$ nên trong tam giác $BFM$: $\f{BF}{BA}=\f{BM}{BD}$. $ME // AD$ nên $\f{CE}{CA}=\f{CM}{CD}$.<br>Suy ra $BF=\f{BA*BM}{BD}$, $CE=\f{CA*CM}{CD}$. Vì $\f{BA}{BD}=\f{CA}{CD}$ và $BM=CM$ nên $BF=CE$.
 ?! Tam giác $ABC$ có $AB=c$, $AC=b$, $BC=a$, ba đường phân giác $AD$, $BE$, $CF$ cắt nhau tại $I$.<br>a) Chứng minh $\f{ID}{AD}=\f{a}{a+b+c}$.<br>b) Tính $\f{ID}{AD}+\f{IE}{BE}+\f{IF}{CF}$.

@@ -7,7 +7,7 @@ Xét phương trình $2x+5=3(x-1)+2$.
 | b) Khi $x=6$: vế trái bằng [[17|16|12]], vế phải bằng [[17|15|20]].
 | c) Hai vế nhận cùng một giá trị nên $x=6$ [[là nghiệm|không là nghiệm]] của phương trình.
 | d) Khi $x=2$: vế trái bằng 9, vế phải bằng 5 nên $x=2$ [[không là nghiệm|là nghiệm]] của phương trình.
-! Ghi nhớ: số $x_0$ là nghiệm của phương trình $A(x)=B(x)$ nếu thay $x=x_0$ thì hai vế có giá trị bằng nhau. Giải phương trình là tìm tất cả các nghiệm của nó.
+! Ghi nhớ: số $x_0$ là nghiệm của phương trình $A(x)=B(x)$ nếu thay $x=x_0$ thì hai vế có giá trị bằng nhau. Tập hợp tất cả các nghiệm gọi là <b>tập nghiệm</b>, thường kí hiệu là $S$; ở ví dụ trên $S=\{6\}$. Giải phương trình là tìm tập nghiệm của nó.
 # c bn Hoạt động 2. Phương trình bậc nhất một ẩn
 Phương trình dạng $ax+b=0$, với $a$, $b$ là hai số đã cho và $a!=0$, gọi là phương trình bậc nhất một ẩn $x$.
 - a) $3x-7=0$ :: [[Bậc nhất, a = 3, b = −7|Bậc nhất, a = 3, b = 7|Không phải bậc nhất]]

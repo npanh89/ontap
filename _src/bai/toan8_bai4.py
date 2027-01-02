@@ -1,20 +1,26 @@
 from t8 import doc
 KEY, PHIEU, BAI_TAP = doc(4, r"""
 == I. Hình thành kiến thức
-# c dd Hoạt động 1. Nhân đơn thức với đa thức
+# c dn Hoạt động 1. Nhân hai đơn thức
+Muốn nhân hai đơn thức, ta nhân hai hệ số với nhau và nhân hai phần biến với nhau.
+- a) $2x*5x^2$ :: [[10x³|7x³|10x²]]
+- b) $(-3xy)*4x^2y$ :: [[−12x³y²|12x³y²|−12x²y]]
+- c) $\f{1}{2}x^2y^3*6xy$ :: [[3x³y⁴|3x²y³|13/2 x³y⁴]]
+# c dd Hoạt động 2. Nhân đơn thức với đa thức
 Tính $2x^2y*(3x-5y+1)$.
 | a) $2x^2y*3x=$ [[6x³y|5x³y|6x²y]]
 | b) $2x^2y*(-5y)=$ [[−10x²y²|10x²y²|−10x²y]]
 | c) $2x^2y*1=$ [[2x²y|2xy|1]]
 | d) Cộng các tích: $2x^2y*(3x-5y+1)=$ [[6x³y − 10x²y² + 2x²y|6x³y + 10x²y² + 2x²y|6x³y − 10x²y² + 1]].
 ! Nhân đơn thức với đa thức: nhân đơn thức với <b>từng hạng tử</b> của đa thức rồi cộng các tích với nhau.
-# c dt Hoạt động 2. Nhân đa thức với đa thức
+# c dt Hoạt động 3. Nhân đa thức với đa thức
 Tính $(x+2y)(3x-y)$.
 | a) $x*(3x-y)=$ [[3x² − xy|3x² + xy|3x − xy]]
 | b) $2y*(3x-y)=$ [[6xy − 2y²|6xy + 2y²|5xy − 2y²]]
 | c) Cộng lại và thu gọn: $(x+2y)(3x-y)=$ [[3x² + 5xy − 2y²|3x² + 7xy − 2y²|3x² − 2y²]].
 ! Nhân hai đa thức: nhân <b>mỗi hạng tử</b> của đa thức này với <b>từng hạng tử</b> của đa thức kia rồi cộng các tích. Sau đó thu gọn.
-# c hh Hoạt động 3. Minh họa bằng diện tích
+! Phép nhân đa thức cũng có các tính chất giống phép nhân số: giao hoán $A*B=B*A$; kết hợp $(A*B)*C=A*(B*C)$; phân phối đối với phép cộng $A*(B+C)=A*B+A*C$.
+# c hh Hoạt động 4. Minh họa bằng diện tích
 Hình chữ nhật có hai cạnh $a+b$ và $c+d$ được chia thành 4 hình chữ nhật nhỏ.@hinh("A 0 0;B 5 0;C 5 3;D 0 3;E 3 0;F 3 3;G 0 2;H 5 2","ABCDA EF GH",ghi="AE:a;EB:b;AG:c;GD:d",an="A B C D E F G H",w=240)@
 | a) Diện tích bốn hình nhỏ là $ac$, $bc$, $ad$ và [[bd|ab|cd]].
 | b) Diện tích hình lớn: $(a+b)(c+d)=$ [[ac + ad + bc + bd|ac + bd|ab + cd]].

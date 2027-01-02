@@ -20,7 +20,10 @@ Cho hàm số $y=f(x)=2x-3$.
 - Điểm $C$ :: [[(−2; −2)|(2; 2)|(−2; 2)]]
 - Điểm $D$ :: [[(3; 0)|(0; 3)|(3; 3)]]
 - Điểm $E$ :: [[(0; −1)|(−1; 0)|(0; 1)]]
-! Ghi nhớ: viết hoành độ trước, tung độ sau. Điểm trên trục $Ox$ có tung độ bằng 0, điểm trên trục $Oy$ có hoành độ bằng 0.
+- Giao điểm $O$ của hai trục (gốc tọa độ) :: [[(0; 0)|(1; 1)|(0; 1)]]
+- Điểm $B$ thuộc góc phần tư :: [[thứ II|thứ I|thứ IV]]
+- Điểm $C$ thuộc góc phần tư :: [[thứ III|thứ II|thứ IV]]
+! Ghi nhớ: viết hoành độ trước, tung độ sau. Điểm trên trục $Ox$ có tung độ bằng 0, điểm trên trục $Oy$ có hoành độ bằng 0. Hai trục chia mặt phẳng thành bốn góc phần tư I, II, III, IV, tính từ góc phía trên bên phải, ngược chiều kim đồng hồ.
 # c dt Hoạt động 4. Đồ thị của hàm số
 Hàm số $y=f(x)$ cho bởi bảng:@bang("x|−2|−1|0|1|2","y|3|1|0|−1|2")@
 | a) Đồ thị của hàm số này gồm [[5|2|10]] điểm.
@@ -171,9 +174,9 @@ Một bãi xe tính tiền: 2 giờ đầu 5 nghìn đồng, sau đó mỗi gi�
 ?! Cho hàm số $f(x)=3x-2$.<br>a) Chứng tỏ $f(a+1)-f(a)=3$ với mọi số $a$.<br>b) Dùng kết quả trên để tính $f(21)$, biết $f(20)=58$.
 = a) $f(a+1)=3(a+1)-2=3a+1$; $f(a)=3a-2$. Hiệu bằng $3a+1-(3a-2)=3$.<br>b) $f(21)=f(20)+3=61$.
 == nc 55
-? Cho hàm số $f(x)$ thỏa mãn $f(x)+2f(-x)=3x+6$ với mọi $x$. Giá trị $f(1)$ bằng
-> $-1$ | $1$ | $5$ | $3$
-= Thay $x=1$: $f(1)+2f(-1)=9$. Thay $x=-1$: $f(-1)+2f(1)=3$. Từ đó $f(-1)=3-2f(1)$, thay vào: $f(1)+6-4f(1)=9$, $-3f(1)=3$, $f(1)=-1$.
+? Cho hàm số $f(x)=ax^3+bx+1$ có $f(2)=9$. Giá trị $f(-2)$ bằng
+> $-7$ | $-9$ | $9$ | $7$
+= $f(2)=8a+2b+1=9$ nên $8a+2b=8$. $f(-2)=-(8a+2b)+1=-8+1=-7$.
 ? Bảng giá cho thuê xe đạp: 1 giờ đầu 20 nghìn đồng, mỗi giờ tiếp theo 12 nghìn đồng, tối đa 80 nghìn đồng một ngày. Thuê 7 giờ phải trả (nghìn đồng)
 > $80$ | $92$ | $104$ | $84$
 = Tính theo giờ: $20+6*12=92$, vượt mức tối đa nên chỉ trả $80$.

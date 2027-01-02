@@ -24,6 +24,12 @@ Tính $\f{x}{x-4}+\f{4}{4-x}$.
 | a) Vì $4-x=-(x-4)$ nên $\f{4}{4-x}$ bằng [[−4/(x − 4)|4/(x − 4)|−4/(4 − x)]].
 | b) Do đó tổng bằng $\f{x}{x-4}-\f{4}{x-4}$, tử thức là [[x − 4|x + 4|4 − x]].
 | c) Kết quả rút gọn là [[1|−1|0]].
+# c pd Hoạt động 5. Phân thức đối, cộng trừ nhiều phân thức
+| a) $\f{x}{x+1}+\f{-x}{x+1}=$ [[0|1|2x/(x + 1)]], nên $\f{-x}{x+1}$ gọi là phân thức [[đối|nghịch đảo]] của $\f{x}{x+1}$.
+| b) Phân thức đối của $\f{x-2}{x+3}$ là [[(2 − x)/(x + 3)|(x + 2)/(x + 3)|(−x − 2)/(x + 3)]].
+| c) $\f{3}{x-1}+\f{x}{x+2}-\f{3}{x-1}=(\f{3}{x-1}-\f{3}{x-1})+\f{x}{x+2}=$ [[x/(x + 2)|6/(x − 1)|0]].
+| d) $\f{5}{x}-(\f{5}{x}-\f{2}{y})=\f{5}{x}-\f{5}{x}$ [[+|−]] $\f{2}{y}=\f{2}{y}$.
+! Ghi nhớ: phân thức đối của $\f{A}{B}$ kí hiệu là $-\f{A}{B}$; trừ một phân thức là cộng với phân thức đối của nó. Phép cộng phân thức có tính chất giao hoán, kết hợp; quy tắc bỏ dấu ngoặc giống như với phân số.
 == II. Luyện tập
 # c b1 Bài 1. Cộng, trừ cùng mẫu
 Em làm ra nháp rồi chọn kết quả đã rút gọn.

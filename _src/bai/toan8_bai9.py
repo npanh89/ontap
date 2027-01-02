@@ -140,11 +140,11 @@ Từ tấm tôn hình vuông cạnh $x$ (cm), người ta cắt bỏ 4 hình vu�
 - $B=0$ chỉ khi $x=3$ và $y=0$. :: Còn nhiều trường hợp khác, ví dụ $x=5$, $y=2$.
 + Tại $x=103$, $y=0$ thì $B=10000$. :: $100^2$.
 - Nhóm $(x^2-6x)+(9-y^2)$ cũng cho ngay nhân tử chung. :: $x(x-6)+(3-y)(3+y)$ không có nhân tử chung.
-?? Cho phương trình $x^3-25x=0$.
+?? Xét bài toán: tìm $x$, biết $x^3-25x=0$.
 + Vế trái bằng $x(x-5)(x+5)$. :: $x(x^2-25)$.
 + Có ba giá trị của $x$ thỏa mãn. :: $0$; $5$; $-5$.
-- Chia hai vế cho $x$ ta vẫn tìm đủ nghiệm. :: Mất nghiệm $x=0$.
-- Tổng các nghiệm bằng 25. :: $0+5-5=0$.
+- Chia hai vế cho $x$ ta vẫn tìm đủ các giá trị của $x$. :: Mất giá trị $x=0$.
+- Tổng các giá trị $x$ tìm được bằng 25. :: $0+5-5=0$.
 ?= Tính giá trị của $x^2-xy-5x+5y$ tại $x=55$, $y=35$. :: 1000
 = $x(x-y)-5(x-y)=(x-y)(x-5)=20*50=1000$.
 ?= Tìm số dương $x$ biết $x^2+3x-18=0$. :: 3

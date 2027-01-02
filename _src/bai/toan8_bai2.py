@@ -20,7 +20,10 @@ Bậc của đa thức (đã thu gọn, khác 0) là bậc của hạng tử có
 - b) $2x-7y+1$ :: [[Bậc 1|Bậc 2|Bậc 0]]
 - c) $x^2y^3-x^4+y$ :: [[Bậc 5|Bậc 4|Bậc 10]]
 - d) $x^5+xy-x^5$ :: [[Bậc 2|Bậc 5|Bậc 7]]
-! Phải thu gọn trước khi tìm bậc. Ở câu d, sau khi thu gọn chỉ còn $xy$.
+- e) $x^2y+xy^2-3$ :: [[Bậc 3|Bậc 6|Bậc 2]]
+- g) Số $7$ :: [[Bậc 0|Bậc 1|Không có bậc]]
+! Phải thu gọn trước khi tìm bậc. Ở câu d, sau khi thu gọn chỉ còn $xy$. Ở câu e, đa thức có hai hạng tử cùng có bậc cao nhất là 3.
+! Một số khác 0 là đa thức bậc 0. Số 0 cũng là một đa thức, gọi là <b>đa thức không</b>; đa thức này không có bậc xác định.
 == II. Luyện tập
 # c b1 Bài 1. Thu gọn đa thức
 Chọn kết quả đúng.

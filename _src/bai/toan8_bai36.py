@@ -124,7 +124,7 @@ Cùng một lúc, bóng của một tòa nhà trên mặt đất dài 27 m, bón
 = $BC=5$; $\f{AD}{DC}=\f{3}{5}$, $AD+DC=4$ nên $AD=1,5$.
 ? Tam giác $ABC$ vuông tại $A$, đường cao $AH$. Tỉ số diện tích hai tam giác $HBA$ và $HAC$ khi $AB=2$, $AC=3$ là
 > $\f{4}{9}$ | $\f{2}{3}$ | $\f{4}{13}$ | $\f{9}{13}$
-= $△HBA∽△HAC$ theo tỉ số $\f{AB}{AC}=\f{2}{3}$ nên tỉ số diện tích là $\f{4}{9}$.
+= $△HBA∽△HAC$ theo tỉ số $\f{AB}{AC}=\f{2}{3}$; cạnh đáy và chiều cao tương ứng cùng theo tỉ số đó nên tỉ số diện tích là $\f{2}{3}*\f{2}{3}=\f{4}{9}$.
 ? Một con dốc lên đều: đi 10 m trên dốc thì cao thêm 0,8 m. Đi hết dốc dài 125 m thì cao thêm
 > 10 m | 12,5 m | 8 m | 100 m
 = $\f{h}{0,8}=\f{125}{10}$ nên $h=10$. Cao thêm 10 m.
@@ -167,7 +167,7 @@ Cùng một lúc, bóng của một tòa nhà trên mặt đất dài 27 m, bón
 = $△HBA∽△HAC$: $\f{HB}{HA}=\f{HA}{HC}=\f{3}{4}$, $HB=9$, $HC=16$, $BC=25$.
 ? Tam giác $ABC$ vuông tại $A$, đường cao $AH$. Diện tích tam giác $HBA$ là 9 cm², tam giác $HAC$ là 16 cm². Tỉ số $\f{AB}{BC}$ bằng
 > $\f{3}{5}$ | $\f{3}{4}$ | $\f{9}{25}$ | $\f{4}{5}$
-= Diện tích tam giác $ABC$ là 25 cm². $△HBA∽△ABC$ theo tỉ số $\f{AB}{BC}$, bình phương tỉ số bằng $\f{9}{25}$ nên $\f{AB}{BC}=\f{3}{5}$.
+= Diện tích tam giác $ABC$ là 25 cm². $△HBA∽△ABC$ theo tỉ số $\f{AB}{BC}$; cạnh đáy và chiều cao tương ứng cùng theo tỉ số đó nên bình phương của tỉ số này bằng tỉ số diện tích, tức là $\f{9}{25}$ nên $\f{AB}{BC}=\f{3}{5}$.
 ? Hình vuông $DEFG$ nội tiếp tam giác $ABC$ vuông tại $A$ ($D$, $E$ thuộc $BC$, $F$ thuộc $AC$, $G$ thuộc $AB$; $D$ gần $B$). Biết $BD=4$, $EC=9$. Cạnh hình vuông bằng
 > $6$ | $6,5$ | $5$ | $13$
 = $∠B+∠C=90°$ nên $△DBG∽△EFC$: $\f{DB}{EF}=\f{DG}{EC}$, $x^2=4*9=36$, $x=6$.
@@ -176,7 +176,7 @@ Cùng một lúc, bóng của một tòa nhà trên mặt đất dài 27 m, bón
 = $△MDC∽△ABC$: $\f{MD}{AB}=\f{MC}{AC}$, $MD=\f{6*5}{8}=3,75$.
 ? Tam giác nhọn $ABC$ có $∠A=60°$, đường cao $BD$, $CE$. Tỉ số diện tích hai tam giác $ADE$ và $ABC$ là
 > $\f{1}{4}$ | $\f{1}{2}$ | $\f{1}{3}$ | $\f{3}{4}$
-= $∠ABD=30°$ nên $AD=\f{1}{2}AB$. $△ADE∽△ABC$ theo tỉ số $\f{AD}{AB}=\f{1}{2}$, tỉ số diện tích là $\f{1}{4}$.
+= $∠ABD=30°$ nên $AD=\f{1}{2}AB$. $△ADE∽△ABC$ theo tỉ số $\f{AD}{AB}=\f{1}{2}$; cạnh đáy và chiều cao tương ứng cùng theo tỉ số đó nên tỉ số diện tích là $\f{1}{2}*\f{1}{2}=\f{1}{4}$.
 ? Tam giác $ABC$ vuông tại $A$ có phân giác $BD$ chia $AC$ thành $AD=3$, $DC=5$. Độ dài $BC$ là
 > $10$ | $8$ | $12$ | $15$
 = $\f{AB}{BC}=\f{3}{5}$: $AB=3x$, $BC=5x$, $AC=4x=8$, $x=2$, $BC=10$.

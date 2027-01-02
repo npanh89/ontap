@@ -6,7 +6,7 @@ Từ điểm $O$, trên các tia $OA$, $OB$, $OC$ lấy $A'$, $B'$, $C'$ sao cho
 | a) $\f{OA'}{OA}=\f{OB'}{OB}=\f{OC'}{OC}=$ [[2|1/2|4]].
 | b) Theo định lí Thalès đảo, $A'B'$ [[song song với|vuông góc với|cắt]] $AB$.
 | c) $\f{A'B'}{AB}=$ [[2|1/2|4]] nên tam giác $A'B'C'$ [[đồng dạng|không đồng dạng]] với tam giác $ABC$.
-! Hình $H'$ tạo bởi các điểm $M'$ trên tia $OM$ sao cho $OM'=k*OM$ ($k>0$, $M$ chạy trên hình $H$) gọi là hình <b>đồng dạng phối cảnh</b> với $H$; $O$ là <b>tâm phối cảnh</b>, $k$ là <b>tỉ số đồng dạng</b> (tỉ số vị tự).
+! Hình $H'$ tạo bởi các điểm $M'$ trên tia $OM$ sao cho $OM'=k*OM$ ($k>0$, $M$ chạy trên hình $H$) gọi là hình <b>đồng dạng phối cảnh</b> với $H$; $O$ là <b>tâm phối cảnh</b>, $k$ là <b>tỉ số đồng dạng</b>.
 # c pt Hoạt động 2. Phóng to và thu nhỏ
 Hình $H'$ đồng dạng phối cảnh với $H$ theo tỉ số $k$.
 - a) $k=3$ :: [[H' là hình phóng to của H|H' là hình thu nhỏ của H|H' bằng H]]

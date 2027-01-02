@@ -129,9 +129,9 @@ Cánh diều hình tứ giác $ABCD$ có $AB=AD$, $CB=CD$, $∠B=110°$, $∠C=6
 ? Tứ giác $ABCD$ có $∠A=∠B$, $∠C=∠D$. Khi đó
 > $AB // CD$ | $AD // BC$ | $AC ⊥ BD$ | $AB=CD$
 = $2∠A+2∠D=360°$ nên $∠A+∠D=180°$, suy ra $AB // CD$.
-? Số đường chéo của tứ giác, ngũ giác lần lượt là
-> 2 và 5 | 2 và 4 | 4 và 5 | 1 và 3
-= Ngũ giác: mỗi đỉnh nối được 2 đường chéo, $\f{5*2}{2}=5$; tứ giác: 2.
+? Tứ giác $ABCD$ có $∠A+∠B=150°$ và $∠C=2∠D$. Số đo góc $C$ là
+> 140° | 70° | 100° | 120°
+= $∠C+∠D=360°-150°=210°$, $3∠D=210°$, $∠D=70°$, $∠C=140°$.
 ? Một tứ giác có ba cạnh 3 cm, 4 cm, 5 cm. Cạnh thứ tư <b>không thể</b> dài
 > 13 cm | 10 cm | 6 cm | 2 cm
 = Mỗi cạnh nhỏ hơn tổng ba cạnh kia: cạnh thứ tư nhỏ hơn $3+4+5=12$ cm.
@@ -169,9 +169,9 @@ Cánh diều hình tứ giác $ABCD$ có $AB=AD$, $CB=CD$, $∠B=110°$, $∠C=6
 ? Hai tia phân giác của hai góc kề một cạnh của tứ giác vuông góc với nhau khi hai góc đó
 > bù nhau | phụ nhau | bằng nhau | đều nhọn
 = Nửa tổng hai góc bằng 90° nên tổng bằng 180°, tức là bù nhau.
-? Một đa giác lồi 8 cạnh có tổng các góc bằng
-> 1 080° | 1 440° | 900° | 1 260°
-= Chia từ một đỉnh thành 6 tam giác: $6*180°=1080°$.
+? Tứ giác $ABCD$ có $∠A-∠B=∠B-∠C=∠C-∠D=20°$. Góc lớn nhất của tứ giác bằng
+> 120° | 110° | 100° | 140°
+= Đặt $∠D=x$ thì các góc là $x$; $x+20°$; $x+40°$; $x+60°$. $4x+120°=360°$, $x=60°$, góc lớn nhất là 120°.
 ? Tứ giác $ABCD$ có $AB=BC=CD$, $∠B=90°$, $∠C=150°$. Tam giác $ACD$ có góc $ACD$ bằng
 > 105° | 60° | 90° | 75°
 = Tam giác $ABC$ vuông cân nên $∠ACB=45°$; $∠ACD=150°-45°=105°$.
@@ -189,15 +189,15 @@ Cánh diều hình tứ giác $ABCD$ có $AB=AD$, $CB=CD$, $∠B=110°$, $∠C=6
 - $MA+MB+MC+MD$ luôn lớn hơn chu vi tứ giác. :: Với hình vuông cạnh 1, tổng hai đường chéo nhỏ hơn 4.
 + $MA+MB+MC+MD$ lớn hơn nửa chu vi. :: Cộng $MA+MB>AB$ và ba bất đẳng thức tương tự.
 + Tổng bốn góc $AMB$, $BMC$, $CMD$, $DMA$ bằng 360°. :: Bốn góc quanh điểm $M$.
-?? Một đa giác lồi có $n$ cạnh ($n>=3$).
-+ Tổng các góc bằng $(n-2)*180°$. :: Chia thành $n-2$ tam giác.
-- Số đường chéo là $n(n-3)$. :: Là $\f{n(n-3)}{2}$.
-+ Tổng các góc ngoài bằng 360°. :: $n*180°-(n-2)*180°$.
-- Đa giác có nhiều nhất 4 góc nhọn. :: Nhiều nhất 3, vì mỗi góc nhọn cho góc ngoài lớn hơn 90°.
-?= Một đa giác lồi có tổng các góc bằng 900°. Đa giác đó có bao nhiêu cạnh? :: 7
-= $(n-2)*180=900$ nên $n=7$.
-?= Một đa giác có 20 đường chéo. Hỏi đa giác có bao nhiêu cạnh? :: 8
-= $\f{n(n-3)}{2}=20$, $n(n-3)=40=8*5$ nên $n=8$.
+?? Tứ giác $ABCD$ có $∠A+∠B=200°$. Hai tia phân giác của góc $C$ và góc $D$ cắt nhau tại $E$.
++ $∠C+∠D=160°$. :: $360°-200°$.
++ $∠CED=100°$. :: $∠ECD+∠EDC=160°:2=80°$ nên $∠CED=180°-80°$.
+- $∠CED=80°$ vì bằng nửa tổng $∠C+∠D$. :: $∠CED$ bằng nửa tổng $∠A+∠B$, tức là 100°.
+- Cả bốn góc của tứ giác có thể cùng nhỏ hơn 100°. :: Nếu $∠A$ và $∠B$ cùng nhỏ hơn 100° thì tổng nhỏ hơn 200°.
+?= Các góc $A$, $B$, $C$, $D$ của một tứ giác tỉ lệ với 5; 8; 13; 10. Góc lớn nhất hơn góc nhỏ nhất bao nhiêu độ? :: 80
+= $5+8+13+10=36$, $360°:36=10°$. Các góc là 50°, 80°, 130°, 100°; hiệu $130°-50°=80°$.
+?= Tứ giác $ABCD$ có chu vi 66 cm, chu vi tam giác $ABC$ là 56 cm, chu vi tam giác $ACD$ là 60 cm. Tính $AC$. :: 25 :: cm
+= Tổng chu vi hai tam giác bằng chu vi tứ giác cộng $2AC$: $2AC=56+60-66=50$, $AC=25$ (cm).
 ?= Tứ giác $ABCD$ có $AB=AC=AD$, $∠BCD=130°$. Tính $∠BAD$ (độ). :: 100
 = $∠B=∠ACB$, $∠D=∠ACD$ nên $∠B+∠D=130°$; $∠BAD=360°-260°=100°$.
 ?! Cho tứ giác $ABCD$, hai đường thẳng $AB$ và $CD$ cắt nhau tại $E$, hai đường thẳng $AD$ và $BC$ cắt nhau tại $F$. Các tia phân giác của góc $E$ và góc $F$ cắt nhau tại $I$. Biết $∠BAD=130°$, $∠BCD=50°$. Chứng minh $∠EIF=90°$.@hinh("C 0 0;D 3 0;B 1.93 2.3;A 2.67 1.87;E 5.91 0;F 2.48 2.96;I 1.97 1.06","CE BE CF DF EI FI",dut="EF",w=300,vt="A:tr;I:l;D:b;B:l")@

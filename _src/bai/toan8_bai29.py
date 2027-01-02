@@ -11,6 +11,7 @@ Trong đường thẳng $y=ax+b$ ($a!=0$), số $a$ gọi là hệ số góc c�
 Quan sát hai đường thẳng $y=x+1$ và $y=-x+3$.@oxy(-3,4,-2,4,[(1,1,"y = x + 1"),(-1,3,"y = −x + 3")],(),28)@
 | a) Đường thẳng $y=x+1$ có hệ số góc [[dương|âm]], đi [[lên|xuống]] từ trái sang phải, góc tạo với trục $Ox$ là góc [[nhọn|tù|vuông]].
 | b) Đường thẳng $y=-x+3$ có hệ số góc [[âm|dương]], đi [[xuống|lên]] từ trái sang phải, góc tạo với trục $Ox$ là góc [[tù|nhọn|vuông]].
+! Gọi $A$ là giao điểm của đường thẳng $y=ax+b$ với trục $Ox$, $T$ là một điểm thuộc đường thẳng và có tung độ dương. Góc $xAT$ gọi là góc tạo bởi đường thẳng và trục $Ox$.
 ! Ghi nhớ: $a>0$ thì góc tạo bởi đường thẳng $y=ax+b$ và trục $Ox$ là góc nhọn; $a<0$ thì góc đó là góc tù. Khi $a>0$, $a$ càng lớn thì góc càng lớn.
 # c ss Hoạt động 3. Đường thẳng song song, trùng nhau, cắt nhau
 Cho hai đường thẳng $y=ax+b$ và $y=a'x+b'$ (với $a$, $a'$ khác 0).@oxy(-3,4,-3,4,[(2,1,"y = 2x + 1"),(2,-2,"y = 2x − 2"),(-1,2,"y = −x + 2")],(),28)@

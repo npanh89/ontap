@@ -13,6 +13,8 @@ Chọn từ hoặc số thích hợp.
 - b) $△ABC∽△MNP$ với tỉ số $3$ thì $△MNP∽△ABC$ với tỉ số :: [[1/3|3|−3]]
 - c) Hai tam giác đều bất kì :: [[Luôn đồng dạng|Chưa chắc đồng dạng]]
 - d) Hai tam giác cân bất kì :: [[Chưa chắc đồng dạng|Luôn đồng dạng]]
+- e) $△ABC∽△MNP$ với tỉ số $2$, $△MNP∽△DEF$ với tỉ số $3$ thì $△ABC∽△DEF$ với tỉ số :: [[6|5|2/3]]
+! Tổng quát: nếu $△ABC∽△MNP$ với tỉ số $k$ và $△MNP∽△DEF$ với tỉ số $m$ thì $△ABC∽△DEF$ với tỉ số $k*m$.
 # c dl Hoạt động 3. Định lí
 Trong tam giác $ABC$, đường thẳng song song với $BC$ cắt $AB$, $AC$ lần lượt tại $M$, $N$.@hinh("A 1.5 4;B 0 0;C 5 0;M 0.9 2.4;N 2.9 2.4","ABCA MN",goc="AMN;ABC",ghi="AM:2;-MB:3")@
 | a) Vì $MN$ // $BC$ nên $∠AMN$ bằng góc [[ABC|ACB|BAC]] (hai góc [[đồng vị|so le trong|kề bù]]).

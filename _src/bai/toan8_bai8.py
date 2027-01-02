@@ -6,7 +6,7 @@ Thực hiện phép nhân $(A+B)(A^2-AB+B^2)$.
 | a) $A*(A^2-AB+B^2)=$ [[A³ − A²B + AB²|A³ + A²B + AB²|A³ − AB + B²]].
 | b) $B*(A^2-AB+B^2)=$ [[A²B − AB² + B³|A²B + AB² + B³|A² − AB² + B³]].
 | c) Cộng lại: $(A+B)(A^2-AB+B^2)=$ [[A³ + B³|(A + B)³|A³ − B³]].
-! $A^3+B^3=(A+B)(A^2-AB+B^2)$. Biểu thức $A^2-AB+B^2$ gọi là <b>bình phương thiếu của hiệu</b> $A-B$.
+! $A^3+B^3=(A+B)(A^2-AB+B^2)$. Trong nhân tử thứ hai, hạng tử ở giữa là $-AB$, không phải $-2AB$.
 # c hieu Hoạt động 2. Hiệu hai lập phương
 Tương tự, $(A-B)(A^2+AB+B^2)=A^3-B^3$.
 | a) $x^3-8=x^3-2^3=(x-2)($ [[x² + 2x + 4|x² − 2x + 4|x² + 4x + 4]] $)$.
@@ -18,6 +18,15 @@ Tương tự, $(A-B)(A^2+AB+B^2)=A^3-B^3$.
 - b) $x^3-y^3$ :: [[Hiệu hai lập phương|Lập phương của một hiệu]]
 - c) $x^3+125$ :: [[Tổng hai lập phương|Lập phương của một tổng]]
 - d) $(x+5)^3$ :: [[Lập phương của một tổng|Tổng hai lập phương]]
+# c bay Hoạt động 4. Bảy hằng đẳng thức đáng nhớ
+Em nhớ lại các hằng đẳng thức đã học ở Bài 6, 7, 8 và hoàn thành bảng tổng kết.
+- 1) $A^2-B^2$ :: [[(A − B)(A + B)|(A − B)²]]
+- 2) $(A+B)^2$ :: [[A² + 2AB + B²|A² + AB + B²]]
+- 3) $(A-B)^2$ :: [[A² − 2AB + B²|A² − 2AB − B²]]
+- 4) $(A+B)^3$ :: [[A³ + 3A²B + 3AB² + B³|A³ + A²B + AB² + B³]]
+- 5) $(A-B)^3$ :: [[A³ − 3A²B + 3AB² − B³|A³ − 3A²B − 3AB² − B³]]
+- 6) $A^3+B^3$ :: [[(A + B)(A² − AB + B²)|(A + B)(A² + AB + B²)]]
+- 7) $A^3-B^3$ :: [[(A − B)(A² + AB + B²)|(A − B)(A² − AB + B²)]]
 == II. Luyện tập
 # c b1 Bài 1. Viết thành tích hoặc thành tổng
 Chọn kết quả đúng.
@@ -55,9 +64,9 @@ Hai bể nước hình lập phương có cạnh $a$ và $b$ (m), biết $a+b=5$
 ? $(x+5)(x^2-5x+25)$ bằng
 > $x^3+125$ | $x^3-125$ | $x^3+25$ | $(x+5)^3$
 = $x^3+5^3=x^3+125$.
-? Bình phương thiếu của tổng $x+3$ là
-> $x^2+3x+9$ | $x^2+6x+9$ | $x^2-3x+9$ | $x^2+9$
-= $x^2+x*3+3^2=x^2+3x+9$.
+? Biết $x^3-125=(x-5)*M$. Đa thức $M$ là
+> $x^2+5x+25$ | $x^2+10x+25$ | $x^2-5x+25$ | $x^2+25$
+= $x^3-5^3=(x-5)(x^2+x*5+5^2)$ nên $M=x^2+5x+25$.
 ? $8x^3-1$ bằng
 > $(2x-1)(4x^2+2x+1)$ | $(2x-1)(4x^2-2x+1)$ | $(8x-1)(64x^2+8x+1)$ | $(2x-1)(4x^2+4x+1)$
 = $(2x)^3-1=(2x-1)(4x^2+2x+1)$.
@@ -83,7 +92,7 @@ Hai bể nước hình lập phương có cạnh $a$ và $b$ (m), biết $a+b=5$
 + $x^3+y^3=(x+y)(x^2-xy+y^2)$. :: Tổng hai lập phương.
 - $x^3-1=(x-1)(x^2-x+1)$. :: Phải là $(x-1)(x^2+x+1)$.
 + $(x+2)(x^2-2x+4)-8=x^3$. :: $x^3+8-8$.
-- $(x-3)(x^2+6x+9)=x^3-27$. :: $x^2+6x+9$ là bình phương đủ, không phải bình phương thiếu.
+- $(x-3)(x^2+6x+9)=x^3-27$. :: Phải là $(x-3)(x^2+3x+9)=x^3-27$.
 ?? Cho $A=(x-3)(x^2+3x+9)$.
 + $A=x^3-27$. :: Hiệu hai lập phương.
 + Tại $x=0$ thì $A=-27$. :: $0-27$.
@@ -174,9 +183,9 @@ Hai bể nước hình lập phương có cạnh $a$ và $b$ (m), biết $a+b=5$
 ? Biết $a^3-b^3=26$ và $a-b=2$. Giá trị của $ab$ là
 > 3 | 4 | 6 | 13
 = $8+3ab*2=26$ nên $ab=3$.
-? Biết phương trình $x^2-x+1=0$ không có nghiệm. Khi đó phương trình $x^3+1=0$ có nghiệm
-> $x=-1$ duy nhất | $x=1$ duy nhất | $x=1$ và $x=-1$ | không có
-= $(x+1)(x^2-x+1)=0$ nên $x+1=0$, $x=-1$.
+? Với mọi $x$ ta có $x^2-x+1>0$. Các giá trị của $x$ thỏa mãn $x^3+1=0$ là
+> chỉ $x=-1$ | chỉ $x=1$ | $x=1$ và $x=-1$ | không có giá trị nào
+= $(x+1)(x^2-x+1)=0$ mà $x^2-x+1$ khác 0 nên $x+1=0$, $x=-1$.
 ? Cho $a+b+c=0$ và $abc=5$. Giá trị của $a^3+b^3+c^3$ là
 > 15 | 5 | 125 | 0
 = $a^3+b^3+c^3=3abc=15$.

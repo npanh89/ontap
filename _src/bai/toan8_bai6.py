@@ -1,19 +1,26 @@
 from t8 import doc
 KEY, PHIEU, BAI_TAP = doc(6, r"""
 == I. Hình thành kiến thức
-# c hb Hoạt động 1. Hiệu hai bình phương
+# c hd Hoạt động 1. Hằng đẳng thức là gì?
+Nếu hai biểu thức luôn nhận giá trị bằng nhau với mọi giá trị của biến thì đẳng thức giữa chúng gọi là một <b>hằng đẳng thức</b>.
+| a) Với $x=1$: $x+2=$ [[3|2|4]] và $4x-1=$ [[3|4|5]]. Với $x=2$: $x+2=4$ còn $4x-1=$ [[7|4|8]].
+| b) Vậy $x+2=4x-1$ [[không là hằng đẳng thức|là hằng đẳng thức]].
+| c) $a(b+c)=ab+ac$ [[là hằng đẳng thức|không là hằng đẳng thức]], vì đúng với mọi $a$, $b$, $c$.
+| d) $(x-1)+(x+1)=2x$ [[là hằng đẳng thức|không là hằng đẳng thức]].
+! Muốn chỉ ra một đẳng thức <b>không</b> là hằng đẳng thức, chỉ cần tìm một giá trị của biến làm hai vế khác nhau.
+# c hb Hoạt động 2. Hiệu hai bình phương
 Thực hiện phép nhân $(A-B)(A+B)$.
 | a) $(A-B)(A+B)=A^2+AB-AB-B^2=$ [[A² − B²|A² + B²|A² − 2AB + B²]].
 | b) $x^2-9=x^2-3^2=$ [[(x − 3)(x + 3)|(x − 3)²|(x − 9)(x + 9)]].
 | c) $(2x+5)(2x-5)=(2x)^2-5^2=$ [[4x² − 25|2x² − 25|4x² + 25]].
 ! $A^2-B^2=(A-B)(A+B)$.
-# c bt Hoạt động 2. Bình phương của một tổng
+# c bt Hoạt động 3. Bình phương của một tổng
 Hình vuông cạnh $a+b$ được chia thành hai hình vuông và hai hình chữ nhật.@hinh("A 0 0;B 5 0;C 5 5;D 0 5;E 3 0;F 3 5;G 0 3;H 5 3","ABCDA EF GH",ghi="AE:a;EB:b;AG:a;GD:b",an="A B C D E F G H",w=190)@
 | a) Hai hình vuông có diện tích $a^2$ và [[b²|ab|2b]]; mỗi hình chữ nhật có diện tích [[ab|2ab|a + b]].
 | b) $(a+b)^2=$ [[a² + 2ab + b²|a² + b²|a² + ab + b²]].
 | c) $(x+3)^2=$ [[x² + 6x + 9|x² + 9|x² + 3x + 9]].
 ! $(A+B)^2=A^2+2AB+B^2$. Nhớ hạng tử $2AB$.
-# c bh Hoạt động 3. Bình phương của một hiệu
+# c bh Hoạt động 4. Bình phương của một hiệu
 | a) $(A-B)^2=(A-B)(A-B)=A^2-AB-AB+B^2=$ [[A² − 2AB + B²|A² − B²|A² − 2AB − B²]].
 | b) $(x-5)^2=$ [[x² − 10x + 25|x² − 25|x² − 10x − 25]].
 | c) $(2x-y)^2=$ [[4x² − 4xy + y²|4x² − 2xy + y²|2x² − 4xy + y²]].
