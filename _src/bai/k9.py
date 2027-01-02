@@ -17,6 +17,7 @@ Dong khong co ki hieu dau dong thi noi tiep dong truoc. `C2H5OH` -> cong thuc ho
 """
 import random, re
 import hinh9
+KHO = vars(hinh9)  # thpt.py doi tam sang kho hinh cua mon khac
 SUB = str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉"); SUP = str.maketrans("0123456789+-", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻")
 
 def hoa(s):
@@ -25,7 +26,7 @@ def hoa(s):
     s = re.sub(r"->\[([^\]]*)\]", r"–(\1)→", s)
     return s.replace("->", "→").replace("(r)", "(r)").replace("^", "↑")
 def chu(s):
-    s = re.sub(r"\{\{(.+?)\}\}(?!\})", lambda m: str(eval(m[1], vars(hinh9))), s, flags=re.S)
+    s = re.sub(r"\{\{(.+?)\}\}(?!\})", lambda m: str(eval(m[1], KHO)), s, flags=re.S)
     return re.sub(r"`([^`]+)`", lambda m: hoa(m[1]), s).strip()
 
 def _dong(txt):
@@ -70,7 +71,7 @@ def _phieu(txt, rd):
         assert not any("$" in x for o in m.get("ngan", []) for x in o), m["ten"]
     return P
 
-def _vn(x): return f"{x:,.10f}".rstrip("0").rstrip(".").replace(",", " ").replace(".", ",")
+def _vn(x): return ("−" if x < 0 else "") + f"{abs(x):,.10f}".rstrip("0").rstrip(".").replace(",", " ").replace(".", ",")
 def _baitap(txt, key, rd):
     B, cur = [], None; vt = []
     for k, v in _dong(txt):

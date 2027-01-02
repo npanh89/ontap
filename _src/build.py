@@ -124,6 +124,7 @@ import toan10_ds; BAI += toan10_ds.BAI(struct, LN_T10)  # Toan 10: danh sach bai
 for b in BAI:
     if b["lop"] == "12": b["SCORE_NOTE"] = NOTE_DEFAULT.replace("mỗi câu trắc nghiệm và mỗi câu Đúng/Sai", "mỗi câu trắc nghiệm, Đúng/Sai và trả lời ngắn")
 import toan9_muc; BAI += toan9_muc.BAI(struct)  # Toan 9: danh muc bai nam trong _src/bai/toan9_muc.py
+import thpt; BAI += thpt.ds(struct, NOTE_DEFAULT.replace("mỗi câu trắc nghiệm và mỗi câu Đúng/Sai", "mỗi câu trắc nghiệm, Đúng/Sai và trả lời ngắn"))  # Li, Hoa, Sinh 10-12: moi bai mot file, xem _src/thpt.py
 for b in BAI:
     m = importlib.import_module(b["module"]) if isinstance(b["module"], str) else b["module"]; SETS += m.BAI_TAP; n = f"Bài {b['so']}"
     from mach import mach  # chi dung cho phieu co muc "thu" (bam cong tac de dong, mo mach)
@@ -156,7 +157,7 @@ def redirect(target, note):
 '''
 
 # 1. Menu
-w("index.html", open(W + "menu_tpl.html", encoding="utf-8").read().replace("/*T12CSS*/", css).replace("/*BAI_TOAN9*/", toan9_muc.MENU()).replace("/*BAI_KHTN9*/[]", khtn9_ds.menu()).replace("/*KHTN8_BAI*/", khtn8_lib.menu_bai(BAI))
+w("index.html", thpt.menu(open(W + "menu_tpl.html", encoding="utf-8").read()).replace("/*T12CSS*/", css).replace("/*BAI_TOAN9*/", toan9_muc.MENU()).replace("/*BAI_KHTN9*/[]", khtn9_ds.menu()).replace("/*KHTN8_BAI*/", khtn8_lib.menu_bai(BAI))
   .replace("/*BAI_TOAN8*/", ",\n            ".join(f'{{ url: "lop8/toan/bai{so}/", ten: "Bài {so}. {ten}", mo: "Phiếu học tập · bài tập có lời giải" }}' for so, ten, *_ in toan8_ds.DS)))
 # 2. Trang lop/mon/dot
 tpl = open(W + "page_tpl.html", encoding="utf-8").read()
