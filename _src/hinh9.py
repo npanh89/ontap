@@ -94,3 +94,12 @@ def pha_he(ng, vc):
     w = max(x for x, _, _ in P.values()) + 50; h = top + 80
     cg = f'<rect x="12" y="{h-32}" width="16" height="16" fill="#fff" stroke="{M}"/>' + t(34, h - 19, "Nam", a="start", f=12) + f'<circle cx="80" cy="{h-24}" r="8" fill="#fff" stroke="{M}"/>' + t(94, h - 19, "Nữ", a="start", f=12) + f'<rect x="126" y="{h-32}" width="16" height="16" fill="#334155" stroke="{M}"/>' + f'<circle cx="156" cy="{h-24}" r="8" fill="#334155" stroke="{M}"/>' + t(170, h - 19, "Bị bệnh", a="start", f=12)
     return svg(max(w, 240), h, b + cg)
+def mang_cong():
+    """Mang cong nhan: vien bi tha tu A, qua B, len C, toi D (ngang do cao A)."""
+    b = '<path d="M30 40C90 40 90 180 150 180S200 110 240 110S300 180 340 180S400 40 440 40" fill="none" stroke="#0f766e" stroke-width="4"/>' + ln(20, 185, 450, 185, "#64748b", 2)
+    for x, y, c in ((38, 30, "A"), (150, 168, "B"), (240, 98, "C"), (340, 168, "D"), (434, 30, "E")):
+        b += f'<circle cx="{x}" cy="{y}" r="9" fill="{DO if c == "A" else "#fca5a5"}"/>' + t(x + 18, y - 4, c)
+    return svg(470, 210, b + t(235, 204, "Mốc thế năng", "#64748b", f=12))
+def con_lac():
+    b = ln(90, 14, 250, 14, M, 4) + "".join(ln(170, 14, x, y, M, 2, d) + f'<circle cx="{x}" cy="{y}" r="12" fill="{DO if c == "A" else "#fca5a5"}"/>' + t(x + dx, y + 28, c) for x, y, d, c, dx in ((80, 110, "", "A", 0), (170, 146, "5 4", "O", 0), (260, 110, "5 4", "B", 0)))
+    return svg(340, 186, b)
