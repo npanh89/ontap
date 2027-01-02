@@ -31,3 +31,12 @@ def chu_trinh(s, w=118, rx=128, ry=92, giua=""):
     for i, (x, y) in enumerate(C): b += o(x - w / 2, y - h / 2, w, h, "/".join(K[i]), MAU_S[i % len(MAU_S)], fs=13)
     for i, d in enumerate(_cat(giua, 16) if giua else []): b += t(W / 2, H / 2 + 5 + i * 17, d, f=13)
     return svg(W, H, b)
+def dien_the():
+    """Do thi dien the hoat dong: truc dung -80..+40 mV, truc ngang 0..6 ms."""
+    X = lambda ms: 58 + ms * 44; Y = lambda mv: 150 - mv * 1.15; b = ""
+    for v in (-70, -50, 0, 30): b += ln(58, Y(v), 322, Y(v), "#e2e8f0", 1) + t(52, Y(v) + 4, str(v).replace("-", "−") if v <= 0 else f"+{v}", a="end", f=12, b=500)
+    for i in range(7): b += ln(X(i), Y(-85) - 3, X(i), Y(-85) + 3, M, 1) + t(X(i), Y(-85) + 17, str(i), f=12, b=500)
+    b += mt(58, Y(-85), 344, Y(-85)) + mt(58, Y(-85), 58, 92) + t(344, Y(-85) + 32, "Thời gian (ms)", a="end", f=12) + t(8, 84, "Điện thế màng (mV)", a="start", f=12)
+    b += f'<path d="M{X(0)} {Y(-70)}H{X(1)}L{X(1.5)} {Y(-50)}L{X(2)} {Y(30)}L{X(2.8)} {Y(-78)}Q{X(3.2)} {Y(-80)} {X(3.8)} {Y(-70)}H{X(6)}" fill="none" stroke="#dc2626" stroke-width="2.5"/>'
+    b += t(X(1.62), Y(5), "1", "#2563eb", a="end") + t(X(2.1), Y(32), "2", "#2563eb", a="start") + t(X(2.6), Y(-20), "3", "#2563eb", a="start")
+    return f'<div class="fig"><svg viewBox="0 70 350 220" width="350" style="background:#fff;border-radius:10px;max-width:100%">{b}</svg></div>'
