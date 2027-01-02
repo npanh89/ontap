@@ -199,12 +199,12 @@ Một nhà vườn có cây cam rất ngon. Nên nhân giống bằng hạt hay 
 - 100
 - 70
 > 100 tế bào tạo 100 trứng; 100 · 30% = 30.
-? Cơ thể AaBb (hai cặp gene trên hai cặp NST). Một tế bào sinh tinh giảm phân không có trao đổi chéo tạo ra tối đa bao nhiêu loại tinh trùng?
-= 2
-- 4
-- 1
-- 8
-> Một tế bào chỉ có một kiểu sắp xếp ở kì giữa I nên tạo 2 loại: AB và ab, hoặc Ab và aB.
+? Cơ thể AaBb (hai cặp gene nằm trên hai cặp NST) giảm phân bình thường cho các loại giao tử
+= AB, Ab, aB, ab
+- AB và ab
+- Aa và Bb
+- AaBb
+> Mỗi giao tử nhận một allele của mỗi cặp gene; hai cặp NST phân li độc lập và tổ hợp tự do.
 ? Khi quan sát một tế bào, thấy các NST kép xếp hai hàng ở mặt phẳng giữa thoi. Tế bào đang ở
 = kì giữa I của giảm phân
 - kì giữa của nguyên phân

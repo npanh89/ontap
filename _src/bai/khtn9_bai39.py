@@ -17,7 +17,7 @@ DNA mẹ có trình tự như hình. Hãy xác định hai DNA con.{{dna("ATCGGA
 : a) Mạch mới được tổng hợp trên mạch khuôn 1 có trình tự [[TAGCCT|ATCGGA|UAGCCU]].
 : b) Mạch mới được tổng hợp trên mạch khuôn 2 có trình tự [[ATCGGA|TAGCCT|AUCGGA]].
 : c) Hai DNA con [[giống nhau và giống DNA mẹ|khác nhau|chỉ giống nhau một nửa]].
-! sau 1 lần tái bản được 2 DNA con; sau n lần tái bản liên tiếp, từ 1 DNA ban đầu được 2ⁿ DNA con.
+! nhờ tái bản, thông tin di truyền được truyền nguyên vẹn từ tế bào mẹ sang hai tế bào con.
 @ Hoạt động 3. Quá trình phiên mã
 : a) Phiên mã là quá trình tổng hợp [[RNA|DNA|protein]] dựa trên trình tự của gene.
 : b) Khi phiên mã, chỉ [[một mạch|hai mạch]] của gene được dùng làm khuôn.
@@ -163,12 +163,12 @@ Khi vết thương ở da liền lại, các tế bào da phân chia liên tục
 ?tl Một mạch của gene (mạch khuôn) có trình tự 3’ – TACCGTTAAGCA – 5’. Viết trình tự mạch còn lại và trình tự mRNA.
 > Mạch còn lại: 5’ – ATGGCAATTCGT – 3’<br>mRNA: 5’ – AUGGCAAUUCGU – 3’
 # lt | Luyện tập tổng hợp | Trung bình | 40
-? Một DNA tái bản liên tiếp 5 lần tạo ra số DNA con là
-= 32
-- 10
-- 25
-- 16
-> 2⁵ = 32.
+? Một mạch cũ trong DNA con có trình tự …G G A T C A…. Mạch mới liên kết với nó có trình tự
+= …C C T A G T…
+- …G G A T C A…
+- …C C U A G U…
+- …A A G C T G…
+> G liên kết với C, A liên kết với T.
 ? Một gene có 2 400 nucleotide tái bản 1 lần. Số nucleotide tự do môi trường cung cấp là
 = 2 400
 - 1 200
@@ -247,8 +247,8 @@ Khi vết thương ở da liền lại, các tế bào da phân chia liên tục
 - Tỉ lệ A của gene là 50%. > (20% + 30%) : 2 = 25%.
 ?so Có 3 phân tử DNA, mỗi phân tử tái bản một lần. Tính tổng số DNA con tạo thành. | 6 | phân tử
 > 3 · 2 = 6.
-?so Một DNA tái bản một số lần tạo ra 64 DNA con. Tính số lần tái bản. | 6 | lần
-> 2⁶ = 64 nên số lần tái bản là 6.
+?so Một gene phiên mã 6 lần. Có bao nhiêu phân tử RNA được tạo ra? | 6 | phân tử
+> Mỗi lần phiên mã tạo một phân tử RNA nên có 6 phân tử.
 ?so Gene có 1 500 cặp nucleotide phiên mã 4 lần. Môi trường cung cấp bao nhiêu nucleotide? | 6000 | nucleotide
 > Mỗi lần cần 1 500 nucleotide; 4 lần cần 1 500 · 4 = 6000.
 ?so Gene có 450 nucleotide loại G, tái bản một lần. Môi trường cung cấp bao nhiêu nucleotide loại G? | 450 | nucleotide

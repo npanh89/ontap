@@ -153,7 +153,7 @@ Viết sơ đồ lai phân tích ruồi đực F<sub>1</sub> trong thí nghiệm
 + Người (2n = 46) có 23 cặp NST, mỗi cặp mang nhiều gene. > Số gene khoảng hai mươi nghìn.
 - Di truyền liên kết làm cho quy luật phân li độc lập không còn đúng. > Phân li độc lập vẫn đúng với các gene trên các cặp NST khác nhau.
 + Di truyền liên kết bảo đảm sự di truyền bền vững của nhóm tính trạng. > Các tính trạng đi cùng nhau.
-?ds Xét kiểu gene $\dfrac{AB}{ab}$ và AaBb, không có trao đổi chéo.
+?ds Xét kiểu gene $\dfrac{AB}{ab}$ (liên kết hoàn toàn) và AaBb (phân li độc lập).
 + Cả hai đều dị hợp hai cặp gene. > Aa và Bb.
 - Cả hai đều cho 4 loại giao tử. > $\dfrac{AB}{ab}$ chỉ cho 2 loại.
 + Ở $\dfrac{AB}{ab}$, gene A và B nằm trên cùng một NST. > Viết cùng phía gạch.
@@ -205,18 +205,18 @@ Viết sơ đồ lai phân tích ruồi đực F<sub>1</sub> trong thí nghiệm
 - 40
 - 5
 > n = 10.
-? Cơ thể $\dfrac{AB}{ab}Dd$ giảm phân, liên kết hoàn toàn, cho tối đa bao nhiêu loại giao tử?
-= 4
-- 8
-- 2
-- 6
-> 2 loại (AB, ab) nhân 2 loại (D, d) = 4.
-? Cơ thể $\dfrac{AB}{ab}Dd$ cho giao tử AB D với tỉ lệ
-= 25%
-- 50%
-- 12,5%
-- 75%
-> 1/2 · 1/2 = 1/4.
+? Hai cặp gene nào sau đây có thể di truyền liên kết với nhau?
+= Hai cặp gene cùng nằm trên một cặp NST tương đồng
+- Hai cặp gene nằm trên hai cặp NST khác nhau
+- Một gene trong nhân và một gene trong ti thể
+- Hai cặp gene ở hai loài khác nhau
+> Các gene trên cùng một NST phân li cùng nhau trong giảm phân.
+? So với cơ thể AaBb phân li độc lập, cơ thể $\dfrac{AB}{ab}$ liên kết hoàn toàn cho
+= ít loại giao tử hơn
+- nhiều loại giao tử hơn
+- số loại giao tử như nhau
+- chỉ một loại giao tử
+> AaBb cho 4 loại, $\dfrac{AB}{ab}$ chỉ cho 2 loại.
 ? F<sub>1</sub> dị hợp hai cặp gene tự thụ phấn được F<sub>2</sub> tỉ lệ 3 cao, đỏ : 1 thấp, trắng. Có thể kết luận
 = hai gene liên kết, F<sub>1</sub> là $\dfrac{AB}{ab}$
 - hai gene phân li độc lập, F<sub>1</sub> là AaBb
@@ -251,8 +251,8 @@ Viết sơ đồ lai phân tích ruồi đực F<sub>1</sub> trong thí nghiệm
 > Tỉ lệ 1/4: 480 : 4 = 120.
 ?so Lai $\dfrac{Ab}{aB} \times \dfrac{Ab}{aB}$ được 600 cây con. Tính số cây trội về cả hai tính trạng. | 300 | cây
 > Chiếm 2/4: 600 · 1/2 = 300.
-?so Cơ thể $\dfrac{AB}{ab}\,\dfrac{DE}{de}$ (hai cặp NST, liên kết hoàn toàn) cho tối đa bao nhiêu loại giao tử? | 4 | loại
-> 2 · 2 = 4 loại: ABDE, ABde, abDE, abde.
+?so Lai phân tích ruồi đực F<sub>1</sub> thân xám, cánh dài được 360 ruồi con. Theo lí thuyết có bao nhiêu ruồi thân xám, cánh dài? | 180 | con
+> Tỉ lệ 1 xám, dài : 1 đen, cụt nên có 360 : 2 = 180 con.
 ?tl Cà chua: thân cao (A) trội so với thân thấp (a), quả tròn (B) trội so với quả bầu dục (b), liên kết hoàn toàn. Cho cây cao, tròn thuần chủng lai với cây thấp, bầu dục, F<sub>1</sub> tự thụ phấn. Viết sơ đồ lai đến F<sub>2</sub>.
 > P: $\dfrac{AB}{AB} \times \dfrac{ab}{ab}$; F<sub>1</sub>: 100% $\dfrac{AB}{ab}$ (cao, tròn).<br>F<sub>1</sub> × F<sub>1</sub>: giao tử AB, ab.<br>F<sub>2</sub>: 1 $\dfrac{AB}{AB}$ : 2 $\dfrac{AB}{ab}$ : 1 $\dfrac{ab}{ab}$; kiểu hình 3 cao, tròn : 1 thấp, bầu dục.
 ?tl Với các gene như trên, cho cây cao, bầu dục thuần chủng lai với cây thấp, tròn thuần chủng. Xác định tỉ lệ kiểu hình F<sub>2</sub>.
@@ -270,18 +270,18 @@ Viết sơ đồ lai phân tích ruồi đực F<sub>1</sub> trong thí nghiệm
 - 1 : 1
 - 9 : 3 : 3 : 1
 > Con: AB/Ab, AB/aB (trội, trội 2/4); Ab/ab (trội, lặn 1/4); aB/ab (lặn, trội 1/4).
-? Phép lai $\dfrac{AB}{ab}Dd \times \dfrac{ab}{ab}dd$ cho số kiểu hình ở đời con là
-= 4
-- 2
-- 8
-- 6
-> 2 kiểu hình (A-B-, aabb) nhân 2 (D-, dd) = 4.
-? Một loài có 2n = 14. Ba cặp gene dị hợp nằm trên hai cặp NST (hai cặp gene cùng nằm trên một cặp). Khi lai phân tích, không trao đổi chéo, tỉ lệ kiểu hình đời con là
+? Một loài có bốn cặp gene nằm trên hai cặp NST: cặp 1 mang A, a và B, b; cặp 2 mang D, d và E, e. Nhóm gene nào sau đây thường di truyền cùng nhau?
+= A và B
+- A và D
+- B và E
+- A và E
+> A và B cùng nằm trên một NST; các gene còn lại trong từng phương án nằm trên hai cặp NST khác nhau.
+? Lai phân tích cơ thể dị hợp hai cặp gene. Kết quả nào chứng tỏ hai gene nằm trên hai cặp NST khác nhau?
 = 1 : 1 : 1 : 1
 - 1 : 1
-- 1 : 1 : 1 : 1 : 1 : 1 : 1 : 1
 - 3 : 1
-> Cơ thể cho 2 · 2 = 4 loại giao tử bằng nhau.
+- 100% một kiểu hình
+> Bốn loại giao tử bằng nhau cho bốn kiểu hình; nếu liên kết hoàn toàn thì chỉ được 1 : 1.
 ?ds Ngô có 2n = 20, người ta đã xác định được hàng nghìn gene.
 + Mỗi NST của ngô mang rất nhiều gene. > Số gene lớn hơn nhiều số NST.
 + Ngô có 10 nhóm gene liên kết. > Bằng số NST trong bộ đơn bội.
