@@ -10,7 +10,7 @@ B = bai(13, "Tổng hợp và phân tích lực. Cân bằng lực", "⚖️", "
 : a) Tổng hợp lực là thay thế các lực tác dụng đồng thời vào một vật bằng [[một lực có tác dụng giống hệt các lực ấy|hai lực lớn hơn|một lực bất kì]].
 : b) Hai lực cùng phương, cùng chiều 300 N và 200 N: hợp lực [[500 N|100 N|250 N]]; cùng phương, ngược chiều: hợp lực [[100 N|500 N|250 N]], hướng theo lực [[300 N|200 N]].
 @ Hoạt động 2. Hai lực đồng quy: quy tắc hình bình hành
-{{vec("0,90,F₁,d 60,70,F₂,x",hbh=True,x=70,y=150,goc="0,60,α")}}
+{{vec("0,90,F₁,d 60,70,F₂,x",hbh=True,x=70,y=150)}}
 : a) Vẽ hình bình hành có hai cạnh là hai lực thành phần, hợp lực là [[đường chéo kẻ từ điểm đồng quy|cạnh thứ ba|đường chéo còn lại]].
 : b) Độ lớn: $F = \sqrt{F_1^2 + F_2^2 + 2F_1F_2\cos\alpha}$ với α là góc [[giữa hai lực thành phần|giữa hợp lực và F₁]].
 : c) Hai lực vuông góc 3 N và 4 N có hợp lực [[5 N|7 N|1 N]]. ~~ hypot(3,4)==5
