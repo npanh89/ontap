@@ -30,7 +30,7 @@ def dt(ds, x, y, ox="t (s)", oy="x (cm)", w=400, h=230, nhan=True, diem=(), vx=N
                 while any(abs(ly - q) < 13 for q in da): ly += 14
                 da.append(ly); b += t(lx, ly, ten, c, "start", 12)
     b += f'<g stroke="#fff" stroke-width="3" style="paint-order:stroke">{so}</g>'
-    for a, k, s in diem: b += f'<circle cx="{X(a):.1f}" cy="{Y(k):.1f}" r="4" fill="{DO}"/>' + t(X(a) + 7, Y(k) - 8, s, DO, "start", 13)
+    for a, k, s in diem: b += f'<circle cx="{X(a):.1f}" cy="{Y(k):.1f}" r="4" fill="{DO}"/>' + t(X(a) + 7, Y(k) + (-8 if k >= goc else 18), s, DO, "start", 13)
     return svg(w, h, b)
 def dh(A, T, ph=0, tmax=None, sx=None, sy=None, ten="", oy="x (cm)", mau=DO, them=(), diem=(), ox="t (s)"):
     """Do thi x = A cos(2 pi t / T + ph)."""
