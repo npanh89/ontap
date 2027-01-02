@@ -1,5 +1,5 @@
 from thpt import bai
-B = bai("sinh10", 23, "Thực hành: Một số phương pháp nghiên cứu vi sinh vật thông dụng, tìm hiểu về các sản phẩm công nghệ vi sinh vật và làm một số sản phẩm lên men từ vi sinh vật", "🥛", """
+B = bai("sinh10", 23, "Thực hành: Phương pháp nghiên cứu vi sinh vật và làm sản phẩm lên men", "🥛", """
 🔬 | Quan sát vi khuẩn | Làm tiêu bản sữa chua, nước dưa
 🥛 | Làm sữa chua | Lên men lactic từ sữa
 🥬 | Làm dưa chua | Lên men lactic từ rau cải
