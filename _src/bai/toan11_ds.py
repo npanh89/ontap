@@ -10,6 +10,9 @@ DS = [
  (25, "Hai mặt phẳng vuông góc", [("📖", "Góc giữa hai mặt phẳng", "Góc nhị diện, góc phẳng nhị diện"), ("🧱", "Hai mặt phẳng vuông góc", "Điều kiện và tính chất"), ("🏛️", "Một số hình đặc biệt", "Lăng trụ đứng, hình hộp, chóp đều, chóp cụt đều")]),
  (26, "Khoảng cách", [("📏", "Điểm đến đường thẳng, mặt phẳng", "Tìm hình chiếu rồi tính độ dài"), ("🟰", "Các đối tượng song song", "Chọn điểm dễ tính nhất"), ("🔀", "Hai đường thẳng chéo nhau", "Đường vuông góc chung")]),
  (27, "Thể tích", [("🔺", "Khối chóp, khối chóp cụt đều", "Công thức và cách tìm chiều cao"), ("📦", "Khối lăng trụ, khối hộp", "Công thức, tỉ số thể tích"), ("🏊", "Bài toán thực tế", "Bể bơi, khuôn đá, khối bê tông")]),
+ (28, "Biến cố hợp, biến cố giao, biến cố độc lập", [("➕", "Biến cố hợp", "Ít nhất một biến cố xảy ra"), ("🔁", "Biến cố giao", "Cả hai biến cố cùng xảy ra"), ("🎲", "Biến cố độc lập", "Không ảnh hưởng xác suất của nhau")]),
+ (29, "Công thức cộng xác suất", [("🚫", "Biến cố xung khắc", "Không thể cùng xảy ra"), ("➕", "Công thức cộng", "Cho hai biến cố xung khắc và hai biến cố bất kì"), ("📋", "Bài toán thực tế", "Khảo sát sở thích, dịch vụ, bảo hiểm")]),
+ (30, "Công thức nhân xác suất cho hai biến cố độc lập", [("✖️", "Công thức nhân", "Dùng khi hai biến cố độc lập"), ("🌳", "Sơ đồ hình cây", "Chia trường hợp, tính nhanh bằng biến cố đối"), ("🎯", "Bài toán thực tế", "Bắn bia, thi đấu, máy móc dự phòng")]),
 ]
 def bai(struct, LN, note):
     note = note.replace("mỗi câu trắc nghiệm và mỗi câu Đúng/Sai", "mỗi câu trắc nghiệm, Đúng/Sai và trả lời ngắn")

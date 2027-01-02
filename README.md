@@ -30,6 +30,9 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 | `/lop11/toan/bai25/` | Toán 11 – Bài 25 (phiếu học tập + bài tập) |
 | `/lop11/toan/bai26/` | Toán 11 – Bài 26 (phiếu học tập + bài tập) |
 | `/lop11/toan/bai27/` | Toán 11 – Bài 27 (phiếu học tập + bài tập) |
+| `/lop11/toan/bai28/` | Toán 11 – Bài 28 (phiếu học tập + bài tập) |
+| `/lop11/toan/bai29/` | Toán 11 – Bài 29 (phiếu học tập + bài tập) |
+| `/lop11/toan/bai30/` | Toán 11 – Bài 30 (phiếu học tập + bài tập) |
 | `/lop12/toan/ck1/` | Toán 12 – Cuối HK1 (luyện theo dạng, làm riêng) |
 | `/lop12/toan/ck1/de/` | Toán 12 – Cuối HK1 (Đề 1–7, bài tập luyện thêm) |
 | `/lop12/toan/bai8/` | Toán 12 – Bài 8 (phiếu học tập + bài tập) |
