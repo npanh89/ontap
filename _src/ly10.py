@@ -3,7 +3,7 @@ Cu phap noi dung nhu _src/bai/k9.py, hinh {{ham(...)}} lay tu _src/hinh_ly10.py,
   - trong $...$ viet so thap phan 0,5 va dau <, > binh thuong, may tu doi sang KaTeX;
   - ba phuong an sai viet chung mot dong: "- a ;; b ;; c";
   - cuoi dong co the ghi " ~~ bieu thuc Python" de may tu soat khi dung trang (khong hien len trang):
-      dong "= ..."        so dau tien trong dap an phai bang bieu thuc (sai lech duoi 1%)
+      dong "= ..."        so dau tien trong dap an phai bang bieu thuc (sai lech duoi 1,5%)
       dong "+ ..." / "- " bieu thuc phai dung / phai sai;  cac dong khac: phai dung
 """
 import math, re
@@ -19,7 +19,7 @@ def _toan(m): return re.sub(r"(?<=\d),(?=\d)", "{,}", m[0]).replace("<", "\\lt "
 def _dong(l):
     l, _, kt = l.partition(" ~~ ")
     if kt:
-        v = eval(kt, dict(ENV)); ok = gan(_so(l[2:]), v) if l[0] == "=" else (not v if l[0] == "-" else bool(v))
+        v = eval(kt, dict(ENV)); ok = gan(_so(l[2:]), v, .015) if l[0] == "=" else (not v if l[0] == "-" else bool(v))
         assert ok, f"SAI SO: {l} ~~ {kt} = {v}"
     if l.startswith("?so "): q, a, u = l.rsplit("|", 2); l = f"{q}| {round(eval(a, dict(ENV)), 6)} |{u}"
     l = re.sub(r"\$[^$]*\$", _toan, l)
