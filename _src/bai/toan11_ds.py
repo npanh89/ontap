@@ -4,6 +4,12 @@ DS = [
  (19, "Lôgarit", [("🔎", "Khái niệm lôgarit", "Định nghĩa, tính giá trị"), ("🧮", "Tính chất", "Lôgarit của tích, thương, lũy thừa; đổi cơ số"), ("🧪", "Ứng dụng", "Độ pH, mức cường độ âm, độ Richter")]),
  (20, "Hàm số mũ và hàm số lôgarit", [("📈", "Hàm số mũ", "Tập xác định, tính đồng biến, đồ thị"), ("📉", "Hàm số lôgarit", "Tập xác định, tính đồng biến, đồ thị"), ("🏙️", "Ứng dụng", "Dân số, lãi kép, phóng xạ, nhiệt độ")]),
  (21, "Phương trình, bất phương trình mũ và lôgarit", [("🟰", "Phương trình mũ, lôgarit", "Đưa về cùng cơ số, đặt ẩn phụ"), ("⚖️", "Bất phương trình mũ, lôgarit", "Chú ý cơ số và điều kiện"), ("🏦", "Bài toán thực tế", "Tìm thời gian gửi tiền, phân rã, nguội dần")]),
+ (22, "Hai đường thẳng vuông góc", [("📐", "Góc giữa hai đường thẳng", "Đưa về hai đường thẳng cắt nhau"), ("✖️", "Hai đường thẳng vuông góc", "Cắt nhau hoặc chéo nhau"), ("🧊", "Luyện trên hình quen thuộc", "Hình lập phương, hình chóp, tứ diện")]),
+ (23, "Đường thẳng vuông góc với mặt phẳng", [("📍", "Điều kiện vuông góc", "Vuông góc với hai đường thẳng cắt nhau"), ("🔗", "Liên hệ song song, vuông góc", "Các tính chất hay dùng"), ("🏀", "Bài toán thực tế", "Dựng cột, căng dây cáp")]),
+ (24, "Phép chiếu vuông góc. Góc giữa đường thẳng và mặt phẳng", [("🔦", "Phép chiếu vuông góc", "Hình chiếu, định lí ba đường vuông góc"), ("📐", "Góc giữa đường thẳng và mặt phẳng", "Xác định và tính góc"), ("🪜", "Bài toán thực tế", "Thang dựa tường, bóng nắng, máy bay")]),
+ (25, "Hai mặt phẳng vuông góc", [("📖", "Góc giữa hai mặt phẳng", "Góc nhị diện, góc phẳng nhị diện"), ("🧱", "Hai mặt phẳng vuông góc", "Điều kiện và tính chất"), ("🏛️", "Một số hình đặc biệt", "Lăng trụ đứng, hình hộp, chóp đều, chóp cụt đều")]),
+ (26, "Khoảng cách", [("📏", "Điểm đến đường thẳng, mặt phẳng", "Tìm hình chiếu rồi tính độ dài"), ("🟰", "Các đối tượng song song", "Chọn điểm dễ tính nhất"), ("🔀", "Hai đường thẳng chéo nhau", "Đường vuông góc chung")]),
+ (27, "Thể tích", [("🔺", "Khối chóp, khối chóp cụt đều", "Công thức và cách tìm chiều cao"), ("📦", "Khối lăng trụ, khối hộp", "Công thức, tỉ số thể tích"), ("🏊", "Bài toán thực tế", "Bể bơi, khuôn đá, khối bê tông")]),
 ]
 def bai(struct, LN, note):
     note = note.replace("mỗi câu trắc nghiệm và mỗi câu Đúng/Sai", "mỗi câu trắc nghiệm, Đúng/Sai và trả lời ngắn")
