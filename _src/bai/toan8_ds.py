@@ -1,5 +1,10 @@
 # Danh sach bai Toan 8 hoc theo bai: (so, ten bai, 3 dong tom tat cho khung ben phai). build.py doc file nay de dung trang va Menu.
 DS = [
+ (1, "Đơn thức", ("🔢", "Nhận biết đơn thức", "Hệ số, phần biến, đơn thức thu gọn"), ("📶", "Bậc của đơn thức", "Tổng số mũ của các biến"), ("👯", "Đơn thức đồng dạng", "Cộng, trừ các đơn thức cùng phần biến")),
+ (2, "Đa thức", ("🧱", "Đa thức và hạng tử", "Tổng của những đơn thức"), ("🧹", "Thu gọn đa thức", "Nhóm và cộng các hạng tử đồng dạng"), ("📶", "Bậc và giá trị", "Thu gọn trước, tìm bậc và thay số sau")),
+ (3, "Phép cộng và phép trừ đa thức", ("➕", "Cộng hai đa thức", "Bỏ dấu ngoặc rồi thu gọn"), ("➖", "Trừ hai đa thức", "Đổi dấu tất cả các hạng tử của đa thức trừ"), ("🔎", "Tìm đa thức chưa biết", "Dùng quy tắc chuyển vế")),
+ (4, "Phép nhân đa thức", ("✖️", "Nhân đơn thức với đa thức", "Nhân với từng hạng tử rồi cộng"), ("🔲", "Nhân hai đa thức", "Mỗi hạng tử nhân với từng hạng tử"), ("📦", "Vận dụng", "Diện tích, thể tích, chứng minh chia hết")),
+ (5, "Phép chia đa thức cho đơn thức", ("➗", "Chia đơn thức cho đơn thức", "Chia hệ số, trừ số mũ từng biến"), ("✅", "Khi nào chia hết", "So sánh số mũ của từng biến"), ("🧮", "Chia đa thức cho đơn thức", "Chia từng hạng tử rồi cộng các thương")),
  (21, "Phân thức đại số", ("➗", "Phân thức đại số", "Nhận biết phân thức, tử thức và mẫu thức"), ("⚖️", "Hai phân thức bằng nhau", "Kiểm tra bằng cách so sánh hai tích A·D và B·C"), ("🔑", "Điều kiện xác định, giá trị", "Mẫu thức khác 0, thay số để tính giá trị")),
  (22, "Tính chất cơ bản của phân thức đại số", ("🟰", "Tính chất cơ bản", "Nhân, chia cả tử và mẫu; quy tắc đổi dấu"), ("✂️", "Rút gọn phân thức", "Phân tích thành nhân tử, chia cho nhân tử chung"), ("🔗", "Quy đồng mẫu thức", "Tìm mẫu thức chung và nhân tử phụ")),
  (23, "Phép cộng và phép trừ phân thức đại số", ("➕", "Cộng, trừ cùng mẫu thức", "Cộng, trừ các tử, giữ nguyên mẫu"), ("🔗", "Cộng, trừ khác mẫu thức", "Quy đồng mẫu thức rồi cộng, trừ"), ("🛶", "Bài toán thực tế", "Thời gian đi và về, làm chung công việc")),
