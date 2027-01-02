@@ -54,7 +54,7 @@ B = bai("sinh10", 5, "Các phân tử sinh học", "🍚", """
 * Keratin tạo tóc, móng :: Cấu trúc
 * Actin và myosin giúp co cơ :: Vận động
 @ Bài 2. Hoàn thành mạch bổ sung
-{{dna("ATGCA", "?????", ("Mạch 1", "Mạch 2"))}}
+{{dna("ATGCA", "     ", ("Mạch 1", "Mạch 2"))}}
 : a) Mạch 2 là [[T A C G T|A T G C A|U A C G U]].
 : b) Đoạn DNA này có [[12|10|15]] liên kết hydrogen.
 : c) Tổng số nucleotide của đoạn là [[10|5|20]].

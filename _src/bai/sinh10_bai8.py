@@ -33,11 +33,12 @@ B = bai("sinh10", 8, "Tế bào nhân thực", "🏭", """
 * Phân hủy chất, bào quan già nhờ enzyme thủy phân :: Lysosome
 @ Hoạt động 4. Màng sinh chất theo mô hình khảm động
 {{mang()}}
-% Phospholipid | Protein xuyên màng | Glycoprotein | Cholesterol
+% Phospholipid | Protein xuyên màng | Glycoprotein | Cholesterol | Protein bám màng
 * Số 1, tạo lớp kép :: Phospholipid
 * Số 2, vận chuyển các chất qua màng :: Protein xuyên màng
 * Số 3, giúp tế bào nhận biết nhau :: Glycoprotein
 * Số 4, ổn định độ linh hoạt của màng động vật :: Cholesterol
+* Số 5, chỉ bám ở một mặt của màng :: Protein bám màng
 ! "khảm" vì protein nằm xen trong lớp phospholipid; "động" vì các phân tử có thể di chuyển.
 @ Hoạt động 5. Các cấu trúc khác
 % Khung xương tế bào | Thành tế bào | Chất nền ngoại bào | Không bào trung tâm
