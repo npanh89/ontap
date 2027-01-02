@@ -21,7 +21,7 @@ B = bai(4, "Nhiệt dung riêng", "♨️", """
 : b) Nếu không mất nhiệt ra môi trường: nhiệt lượng vật nóng tỏa ra [[bằng|lớn hơn|nhỏ hơn]] nhiệt lượng vật lạnh thu vào.
 : c) Vật nóng giảm [[40|20|60]] °C, vật lạnh tăng [[20|40|60]] °C. Vậy tích m·c của vật lạnh gấp [[2|4|0,5]] lần của vật nóng. ## 40/20==2
 @ Hoạt động 4. Thực hành đo nhiệt dung riêng của nước
-{{khoi("Biến áp nguồn", "Oát kế", "Nhiệt lượng kế (nước + dây đun)", "Nhiệt kế")}}
+{{khoi("Biến áp nguồn", "Oát kế", "Bình nước, dây đun", "Nhiệt kế")}}
 : a) Nhiệt lượng nước nhận được trong thời gian τ xấp xỉ [[Pτ|P/τ|U/I]], với P là công suất đo bằng [[oát kế|vôn kế|nhiệt kế]].
 : b) Nhiệt dung riêng của nước: c = [[Pτ/(mΔT)|mΔT/(Pτ)|Pm/(τΔT)]].
 : c) Cần khuấy nước liên tục để [[nhiệt độ nước đồng đều|nước sôi nhanh|nước bay hơi]].
