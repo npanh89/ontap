@@ -2,7 +2,7 @@ from thpt import bai
 B = bai("hoa12", 17, "Ôn tập chương 5", "🔋", """
 🗺️ | Hệ thống kiến thức | Thế điện cực, pin điện hóa, điện phân
 🔋 | Bài tập về pin | Sức điện động, chiều phản ứng, khối lượng điện cực
-⚡ | Bài tập điện phân | Thứ tự điện phân, định luật Faraday
+⚡ | Bài tập điện phân | Thứ tự điện phân, tính lượng chất
 """, r"""
 @@ I. Hệ thống kiến thức
 @ Hoạt động 1. So sánh pin điện hóa và bình điện phân

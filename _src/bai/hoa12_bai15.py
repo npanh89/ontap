@@ -283,7 +283,7 @@ Cắm một đinh kẽm và một lá đồng vào quả chanh rồi nối với
 - Khối lượng thanh kim loại giảm. > 56 g Fe tan thay bằng 64 g Cu hoặc 216 g Ag nên khối lượng tăng.
 ?so Trong pin Zn–Cu, lúc đầu dung dịch `CuSO4` có thể tích 200 mL, nồng độ 1 M. Khi khối lượng cathode tăng 3,2 g thì nồng độ `CuSO4` còn bao nhiêu mol/L? (Cu = 64, thể tích không đổi) | 0.75 | M
 > n(Cu) = 0,05 mol. Còn 0,2 – 0,05 = 0,15 mol trong 0,2 L: 0,15/0,2 = 0,75 M.
-?so Một pin Zn–Cu cung cấp dòng điện 0,1 A trong 9 650 giây. Khối lượng kẽm bị hòa tan là bao nhiêu gam? (Zn = 65, F = 96 500 C/mol, kết quả làm tròn đến hàng phần trăm) | 0.33 | g
+?so Một pin Zn–Cu cung cấp dòng điện 0,1 A trong 9 650 giây. Biết số mol electron đi qua dây dẫn n(e) = I·t/F. Khối lượng kẽm bị hòa tan là bao nhiêu gam? (Zn = 65, F = 96 500 C/mol, kết quả làm tròn đến hàng phần trăm) | 0.33 | g
 > n(e) = 0,1·9 650/96 500 = 0,01 mol, n(Zn) = 0,005 mol, m = 0,325 g ≈ 0,33 g.
 ?tl Cho bốn kim loại A, B, C, D. Biết: A đẩy được B khỏi dung dịch muối; C tác dụng với HCl còn A thì không; khi ghép pin D–C thì D là cực âm. Xếp bốn kim loại theo chiều tính khử giảm dần.
 > A đẩy được B nên A mạnh hơn B. C tác dụng với HCl còn A thì không nên C mạnh hơn A. D là cực âm trong pin D–C nên D mạnh hơn C. Vậy tính khử giảm dần: D, C, A, B.

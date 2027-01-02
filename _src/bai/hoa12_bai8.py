@@ -146,6 +146,12 @@ Mùi tanh của cá do một số amine như trimethylamine gây ra. Vì sao ng�
 - các ester
 - các carbohydrate
 > Có thể khử bằng giấm, chanh.
+? Trong phân tử methylamine, nguyên tử N tạo ba liên kết đơn và còn một cặp electron chưa liên kết. Ba liên kết quanh nguyên tử N sắp xếp theo dạng
+= chóp tam giác, giống ammonia
+- tam giác phẳng
+- đường thẳng
+- vuông phẳng
+> Nguyên tử N có 4 cặp electron (3 cặp liên kết, 1 cặp chưa liên kết) nên các liên kết quanh N có dạng chóp tam giác như `NH3`.
 ?ds Xét các amine.
 + Ethylamine và dimethylamine là đồng phân của nhau. > Cùng công thức `C2H7N`.
 - Aniline tan tốt trong nước lạnh. > Aniline ít tan.

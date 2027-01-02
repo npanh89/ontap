@@ -144,6 +144,12 @@ Nên chọn vải cotton hay vải nylon cho đồng phục thể dục mùa hè
 - PP
 - PS
 > Cao su có tính đàn hồi.
+? Cao su chloroprene được điều chế bằng phản ứng trùng hợp monomer nào?
+= `CH2=CCl-CH=CH2`
+- `CH2=CHCl`
+- `CH2=C(CH3)-CH=CH2`
+- `CH2=CH-CN`
+> Chloroprene là 2-chlorobuta-1,3-diene. Các chất còn lại lần lượt là vinyl chloride, isoprene, acrylonitrile.
 ?ds Xét các chất dẻo thông dụng.
 + PE, PP, PVC, PS đều được điều chế bằng phản ứng trùng hợp. > Từ monomer có C=C.
 - PVC an toàn khi đốt. > Cháy sinh khí HCl và chất độc.
@@ -163,6 +169,8 @@ Nên chọn vải cotton hay vải nylon cho đồng phục thể dục mùa hè
 > Gồm nền là nhựa polymer (ví dụ polyester), cốt là sợi thủy tinh. Nhẹ, bền, chịu lực tốt, không bị nước biển ăn mòn, dễ tạo hình nên thích hợp làm vỏ tàu thuyền, bồn chứa, ống dẫn.
 ?tl So sánh tơ visco và nylon-6,6 về nguồn gốc, loại tơ và khả năng hút ẩm.
 > Visco: từ cellulose qua chế biến hóa học, tơ bán tổng hợp, có nhiều nhóm –OH nên hút ẩm tốt, thoáng. Nylon-6,6: từ hexamethylenediamine và adipic acid, tơ tổng hợp loại polyamide, hút ẩm kém, bền, mau khô.
+?tl Viết phương trình điều chế: a) cao su buna; b) cao su buna-S; c) cao su buna-N; d) cao su chloroprene; e) poly(phenol formaldehyde) mạch không phân nhánh từ phenol và formaldehyde.
+> a) n`CH2=CH-CH=CH2` → (–CH₂–CH=CH–CH₂–)ₙ<br>b) n`CH2=CH-CH=CH2` + n`C6H5CH=CH2` → (–CH₂–CH=CH–CH₂–CH(C₆H₅)–CH₂–)ₙ<br>c) n`CH2=CH-CH=CH2` + n`CH2=CHCN` → (–CH₂–CH=CH–CH₂–CH₂–CH(CN)–)ₙ<br>d) n`CH2=CCl-CH=CH2` → (–CH₂–CCl=CH–CH₂–)ₙ<br>e) n`C6H5OH` + n`HCHO` → (–C₆H₃(OH)–CH₂–)ₙ + n`H2O`<br>Các phản ứng a, b, c, d là trùng hợp (b, c còn gọi là đồng trùng hợp); e là trùng ngưng.
 # lt | Luyện tập tổng hợp | Trung bình | 40
 ? Cho các tơ: bông, capron, visco, nylon-6,6, tơ tằm, cellulose acetate. Số tơ tổng hợp là
 = 2

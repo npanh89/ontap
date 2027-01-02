@@ -3,7 +3,7 @@ B = bai("hoa12", 16, "Điện phân", "⚡", """
 ⚡ | Hiện tượng điện phân | Dùng dòng điện một chiều gây ra phản ứng oxi hóa – khử
 ↔️ | Thứ tự điện phân | Ở cathode, ở anode, vai trò của nước
 🏭 | Ứng dụng | Sản xuất, tinh chế kim loại, mạ điện
-🧮 | Định luật Faraday | Tính lượng chất thu được ở điện cực
+🧮 | Mở rộng: tính lượng chất | Dùng công thức n(e) = I·t/F
 """, r"""
 @@ I. Hình thành kiến thức
 @ Hoạt động 1. Điện phân là gì?
@@ -41,8 +41,8 @@ B = bai("hoa12", 16, "Điện phân", "⚡", """
 @w Bài 2. Điện phân dung dịch `CuSO4`
 Viết quá trình ở mỗi điện cực và phương trình điện phân dung dịch `CuSO4` với điện cực trơ. Môi trường dung dịch thay đổi thế nào?
 > Cathode: `Cu^2+ + 2e -> Cu`. Anode: `2H2O -> O2 + 4H^+ + 4e`.<br>Phương trình: `2CuSO4 + 2H2O -> 2Cu + O2 + 2H2SO4`. Dung dịch nhạt màu xanh dần và có tính acid, pH giảm.
-@w Bài 3. Tính theo định luật Faraday
-Điện phân dung dịch `CuSO4` dư với I = 1,93 A trong 1 000 giây. Tính khối lượng Cu thu được (F = 96 500 C/mol, Cu = 64).
+@w Bài 3. Mở rộng: tính lượng chất khi điện phân
+Số mol electron đi qua bình điện phân tính theo công thức n(e) = I·t/F (I: cường độ dòng điện, A; t: thời gian, giây; F = 96 500 C/mol). Áp dụng: điện phân dung dịch `CuSO4` dư với I = 1,93 A trong 1 000 giây. Tính khối lượng Cu thu được (Cu = 64).
 > n(e) = I·t/F = 1,93·1 000/96 500 = 0,02 mol. n(Cu) = 0,02/2 = 0,01 mol. m(Cu) = 0,64 g.
 @@ III. Vận dụng
 @w Bài 4. Mạ bạc chiếc thìa
