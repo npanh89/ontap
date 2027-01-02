@@ -61,3 +61,12 @@ def dt_lg(fs, a=-2, b=2, ky=(-1.3, 1.3), nhan=(), s=46, tc=()):
         pt = [p + (q - p) * i / 120 for i in range(121)]; v += f'<polyline points="{" ".join(f"{X(t):.1f},{Y(f(t * math.pi)):.1f}" for t in pt)}" fill="none" stroke="{K}" stroke-width="2.4"/>'
     v += "".join(f'<text x="{X(p):.1f}" y="{Y(q):.1f}" font-size="15" font-style="italic">{t}</text>' for p, q, t in nhan)
     return _svg(round(w), round(h), v + lb)
+def chopt(them=None, lien="", dut="", cheo=False, day="bh"):
+    """S.ABCD bat ki (khong goi y vuong goc). day='bh' binh hanh, 'ht' hinh thang AD // BC, AD = 2BC, 'tg' tu giac thuong."""
+    P = dict(A=(0, 0), B=(-1.1, -1.25), C=(2.1, -1.25), D=(3.2, 0), S=(.75, 2.7))
+    if day == "ht": P.update(D=(3.6, 0), B=(-1.1, -1.25), C=(.7, -1.25))
+    if day == "tg": P.update(C=(1.5, -1.5), D=(3.2, -.1))
+    N = dict(S="t", A="tl", B="l", C="b", D="r"); dut = "S-A A-B A-D " + dut
+    if cheo: P["O"] = tr(P["A"], P["C"]); N["O"] = "b"; dut += " A-C B-D"
+    t = {k: ((v[0](P) if callable(v[0]) else v[0]), v[1]) for k, v in (them or {}).items()}
+    P, N = _them(P, N, t); return khoi(P, "S-B S-C S-D B-C C-D " + lien, dut, N)
