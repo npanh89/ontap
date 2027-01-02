@@ -269,7 +269,7 @@ Viết phương trình hóa học tạo polypropylene (PP) từ `CH2=CH-CH3` và
 - PVC
 - cellulose
 > 280 000 : 10 000 = 28 là khối lượng của mắt xích `-CH2-CH2-`.
-? Từ 1 000 `m^3` khí ethylene (đkc), hiệu suất trùng hợp 90%, khối lượng PE thu được khoảng
+? Từ 1 000 m³ khí ethylene (đkc), hiệu suất trùng hợp 90%, khối lượng PE thu được khoảng
 = 1 016,5 kg
 - 1 129,5 kg
 - 1 125,0 kg

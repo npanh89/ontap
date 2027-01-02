@@ -46,7 +46,7 @@ def _phieu(txt, rd):
         if k == "@@": phan = v; continue
         if k in ("@", "@w"):
             ten, _, de = v.partition("<br>")
-            cur = dict(id=f"m{len(P) + 1}", loai="chon" if k == "@" else "viet", ten=ten, de=chu(de))
+            cur = dict(id=f"m{len(P) + 1}", loai="chon" if k == "@" else "viet", ten=chu(ten), de=chu(de))
             if phan: cur["phan"] = phan; phan = None
             if k == "@": cur.update(html="", dap=[], ngan=[])
             else: cur["o"] = True
