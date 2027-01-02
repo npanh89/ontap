@@ -31,7 +31,7 @@ BAI_TAP = [
    D(r"Chiều dài một cây cầu đo được $152\pm0{,}2$ (m).", (r"Số gần đúng là 152.", True, r"Dạng $a\pm d$."), (r"Sai số tuyệt đối không vượt quá 0,2 m.", True, r"$\Delta_a\le d$."), ("Chiều dài thực có thể là 152,3 m.", False, "Chiều dài thực thuộc $[151{,}8;152{,}2]$."), (r"Sai số tương đối không vượt quá 0,14%.", True, r"$\dfrac{0{,}2}{152}\approx0{,}13\%$.")),
    D("Xét số $x=12{,}3456$.", ("Quy tròn đến hàng phần mười được 12,3.", True, "Chữ số hàng phần trăm là 4."), ("Quy tròn đến hàng phần trăm được 12,35.", True, "Chữ số hàng phần nghìn là 5."), ("Quy tròn đến hàng đơn vị được 13.", False, "Được 12 vì chữ số hàng phần mười là 3."), ("Sai số tuyệt đối khi quy tròn đến hàng phần trăm là 0,0044.", True, "$|12{,}35-12{,}3456|$.")),
   ], sa=[
-   S("Tính sai số tuyệt đối khi lấy 0,33 làm giá trị gần đúng của 0,325.", 0.005, "$|0{,}33-0{,}325|$."),
+   S("Tính sai số tuyệt đối khi lấy 3,3 làm giá trị gần đúng của 3,25.", 0.05, "$|3{,}3-3{,}25|$."),
    S("Quy tròn 98 653 đến hàng trăm.", 98700, "Chữ số hàng chục là 5 nên tăng hàng trăm."),
    S(r"Phép đo $250\pm5$ (g) có sai số tương đối không vượt quá bao nhiêu phần trăm?", 2, r"$\dfrac5{250}=2\%$.", "%"),
   ]),

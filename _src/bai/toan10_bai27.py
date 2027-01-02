@@ -43,7 +43,7 @@ BAI_TAP = [
   ], sa=[
    S("Biến cố $E$ có $P(E)=0{,}28$. Tính $P(\\overline E)$.", 0.72, "$1-0{,}28$."),
    S("Chọn ngẫu nhiên 3 trong 6 nam, 4 nữ. Tính xác suất có đúng 2 nữ.", 0.3, r"$\dfrac{\mathrm C_4^2\cdot6}{\mathrm C_{10}^3}=\dfrac{36}{120}=0{,}3$."),
-   S("Tung đồng xu cân đối 3 lần. Tính xác suất có ít nhất một lần sấp.", 0.875, r"$1-\dfrac18$."),
+   S("Tung đồng xu cân đối 3 lần. Tính xác suất có ít nhất một lần sấp (viết kết quả dưới dạng phần trăm).", 87.5, r"$1-\dfrac18=87{,}5\%$.", "%"),
   ]),
  bo("toan10-bai27-lt", "Bài tập luyện thêm", "Vừa", 45, mc=[
    C("Từ 15 học sinh gồm 6 giỏi, 5 khá, 4 trung bình, chọn ngẫu nhiên 3 bạn. Xác suất có đủ ba loại là", r"$\dfrac{24}{91}$", r"$\dfrac{67}{91}$", r"$\dfrac{12}{91}$", r"$\dfrac{24}{455}$", r"$\dfrac{6\cdot5\cdot4}{455}=\dfrac{120}{455}$."),
@@ -79,7 +79,7 @@ BAI_TAP = [
    D("Một đề kiểm tra có 5 câu Đúng/Sai. Một bạn chọn ngẫu nhiên tất cả các câu. Đạt yêu cầu nếu đúng ít nhất 4 câu.", ("$n(\\Omega)=32$.", True, "$2^5$."), (r"Xác suất đúng cả 5 câu là $\dfrac1{32}$.", True, "Một kết quả."), (r"Xác suất đạt yêu cầu là $\dfrac5{32}$.", False, r"$\dfrac{5+1}{32}=\dfrac3{16}$."), (r"Xác suất không đạt yêu cầu là $\dfrac{13}{16}$.", True, r"$1-\dfrac3{16}$.")),
   ], sa=[
    S("Xếp ngẫu nhiên 3 quyển Toán khác nhau và 2 quyển Văn khác nhau lên kệ. Tính xác suất hai quyển Văn <b>không</b> cạnh nhau.", 0.6, r"$1-\dfrac{4!\cdot2!}{5!}=1-0{,}4$."),
-   S("Bốn bạn bỏ bốn chiếc mũ giống nhau về hình dáng vào một chỗ rồi mỗi bạn lấy ngẫu nhiên một chiếc. Tính xác suất không bạn nào lấy đúng mũ của mình.", 0.375, r"Trong $4!=24$ cách lấy có 9 cách mà không ai lấy đúng mũ: $\dfrac9{24}$."),
+   S("Bốn bạn bỏ bốn chiếc mũ giống nhau về hình dáng vào một chỗ rồi mỗi bạn lấy ngẫu nhiên một chiếc. Tính xác suất không bạn nào lấy đúng mũ của mình (viết kết quả dưới dạng phần trăm).", 37.5, r"Trong $4!=24$ cách lấy có 9 cách mà không ai lấy đúng mũ: $\dfrac9{24}=37{,}5\%$.", "%"),
    S("Một hộp có 10 thẻ đánh số 1 đến 10. Lấy đồng thời 2 thẻ. Tính xác suất (làm tròn đến hàng phần trăm) để số lớn hơn trong hai số bằng 7.", 0.13, r"Số còn lại từ 1 đến 6: 6 cách. $\dfrac6{45}\approx0{,}13$."),
    S("Hộp có 3 bi trắng và $n$ bi đen. Lấy đồng thời 2 bi, xác suất được hai bi khác màu là 0,6. Biết $n\\gt2$, tìm $n$.", 3, r"$\dfrac{3n}{\mathrm C_{n+3}^2}=0{,}6\Leftrightarrow10n=(n+3)(n+2)\Leftrightarrow n^2-5n+6=0$: $n=2$ hoặc $n=3$. Vì $n\gt2$ nên $n=3$."),
   ], es=[

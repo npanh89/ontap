@@ -80,7 +80,7 @@ BAI_TAP = [
    D("Di truyền: cây đậu hạt vàng có kiểu gen AA hoặc Aa, hạt xanh aa. Lai hai cây Aa với nhau, mỗi cây bố mẹ cho giao tử A hoặc a với khả năng như nhau.", ("Không gian mẫu gồm 4 kết quả đồng khả năng: AA, Aa, aA, aa.", True, "Mỗi cây cho 2 loại giao tử: $2\\cdot2=4$."), (r"Xác suất cây con hạt xanh là $\dfrac14$.", True, "Chỉ có aa."), (r"Xác suất cây con có kiểu gen Aa là $\dfrac13$.", False, r"Aa và aA cùng kiểu gen: $\dfrac24=\dfrac12$."), (r"Xác suất cây con hạt vàng là $\dfrac34$.", True, "AA, Aa, aA.")),
   ], sa=[
    S("Gieo hai xúc xắc cân đối, $a$ và $b$ là số chấm. Có bao nhiêu kết quả thuận lợi để đường thẳng $y=ax+b$ đi qua điểm $(1;8)$?", 5, "$a+b=8$: $(2;6),(3;5),(4;4),(5;3),(6;2)$."),
-   S("Chọn ngẫu nhiên một số từ 1 đến 1000. Tính xác suất để số đó chia hết cho 8.", 0.125, r"$\dfrac{125}{1000}$."),
+   S("Chọn ngẫu nhiên một số từ 1 đến 1000. Tính xác suất để số đó chia hết cho 8 (viết kết quả dưới dạng phần trăm).", 12.5, r"$\dfrac{125}{1000}=12{,}5\%$.", "%"),
    S("Mạng lưới ô vuông có các điểm $(x;y)$ nguyên với $0\\le x\\le4$, $0\\le y\\le4$. Chọn ngẫu nhiên một điểm. Tính xác suất để điểm đó thỏa mãn $x+y\\le2$.", 0.24, r"Có $3+2+1=6$ điểm trên 25 điểm: $0{,}24$."),
    S("Một công ty bảo hiểm ghi nhận cứ 10 000 xe máy thì có 15 xe bị tai nạn trong năm. Nếu bảo hiểm 40 000 xe thì ước tính có bao nhiêu xe bị tai nạn?", 60, r"$40000\cdot\dfrac{15}{10000}=60$."),
   ], es=[

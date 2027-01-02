@@ -25,7 +25,7 @@ def chon(id, ten, de, html, ghi="", phan=""):
 def viet(id, ten, de, mau, phan=""): return dict(id=id, loai="viet", ten=ten, de=de, mau=mau, o=True, **({"phan": phan} if phan else {}))
 def hang(*rows): return "".join(f'<div class="cd-row"><span>{t}</span>{o}</div>' for t, o in rows)
 def bang(*rows):
-    return '<div class="tkwrap"><table class="tk">' + "".join("<tr>" + "".join(f"<{'th' if i == 0 or j == 0 else 'td'}>{c}</{'th' if i == 0 or j == 0 else 'td'}>" for j, c in enumerate(r)) + "</tr>" for i, r in enumerate(rows)) + "</table></div>"
+    return '<div class="tkwrap" style="position:relative"><table class="tk">' + "".join("<tr>" + "".join(f"<{'th' if i == 0 or j == 0 else 'td'}>{c}</{'th' if i == 0 or j == 0 else 'td'}>" for j, c in enumerate(r)) + "</tr>" for i, r in enumerate(rows)) + "</table></div>"
 
 # ---------- HINH ----------
 LECH = dict(l=(-9, 5, "end"), r=(9, 5, "start"), t=(0, -9, "middle"), b=(0, 20, "middle"), bl=(-7, 17, "end"), br=(7, 17, "start"), tr=(7, -7, "start"), tl=(-7, -7, "end"))
