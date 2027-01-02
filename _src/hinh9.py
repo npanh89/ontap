@@ -79,3 +79,18 @@ def doan(*ds):
             if k == "*": b += f'<circle cx="{x+8}" cy="{y+14}" r="9" fill="{M}"/>'; x += 16
             else: b += f'<rect x="{x}" y="{y}" width="30" height="28" fill="{MAU_DOAN[k]}" stroke="{M}"/>' + t(x + 15, y + 19, k); x += 30
     return svg(140 + 30 * max(len(s) for _, s in ds), 14 + 44 * len(ds), b)
+def pha_he(ng, vc):
+    """Pha he. ng: "1:60,0,m 2:160,0,f* 3:110,1,m" (so:x,the he,m nam/f nu, * la bi benh); vc: "1+2=3,4 5+6=7"."""
+    P = {}; b = ""; top = 0
+    for s in ng.split():
+        k, v = s.split(":"); x, r, g = v.split(","); P[int(k)] = (int(x), 30 + 80 * int(r), g); top = max(top, 30 + 80 * int(r))
+    for s in vc.split():
+        p, c = s.split("="); m, n = (P[int(i)] for i in p.split("+")); c = [P[int(i)] for i in c.split(",")]
+        xm = (m[0] + n[0]) / 2; yb = c[0][1] - 32
+        b += ln(m[0], m[1], n[0], n[1]) + ln(xm, m[1], xm, yb) + ln(min([xm] + [q[0] for q in c]), yb, max([xm] + [q[0] for q in c]), yb) + "".join(ln(q[0], yb, q[0], q[1]) for q in c)
+    for k, (x, y, g) in P.items():
+        f = "#334155" if "*" in g else "#fff"
+        b += (f'<rect x="{x-14}" y="{y-14}" width="28" height="28" fill="{f}" stroke="{M}" stroke-width="2"/>' if g[0] == "m" else f'<circle cx="{x}" cy="{y}" r="15" fill="{f}" stroke="{M}" stroke-width="2"/>') + t(x + (21 if y > 30 or True else 0), y + 24, k, a="start", f=12)
+    w = max(x for x, _, _ in P.values()) + 50; h = top + 80
+    cg = f'<rect x="12" y="{h-32}" width="16" height="16" fill="#fff" stroke="{M}"/>' + t(34, h - 19, "Nam", a="start", f=12) + f'<circle cx="80" cy="{h-24}" r="8" fill="#fff" stroke="{M}"/>' + t(94, h - 19, "Nữ", a="start", f=12) + f'<rect x="126" y="{h-32}" width="16" height="16" fill="#334155" stroke="{M}"/>' + f'<circle cx="156" cy="{h-24}" r="8" fill="#334155" stroke="{M}"/>' + t(170, h - 19, "Bị bệnh", a="start", f=12)
+    return svg(max(w, 240), h, b + cg)
