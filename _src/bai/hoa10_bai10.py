@@ -125,7 +125,7 @@ Vì sao người ta bơm bóng bay bằng helium thay vì hydrogen? Giải thíc
 - Na đạt octet bằng cách nhận 7 electron. > Nhường 1 electron thuận lợi hơn rất nhiều.
 ?ds Xét quy tắc octet.
 + Phi kim có 5, 6, 7 electron lớp ngoài cùng thường nhận thêm hoặc góp chung electron. > Để đủ 8.
-- Mọi nguyên tử trong mọi phân tử đều có đúng 8 electron lớp ngoài cùng. > Có ngoại lệ: H (2), B trong `BF3` (6), P trong `PCl5` (10).
+- Trong phân tử HCl, nguyên tử H có 8 electron lớp ngoài cùng. > H chỉ cần 2 electron, giống He.
 + Trong phân tử `H2O`, nguyên tử O đạt octet. > 2 cặp dùng chung và 2 cặp riêng.
 - Ion `Ca^2+` có cấu hình giống Ne. > Giống Ar (18 electron).
 ?tl Nêu nội dung quy tắc octet và cho một ví dụ về nhường, một ví dụ về nhận electron.
@@ -133,24 +133,24 @@ Vì sao người ta bơm bóng bay bằng helium thay vì hydrogen? Giải thíc
 ?tl Viết quá trình tạo ion của Li, Ca, Al, F, S.
 > `Li -> Li^+ + 1e`; `Ca -> Ca^2+ + 2e`; `Al -> Al^3+ + 3e`; `F + 1e -> F^-`; `S + 2e -> S^2-`.
 # lt | Luyện tập tổng hợp | Trung bình | 40
-? Phân tử nào sau đây có nguyên tử trung tâm <b>không</b> thỏa mãn quy tắc octet?
-= `BF3`
-- `NH3`
-- `CH4`
-- `H2O`
-> B có 3 cặp dùng chung nên chỉ có 6 electron lớp ngoài cùng.
-? Trong phân tử `PCl5`, nguyên tử P có bao nhiêu electron ở lớp ngoài cùng (kể cả electron góp chung)?
-= 10
-- 8
+? Trong phân tử phosphine `PH3`, nguyên tử P góp chung bao nhiêu electron với các nguyên tử H?
+= 3
 - 5
-- 12
-> 5 liên kết đơn, 5 cặp dùng chung.
-? Trong phân tử `SF6`, nguyên tử S có bao nhiêu electron hóa trị tham gia liên kết với F?
-= 6
 - 2
-- 4
+- 1
+> P có 5 electron hóa trị, cần thêm 3 electron nên góp chung 3 electron với 3 nguyên tử H.
+? Trong phân tử `CCl4`, xung quanh nguyên tử C và mỗi nguyên tử Cl lần lượt có bao nhiêu electron lớp ngoài cùng (tính cả electron dùng chung)?
+= 8 và 8
+- 4 và 7
+- 8 và 7
+- 4 và 8
+> C có 4 electron, góp chung với 4 Cl để có 8; mỗi Cl có 7 electron, thêm 1 electron góp chung là 8.
+? Trong phân tử `NF3`, tổng số electron dùng chung giữa N và các nguyên tử F là
+= 6
+- 3
 - 8
-> S góp 6 electron tạo 6 liên kết S–F (12 electron quanh S), không theo octet.
+- 2
+> N góp 3 electron, mỗi F góp 1 electron: 3 cặp dùng chung, gồm 6 electron.
 ? Dãy nguyên tử nào đều có xu hướng nhường electron khi tạo liên kết ion?
 = Na, Mg, Al
 - F, Cl, Br
@@ -222,24 +222,24 @@ Vì sao người ta bơm bóng bay bằng helium thay vì hydrogen? Giải thíc
 ?tl Vì sao kim loại kiềm trong tự nhiên chỉ tồn tại ở dạng hợp chất, còn khí hiếm tồn tại ở dạng nguyên tử tự do?
 > Kim loại kiềm có 1 electron lớp ngoài cùng, rất dễ nhường electron để đạt octet nên phản ứng ngay với các chất khác tạo hợp chất.<br>Khí hiếm đã có 8 electron lớp ngoài cùng (He có 2), bền vững nên không cần liên kết với nguyên tử khác.
 # nc | Bài tập vận dụng | Nâng cao | 30
-? Phân tử `NO2` không thỏa mãn quy tắc octet cho mọi nguyên tử vì
-= tổng số electron hóa trị là số lẻ (17)
-- nitrogen là kim loại
-- oxygen chỉ có 2 electron lớp ngoài cùng
-- phân tử có 3 nguyên tử
-> 5 + 2 · 6 = 17 electron, luôn có một electron không ghép đôi.
+? Nguyên tử X có cấu hình electron lớp ngoài cùng ns²np⁴, nguyên tử Y có cấu hình lớp ngoài cùng ms¹ (Y là kim loại). Khi X và Y kết hợp để cùng đạt octet, tỉ lệ số nguyên tử X : Y là
+= 1 : 2
+- 2 : 1
+- 1 : 1
+- 1 : 4
+> X cần nhận 2 electron, mỗi Y nhường 1 electron nên cần 2 nguyên tử Y cho 1 nguyên tử X (ví dụ `Na2O`).
 ? Hợp chất ion gồm các ion có cấu hình electron giống Ne. Công thức nào phù hợp?
 = `Na2O`
 - KCl
 - CaS
 - `CaF2`
 > `Na^+` và `O^2-` đều có 10 electron. `CaF2` có `Ca^2+` giống Ar.
-? Xenon tạo được hợp chất `XeF4`. Số electron lớp ngoài cùng quanh nguyên tử Xe trong phân tử là
-= 12
+? Trong phân tử `C2H6`, hai nguyên tử C liên kết với nhau và mỗi C liên kết với 3 nguyên tử H. Để mọi nguyên tử đều có cấu hình bền, tổng số cặp electron dùng chung trong phân tử là
+= 7
+- 6
 - 8
-- 10
-- 4
-> Xe có 8 electron, 4 F góp thêm 4: 12 electron.
+- 14
+> 6 cặp giữa C và H, 1 cặp giữa C và C. Mỗi C có 4 cặp quanh nó (8 electron), mỗi H có 2 electron.
 ?ds Xét hai cách để nguyên tử O (Z = 8) đạt octet.
 + Nhận 2 electron từ kim loại tạo ion `O^2-`. > Ví dụ trong MgO.
 + Góp chung electron với phi kim. > Ví dụ trong `H2O`, `CO2`.
