@@ -56,3 +56,39 @@ BAI_TAP = [
   E(r"Một người được mời làm việc với hai phương án lương:<br>Phương án A: năm đầu 120 triệu đồng, mỗi năm sau tăng thêm 10 triệu đồng.<br>Phương án B: năm đầu 100 triệu đồng, mỗi năm sau tăng $8\%$ so với năm trước.<br>a) Nếu làm 10 năm, phương án nào có tổng lương cao hơn?<br>b) Từ năm thứ mấy thì lương năm của phương án B cao hơn phương án A?", r"a) A là cấp số cộng: $S_{10}=\dfrac{10}2(2\cdot120+9\cdot10)=1650$. B là cấp số nhân: $S_{10}=100\cdot\dfrac{1{,}08^{10}-1}{0{,}08}\approx1448{,}66$. Phương án A cao hơn khoảng $201{,}34$ triệu đồng.<br>b) Năm thứ 11: A $220$, B $\approx215{,}89$. Năm thứ 12: A $230$, B $\approx233{,}16$. Vậy từ năm thứ 12."),
  ]),
 ]
+
+# --- them bo luyen tap (viet bang t11.py) ---
+import t11; from t11 import C, F, bo
+BAI_TAP += [
+ bo(KEY, "lt", "Bộ 3 · Trắc nghiệm luyện thêm", "Vừa", 40, mc=[
+  C(r"Dãy số nào không phải là cấp số nhân?", "$2;4;6;8$", ["$1;-2;4;-8$", "$3;3;3;3$", r"$1;\dfrac13;\dfrac19;\dfrac1{27}$"], r"$\dfrac42\ne\dfrac64$."),
+  C(r"Cấp số nhân có $u_1=-3$, $q=-2$. Số hạng $u_4$ bằng", "$24$", ["$-24$", "$48$", "$-9$"], r"$-3\cdot(-8)$."),
+  C(r"Cấp số nhân có $u_2=10$, $u_3=50$. Số hạng đầu bằng", "$2$", ["$5$", "$-30$", "$1$"], r"$q=5$, $u_1=10:5$."),
+  C(r"Dãy số $u_n=3\cdot4^{n-1}$ là cấp số nhân có", "$u_1=3$, $q=4$", ["$u_1=12$, $q=4$", "$u_1=4$, $q=3$", "$u_1=3$, $q=12$"], r"Dạng $u_1q^{n-1}$."),
+  C(r"Cấp số nhân có $u_1=1$, $q=-2$. Tổng 6 số hạng đầu bằng", "$-21$", ["$63$", "$21$", "$-63$"], r"$\dfrac{1-64}{3}$."),
+  C(r"Cấp số nhân có các số hạng dương, $u_3=4$, $u_5=36$. Công bội bằng", "$3$", ["$9$", r"$\pm3$", "$16$"], r"$q^2=9$, $q>0$."),
+  C(r"Ba số 4; $x$; 25 lập thành cấp số nhân khi", r"$x=\pm10$", ["$x=10$", "$x=14,5$", r"$x=\pm100$"], r"$x^2=100$."),
+  C(r"Cấp số nhân có $S_n=3^n-1$. Công bội bằng", "$3$", ["$2$", "$6$", r"$\dfrac13$"], r"$u_1=2$, $u_2=8-2=6$."),
+  C(r"Cấp số nhân có $u_1=5$, $q=2$. Số 2560 là số hạng thứ mấy?", "$10$", ["$9$", "$11$", "$512$"], r"$2^{n-1}=512=2^9$."),
+  C(r"Cấp số nhân có $u_4u_{10}=49$. Giá trị $u_7^2$ bằng", "$49$", ["$7$", "$98$", "$24,5$"], r"$u_4u_{10}=u_1^2q^{12}=u_7^2$."),
+ ], tf=[
+  F(r"Cho cấp số nhân $(u_n)$ có $u_1=6$, $q=\dfrac12$.", (r"$u_3=\dfrac32$.", 1, r"$6\cdot\dfrac14$."), (r"Dãy số giảm.", 1, r"Số hạng dương, $0<q<1$."), (r"$S_4=12$.", 0, r"$6+3+1,5+0,75=11,25$."), (r"$S_n<12$ với mọi $n$.", 1, r"$S_n=12\left(1-\dfrac1{2^n}\right)$.")),
+  F(r"Cho cấp số nhân có $u_1+u_2=8$ và $u_2+u_3=24$.", (r"$q=3$.", 1, r"$q=\dfrac{24}8$."), (r"$u_1=2$.", 1, r"$4u_1=8$."), (r"$u_5=486$.", 0, r"$2\cdot81=162$."), (r"$S_5=242$.", 1, r"$3^5-1$.")),
+ ], sa=[
+  S(r"Ba số dương lập thành cấp số nhân có tích bằng 216 và tổng bằng 26. Tìm số lớn nhất.", 18, r"Số giữa bằng 6, hai số kia có tổng 20, tích 36: 2 và 18."),
+  S(r"Cho cấp số nhân có $u_1=2$, $u_4=54$. Tính $S_6$.", 728, r"$q=3$; $3^6-1$."),
+ ]),
+ bo(KEY, "vd", "Bộ 4 · Vận dụng", "Nâng cao", 40, mc=[
+  C(r"Một tờ giấy dày 0,1 mm được gấp đôi liên tiếp 10 lần. Độ dày sau khi gấp là", "$102,4$ mm", ["$1$ mm", "$51,2$ mm", "$100$ mm"], r"$0,1\cdot2^{10}$."),
+  C(r"Chu kì bán rã của một chất là 24 giờ. Từ 20 g, sau 4 ngày còn lại", "$1,25$ g", ["$5$ g", "$2,5$ g", "$0,625$ g"], r"$20\cdot\dfrac1{2^4}$."),
+  C(r"Dân số một tỉnh là 1,2 triệu người, mỗi năm tăng 1%. Sau 10 năm dân số khoảng", "$1,33$ triệu người", ["$1,30$ triệu người", "$1,21$ triệu người", "$2,4$ triệu người"], r"$1,2\cdot1,01^{10}\approx1,3255$."),
+ ], tf=[
+  F(r"Bàn cờ vua có 64 ô. Đặt 1 hạt thóc vào ô thứ nhất, mỗi ô sau đặt gấp đôi ô trước.", (r"Ô thứ 10 có 512 hạt.", 1, r"$2^9$."), (r"10 ô đầu có tất cả 1024 hạt.", 0, r"$2^{10}-1=1023$."), (r"Số hạt ở ô thứ 11 nhiều hơn tổng số hạt ở 10 ô đầu đúng 1 hạt.", 1, r"$2^{10}-(2^{10}-1)=1$."), (r"Tổng số hạt trên bàn cờ là $2^{64}-1$.", 1, r"$S_{64}=\dfrac{1-2^{64}}{1-2}$.")),
+ ], sa=[
+  S(r"Một tòa tháp có 5 tầng, diện tích mặt sàn mỗi tầng bằng nửa diện tích tầng ngay dưới. Tầng 1 rộng 320 m². Tổng diện tích mặt sàn là bao nhiêu mét vuông?", 620, r"$320+160+80+40+20$.", "m²"),
+  S(r"Ba số lập thành cấp số cộng có tổng 15. Nếu cộng lần lượt thêm 1; 1; 4 thì được ba số lập thành cấp số nhân. Biết công sai dương, tìm số lớn nhất trong ba số ban đầu.", 8, r"$5-d;5;5+d$: $(6-d)(9+d)=36\iff d^2+3d-18=0\iff d=3$."),
+ ], es=[
+  E(r"Giá một ô tô mới là 900 triệu đồng, mỗi năm giảm 15% so với năm trước.<br>a) Viết công thức giá trị xe sau $n$ năm.<br>b) Sau ít nhất bao nhiêu năm thì giá trị xe còn dưới một nửa ban đầu?", r"a) $T_n=900\cdot0,85^n$ (triệu đồng).<br>b) $0,85^4\approx0,522$; $0,85^5\approx0,444<0,5$. Vậy sau ít nhất 5 năm."),
+  E(r"Tính tổng $S=9+99+999+\ldots+\underbrace{99\ldots9}_{10\text{ chữ số}}$.", r"$S=(10-1)+(10^2-1)+\ldots+(10^{10}-1)=\dfrac{10(10^{10}-1)}9-10=11111111110-10=11111111100$."),
+ ]),
+]
