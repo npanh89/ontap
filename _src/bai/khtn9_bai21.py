@@ -46,7 +46,7 @@ Vì sao than hoạt tính được dùng trong mặt nạ phòng độc và bìn
 @@ III. Vận dụng
 @w Bài 4. Khử trùng bằng chlorine
 Nước máy đôi khi có mùi chlorine. Vì sao người ta cho chlorine vào nước và nên làm gì trước khi dùng nước nuôi cá?
-> Chlorine tác dụng với nước: `Cl2 + H2O ⇌ HCl + HClO`, HClO có tính oxi hóa mạnh diệt vi khuẩn. Trước khi nuôi cá nên để nước trong chậu hở 1 đến 2 ngày, có thể sục khí để chlorine bay bớt.
+> Chlorine tác dụng với nước: `Cl2 + H2O` ⇌ `HCl + HClO`, HClO có tính oxi hóa mạnh diệt vi khuẩn. Trước khi nuôi cá nên để nước trong chậu hở 1 đến 2 ngày, có thể sục khí để chlorine bay bớt.
 """, r"""
 # cb | Bài tập cơ bản | Cơ bản | 30
 ? Phi kim nào ở thể lỏng ở điều kiện thường?
