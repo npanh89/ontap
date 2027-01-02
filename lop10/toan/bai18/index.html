@@ -138,7 +138,7 @@ const el = (t, c, h) => { const e = document.createElement(t); if (c) e.classNam
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const SA = s => s.sa || [];
 const num = v => { v = String(v).trim().replace(/\s/g, "").replace(/−/g, "-").replace(",", "."); if (/^-?\d+(\.\d+)?\/-?\d+(\.\d+)?$/.test(v)) { const [p, q] = v.split("/"); return +p / +q; } return /^-?(\d+\.?\d*|\.\d+)$/.test(v) ? +v : NaN; };
-const vn = x => String(Math.round(x * 100) / 100).replace(".", ",");
+const vn = x => String(+Number(x).toPrecision(12)).replace(".", ","); /* hien du chu so (0,125), chi bo sai so dau phay dong */
 const when = t => { const d = new Date(t), p = n => String(n).padStart(2, "0"); return `${p(d.getDate())}/${p(d.getMonth() + 1)} ${p(d.getHours())}:${p(d.getMinutes())}`; };
 const SETS = JSON.parse($("#data").textContent);
 const KEY = "lop10_ttt_v1";
@@ -414,7 +414,7 @@ async function sendSheet(a) {
 /* ---- Ket qua ---- */
 function drawKQ() {
   const h = st.hist.filter(a => SETS.some(x => x.id === a.set)).reverse(), sc = h.map(a => a.score);
-  $("#kpis").innerHTML = `<div>Lần thi<b>${h.length}</b></div><div>Điểm TB<b>${h.length ? vn(sc.reduce((x, y) => x + y, 0) / h.length) : "–"}</b></div><div>Cao nhất<b>${h.length ? vn(Math.max(...sc)) : "–"}</b></div><div>XP<b>${st.xp}</b></div>`;
+  $("#kpis").innerHTML = `<div>Lần thi<b>${h.length}</b></div><div>Điểm TB<b>${h.length ? vn(Math.round(sc.reduce((x, y) => x + y, 0) / h.length * 100) / 100) : "–"}</b></div><div>Cao nhất<b>${h.length ? vn(Math.max(...sc)) : "–"}</b></div><div>XP<b>${st.xp}</b></div>`;
   $("#histBody").innerHTML = h.length ? h.map(a => `<tr><td>${when(a.at)}</td><td>${esc(a.title)}</td><td class="n"><b>${vn(a.score)}</b></td><td class="n">${a.mc[0]}/${a.mc[1]}</td><td class="n">${vn(a.tf[0])}/${a.tf[1]}</td></tr>`).join("") : `<tr><td colspan="5">Em chưa thi thử lần nào.</td></tr>`;
   $("#syncInfo").textContent = SHEET_URL ? "Mỗi lần nộp bài thi thử, kết quả được gửi vào bảng điểm của cô. Nhập đúng họ tên và lớp như lúc làm bài để xem lại, kể cả khi làm trên máy khác." : "Cô chưa bật bảng điểm trực tuyến. Hiện kết quả chỉ lưu trên máy này — sau mỗi lần thi, em bấm “Sao chép kết quả” để gửi cô.";
   $("#lookupBox").classList.toggle("hidden", !SHEET_URL);
