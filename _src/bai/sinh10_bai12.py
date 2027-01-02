@@ -176,6 +176,19 @@ Vì sao một số người bị tiểu đường dù tuyến tụy vẫn tiết
 - Nếu thụ thể insulin bị hỏng, đường huyết sẽ giảm. > Đường huyết tăng vì tế bào không lấy glucose.
 ?so Một phân tử tín hiệu hoạt hóa 1 thụ thể; mỗi thụ thể hoạt hóa 10 phân tử A; mỗi phân tử A hoạt hóa 20 phân tử B. Một phân tử tín hiệu hoạt hóa bao nhiêu phân tử B? | 200 | phân tử
 > 1 · 10 · 20 = 200.
+? Khi da bị xước, tiểu cầu tiết yếu tố tăng trưởng làm các tế bào da ngay cạnh vết thương phân chia. Đây là hình thức truyền tin
+= cận tiết
+- nội tiết
+- qua synapse
+- trực tiếp qua cầu sinh chất
+> Tín hiệu khuếch tán trong dịch ngoại bào và chỉ tác động lên các tế bào ở gần.
+?ds Xét truyền tin bằng hormone ở cơ thể người.
++ Người bị cắt bỏ tuyến tụy cần được bổ sung insulin. > Tuyến tụy là nơi tiết insulin.
+- Insulin chỉ tác động lên các tế bào nằm sát tuyến tụy. > Insulin theo máu đến tế bào đích ở xa như gan, cơ.
++ Tế bào không có thụ thể với insulin thì không đáp ứng với insulin. > Phải có thụ thể đặc hiệu mới tiếp nhận được tín hiệu.
+- Mỗi tế bào chỉ có một loại thụ thể. > Một tế bào có nhiều loại thụ thể để nhận nhiều tín hiệu khác nhau.
+?so Một tế bào có 20 000 thụ thể với hormone M, trong đó 15% đang gắn hormone. Số thụ thể đang gắn hormone là bao nhiêu? | 3000 | thụ thể
+> 20 000 · 15% = 3000.
 ?tl Trình bày con đường tác động của hormone aldosterone.
 > Aldosterone là steroid, khuếch tán qua màng vào tế bào chất, liên kết đặc hiệu với thụ thể. Phức hợp hormone – thụ thể đi vào nhân, hoạt hóa gene phiên mã tạo mRNA. mRNA ra tế bào chất, đến ribosome để dịch mã tạo protein, gây đáp ứng của tế bào.
 ?tl Nếu một người có lượng hormone tăng trưởng bình thường nhưng vẫn rất thấp, hãy nêu một cách giải thích.
@@ -193,6 +206,12 @@ Vì sao một số người bị tiểu đường dù tuyến tụy vẫn tiết
 - chất dẫn truyền thần kinh ở synapse
 - tín hiệu làm enzyme có sẵn hoạt động
 > Không có mRNA thì không tổng hợp được protein mới.
+? Chất độc X gắn chặt vào thụ thể của chất dẫn truyền thần kinh trên tế bào cơ và không hoạt hóa thụ thể. Hậu quả là
+= cơ không nhận được tín hiệu nên không co
+- cơ co liên tục vì nhận nhiều tín hiệu hơn
+- tế bào thần kinh ngừng tạo ra màng sinh chất
+- chất dẫn truyền thần kinh đi vào máu thành hormone
+> Chất độc chiếm chỗ ở thụ thể, giai đoạn tiếp nhận bị chặn nên không có đáp ứng.
 ?ds Thử hormone H trên ba loại tế bào. Tế bào 1: có thụ thể trên màng, có đáp ứng. Tế bào 2: không có thụ thể. Tế bào 3: có thụ thể, thiếu protein truyền tín hiệu.
 + Tế bào 2 không đáp ứng với H. > Không tiếp nhận được tín hiệu.
 + Tế bào 3 không đáp ứng bình thường với H. > Tín hiệu không truyền đến phân tử đích.
