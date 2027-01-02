@@ -103,3 +103,93 @@ def mang_cong():
 def con_lac():
     b = ln(90, 14, 250, 14, M, 4) + "".join(ln(170, 14, x, y, M, 2, d) + f'<circle cx="{x}" cy="{y}" r="12" fill="{DO if c == "A" else "#fca5a5"}"/>' + t(x + dx, y + 28, c) for x, y, d, c, dx in ((80, 110, "", "A", 0), (170, 146, "5 4", "O", 0), (260, 110, "5 4", "B", 0)))
     return svg(340, 186, b)
+def _tia(x1, y1, x2, y2, c=DO, d=""): return ln(x1, y1, x2, y2, c, 2, d) + dau(x1 + (x2 - x1) * .55, y1 + (y2 - y1) * .55, math.degrees(math.atan2(y2 - y1, x2 - x1)), c, 6)
+def _gocc(x, y, a1, a2, r, c=M):
+    p = lambda a: (x + r * math.cos(math.radians(a)), y + r * math.sin(math.radians(a)))
+    (x1, y1), (x2, y2) = p(a1), p(a2)
+    return f'<path d="M{x1:.1f} {y1:.1f}A{r} {r} 0 0 1 {x2:.1f} {y2:.1f}" fill="none" stroke="{c}" stroke-width="1.5"/>'
+def khuc_xa(i, r=None, tren="Không khí", duoi="Nước", chu_i="i", chu_r="r", px=False, dam="duoi", ten=""):
+    """Tia toi tu tren xuong goc toi i; r = goc khuc xa (None: khong ve), px: ve tia phan xa. dam: nua nao la moi truong dam dac (to mau)."""
+    X, Y, L = 170, 115, 105; s = lambda a: math.sin(math.radians(a)); k = lambda a: math.cos(math.radians(a))
+    b = f'<rect x="0" y="{Y if dam == "duoi" else 0}" width="340" height="{Y}" fill="#dbeafe"/>' + ln(0, Y, 340, Y) + ln(X, 8, X, 222, "#64748b", 1.5, "6 4") + t(X + 8, 18, "N", a="start", f=12) + t(X + 8, 222, "N'", a="start", f=12)
+    b += _tia(X - L * s(i), Y - L * k(i), X, Y) + _gocc(X, Y, 270 - i, 270, 34) + t(X - 48 * s(i / 2), Y - 48 * k(i / 2) + 4, chu_i, f=13) + t(X - L * s(i) - 10, Y - L * k(i) + 4, "S", DO) + t(X - 8, Y + 16, "I", a="end", f=13)
+    if r is not None: b += _tia(X, Y, X + L * s(r), Y + L * k(r), XA) + _gocc(X, Y, 90 - r, 90, 34) + t(X + 50 * s(r / 2), Y + 50 * k(r / 2) + 5, chu_r, f=13) + t(X + L * s(r) + 11, Y + L * k(r), "R", XA)
+    if px: b += _tia(X, Y, X + L * s(i), Y - L * k(i), "#b45309") + _gocc(X, Y, 270, 270 + i, 40) + t(X + L * s(i) + 12, Y - L * k(i) + 4, "R'", "#b45309")
+    b += t(330, Y - 8, tren, "#475569", "end", 12) + t(330, Y + 18, duoi, "#475569", "end", 12)
+    return svg(340, 230 + (22 if ten else 0), b + (t(170, 246, ten, f=13) if ten else ""))
+def lang_kinh(trang=True):
+    b = '<path d="M180 24L112 142L248 142Z" fill="#dbeafe" stroke="#0f172a" stroke-width="2"/>' + t(180, 18, "A")
+    b += _tia(28, 128, 143, 88, "#94a3b8" if trang else DO) + t(14, 84 if trang else 118, "Ánh sáng trắng" if trang else "S", a="start", f=12)
+    if trang:
+        for j, c in enumerate(["#dc2626", "#ea580c", "#eab308", "#16a34a", "#0891b2", "#1d4ed8", "#7c3aed"]):
+            b += ln(143, 88, 214 + j * 1.1, 84 + j * 2, c, 1.5) + ln(214 + j * 1.1, 84 + j * 2, 372, 104 + j * 11, c, 3)
+        b += t(380, 106, "(1)", a="start", f=12) + t(380, 176, "(2)", a="start", f=12) + ln(374, 96, 374, 180, M, 4)
+    else: b += ln(143, 88, 215, 84, DO) + _tia(215, 84, 350, 120)
+    return svg(410, 190, b + t(180, 160, "Lăng kính", "#475569", f=12))
+def thau_kinh(f, d, h=40, loai="ht", tia="12", k=1.0, anh=True, nhan=True, hoi=False):
+    """Dung anh AB qua thau kinh. f, d, h theo px; loai ht/pk. tia: '1' song song, '2' quang tam. Tu tinh vi tri anh."""
+    ff = f if loai == "ht" else -f; ao = d < ff or loai == "pk"; inf = d == ff
+    dp = None if inf else d * ff / (d - ff); hp = None if inf else h * dp / d
+    L = max(d, f, -(dp or 0)) + 34; R = max(f, dp if dp and dp > 0 else 0, 110) + 40; T = max(h, -(hp or 0) if ao else 0, 62) + 24; D = max(hp if hp and not ao else 0, 62) + 24
+    O, Y = L, T; W = L + R; H = T + D; b = ln(4, Y, W - 4, Y, "#64748b", 1.5)
+    b += ln(O, Y - 58, O, Y + 58, TE := "#0f766e", 3) + (dau(O, Y - 58, -90, TE) + dau(O, Y + 58, 90, TE) if loai == "ht" else dau(O, Y - 54, 90, TE) + dau(O, Y + 54, -90, TE))
+    for x, s in ((O - f, "F"), (O + f, "F'")): b += f'<circle cx="{x}" cy="{Y}" r="3.5" fill="{M}"/>' + (t(x + 9, Y - 8, s, f=13) if x > O and loai == "ht" else t(x, Y + 18, s, f=13))
+    b += t(O + 8, Y - 6, "O", a="start", f=13)
+    keo = lambda m, x0: (x0, Y - h * 0 + 0)
+    xr = W - 6
+    def den(x1, y1, m, x2): return y1 + m * (x2 - x1)
+    if "1" in tia:
+        m = h / ff if loai == "ht" else -h / f
+        x2 = min(xr, dp + O + 28) if dp and dp > 0 else xr; y2 = den(O, Y - h, m, x2)
+        if y2 > H - 4: x2 = O + (H - 4 - Y + h) / m; y2 = H - 4
+        if y2 < 4: x2 = O + (4 - Y + h) / m; y2 = 4
+        b += _tia(O - d, Y - h, O, Y - h) + _tia(O, Y - h, x2, y2)
+        if ao and anh and not inf: b += ln(O, Y - h, O + dp, Y + hp, DO, 1.5, "5 4")
+    if "2" in tia:
+        m = h / d; x2 = min(xr, dp + O + 28) if dp and dp > 0 else xr; y2 = Y + m * (x2 - O)
+        if y2 > H - 4: x2 = O + (H - 4 - Y) / m; y2 = H - 4
+        b += _tia(O - d, Y - h, O, Y, XA) + _tia(O, Y, x2, y2, XA)
+        if ao and anh and not inf and -dp > d: b += ln(O - d, Y - h, O + dp, Y + hp, XA, 1.5, "5 4")
+    b += mt(O - d, Y, O - d, Y - h, M, 3, o=1) + t(O - d - 11, Y + 16, "A", f=13) + t(O - d - 11, Y - h + 2, "B", f=13)
+    if anh and not inf:
+        b += mt(O + dp, Y, O + dp, Y + hp, "#b45309", 3, "6 3" if ao else "", o=1) + t(O + dp + (-12 if ao and -dp > d else 12), Y + (-5 if hp > 0 else 16), "A'", "#b45309", f=13) + t(O + dp + (-12 if (ao and -dp > d) or hp > 0 else 12), Y + hp + (14 if hp > 0 else 2), "B'", "#b45309", f=13)
+    return svg(round(W), round(H), b)
+def tk_loai(s="hpl"):
+    """Hinh tiet dien thau kinh: h = loi (ria mong), l = lom (ria day)."""
+    b = ""
+    for i, k in enumerate(s):
+        x = 60 + 110 * i
+        b += {"h": f'<path d="M{x} 15Q{x+28} 65 {x} 115Q{x-28} 65 {x} 15Z" fill="#dbeafe" stroke="{M}" stroke-width="2"/>', "l": f'<path d="M{x-20} 15L{x+20} 15Q{x} 65 {x+20} 115L{x-20} 115Q{x} 65 {x-20} 15Z" fill="#dbeafe" stroke="{M}" stroke-width="2"/>'}[k] + t(x, 138, f"Hình {i+1}", f=13)
+    return svg(110 * len(s) + 10, 148, b)
+
+def _R(x, y, ten, w=54): return f'<rect x="{x-w/2}" y="{y-10}" width="{w}" height="20" fill="#fff" stroke="{M}" stroke-width="2"/>' + t(x, y - 16, ten, f=13)
+def _tron(x, y, c, mau="#fff"): return f'<circle cx="{x}" cy="{y}" r="14" fill="{mau}" stroke="{M}" stroke-width="2"/>' + (ln(x - 10, y - 10, x + 10, y + 10) + ln(x - 10, y + 10, x + 10, y - 10) if c == "X" else t(x, y + 5, c))
+def _nguon(x, y, ten="U"): return ln(x - 8, y, x + 8, y, "#fff", 5) + f'<circle cx="{x-10}" cy="{y}" r="4" fill="#fff" stroke="{M}" stroke-width="2"/><circle cx="{x+10}" cy="{y}" r="4" fill="#fff" stroke="{M}" stroke-width="2"/>' + t(x - 22, y - 8, "+", f=14) + t(x + 22, y - 8, "–", f=14) + t(x, y + 22, ten, f=13)
+def mach_dt(kieu, *ten, ampe=True, von=False, den=False):
+    """Mach dien tro: 'nt' noi tiep, 'ss' song song, 'hh' R1 nt (R2 // R3). Nhan vao R1, R2...; den=True ve bong den. Nguon o duoi."""
+    ph = (lambda x, y, s: _tron(x, y, "X") + t(x, y - 20, s, f=13)) if den else _R
+    d = lambda *p: "".join(ln(*p[i], *p[i + 1]) for i in range(len(p) - 1))
+    if kieu == "nt":
+        n = len(ten); W = 110 * n + 110; y1 = 60 if von else 40; yb = y1 + 80
+        b = d((30, y1), (W - 30, y1), (W - 30, yb), (30, yb), (30, y1)) + "".join(ph(95 + 110 * i, y1, s) for i, s in enumerate(ten))
+        if ampe: b += _tron(W - 50 - 15, yb, "A")
+        if von: b += d((60, y1), (60, 18), (130, 18), (130, y1)) + _tron(95, 18, "V")
+    else:
+        hh = kieu == "hh"; k = list(ten); r1 = k.pop(0) if hh else None; n = len(k); x0 = 150 if hh else 60; W = x0 + 190; yb = 40 + 56 * (n - 1) + 62; ym = 40 + 28 * (n - 1)
+        b = d((x0, ym), (30, ym), (30, yb), (W - 25, yb), (W - 25, ym), (W - 60, ym)) + d((x0, 40), (x0, 40 + 56 * (n - 1))) + d((W - 60, 40), (W - 60, 40 + 56 * (n - 1)))
+        for i, s in enumerate(k): b += d((x0, 40 + 56 * i), (W - 60, 40 + 56 * i)) + ph(x0 + 65, 40 + 56 * i, s)
+        for q in (x0, W - 60): b += f'<circle cx="{q}" cy="{ym}" r="4" fill="{M}"/>'
+        if hh: b += ph(90, ym, r1)
+        if ampe: b += _tron(W - 70, yb, "A")
+    return svg(W, yb + 32, b + _nguon(W / 2 - (30 if ampe else 0), yb))
+def do_thi(ds, ox, oy, nx, ny, w=330, h=230, kx=1, ky=1, gx=10, gy=10):
+    """Do thi: ds = [(mau, ten, [(x,y),...])]; nx, ny so vach, kx, ky gia tri moi vach; ox, oy ten truc."""
+    X0, Y0 = 46, h - 30; dx = (w - 90) / nx; dy = (h - 66) / ny; b = ""
+    f = lambda v: f"{v:g}".replace(".", ",")
+    for i in range(nx + 1): b += ln(X0 + i * dx, Y0, X0 + i * dx, Y0 - ny * dy, "#e2e8f0", 1) + t(X0 + i * dx, Y0 + 16, f(i * kx), f=11, b=500)
+    for i in range(1, ny + 1): b += ln(X0, Y0 - i * dy, X0 + nx * dx, Y0 - i * dy, "#e2e8f0", 1) + t(X0 - 6, Y0 - i * dy + 4, f(round(i * ky, 6)), a="end", f=11, b=500)
+    b += mt(X0, Y0, w - 24, Y0) + mt(X0, Y0, X0, 14) + t(w - 4, Y0 - 8, ox, a="end", f=12) + t(X0 + 8, 18, oy, a="start", f=12)
+    for c, ten, P in ds:
+        q = [(X0 + x / kx * dx, Y0 - y / ky * dy) for x, y in P]
+        b += f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in q)}" fill="none" stroke="{c}" stroke-width="2.5"/>' + t(q[-1][0] + 5, q[-1][1] + 1, ten, c, "start", 12)
+    return svg(w, h, b)
