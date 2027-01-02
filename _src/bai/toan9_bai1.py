@@ -25,7 +25,7 @@ BAI_TAP = [
   tn("Phương trình $4x-y=7$ có các hệ số $a$, $b$, $c$ lần lượt là", "$4;\\ -1;\\ 7$", "$4;\\ 1;\\ 7$", "$4;\\ -1;\\ -7$", "$-1;\\ 4;\\ 7$", "$-y=(-1)\\cdot y$."),
   tn("Cặp số nào là nghiệm của phương trình $3x+y=5$?", "$(1;2)$", "$(2;1)$", "$(0;3)$", "$(-1;2)$", "$3\\cdot 1+2=5$."),
   tn("Cặp số nào <b>không</b> là nghiệm của phương trình $x-2y=4$?", "$(2;1)$", "$(4;0)$", "$(0;-2)$", "$(6;1)$", "$2-2\\cdot 1=0\\ne 4$."),
-  tn("Phương trình $x+y=0$ có", "vô số nghiệm", "một nghiệm $(0;0)$", "hai nghiệm", "vô nghiệm", "Mọi cặp $(x;-x)$ đều là nghiệm."),
+  tn("Khẳng định nào đúng về phương trình $x+y=0$?", "Phương trình có vô số nghiệm", "Phương trình chỉ có một nghiệm $(0;0)$", "Phương trình có hai nghiệm", "Phương trình vô nghiệm", "Mọi cặp $(x;-x)$ đều là nghiệm."),
   tn("Nghiệm tổng quát của phương trình $3x+y=2$ là", "$(x;\\ -3x+2)$, $x\\in\\mathbb R$", "$(x;\\ 3x+2)$, $x\\in\\mathbb R$", "$(x;\\ 3x-2)$, $x\\in\\mathbb R$", "$(-3y+2;\\ y)$, $y\\in\\mathbb R$", "$y=-3x+2$."),
   tn("Các nghiệm của phương trình $0x+2y=6$ được biểu diễn bởi đường thẳng", "$y=3$", "$x=3$", "$y=6$", "$y=2x$", "$2y=6$ nên $y=3$."),
   tn("Các nghiệm của phương trình $5x+0y=10$ được biểu diễn bởi đường thẳng", "$x=2$", "$y=2$", "$x=5$", "$y=5x$", "$5x=10$ nên $x=2$."),
