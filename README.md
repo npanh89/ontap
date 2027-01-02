@@ -12,8 +12,7 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 | `/lop8/khtn/bai23/` | KHTN 8 – Bài 23 (phiếu học tập + bài tập) |
 | `/lop8/khtn/bai<N>/` | KHTN 8 – các bài còn lại, mỗi bài một trang (phiếu học tập + bài tập), soạn bằng `_src/khtn8_lib.py` |
 | `/lop8/toan/ck1/` | Toán 8 – Cuối HK1 |
-| `/lop8/toan/bai21/` | Toán 8 – Bài 21 (phiếu học tập + bài tập) |
-| `/lop8/toan/bai22/` | Toán 8 – Bài 22 (phiếu học tập + bài tập) |
+| `/lop8/toan/bai1/` … `/lop8/toan/bai39/` | Toán 8 – đủ 39 bài KNTT (phiếu học tập + bài tập) |
 | `/lop9/toan/baiN/` | Toán 9 – từng bài (phiếu học tập + bài tập) |
 | `/lop10/toan/ck1/` | Toán 10 – Cuối HK1 (Đề 1–4) |
 | `/lop10/toan/baiN/` | Toán 10 – từng bài theo SGK (phiếu học tập + 3 bộ bài tập); danh sách ở `_src/bai/toan10_ds.py`, cách viết câu hỏi và vẽ hình ở `_src/bai/toan10_chung.py` |
@@ -84,3 +83,7 @@ Trang web: https://npanh89.github.io/ontap/ (Menu: chọn lớp → môn → đ�
 - Nộp bài gõ chữ: phiếu học tập có nút "Nộp cho cô", câu tự luận trong Thi thử có ô gõ; tất cả trang dùng chung `nopBai()` trong `_src/page_tpl.html`, Apps Script ghi vào trang tính `BaiLam`. Trang chỉ báo "đã nộp" khi script trả về đúng mã nộp; chưa được thì bài nằm trong `localStorage` (`ontap_cho_nop`) và tự gửi lại.
 - Video bài giảng (kênh YouTube "Học cùng cô Lily"): danh sách nằm ở `video.js`, Menu và các trang ôn tập cùng đọc file này. Thêm video chỉ cần thêm một dòng `{ id, ten, luc }`, không phải dựng lại trang. `luc` là giờ lên sóng (giờ Việt Nam); trước giờ đó trang không hiện video. Đổi lịch trên YouTube thì sửa cả `luc`. Trang nào muốn hiện video của một bài thì đặt `<div data-video="lớp-môn-mã bài">`; trang theo bài tự có sẵn theo số bài, trang đợt ôn tập khai báo `video="mã bài"` trong `PAGES`.
 - Các bài Toán 11: khai báo trong `_src/bai/toan11_ds.py` (build.py tự đọc), viết gọn bằng hàm trong `_src/bai/t11.py` (tự xáo đáp án, tự đổi dấu `<`, `>` và dấu phẩy thập phân trong công thức).
+
+## Toán 8 theo bài
+
+Bài 21, 22 soạn bằng HTML như cũ. Các bài còn lại ở `_src/bai/toan8_baiN.py`, viết bằng cú pháp gọn của `_src/t8.py` (xem đầu file đó); hình và biểu đồ gọi hàm trong `_src/hinh8.py`. Tên bài và 3 ô giới thiệu nằm trong `_src/bai/toan8_ds.py`, có dòng ở đó là có trang và mục Menu. Sửa xong chạy `python3 _src/kiem8.py N` (soát đáp số, kết quả chỉ là gợi ý cần đọc lại) rồi `python3 _src/build.py`.
