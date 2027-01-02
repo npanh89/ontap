@@ -225,6 +225,8 @@ Người ta khuyên nên nêm muối iodine khi món ăn đã chín, không rang
 + 10 mL nước Javel pha được khoảng 1 L dung dịch khử trùng. > 10 mL · 100 = 1 000 mL.
 - Nên pha nước Javel với giấm để tăng hiệu quả. > Môi trường acid làm thoát khí `Cl2` độc.
 - Dung dịch đã pha để lâu ngoài nắng vẫn giữ nguyên hoạt tính. > NaClO, HClO bị phân hủy dần dưới ánh sáng.
+?so Cho dung dịch chứa 15,9 g hỗn hợp NaF và NaCl tác dụng với dung dịch `AgNO3` dư thu được 28,7 g kết tủa. Tính phần trăm khối lượng của NaCl trong hỗn hợp (làm tròn đến hàng phần mười). | 73.6 | %
+> AgF tan nên kết tủa chỉ có AgCl: n(AgCl) = 28,7 : 143,5 = 0,2 mol = n(NaCl).<br>m(NaCl) = 0,2 · 58,5 = 11,7 g; %m = 11,7 : 15,9 · 100% ≈ 73,6%.
 ?so Để sản xuất nước Javel, người ta cho 1 420 g khí `Cl2` tác dụng với dung dịch NaOH dư ở nhiệt độ thường. Tính khối lượng NaClO thu được (kg). | 1.49 | kg
 > n(`Cl2`) = 1 420 : 71 = 20 mol = n(NaClO); m = 20 · 74,5 = 1 490 g = 1,49 (kg).
 ?so Cho 5,1 g hỗn hợp Mg và Al tác dụng vừa đủ với 250 mL dung dịch HCl 2 M. Tính số mol Al trong hỗn hợp. | 0.1 | mol

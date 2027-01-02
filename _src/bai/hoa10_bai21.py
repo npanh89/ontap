@@ -267,7 +267,7 @@ Nêu hai lưu ý khi dùng nước Javel để tẩy quần áo trắng và gi�
 - 8,960 L
 - 19,832 L
 > m(`Cl2`) = 40,3 − 11,9 = 28,4 g; n = 0,4 mol; V = 0,4 · 24,79 = 9,916 (L).
-? Sục `Cl2` dư vào dung dịch chứa 16,15 g hỗn hợp NaBr và NaI, cô cạn được 8,775 g muối khan. Số mol hỗn hợp muối ban đầu là
+? Sục `Cl2` dư vào dung dịch chứa 17,8 g hỗn hợp NaBr và NaI, cô cạn được 8,775 g muối khan. Số mol hỗn hợp muối ban đầu là
 = 0,15 mol
 - 0,10 mol
 - 0,20 mol
@@ -297,7 +297,7 @@ Nêu hai lưu ý khi dùng nước Javel để tẩy quần áo trắng và gi�
 ?tl Cho 10,8 g kim loại M hóa trị III tác dụng với `Cl2` dư thu được 53,4 g muối. Xác định M và tính thể tích `Cl2` (đkc) phản ứng.
 > m(`Cl2`) = 53,4 − 10,8 = 42,6 g, n(`Cl2`) = 0,6 mol.<br>`2M + 3Cl2 ->[t°] 2MCl3`: n(M) = 0,4 mol, M = 10,8 : 0,4 = 27: nhôm (Al).<br>V = 0,6 · 24,79 = 14,874 (L).
 ?tl Khi mở nắp lọ nước chlorine để lâu ngoài ánh sáng, mùi chlorine và khả năng tẩy màu giảm dần. Giải thích bằng phương trình hóa học.
-> `Cl2` bay hơi một phần. HClO kém bền, bị ánh sáng phân hủy: `2HClO ->[ánh sáng] 2HCl + O2`. HClO mất đi làm cân bằng `Cl2 + H2O ⇌ HCl + HClO` chuyển dịch sang phải, lượng `Cl2` giảm dần. Cuối cùng chỉ còn dung dịch HCl loãng, không còn tính tẩy màu. Vì vậy cần đựng nước chlorine trong lọ sẫm màu, đậy kín.
+> `Cl2` bay hơi một phần. HClO kém bền, bị ánh sáng phân hủy: `2HClO ->[ánh sáng] 2HCl + O2`. HClO mất đi nên `Cl2` trong lọ tiếp tục phản ứng với nước để tạo thêm HClO (`Cl2 + H2O ⇌ HCl + HClO`), lượng `Cl2` giảm dần. Cuối cùng chỉ còn dung dịch HCl loãng, không còn tính tẩy màu. Vì vậy cần đựng nước chlorine trong lọ sẫm màu, đậy kín.
 ?tl Ngộ độc khí `Cl2` có thể xảy ra ở phòng thí nghiệm. Hãy đề xuất cách thu khí `Cl2` an toàn và xử lí khí dư.
 > Làm trong tủ hút; dẫn khí qua dung dịch NaCl bão hòa (giữ HCl) rồi `H2SO4` đặc (làm khô); thu bằng cách đẩy không khí, bình đặt ngửa vì `Cl2` nặng hơn không khí.<br>Đặt bông tẩm dung dịch NaOH ở miệng bình để giữ khí dư: `Cl2 + 2NaOH -> NaCl + NaClO + H2O`. Khí dư được dẫn vào dung dịch kiềm, không thải ra phòng.
 """)

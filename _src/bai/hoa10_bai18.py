@@ -137,7 +137,7 @@ Một cốc sữa có đường chứa 10,8 g glucose. Oxi hóa 1 mol glucose t�
 - −494,6 kJ
 - −197,9 kJ
 - −98,9 kJ
-> ΔH₁ + ΔH₂ : 2 = −296,8 − 98,9 = −395,7 (kJ).
+> %fH của `SO2` là −296,8 kJ/mol. Gọi x là %fH của `SO3`: 2x − 2 · (−296,8) = −197,8 nên x = −395,7 (kJ/mol), cũng là ΔH của phản ứng cần tìm.
 ? Khi pha loãng 100 mL `H2SO4` đặc bằng nước thấy cốc đựng nóng lên rất mạnh. Cách pha an toàn là
 = rót từ từ acid vào nước, khuấy đều
 - rót nhanh nước vào acid
@@ -214,7 +214,7 @@ Một cốc sữa có đường chứa 10,8 g glucose. Oxi hóa 1 mol glucose t�
 - +1 074,4 kJ
 - −1 074,4 kJ
 - +128,8 kJ
-> 3 · (−601,6) − (−1 676,0) = −128,8 (kJ).
+> Hai giá trị đã cho là %fH của `Al2O3` và MgO. ΔH = 3 · (−601,6) − (−1 676,0) = −128,8 (kJ).
 ? Để giữ ấm một căn phòng cần 17 800 kJ mỗi giờ. Nếu dùng khí thiên nhiên (coi là `CH4`, tỏa 890 kJ/mol) với hiệu suất 80% thì thể tích khí (đkc) cần mỗi giờ là
 = khoảng 619,8 L
 - khoảng 495,8 L

@@ -174,11 +174,11 @@ Ba chất rắn màu trắng: muối ăn, đường và nến (paraffin). Dựa 
 + Phân tử `TY3` có liên kết cộng hóa trị. > `NF3`.
 - Phân tử `T2` có liên kết đôi. > `N2` có liên kết ba.
 - Ion của X và ion của Y có cùng số electron. > `Ca^2+` có 18, `F^-` có 10.
-?ds Cho năng lượng liên kết (kJ/mol): H–F 565; H–Cl 431; H–Br 364; H–I 297.
+?ds Cho năng lượng liên kết (kJ/mol): H–F 565; H–Cl 432; H–Br 364; H–I 295.
 + Liên kết H–F bền nhất. > Năng lượng liên kết lớn nhất.
 + Độ bền liên kết H–X giảm dần từ HF đến HI. > Theo số liệu.
 - Nhiệt độ sôi của HF cao nhất vì liên kết H–F bền nhất. > Vì giữa các phân tử HF có liên kết hydrogen.
-- Phá vỡ 2 mol liên kết H–Cl cần 431 kJ. > Cần 862 kJ.
+- Phá vỡ 2 mol liên kết H–Cl cần 432 kJ. > Cần 864 kJ.
 ?so Trong các phân tử `N2`, `O2`, `C2H4`, `C2H2`, `H2O`, `CO2`, có bao nhiêu phân tử có liên kết ba? | 2 |
 > Có 2 phân tử: `N2` và `C2H2`.
 ?so Tổng số cặp electron riêng (chưa liên kết) trong phân tử `Cl2` là bao nhiêu? | 6 |

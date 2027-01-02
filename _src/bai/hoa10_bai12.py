@@ -34,7 +34,7 @@ Cho độ âm điện: H 2,20; C 2,55; N 3,04; O 3,44; Na 0,93; Cl 3,16.
 : d) Liên kết đơn gồm [[1 σ|1 π|2 σ]]; liên kết đôi gồm [[1 σ và 1 π|2 σ|2 π]]; liên kết ba gồm [[1 σ và 2 π|2 σ và 1 π|3 σ]].
 @ Hoạt động 6. Năng lượng liên kết
 : a) Năng lượng liên kết là năng lượng cần thiết để [[phá vỡ|hình thành]] một liên kết trong phân tử ở thể [[khí|lỏng|rắn]], tạo thành các nguyên tử ở thể khí.
-: b) Năng lượng liên kết H–H là 436 kJ/mol, H–I là 299 kJ/mol. Vậy liên kết [[H–H|H–I]] bền hơn.
+: b) Năng lượng liên kết H–H là 436 kJ/mol, H–I là 295 kJ/mol. Vậy liên kết [[H–H|H–I]] bền hơn.
 @@ II. Luyện tập
 @ Bài 1. Dự đoán loại liên kết
 Cho độ âm điện: H 2,20; C 2,55; N 3,04; O 3,44; F 3,98; Mg 1,31; Cl 3,16; Br 2,96; K 0,82.

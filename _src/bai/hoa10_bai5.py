@@ -159,7 +159,7 @@ Khi lập bảng tuần hoàn, Mendeleev để trống một số ô và dự đ
 - chu kì 4, nhóm IIB
 - chu kì 4, nhóm IIA
 > Khối d, số electron hóa trị 5 + 2 = 7.
-? Nguyên tố Zn (Z = 30) thuộc
+? Nguyên tố Zn có cấu hình electron [Ar]3d¹⁰4s². Vị trí của Zn là
 = chu kì 4, nhóm IIB
 - chu kì 4, nhóm IIA
 - chu kì 3, nhóm XIIB
@@ -189,12 +189,12 @@ Khi lập bảng tuần hoàn, Mendeleev để trống một số ô và dự đ
 - F và Cl
 - C và Si
 > Z và Z + 8: 2Z + 8 = 24 nên Z = 8, 16.
-? Nguyên tố thuộc chu kì 4, nhóm VIA có số hiệu nguyên tử là
+? Chu kì 4 có 18 nguyên tố, kết thúc ở Kr (Z = 36, nhóm VIIIA). Nguyên tố thuộc chu kì 4, nhóm VIA có số hiệu nguyên tử là
 = 34
 - 24
 - 36
 - 16
-> [Ar]3d¹⁰4s²4p⁴: 34 (Se).
+> Nhóm VIA cách nhóm VIIIA hai ô: 36 − 2 = 34 (Se).
 ? Trong các nguyên tố có Z = 3, 11, 12, 19, 37, số nguyên tố thuộc nhóm IA là
 = 4
 - 3
@@ -233,11 +233,11 @@ Khi lập bảng tuần hoàn, Mendeleev để trống một số ô và dự đ
 > [Ne]3s²3p²: 10 + 4 = 14.
 ?so Hai nguyên tố X và Y cùng nhóm A, thuộc hai chu kì liên tiếp, có tổng số hạt mang điện trong hai nguyên tử là 64, Z đều nhỏ hơn 30. Biết Z(Y) − Z(X) = 8. Tính Z(X). | 12 |
 > 2(Zx + Zy) = 64 nên Zx + Zy = 32; hiệu 8 nên Zx = 12, Zy = 20 (Mg, Ca).
-?so Nguyên tố X thuộc chu kì 4 và có 1 electron lớp ngoài cùng, phân lớp 3d bão hòa. Tính Z của X. | 29 |
-> [Ar]3d¹⁰4s¹: 29 (Cu).
+?so Nguyên tố X thuộc chu kì 4, nhóm IIA. Tính số hiệu nguyên tử của X. | 20 |
+> Chu kì 3 kết thúc ở Z = 18, hai nguyên tố tiếp theo là nhóm IA (19) và IIA (20).
 ?so Từ nguyên tố có Z = 21 đến Z = 30 có bao nhiêu nguyên tố thuộc nhóm VIIIB? | 3 |
 > Có 3 nguyên tố: Fe (26), Co (27), Ni (28).
-?tl Nguyên tố X có Z = 24, Y có Z = 16 đều có 6 electron hóa trị. Vì sao X và Y không cùng nhóm?
+?tl Nguyên tố X có cấu hình electron [Ar]3d⁵4s¹, Y có cấu hình [Ne]3s²3p⁴, đều có 6 electron hóa trị. Vì sao X và Y không cùng nhóm?
 > X (Cr): [Ar]3d⁵4s¹, electron cuối điền vào phân lớp d nên thuộc nhóm B: VIB.<br>Y (S): [Ne]3s²3p⁴, electron cuối điền vào phân lớp p nên thuộc nhóm A: VIA.<br>Hai nguyên tố có cùng số electron hóa trị nhưng khác khối nên không cùng nhóm.
 ?tl A và B là hai nguyên tố ở cùng một nhóm A và thuộc hai chu kì nhỏ liên tiếp. Tổng số proton của chúng là 22. Xác định A, B.
 > Hai chu kì nhỏ liên tiếp: chu kì 2 và 3 cách nhau 8 ô. Z + Z + 8 = 22 nên Z = 7.<br>A là nitrogen (Z = 7), B là phosphorus (Z = 15), nhóm VA.
@@ -248,18 +248,18 @@ Khi lập bảng tuần hoàn, Mendeleev để trống một số ô và dự đ
 - C và Al
 - Si và F
 > Các khả năng: N (7) và S (16), P (15) và O (8). P phản ứng được với O, S không phản ứng trực tiếp với `N2`.
-? Nguyên tố X có cấu hình electron lớp ngoài cùng 4s². Số khả năng về vị trí của X trong chu kì 4 là
-= 9
+? Nguyên tố sulfur ở chu kì 3, nhóm VIA. Trong các phát biểu: (1) nguyên tử S có 6 electron lớp ngoài cùng; (2) các electron đó thuộc phân lớp 3s và 3p; (3) cấu hình electron là 1s²2s²2p⁶3s²3p⁴; (4) S là kim loại. Số phát biểu đúng là
+= 3
 - 1
 - 2
-- 10
-> Ca (4s²) và các nguyên tố khối d: Sc, Ti, V, Mn, Fe, Co, Ni, Zn (Cr và Cu là 4s¹). Tổng 9.
-? Ion `M^3+` có cấu hình electron phân lớp ngoài cùng là 3d⁵. Vị trí của M là
-= chu kì 4, nhóm VIIIB
-- chu kì 4, nhóm VB
-- chu kì 3, nhóm VB
-- chu kì 4, nhóm IIB
-> M có 26 electron: [Ar]3d⁶4s² (Fe).
+- 4
+> (1), (2), (3) đúng. S có 6 electron lớp ngoài cùng nên là phi kim.
+? Ion `M^3+` có cấu hình electron 1s²2s²2p⁶. Nguyên tố đứng ngay sau M trong bảng tuần hoàn ở
+= chu kì 3, nhóm IVA
+- chu kì 3, nhóm IIIA
+- chu kì 2, nhóm VIIIA
+- chu kì 3, nhóm IIA
+> M có 13 electron (Al, nhóm IIIA); nguyên tố đứng sau có Z = 14, nhóm IVA.
 ?ds Hợp chất ion tạo từ `M^+` và `X^2-` có tổng số electron trong `M2X` là 30. M thuộc chu kì 3.
 + M là sodium. > `M2X` có 30 electron; M thuộc chu kì 3, nhóm IA: Z = 11.
 + X là oxygen. > 30 − 22 = 8.

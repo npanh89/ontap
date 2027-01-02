@@ -129,7 +129,7 @@ Nêu ứng dụng của một đồng vị phóng xạ trong y học hoặc kh�
 = «16/8 O»
 - «12/6 C»
 - «14/7 N»
-- «15/7 N» và «12/6 C»
+- «20/10 Ne»
 > ¹⁴C có 8 neutron; ¹⁶O có 16 − 8 = 8 neutron.
 ?ds Cho ba nguyên tử: «35/17 X», «37/17 Y», «37/18 T».
 + X và Y là đồng vị của nhau. > Cùng Z = 17.
@@ -211,7 +211,7 @@ Nêu ứng dụng của một đồng vị phóng xạ trong y học hoặc kh�
 - ¹²C
 - ¹³¹I
 - ⁶⁰Co
-> ¹⁴C có chu kì bán rã khoảng 5 730 năm.
+> ¹⁴C có trong mọi sinh vật và giảm dần rất chậm sau khi sinh vật chết.
 ? Tổng số proton, neutron, electron trong ion «40/20 Ca²⁺» là
 = 58
 - 60
@@ -265,9 +265,9 @@ Nêu ứng dụng của một đồng vị phóng xạ trong y học hoặc kh�
 - phosphorus (Z = 15)
 - chlorine (Z = 17)
 > Z = N và 3Z = 48 nên Z = 16.
-?ds Mỗi năm lượng ¹⁴C trong một mẫu gỗ cổ giảm dần do phân rã, chu kì bán rã 5 730 năm. Một mẫu gỗ có hàm lượng ¹⁴C bằng 25% so với gỗ tươi.
+?ds ¹⁴C là đồng vị phóng xạ: cứ sau khoảng 5 730 năm, lượng ¹⁴C trong mẫu gỗ cổ chỉ còn một nửa. Một mẫu gỗ có hàm lượng ¹⁴C bằng 25% so với gỗ tươi.
 + ¹⁴C có 8 neutron. > 14 − 6 = 8.
-+ Mẫu gỗ có tuổi khoảng 11 460 năm. > 25% = (1/2)² nên 2 chu kì.
++ Mẫu gỗ có tuổi khoảng 11 460 năm. > 25% = (1/2)² nên đã qua 2 lần giảm một nửa: 2 · 5 730 = 11 460 năm.
 - ¹⁴C và ¹²C có tính chất hóa học khác nhau. > Cùng nguyên tố carbon, tính chất hóa học giống nhau.
 - Có thể dùng ¹⁴C để xác định tuổi một bức tượng bằng vàng nguyên chất. > ¹⁴C chỉ dùng cho mẫu có nguồn gốc sinh vật (chứa carbon).
 ?so Nguyên tố R có hai đồng vị, nguyên tử khối trung bình 79,91. Một đồng vị là ⁷⁹R chiếm 54,5%. Tính số khối của đồng vị còn lại. | 81 |

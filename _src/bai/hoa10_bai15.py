@@ -277,12 +277,12 @@ Cửa sắt để ngoài trời bị gỉ do sắt bị oxi hóa. Nêu hai cách
 ?tl Lập phương trình hóa học: `Mg + HNO3 -> Mg(NO3)2 + NH4NO3 + H2O`. Cho biết trong số phân tử `HNO3` phản ứng có bao nhiêu phân tử bị khử.
 > Mg (0) → Mg (+2) + 2e (nhân 4); N (+5) + 8e → N (−3) (nhân 1).<br>`4Mg + 10HNO3 -> 4Mg(NO3)2 + NH4NO3 + 3H2O`<br>Trong 10 phân tử `HNO3` chỉ có 1 phân tử bị khử (thành `NH4^+`), 9 phân tử tạo gốc nitrate trong muối (8 trong `Mg(NO3)2`, 1 trong `NH4NO3`).
 # nc | Bài tập vận dụng | Nâng cao | 40
-? Hệ số của `HNO3` trong phương trình `FeS2 + HNO3 -> Fe(NO3)3 + H2SO4 + NO2 + H2O` (nguyên, tối giản) là
-= 18
+? Một giai đoạn sản xuất sulfuric acid từ quặng pyrite là `FeS2 + O2 ->[t°] Fe2O3 + SO2`. Số electron mà một phân tử `FeS2` nhường là
+= 11
+- 10
 - 15
-- 12
-- 20
-> `FeS2` nhường tổng cộng 15e (Fe từ +2 lên +3; 2S từ −1 lên +6). `FeS2 + 18HNO3 -> Fe(NO3)3 + 2H2SO4 + 15NO2 + 7H2O`.
+- 5
+> Fe từ +2 lên +3 nhường 1e; 2 nguyên tử S từ −1 lên +4 nhường 2 · 5 = 10e. Tổng 11e, phương trình: `4FeS2 + 11O2 ->[t°] 2Fe2O3 + 8SO2`.
 ? Hòa tan hết m gam Fe trong dung dịch `HNO3` loãng, dư thu được 2,479 L khí NO (đkc, sản phẩm khử duy nhất). Giá trị của m là
 = 5,6
 - 8,4
@@ -314,6 +314,6 @@ Cửa sắt để ngoài trời bị gỉ do sắt bị oxi hóa. Nêu hai cách
 > n(`NO2`) = 12,395 : 24,79 = 0,5 mol, nhận 0,5 mol e.<br>Gọi x, y là số mol Fe, Cu: 56x + 64y = 12 và 3x + 2y = 0,5.<br>Giải ra x = 0,1; y = 0,1.<br>%m(Fe) = 5,6 : 12 · 100% ≈ 46,67%; %m(Cu) ≈ 53,33%.
 ?tl Giải thích vì sao không nên trộn nước tẩy có NaClO với chất tẩy bồn cầu có HCl, biết phản ứng `NaClO + 2HCl -> NaCl + Cl2 + H2O`. Chỉ rõ chất khử, chất oxi hóa.
 > Phản ứng sinh ra khí `Cl2` độc, gây kích ứng mạnh đường hô hấp, có thể nguy hiểm tính mạng trong phòng kín.<br>Cl trong NaClO giảm từ +1 xuống 0: NaClO là chất oxi hóa. Cl trong HCl tăng từ −1 lên 0: HCl là chất khử (đồng thời tạo muối NaCl).
-?tl Đốt 11,2 g bột Fe trong không khí thu được 14,4 g hỗn hợp X gồm các oxide sắt và Fe dư. Hòa tan hết X trong dung dịch `HNO3` loãng, dư thu được V lít NO (đkc, sản phẩm khử duy nhất). Tính V (làm tròn đến hàng phần trăm).
-> n(Fe) = 0,2 mol, cuối cùng đều thành Fe (+3): nhường 0,6 mol e.<br>m(O) = 14,4 − 11,2 = 3,2 g, n(O) = 0,2 mol, nhận 0,4 mol e.<br>Số mol e mà N nhận: 0,6 − 0,4 = 0,2 mol = 3n(NO) nên n(NO) = 0,2 : 3 mol.<br>V = 24,79 · 0,2 : 3 ≈ 1,65 (L).
+?tl Trong lò luyện gang lần lượt xảy ra: `C + O2 ->[t°] CO2`; `CO2 + C ->[t°] CO`; `Fe2O3 + CO ->[t°] Fe + CO2`. a) Lập các phương trình hóa học, chỉ rõ chất oxi hóa, chất khử. b) Tính khối lượng carbon tối thiểu để tạo đủ CO khử hết 1,6 tấn `Fe2O3`.
+> a) `C + O2 ->[t°] CO2`: C là chất khử, `O2` là chất oxi hóa.<br>`CO2 + C ->[t°] 2CO`: C là chất khử, `CO2` là chất oxi hóa.<br>`Fe2O3 + 3CO ->[t°] 2Fe + 3CO2`: CO là chất khử, `Fe2O3` là chất oxi hóa.<br>b) n(`Fe2O3`) = 1,6 : 160 = 0,01 (Mmol), cần 0,03 Mmol CO. Theo bảo toàn nguyên tố C, mỗi CO chứa 1 nguyên tử C nên cần 0,03 Mmol C.<br>m(C) = 0,03 · 12 = 0,36 (tấn).
 """)

@@ -2,7 +2,7 @@ from h10 import bai
 B = bai(7, "Xu hướng biến đổi thành phần và một số tính chất của hợp chất trong một chu kì", "📐", """
 🧾 | Oxide cao nhất | Hóa trị cao nhất với oxygen tăng từ 1 đến 7
 ⚗️ | Tính acid, base | Oxide và hydroxide trong một chu kì
-🔎 | Tìm nguyên tố | Từ công thức oxide, hợp chất khí với hydrogen
+🔎 | Tìm nguyên tố | Từ công thức và thành phần của oxide
 """, r"""
 @@ I. Hình thành kiến thức
 @ Hoạt động 1. Thành phần oxide và hydroxide chu kì 3
@@ -14,11 +14,12 @@ B = bai(7, "Xu hướng biến đổi thành phần và một số tính chất 
 : a) `Na2O + H2O -> 2NaOH`: `Na2O` là [[basic oxide|acidic oxide|oxide lưỡng tính]].
 : b) `SO3 + H2O -> H2SO4`: `SO3` là [[acidic oxide|basic oxide|oxide lưỡng tính]].
 : c) `Al2O3` tác dụng được với cả dung dịch HCl và dung dịch NaOH nên là [[oxide lưỡng tính|basic oxide|acidic oxide]].
-: d) MgO không tan trong nước nhưng tan trong dung dịch HCl nên là [[basic oxide|acidic oxide]].
+: d) MgO tan rất ít trong nước (làm quỳ tím chuyển xanh nhạt) nhưng tan trong dung dịch HCl nên là [[basic oxide|acidic oxide]].
 @ Hoạt động 3. Xu hướng biến đổi
 : a) Trong một chu kì, theo chiều tăng Z, tính base của oxide và hydroxide [[giảm dần|tăng dần]], tính acid [[tăng dần|giảm dần]].
 : b) NaOH là base [[mạnh|yếu]], `Mg(OH)2` là base [[yếu|mạnh]], `Al(OH)3` là hydroxide [[lưỡng tính|mạnh]].
 : c) `H2SiO3` là acid [[rất yếu|mạnh]], `H3PO4` là acid [[trung bình|rất mạnh]], `H2SO4` là acid mạnh, `HClO4` là acid [[rất mạnh|yếu]].
+: d) Nhỏ dung dịch `HNO3` vào dung dịch `Na2CO3` thấy có bọt khí `CO2`, chứng tỏ tính acid của `HNO3` [[mạnh hơn|yếu hơn]] `H2CO3`.
 ! NaOH → `Mg(OH)2` → `Al(OH)3` → `H2SiO3` → `H3PO4` → `H2SO4` → `HClO4`: tính base giảm, tính acid tăng.
 @@ II. Luyện tập
 @ Bài 1. Viết công thức
@@ -114,7 +115,7 @@ Giải thích vì sao người ta dùng CaO (vôi sống) để khử chua đấ
 > `P2O5 + 3H2O -> 2H3PO4`.
 ?ds Cho các oxide: `Na2O`, MgO, `Al2O3`, `SiO2`, `P2O5`, `SO3`, `Cl2O7`.
 + Có 2 basic oxide. > `Na2O`, MgO.
-- Tất cả đều tan tốt trong nước. > MgO, `Al2O3`, `SiO2` không tan.
+- Tất cả đều tan tốt trong nước. > `Al2O3`, `SiO2` không tan, MgO tan rất ít.
 + `Cl2O7` có tính acid mạnh nhất. > Cuối dãy chu kì 3.
 - Hóa trị của S trong `SO3` là III. > S hóa trị VI.
 ?ds Cho phản ứng: (1) `Al2O3 + 6HCl -> 2AlCl3 + 3H2O`; (2) `Al2O3 + 2NaOH -> 2NaAlO2 + H2O`.
@@ -133,12 +134,12 @@ Giải thích vì sao người ta dùng CaO (vôi sống) để khử chua đấ
 - O
 - Cr
 > `RO3`: 48 : 0,6 = 80; R = 32.
-? Oxide cao nhất của R là `R2O5`, hợp chất khí với hydrogen chứa 8,82% H về khối lượng. R là
+? Oxide cao nhất của nguyên tố R nhóm VA chứa 56,34% oxygen về khối lượng. R là
 = P
 - N
 - As
 - S
-> `RH3`: 3 : (R + 3) = 0,0882 nên R + 3 ≈ 34, R = 31.
+> `R2O5`: 80 : (2R + 80) = 0,5634 nên 2R + 80 ≈ 142, R = 31.
 ? Thứ tự tính base giảm dần là
 = NaOH, `Mg(OH)2`, `Al(OH)3`
 - `Al(OH)3`, `Mg(OH)2`, NaOH
@@ -151,12 +152,12 @@ Giải thích vì sao người ta dùng CaO (vôi sống) để khử chua đấ
 - NaOH mạnh nhất, KOH yếu nhất
 - ba base mạnh như nhau
 > K và Na cùng nhóm: KOH mạnh hơn NaOH; Na và Mg cùng chu kì: NaOH mạnh hơn `Mg(OH)2`.
-? Nguyên tố R có cấu hình electron lớp ngoài cùng ns²np³. Công thức oxide cao nhất và hợp chất khí với hydrogen của R là
-= `R2O5` và `RH3`
-- `R2O3` và `RH5`
-- `RO3` và `RH2`
-- `R2O5` và `RH5`
-> Nhóm VA: hóa trị cao nhất với O là V, với H là III (8 − 5).
+? Nguyên tố gallium (Ga) ở nhóm IIIA, selenium (Se) ở nhóm VIA. Công thức oxide cao nhất của chúng lần lượt là
+= `Ga2O3` và `SeO3`
+- `GaO3` và `SeO2`
+- `Ga2O3` và `Se2O6`
+- GaO và `SeO6`
+> Hóa trị cao nhất với oxygen bằng số thứ tự nhóm A: III và VI.
 ? Cho 4 g oxide cao nhất của nguyên tố X nhóm IIA tác dụng vừa đủ với 0,2 mol HCl. X là
 = Mg
 - Ca
@@ -186,7 +187,7 @@ Giải thích vì sao người ta dùng CaO (vôi sống) để khử chua đấ
 - MgO
 - `Na2O`
 - `SiO2`
-> `P2O5` tan trong nước tạo `H3PO4`. MgO và `SiO2` không tan.
+> `P2O5` tan trong nước tạo `H3PO4`. MgO tan rất ít, tạo môi trường base; `SiO2` không tan.
 ? Cho các oxide `SO3`, CaO, `Al2O3`, `K2O`, `CO2`. Số oxide tác dụng với dung dịch NaOH là
 = 3
 - 2
@@ -196,7 +197,7 @@ Giải thích vì sao người ta dùng CaO (vôi sống) để khử chua đấ
 ?ds Nguyên tố R ở chu kì 3, nhóm VA.
 + Oxide cao nhất của R có phân tử khối 142. > `P2O5`: 2 · 31 + 5 · 16 = 142.
 + Hydroxide tương ứng là acid. > `H3PO4`.
-- R tạo hợp chất khí với hydrogen `RH5`. > `PH3`.
+- Oxide của R là basic oxide. > `P2O5` là acidic oxide.
 - Tính acid của hydroxide R mạnh hơn `H2SO4`. > S đứng sau P trong chu kì 3 nên `H2SO4` mạnh hơn.
 ?ds Đốt 3,1 g phosphorus trong oxygen dư, lấy sản phẩm hòa tan hết vào nước.
 + Khối lượng `P2O5` thu được là 7,1 g. > n(P) = 0,1, n(`P2O5`) = 0,05 mol; 0,05 · 142 = 7,1 (g).
@@ -207,33 +208,33 @@ Giải thích vì sao người ta dùng CaO (vôi sống) để khử chua đấ
 > `R2O3`: 48 : (2R + 48) = 0,4706 nên 2R + 48 = 102, R = 27 (Al).
 ?so Hòa tan 8 g `SO3` vào nước được 200 mL dung dịch. Tính nồng độ mol của `H2SO4`. | 0.5 | M
 > n = 8 : 80 = 0,1 mol; C = 0,1 : 0,2 = 0,5 (M).
-?so Hợp chất khí với hydrogen của R có công thức `RH4`, oxide cao nhất chứa 53,33% oxygen. Tính nguyên tử khối của R. | 28 |
+?so Oxide cao nhất của nguyên tố R nhóm IVA chứa 53,33% oxygen về khối lượng. Tính nguyên tử khối của R. | 28 |
 > `RO2`: 32 : (R + 32) = 0,5333 nên R + 32 = 60, R = 28 (Si).
 ?so Cho 10,2 g `Al2O3` tác dụng vừa đủ với dung dịch HCl 1 M. Tính thể tích dung dịch HCl cần dùng (mL). | 600 | mL
 > n(`Al2O3`) = 0,1 mol, n(HCl) = 0,6 mol, V = 0,6 L = 600 mL.
 ?tl So sánh tính base của `Be(OH)2`, `Mg(OH)2`, NaOH và giải thích dựa vào vị trí trong bảng tuần hoàn.
 > Be và Mg cùng nhóm IIA: tính base của hydroxide tăng theo chiều tăng Z nên `Be(OH)2` yếu hơn `Mg(OH)2`.<br>Na và Mg cùng chu kì 3: tính base giảm theo chiều tăng Z nên NaOH mạnh hơn `Mg(OH)2`.<br>Thứ tự tăng dần: `Be(OH)2`, `Mg(OH)2`, NaOH.
 ?tl Trình bày cách phân biệt ba chất bột trắng: `Na2O`, `P2O5`, MgO chỉ dùng nước và quỳ tím.
-> Cho từng chất vào nước: chất không tan là MgO.<br>Hai chất tan: nhúng quỳ tím, dung dịch làm quỳ hóa xanh là NaOH, chất ban đầu `Na2O`; dung dịch làm quỳ hóa đỏ là `H3PO4`, chất ban đầu `P2O5`.
+> Cho từng chất vào nước: chất hầu như không tan là MgO.<br>Hai chất tan hết: nhúng quỳ tím, dung dịch làm quỳ hóa xanh là NaOH, chất ban đầu `Na2O`; dung dịch làm quỳ hóa đỏ là `H3PO4`, chất ban đầu `P2O5`.
 # nc | Bài tập vận dụng | Nâng cao | 40
-? Tỉ số phần trăm khối lượng của R trong oxide cao nhất và trong hợp chất khí với hydrogen là 0,425 (R thuộc nhóm VIA). R là
-= S
-- Se
-- O
-- Te
-> `RO3` và `RH2`: (R + 2) : (R + 48) = 0,425 nên R + 2 = 0,425R + 20,4; R = 32.
+? Cho các hydroxide: NaOH, `Mg(OH)2`, `Al(OH)3`, `H2SiO3`, `H3PO4`, `H2SO4`. Số chất tác dụng được với dung dịch NaOH là
+= 4
+- 3
+- 5
+- 2
+> `Al(OH)3` (lưỡng tính) và ba acid `H2SiO3`, `H3PO4`, `H2SO4`.
 ? Hòa tan hoàn toàn 2,4 g kim loại R hóa trị II vào 100 mL dung dịch HCl 2,5 M thấy HCl còn dư và 2,479 L khí (đkc). Oxide của R là
 = MgO
 - CaO
 - ZnO
 - BaO
 > n(R) = 0,1 mol, M = 24. HCl ban đầu 0,25 mol, phản ứng 0,2 mol.
-? Nguyên tố X có hóa trị cao nhất với oxygen gấp 3 lần hóa trị với hydrogen. X thuộc nhóm
-= VIA
-- IVA
-- VA
-- VIIA
-> Gọi a là hóa trị cao nhất với O: a = 3(8 − a), a = 6.
+? Nguyên tố X chu kì 3, trong oxide cao nhất tỉ lệ số nguyên tử X : O là 1 : 3. Nguyên tố Y đứng ngay trước X. Hydroxide ứng với hóa trị cao nhất của Y là
+= `H3PO4`
+- `H2SO4`
+- `HClO4`
+- `H2SiO3`
+> `XO3` nên X thuộc nhóm VIA (S); Y là P, nhóm VA.
 ?ds Cho 3 nguyên tố X, Y, T thuộc chu kì 3. Oxide của X tan trong nước tạo dung dịch làm hồng phenolphthalein, oxide của Y tan trong nước làm đỏ quỳ tím, oxide của T tan được trong cả HCl và NaOH.
 + X có thể là Na. > `Na2O` tạo NaOH.
 + T là Al. > `Al2O3` lưỡng tính.

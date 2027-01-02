@@ -18,7 +18,7 @@ B = bai(4, "Ôn tập chương 1", "🧩", """
 * 1s²2s²2p⁶3s² :: Kim loại
 * 1s²2s²2p⁵ :: Phi kim
 * 1s² :: Khí hiếm
-* [Ar]3d¹⁰4s²4p⁶ :: Khí hiếm
+* [Ne]3s²3p⁶ :: Khí hiếm
 * [Ar]4s¹ :: Kim loại
 * [Ne]3s²3p³ :: Phi kim
 ! He chỉ có 2 electron lớp ngoài cùng nhưng là khí hiếm.
@@ -140,12 +140,12 @@ Sodium (Z = 11) và chlorine (Z = 17) đều có 3 lớp electron nhưng một c
 - `K^+`, `Ca^2+`, Ne
 - Na, Mg, Al
 > Na (11 − 1), Mg (12 − 2), Ne 10, F (9 + 1).
-? Nguyên tử X có 3 electron ở phân lớp 3d và 2 electron ở phân lớp 4s. Số hiệu nguyên tử của X là
-= 23
-- 21
-- 25
-- 5
-> [Ar]3d³4s²: 18 + 3 + 2 = 23 (V).
+? Cấu hình electron của nguyên tử X là [Ar]4s¹, của Y là [Ne]3s²3p⁴. Số phân lớp có chứa electron của X và Y lần lượt là
+= 6 và 5
+- 4 và 3
+- 5 và 6
+- 7 và 5
+> X: 1s, 2s, 2p, 3s, 3p, 4s. Y: 1s, 2s, 2p, 3s, 3p.
 ? Trong các nguyên tử có Z = 6, 8, 11, 17, số nguyên tử có 1 electron độc thân là
 = 2
 - 1
@@ -170,12 +170,12 @@ Sodium (Z = 11) và chlorine (Z = 17) đều có 3 lớp electron nhưng một c
 - 12 g
 - 1,66 · 10⁻²⁴ g
 > 12 : (6,022 · 10²³) ≈ 1,99 · 10⁻²³ (g).
-? Nguyên tố X có Z = 34. Số electron ở phân lớp ngoài cùng của X là
-= 4
-- 6
-- 2
-- 10
-> [Ar]3d¹⁰4s²4p⁴: phân lớp ngoài cùng 4p có 4 electron.
+? Ở trạng thái cơ bản, nguyên tử potassium (Z = 19) có bao nhiêu orbital chứa electron?
+= 10
+- 9
+- 8
+- 11
+> 1s (1), 2s (1), 2p (3), 3s (1), 3p (3), 4s (1): tổng 10.
 ? Nguyên tử X có 8 electron ở các phân lớp p. X là
 = Si (Z = 14)
 - O (Z = 8)
@@ -187,19 +187,19 @@ Sodium (Z = 11) và chlorine (Z = 17) đều có 3 lớp electron nhưng một c
 + Phần trăm ⁶⁵Cu là 27%. > 63 + 2x = 63,54 nên x = 0,27.
 - Hai nguyên tử hơn kém nhau 2 proton. > Hơn kém nhau 2 neutron.
 - Trong 100 nguyên tử Cu có 27 nguyên tử ⁶³Cu. > Có 73 nguyên tử ⁶³Cu.
-?ds Nguyên tử X có cấu hình electron [Ar]3d⁵4s².
-+ X có Z = 25. > 18 + 5 + 2.
-- X có 7 electron lớp ngoài cùng. > Lớp ngoài cùng là lớp 4 có 2 electron.
-+ X có 5 electron độc thân. > 5 AO 3d, mỗi AO 1 electron.
-- Ion `X^2+` có cấu hình [Ar]3d³4s². > Mất electron 4s trước: [Ar]3d⁵.
+?ds Nguyên tử X có cấu hình electron kết thúc ở 3p¹, nguyên tử Y kết thúc ở 3p³.
++ X có Z = 13, Y có Z = 15. > [Ne]3s²3p¹ và [Ne]3s²3p³.
+- X và Y đều là phi kim. > X có 3 electron lớp ngoài cùng, là kim loại (Al).
++ Y có 3 electron độc thân. > 3p³ phân bố vào 3 AO.
+- X và Y có số lớp electron khác nhau. > Đều có 3 lớp.
 ?so Nguyên tử X có tổng số hạt là 40, số khối là 27. Tính số proton. | 13 |
 > Z = 40 − 27 = 13.
 ?so Lithium có hai đồng vị ⁶Li (7,5%) và ⁷Li (92,5%). Tính nguyên tử khối trung bình (làm tròn đến hàng phần trăm). | 6.93 |
 > (6 · 7,5 + 7 · 92,5) : 100 = 6,925 ≈ 6,93.
 ?so Ion `X^3-` có 18 electron. Tính số đơn vị điện tích hạt nhân của X. | 15 |
 > 18 − 3 = 15 (P).
-?so Nguyên tử iron (Z = 26) ở trạng thái cơ bản có bao nhiêu electron độc thân? | 4 |
-> [Ar]3d⁶4s²: 3d⁶ có 1 cặp và 4 electron độc thân.
+?so Nguyên tử sulfur (Z = 16) ở trạng thái cơ bản có bao nhiêu electron độc thân? | 2 |
+> [Ne]3s²3p⁴: 3p⁴ có 1 cặp và 2 electron độc thân.
 ?tl Hợp chất MX có tổng số hạt p, n, e là 84, số hạt mang điện nhiều hơn số hạt không mang điện là 28. Số khối của M và X lần lượt là 24 và 32, số neutron bằng số proton trong mỗi nguyên tử. Xác định M, X và kiểm tra dữ kiện.
 > N = Z trong mỗi nguyên tử nên Z(M) = 12 (Mg), Z(X) = 16 (S).<br>Tổng số hạt: 3 · 12 + 3 · 16 = 84 (đúng). Hạt mang điện: 2 · 28 = 56, không mang điện 28, hiệu 28 (đúng). Hợp chất MgS.
 # nc | Bài tập vận dụng | Nâng cao | 40
@@ -230,8 +230,8 @@ Sodium (Z = 11) và chlorine (Z = 17) đều có 3 lớp electron nhưng một c
 > Z(Y) = 17, Z(X) = 13. Y: [Ne]3s²3p⁵ có 7 electron lớp ngoài cùng.
 ?so Nguyên tử X có tổng số hạt là 54, số hạt mang điện gấp 1,7 lần số hạt không mang điện. Tính số khối của X. | 37 |
 > N = 54 : 2,7 = 20; 2Z = 34 nên Z = 17; A = 37.
-?tl Calcium có khối lượng mol 40 g/mol, khối lượng riêng 1,55 g/cm³; trong tinh thể, các nguyên tử (coi là hình cầu) chiếm 74% thể tích. Tính bán kính nguyên tử calcium (nm).
-> Thể tích các nguyên tử trong 1 mol: 40 : 1,55 · 0,74 ≈ 19,1 (cm³). Thể tích một nguyên tử: 19,1 : (6,022 · 10²³) ≈ 3,17 · 10⁻²³ (cm³).<br>V = 4/3 · π · r³ nên r³ = 3 · 3,17 · 10⁻²³ : (4 · 3,14) ≈ 7,57 · 10⁻²⁴.<br>r ≈ 1,96 · 10⁻⁸ cm = 0,196 nm.
+?tl Nguyên tử khối trung bình của vanadium là 50,9975. Vanadium có hai đồng vị, trong đó ⁵⁰V chiếm 0,25% số nguyên tử. Tìm số khối của đồng vị còn lại và số neutron của mỗi đồng vị (Z = 23).
+> Gọi số khối đồng vị còn lại là A: (50 · 0,25 + A · 99,75) : 100 = 50,9975.<br>99,75A = 5 099,75 − 12,5 = 5 087,25 nên A = 51.<br>⁵⁰V có 27 neutron, ⁵¹V có 28 neutron.
 ?tl X và Y là hai nguyên tố có phân mức năng lượng cao nhất lần lượt là 4sᵃ và 3pᵇ, biết a + b = 7 và Y không phải là khí hiếm. Tìm X, Y, viết cấu hình electron và công thức hợp chất ion tạo bởi X và Y.
 > a = 1 thì b = 6, Y là Ar (khí hiếm): loại. Vậy a = 2, b = 5.<br>X: 1s²2s²2p⁶3s²3p⁶4s² (Ca); Y: 1s²2s²2p⁶3s²3p⁵ (Cl).<br>Ca nhường 2 electron, mỗi Cl nhận 1 electron nên hợp chất là `CaCl2`.
 """)

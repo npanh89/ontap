@@ -26,6 +26,7 @@ B = bai(6, "Xu hướng biến đổi một số tính chất của nguyên tử
 : b) Trong một chu kì: tính kim loại [[giảm|tăng]], tính phi kim [[tăng|giảm]].
 : c) Trong một nhóm A: tính kim loại [[tăng|giảm]], tính phi kim [[giảm|tăng]].
 : d) Thả mẩu Na vào nước lạnh phản ứng rất mạnh, còn Mg hầu như không phản ứng, chứng tỏ tính kim loại của Na [[mạnh hơn|yếu hơn]] Mg.
+: e) Nhỏ nước chlorine vào dung dịch KI, dung dịch chuyển màu nâu do có iodine sinh ra, chứng tỏ tính phi kim của Cl [[mạnh hơn|yếu hơn]] I.
 ! mẹo nhớ: bán kính và tính kim loại đi cùng chiều; độ âm điện và tính phi kim đi cùng chiều, ngược với bán kính.
 @@ II. Luyện tập
 @ Bài 1. So sánh nhanh
@@ -171,30 +172,30 @@ Cs (Z = 55, nhóm IA, chu kì 6) được dùng làm tế bào quang điện vì
 - tính phi kim X mạnh hơn Y
 - X và Y cùng nhóm
 > Cùng chu kì 3, X (Mg) đứng trước Y (Cl).
-? Cho các ion và nguyên tử có cùng cấu hình electron: `Na^+`, `Mg^2+`, `F^-`, `O^2-`. Bán kính nhỏ nhất là của
-= `Mg^2+`
-- `Na^+`
-- `F^-`
-- `O^2-`
-> Cùng 10 electron, Z càng lớn hạt nhân hút càng mạnh: Mg có Z = 12 lớn nhất.
-? So sánh bán kính của nguyên tử Na và ion `Na^+`:
-= Na lớn hơn vì có thêm một lớp electron
-- `Na^+` lớn hơn vì mang điện tích dương
-- bằng nhau vì cùng số proton
-- không so sánh được
-> Na có 3 lớp, `Na^+` chỉ còn 2 lớp electron.
-? So sánh bán kính của nguyên tử Cl và ion `Cl^-`:
-= `Cl^-` lớn hơn vì có thêm electron, lực đẩy giữa các electron tăng
-- Cl lớn hơn vì có nhiều proton hơn
-- bằng nhau vì cùng số lớp electron
-- `Cl^-` nhỏ hơn vì mang điện tích âm
-> Cùng 17 proton nhưng `Cl^-` có 18 electron.
-? Liên kết X–H phân cực mạnh nhất khi X là
-= F
-- Cl
-- N
-- C
-> Hiệu độ âm điện của F và H lớn nhất.
+? Hợp kim almelec dùng làm dây dẫn điện, chứa Al (Z = 13), Mg (Z = 12), Si (Z = 14). Thứ tự bán kính nguyên tử tăng dần là
+= Si, Al, Mg
+- Mg, Al, Si
+- Al, Mg, Si
+- Si, Mg, Al
+> Cùng chu kì 3, bán kính giảm dần theo chiều tăng Z.
+? Cho Ca (Z = 20) và Se (Z = 34) cùng thuộc chu kì 4. Nhận xét nào đúng?
+= Bán kính nguyên tử Ca lớn hơn Se
+- Bán kính nguyên tử Se lớn hơn Ca
+- Độ âm điện của Ca lớn hơn Se
+- Hai nguyên tử có bán kính bằng nhau
+> Trong một chu kì, Z càng lớn bán kính càng nhỏ.
+? Thứ tự độ âm điện tăng dần của Ca (Z = 20), Mg (Z = 12), P (Z = 15), S (Z = 16) là
+= Ca, Mg, P, S
+- Mg, Ca, P, S
+- S, P, Mg, Ca
+- Ca, P, Mg, S
+> Mg, P, S cùng chu kì 3 tăng dần; Ca ở dưới Mg trong nhóm IIA nên nhỏ hơn Mg.
+? Dãy gồm Mg, Ca, Sr, Ba cùng nhóm IIA. Kim loại có tính kim loại mạnh nhất trong dãy là
+= Ba
+- Mg
+- Ca
+- Sr
+> Trong một nhóm A, tính kim loại tăng theo chiều tăng Z.
 ? Nguyên tố thuộc chu kì 3, nhóm VIIA có độ âm điện
 = lớn nhất trong chu kì 3 (không xét khí hiếm)
 - nhỏ nhất trong chu kì 3
@@ -242,12 +243,12 @@ Cs (Z = 55, nhóm IA, chu kì 6) được dùng làm tế bào quang điện vì
 ?tl X ở chu kì 3, nhóm IA; Y ở chu kì 3, nhóm VIIA; T ở chu kì 2, nhóm VIIA. So sánh độ âm điện của X, Y, T.
 > X và Y cùng chu kì 3, Y đứng sau nên độ âm điện Y lớn hơn X. Y và T cùng nhóm VIIA, T đứng trên nên độ âm điện T lớn hơn Y. Thứ tự tăng dần: X (Na), Y (Cl), T (F).
 # nc | Bài tập vận dụng | Nâng cao | 40
-? Cho các hạt có cùng 18 electron: `S^2-`, `Cl^-`, Ar, `K^+`, `Ca^2+`. Thứ tự bán kính giảm dần là
-= `S^2-`, `Cl^-`, Ar, `K^+`, `Ca^2+`
-- `Ca^2+`, `K^+`, Ar, `Cl^-`, `S^2-`
-- Ar, `Cl^-`, `S^2-`, `Ca^2+`, `K^+`
-- `K^+`, `Ca^2+`, Ar, `S^2-`, `Cl^-`
-> Cùng số electron, Z tăng dần (16, 17, 18, 19, 20) thì bán kính giảm dần.
+? X, Y, T là ba nguyên tố chu kì 3. Hydroxide của X là base mạnh, Y có 3 electron lớp ngoài cùng, T là phi kim mạnh nhất chu kì. Thứ tự bán kính nguyên tử giảm dần là
+= X, Y, T
+- T, Y, X
+- Y, X, T
+- X, T, Y
+> X là Na (Z = 11), Y là Al (Z = 13), T là Cl (Z = 17).
 ? Hòa tan 3,1 g hỗn hợp hai kim loại kiềm ở hai chu kì liên tiếp vào nước dư thu được 1,2395 L khí `H2` (đkc). Hai kim loại là
 = Na và K
 - Li và Na

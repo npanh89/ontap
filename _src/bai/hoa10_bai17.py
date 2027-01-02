@@ -266,7 +266,7 @@ Khi đốt cháy hoàn toàn 1 mol propane (`C3H8`) tỏa 2 220 kJ, 1 mol butane
 - +110,5 kJ
 - −676,5 kJ
 - −55,25 kJ
-> Lấy (1) trừ (2): −393,5 + 283,0 = −110,5 (kJ).
+> (1) cho biết %fH của `CO2` là −393,5 kJ/mol. Áp dụng cho (2): −283,0 = −393,5 − x nên %fH của CO là x = −110,5 (kJ/mol), cũng là ΔH của phản ứng cần tìm.
 ? Cần đốt bao nhiêu gam `CH4` (tỏa 890 kJ/mol) để đun 2 kg nước từ 25 °C lên 100 °C? Biết nhiệt dung riêng của nước 4,2 kJ/(kg·K), hiệu suất truyền nhiệt 60%.
 = khoảng 18,9 g
 - khoảng 11,3 g

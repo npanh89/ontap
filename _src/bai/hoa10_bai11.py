@@ -252,8 +252,8 @@ Khi đập mạnh, hạt muối ăn vỡ vụn chứ không dẹt ra như miến
 - Hòa tan 13,2 g X vào nước được 0,1 mol `NH4^+`. > n(X) = 0,1 mol nên có 0,2 mol `NH4^+`.
 ?so Hợp chất ion `M2X` có tổng số hạt p, n, e là 92, số hạt mang điện nhiều hơn số hạt không mang điện là 28. Tính tổng số proton trong `M2X`. | 30 |
 > 2P + N = 92; 2P − N = 28 nên 4P = 120, P = 30 (`Na2O`).
-?tl Trong tinh thể ion, khoảng cách giữa tâm ion `Na^+` và `Cl^-` gần nhất là 0,281 nm. Ô mạng lập phương của NaCl có cạnh gấp đôi khoảng cách này và chứa 4 đơn vị NaCl. Tính khối lượng riêng của NaCl.
-> Cạnh a = 0,562 nm = 5,62 · 10⁻⁸ cm; V = a³ ≈ 1,775 · 10⁻²² cm³.<br>m = 4 · 58,5 : (6,022 · 10²³) ≈ 3,886 · 10⁻²² g.<br>D ≈ 3,886 : 1,775 ≈ 2,19 (g/cm³).
+?tl Cho các ion: `Na^+`, `Mg^2+`, `O^2-`, `Cl^-`. Những ion nào có thể kết hợp với nhau tạo liên kết ion? Viết công thức các hợp chất, tính tổng số electron của các ion trong mỗi đơn vị công thức.
+> Chỉ các ion trái dấu kết hợp với nhau, tổng điện tích bằng 0: `Na2O`, NaCl, MgO, `MgCl2`.<br>Số electron: `Na^+`, `Mg^2+`, `O^2-` đều có 10; `Cl^-` có 18.<br>`Na2O`: 30; NaCl: 28; MgO: 20; `MgCl2`: 46.
 ?tl Một chất rắn X màu trắng, tan trong nước, nóng chảy ở khoảng 770 °C. Một chất rắn Y màu trắng, tan trong nước, nóng chảy ở 146 °C. Chất nào có thể là hợp chất ion? Đề xuất thí nghiệm kiểm tra.
 > X có nhiệt độ nóng chảy cao nên có thể là hợp chất ion (ví dụ KCl), Y có thể là hợp chất cộng hóa trị (ví dụ glucose).<br>Kiểm tra: hòa tan mỗi chất vào nước cất, thử tính dẫn điện bằng bộ pin, bóng đèn và hai điện cực. Dung dịch X làm đèn sáng, dung dịch Y không làm đèn sáng.
 """)

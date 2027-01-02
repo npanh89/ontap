@@ -13,7 +13,7 @@ B = bai(9, "Ôn tập chương 2", "🎓", """
 @ Hoạt động 2. Vị trí, cấu tạo, tính chất
 : a) Nguyên tố có 4 lớp electron, 2 electron lớp ngoài cùng (4s²), không có electron ở phân lớp d: [[Ca|Mg|Zn]].
 : b) Nguyên tố phi kim mạnh nhất: [[F|Cl|O]]. Kim loại mạnh nhất trong chu kì 3: [[Na|Mg|Al]].
-: c) Nguyên tố có oxide cao nhất `RO3`, hợp chất khí `RH2` thuộc nhóm [[VIA|IVA|IIA]].
+: c) Nguyên tố nhóm A có oxide cao nhất `RO3` thuộc nhóm [[VIA|IVA|IIA]].
 @ Hoạt động 3. Ghép nguyên tố với khối
 % Khối s | Khối p | Khối d
 * K (Z = 19) :: Khối s
@@ -78,12 +78,12 @@ Lithium (Z = 3) được dùng làm pin sạc vì là kim loại nhẹ nhất v�
 - IIA
 - VIIIA
 > [Ne]3s²3p⁴.
-? Nguyên tố thuộc nhóm IB trong các nguyên tố sau là
-= Cu (Z = 29)
-- K (Z = 19)
-- Na (Z = 11)
-- Zn (Z = 30)
-> [Ar]3d¹⁰4s¹.
+? Nguyên tố có cấu hình electron [Ar]3d⁶4s² thuộc loại
+= nguyên tố d, kim loại
+- nguyên tố s, kim loại
+- nguyên tố p, phi kim
+- nguyên tố f, kim loại
+> Electron cuối cùng điền vào phân lớp 3d (Fe).
 ? Hydroxide nào sau đây lưỡng tính?
 = `Al(OH)3`
 - NaOH
@@ -157,7 +157,7 @@ Lithium (Z = 3) được dùng làm pin sạc vì là kim loại nhẹ nhất v�
 - `RO3`
 - `R2O5`
 > Cấu hình lớp ngoài cùng ns²np²: nhóm IVA.
-? Nguyên tố X có hợp chất khí với hydrogen là HX và oxide cao nhất có phân tử khối 183. X là
+? Nguyên tố X thuộc nhóm VIIA, oxide cao nhất có phân tử khối 183. X là
 = Cl
 - Br
 - F
@@ -197,8 +197,8 @@ Lithium (Z = 3) được dùng làm pin sạc vì là kim loại nhẹ nhất v�
 > `R2O5`: 2R : (2R + 80) = 0,4366 nên 2R ≈ 62, R = 31 (P).
 ?so Cho 8 g oxide MO của kim loại nhóm IIA tác dụng vừa đủ với 0,4 mol HCl. Tính nguyên tử khối của M. | 24 |
 > n(MO) = 0,2 mol, M(MO) = 40, M = 24 (Mg).
-?so Có bao nhiêu nguyên tố ở chu kì 4 có đúng 1 electron lớp ngoài cùng? | 3 |
-> Có 3 nguyên tố: K, Cr, Cu.
+?so Hợp kim nhẹ chứa hai kim loại A, B kế tiếp nhau trong một chu kì, tổng số đơn vị điện tích hạt nhân là 25. Tính số hiệu nguyên tử của kim loại có tính kim loại mạnh hơn. | 12 |
+> Z + Z + 1 = 25 nên Z = 12 (Mg) và 13 (Al). Cùng chu kì, Mg (Z = 12) có tính kim loại mạnh hơn.
 ?tl Cho 3 nguyên tố: A (Z = 11), B (Z = 13), C (Z = 17). Viết công thức hydroxide cao nhất của chúng, so sánh tính acid, base và viết phương trình phản ứng giữa hydroxide của A với hydroxide của B và của C.
 > NaOH: base mạnh; `Al(OH)3`: lưỡng tính; `HClO4`: acid rất mạnh.<br>`NaOH + Al(OH)3 -> NaAlO2 + 2H2O`<br>`NaOH + HClO4 -> NaClO4 + H2O`
 # nc | Bài tập vận dụng | Nâng cao | 40
@@ -229,6 +229,6 @@ Lithium (Z = 3) được dùng làm pin sạc vì là kim loại nhẹ nhất v�
 > 32 : (M + 34) = 0,5517 nên M + 34 ≈ 58, M = 24 (Mg).
 ?so Nguyên tố X chu kì 3 có độ âm điện lớn nhất (không xét khí hiếm), Y chu kì 3 có bán kính lớn nhất. Tính phân tử khối của hợp chất YX (Na = 23, Cl = 35,5). | 58.5 |
 > X là Cl, Y là Na: NaCl, 23 + 35,5 = 58,5.
-?tl Nguyên tố A tạo ion `A^2+`, nguyên tố B tạo ion `B^-`; `A^2+` và `B^-` đều có 18 electron. Xác định vị trí của A, B và so sánh bán kính của `A^2+` với `B^-`.
-> A có 20 electron: Ca, chu kì 4, nhóm IIA. B có 17 electron: Cl, chu kì 3, nhóm VIIA.<br>Hai ion có cùng 18 electron, Ca có 20 proton hút electron mạnh hơn Cl có 17 proton nên bán kính `Ca^2+` nhỏ hơn `Cl^-`.
+?tl Borax có công thức `Na2B4O7.10H2O`. a) Nêu vị trí của các nguyên tố tạo nên borax (H: Z = 1; B: Z = 5; O: Z = 8; Na: Z = 11). b) Sắp xếp B, O, Na theo chiều bán kính nguyên tử tăng dần và độ âm điện giảm dần.
+> a) H: ô 1, chu kì 1, nhóm IA. B: ô 5, chu kì 2, nhóm IIIA. O: ô 8, chu kì 2, nhóm VIA. Na: ô 11, chu kì 3, nhóm IA.<br>b) B và O cùng chu kì 2 nên bán kính O nhỏ hơn B, độ âm điện O lớn hơn B. Na ở chu kì 3, nhóm IA, có nhiều lớp electron hơn, bán kính lớn nhất, độ âm điện nhỏ nhất (dùng Li làm trung gian).<br>Bán kính tăng dần: O, B, Na. Độ âm điện giảm dần: O, B, Na.
 """)

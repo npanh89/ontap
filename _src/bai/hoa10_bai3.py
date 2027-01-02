@@ -26,9 +26,9 @@ B = bai(3, "Cấu trúc lớp vỏ electron nguyên tử", "🌀", """
 Thứ tự năng lượng: 1s 2s 2p 3s 3p 4s 3d 4p 5s...
 : a) Electron được điền vào các phân lớp có mức năng lượng từ [[thấp đến cao|cao đến thấp]] (nguyên lí vững bền).
 : b) Nguyên tử Na (Z = 11): 1s²2s²2p⁶[[3s¹|3p¹|3s²]].
-: c) Nguyên tử Fe (Z = 26): sau khi điền theo mức năng lượng rồi sắp xếp lại theo lớp, cấu hình là [Ar][[3d⁶4s²|3d⁸|4s²4p⁶]].
+: c) Nguyên tử Ca (Z = 20): phân lớp 4s có năng lượng [[thấp hơn|cao hơn]] 3d nên hai electron cuối điền vào 4s, cấu hình là 1s²2s²2p⁶3s²3p⁶[[4s²|3d²|4s¹3d¹]].
 : d) Quy tắc Hund: trong cùng một phân lớp chưa bão hòa, electron phân bố sao cho số electron độc thân là [[tối đa|tối thiểu]].
-! hai trường hợp đặc biệt: Cr (Z = 24) là [Ar]3d⁵4s¹, Cu (Z = 29) là [Ar]3d¹⁰4s¹.
+! có thể viết gọn bằng kí hiệu khí hiếm đứng trước, ví dụ Mg (Z = 12): [Ne]3s²; Ca (Z = 20): [Ar]4s².
 @ Hoạt động 5. Biểu diễn theo ô orbital
 {{o_ao("1s:2 2s:2 2p:1,1,1")}}
 : a) Sơ đồ trên có tổng cộng [[7|5|4]] electron, là của nguyên tử [[N|O|B]].
@@ -48,9 +48,9 @@ Thứ tự năng lượng: 1s 2s 2p 3s 3p 4s 3d 4p 5s...
 Viết cấu hình electron của S (Z = 16), cho biết số electron độc thân và số lớp electron.
 > 1s²2s²2p⁶3s²3p⁴. Phân lớp 3p có 3 AO chứa 4 electron: một AO ghép đôi, hai AO có 1 electron nên có 2 electron độc thân. Nguyên tử có 3 lớp electron.
 @@ III. Vận dụng
-@w Bài 3. Màu của ánh sáng đèn
-Khi đốt muối sodium trên ngọn lửa, ngọn lửa có màu vàng. Dựa vào mô hình Bohr, giải thích vì sao các nguyên tố cho màu ngọn lửa khác nhau.
-> Khi nhận năng lượng, electron chuyển lên mức năng lượng cao hơn. Khi trở về mức thấp hơn, nó phát ra ánh sáng có năng lượng bằng hiệu hai mức. Mỗi nguyên tố có các mức năng lượng riêng nên ánh sáng phát ra có màu riêng, ví dụ sodium màu vàng, potassium màu tím.
+@w Bài 3. Dự đoán tính chất
+Nitrogen (Z = 7), oxygen (Z = 8) có nhiều trong không khí; aluminium (Z = 13) dùng làm vỏ máy bay. Viết cấu hình electron và dự đoán mỗi nguyên tố là kim loại hay phi kim.
+> N: 1s²2s²2p³, 5 electron lớp ngoài cùng, phi kim.<br>O: 1s²2s²2p⁴, 6 electron lớp ngoài cùng, phi kim.<br>Al: 1s²2s²2p⁶3s²3p¹, 3 electron lớp ngoài cùng, kim loại.
 """, r"""
 # cb | Bài tập cơ bản | Cơ bản | 30
 ? Theo mô hình hiện đại, electron trong nguyên tử chuyển động
@@ -158,12 +158,12 @@ Khi đốt muối sodium trên ngọn lửa, ngọn lửa có màu vàng. Dựa 
 ?tl Phát biểu nguyên lí vững bền, nguyên lí Pauli, quy tắc Hund.
 > Nguyên lí vững bền: ở trạng thái cơ bản, electron chiếm lần lượt các orbital có năng lượng từ thấp đến cao.<br>Nguyên lí Pauli: mỗi orbital chứa tối đa 2 electron có chiều tự quay ngược nhau.<br>Quy tắc Hund: trong cùng một phân lớp chưa bão hòa, electron phân bố vào các orbital sao cho số electron độc thân là tối đa.
 # lt | Luyện tập tổng hợp | Trung bình | 45
-? Cấu hình electron của nguyên tử Cr (Z = 24) là
-= [Ar]3d⁵4s¹
-- [Ar]3d⁴4s²
-- [Ar]3d⁶
-- [Ar]4s²4p⁴
-> Cấu hình có phân lớp 3d nửa bão hòa bền hơn.
+? Cấu hình electron của nguyên tử K (Z = 19) là
+= [Ar]4s¹
+- [Ar]3d¹
+- [Ar]4p¹
+- [Ne]3s²3p⁷
+> Phân lớp 4s có năng lượng thấp hơn 3d nên electron thứ 19 điền vào 4s.
 ? Ion `Mg^2+` (Z = 12) có cấu hình electron
 = 1s²2s²2p⁶
 - 1s²2s²2p⁶3s²
@@ -176,12 +176,12 @@ Khi đốt muối sodium trên ngọn lửa, ngọn lửa có màu vàng. Dựa 
 - Kr (Z = 36)
 - S (Z = 16)
 > 16 + 2 = 18 electron.
-? Cấu hình electron của ion `Fe^2+` (Z = 26) là
-= [Ar]3d⁶
-- [Ar]3d⁴4s²
-- [Ar]3d⁵4s¹
-- [Ar]3d⁶4s²
-> Fe ([Ar]3d⁶4s²) nhường 2 electron ở lớp ngoài cùng 4s trước.
+? Ion `Ca^2+` (Z = 20) có cấu hình electron
+= [Ne]3s²3p⁶
+- [Ar]4s²
+- [Ar]3d²
+- [Ne]3s²3p⁴
+> Ca ([Ar]4s²) nhường 2 electron lớp ngoài cùng 4s, còn 18 electron như Ar.
 ? Nguyên tử nào sau đây có 2 electron độc thân ở trạng thái cơ bản?
 = C (Z = 6)
 - N (Z = 7)
@@ -206,17 +206,17 @@ Khi đốt muối sodium trên ngọn lửa, ngọn lửa có màu vàng. Dựa 
 - 2
 - 12
 > 1s², 2s², 3s², 4s²: 8 electron.
-? Nguyên tử nguyên tố có 4 lớp electron, lớp ngoài cùng có 1 electron và phân lớp 3d chưa có electron là
+? Nguyên tử có 4 lớp electron, lớp ngoài cùng có 1 electron và phân lớp 3d chưa có electron là
 = K (Z = 19)
 - Na (Z = 11)
-- Cu (Z = 29)
-- Cr (Z = 24)
-> [Ar]4s¹. Cr và Cu cũng có 4s¹ nhưng có electron ở 3d.
+- Ca (Z = 20)
+- Ar (Z = 18)
+> [Ar]4s¹.
 ? Cấu hình electron nào sau đây viết <b>sai</b> (ở trạng thái cơ bản)?
 = 1s²2s²2p⁷
 - 1s²2s²2p⁶
 - 1s²2s²2p⁶3s¹
-- [Ar]3d¹⁰4s¹
+- [Ar]4s¹
 > Phân lớp p chứa tối đa 6 electron.
 ? Nguyên tử X có cấu hình electron 1s²2s²2p⁶3s². Khi tham gia phản ứng, X có xu hướng
 = nhường 2 electron tạo `X^2+`
@@ -230,11 +230,11 @@ Khi đốt muối sodium trên ngọn lửa, ngọn lửa có màu vàng. Dựa 
 - 16
 - 8
 > 2 · 4² = 32.
-?ds Cho nguyên tử Cu (Z = 29).
-+ Cấu hình electron là [Ar]3d¹⁰4s¹. > Phân lớp 3d bão hòa bền hơn.
-- Nguyên tử Cu có 11 electron lớp ngoài cùng. > Lớp ngoài cùng là lớp 4, có 1 electron.
-+ Ion `Cu^2+` có cấu hình [Ar]3d⁹. > Mất 1 electron 4s và 1 electron 3d.
-- Nguyên tử Cu có 3 lớp electron. > Có 4 lớp electron.
+?ds Cho nguyên tử Ca (Z = 20).
++ Cấu hình electron là 1s²2s²2p⁶3s²3p⁶4s². > 2 + 2 + 6 + 2 + 6 + 2 = 20.
+- Lớp M của nguyên tử Ca đã có đủ 18 electron. > Lớp M mới có 8 electron (3s²3p⁶), phân lớp 3d còn trống.
++ Nguyên tử Ca không có electron độc thân. > Các phân lớp có electron đều bão hòa.
+- Nguyên tử Ca có 3 lớp electron. > Có 4 lớp electron.
 ?ds Hai nguyên tử X và Y có phân mức năng lượng cao nhất lần lượt là 3p¹ và 3p⁵.
 + X là kim loại. > X: 3s²3p¹, 3 electron ngoài cùng (Al).
 + Y là phi kim. > Y: 3s²3p⁵, 7 electron ngoài cùng (Cl).
@@ -242,8 +242,8 @@ Khi đốt muối sodium trên ngọn lửa, ngọn lửa có màu vàng. Dựa 
 - X và Y có số lớp electron khác nhau. > Đều có 3 lớp.
 ?so Nguyên tử X có 7 electron ở các phân lớp s. Biết X không có electron ở phân lớp d. Tính Z của X. | 19 |
 > 1s²2s²3s²4s¹ có 7 electron s: 1s²2s²2p⁶3s²3p⁶4s¹, Z = 19.
-?so Nguyên tử Mn có Z = 25. Ở trạng thái cơ bản, nguyên tử Mn có bao nhiêu electron độc thân? | 5 |
-> [Ar]3d⁵4s²: 5 electron độc thân ở phân lớp 3d.
+?so Trong các nguyên tử có Z từ 1 đến 10, có bao nhiêu nguyên tử có đúng 1 electron độc thân ở trạng thái cơ bản? | 4 |
+> Có 4 nguyên tử: H (1s¹), Li (2s¹), B (2p¹), F (2p⁵).
 ?so Nguyên tử X có 3 lớp electron, lớp ngoài cùng có 6 electron. Tính số electron của X. | 16 |
 > 2 + 8 + 6 = 16.
 ?so Nguyên tử silicon (Z = 14) có bao nhiêu AO chứa electron? | 8 |
@@ -259,18 +259,18 @@ Khi đốt muối sodium trên ngọn lửa, ngọn lửa có màu vàng. Dựa 
 - Na và Cl
 - Mg và S
 > X: 2p⁶3p¹, Z = 13. Số hạt mang điện của Y: 26 + 8 = 34 nên Z(Y) = 17.
-? Số nguyên tố có 1 electron ở lớp thứ tư và là lớp ngoài cùng (4s¹) là
-= 3
-- 1
+? Trong 20 nguyên tố đầu tiên, số nguyên tố mà nguyên tử có 2 electron độc thân ở trạng thái cơ bản là
+= 4
 - 2
-- 11
-> K (Z = 19), Cr (Z = 24), Cu (Z = 29).
-? Ion `M^3+` có cấu hình electron [Ar]3d⁵. Số hiệu nguyên tử của M là
-= 26
-- 23
-- 25
-- 28
-> Số electron của ion: 18 + 5 = 23; Z = 23 + 3 = 26 (Fe).
+- 3
+- 6
+> C (2p²), O (2p⁴), Si (3p²), S (3p⁴).
+? Ion `M^3+` và ion `X^-` đều có cấu hình electron 1s²2s²2p⁶. Tổng số proton của M và X là
+= 22
+- 20
+- 18
+- 24
+> M: 10 + 3 = 13 (Al); X: 10 − 1 = 9 (F). Tổng 22.
 ? Tổng số hạt mang điện trong ion `XY3^2-` là 82. Số proton của X nhiều hơn của Y là 8. X và Y là
 = S và O
 - C và O
@@ -282,12 +282,12 @@ Khi đốt muối sodium trên ngọn lửa, ngọn lửa có màu vàng. Dựa 
 + Nguyên tử X cần nhận thêm 2 electron để đạt cấu hình khí hiếm. > 6 + 2 = 8.
 - Trong `X^2-` có 6 electron độc thân. > 3p⁶ đã ghép đôi hết, không có electron độc thân.
 - Tổng số hạt mang điện của X là 48. > 2 · 16 = 32.
-?so Nguyên tử X có phân lớp ngoài cùng là 4p⁵. Tính số hiệu nguyên tử của X. | 35 |
-> [Ar]3d¹⁰4s²4p⁵: 18 + 10 + 2 + 5 = 35 (Br).
+?so Nguyên tử X có tổng số electron trên các phân lớp s bằng tổng số electron trên các phân lớp p, có 3 lớp electron. Tính số hiệu nguyên tử của X. | 12 |
+> Với 3 lớp, số electron s là 5 hoặc 6. 2p⁶ có 6 electron p nên s có 6 electron, 3p chưa có electron: 1s²2s²2p⁶3s², Z = 12.
 ?so Tổng số hạt p, n, e của ion `M^3+` là 79, số hạt mang điện nhiều hơn số hạt không mang điện là 19. Tính Z của M. | 26 |
 > 2Z − 3 + N = 79; 2Z − 3 − N = 19 nên 4Z − 6 = 98, Z = 26.
-?tl Nguyên tử X có phân mức năng lượng cao nhất là 3d⁷ . Viết cấu hình electron đầy đủ, xác định Z, số lớp electron, số electron độc thân và cấu hình của ion `X^2+`.
-> Trước 3d đã điền 4s² nên cấu hình là 1s²2s²2p⁶3s²3p⁶3d⁷4s², Z = 27 (Co).<br>Có 4 lớp electron. Phân lớp 3d⁷ có 5 AO, 2 AO ghép đôi nên có 3 electron độc thân.<br>`X^2+`: [Ar]3d⁷.
-?tl Ở nguyên tử hydrogen, electron có thể chuyển từ lớp M về lớp K, từ lớp L về lớp K. Trường hợp nào phát ra ánh sáng có năng lượng lớn hơn? Giải thích.
-> Lớp M (n = 3) có năng lượng cao hơn lớp L (n = 2). Hiệu năng lượng giữa M và K lớn hơn giữa L và K nên khi chuyển từ M về K, electron phát ra ánh sáng có năng lượng lớn hơn.
+?tl Nguyên tử X có 3 lớp electron, ở trạng thái cơ bản có 3 electron độc thân. Viết cấu hình electron, biểu diễn phân lớp ngoài cùng theo ô orbital, cho biết X là kim loại hay phi kim.
+> 3 electron độc thân nên phân lớp 3p có 3 electron: 1s²2s²2p⁶3s²3p³, Z = 15 (P). {{o_ao("3s:2 3p:1,1,1")}} X có 5 electron lớp ngoài cùng, là phi kim.
+?tl So sánh mô hình Rutherford – Bohr và mô hình hiện đại về chuyển động của electron. Vì sao không thể vẽ đường đi của electron trong nguyên tử?
+> Rutherford – Bohr: electron chuyển động theo quỹ đạo tròn hay bầu dục xác định quanh hạt nhân.<br>Mô hình hiện đại: electron chuyển động rất nhanh, không theo quỹ đạo xác định; chỉ biết được khu vực có xác suất tìm thấy electron lớn (khoảng 90%), gọi là orbital. Vì vậy không thể vẽ đường đi, chỉ vẽ được hình dạng orbital.
 """)

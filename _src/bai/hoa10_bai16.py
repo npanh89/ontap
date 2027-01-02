@@ -236,12 +236,12 @@ Cho 6,5 g Zn phản ứng hết với dung dịch HCl.
 - Cu
 - Fe
 > n(e) = 8 · 0,05 = 0,4 mol, n(M) = 0,2 mol, M = 13 : 0,2 = 65: Zn.
-? Nung nóng 0,2 mol `KMnO4` rồi cho toàn bộ chất rắn tác dụng với HCl đặc, dư. Tổng số mol electron Mn (+7) nhận để thành Mn (+2) trong cả quá trình là
-= 1,0 mol
-- 0,5 mol
-- 0,2 mol
-- 1,4 mol
-> Trạng thái đầu Mn (+7), cuối Mn (+2), mỗi nguyên tử nhận 5e: 0,2 · 5 = 1,0 (mol).
+? Giai đoạn đầu của quá trình sản xuất nitric acid là `4NH3 + 5O2 ->[t°, xt] 4NO + 6H2O`. Coi không khí chứa 21% `O2` về thể tích. Để phản ứng vừa đủ với 1 thể tích `NH3` cần số thể tích không khí (cùng điều kiện) khoảng
+= 5,95
+- 1,25
+- 4,76
+- 6,25
+> 1 thể tích `NH3` cần 1,25 thể tích `O2`; không khí: 1,25 : 0,21 ≈ 5,95.
 ?ds Cho m gam hỗn hợp X gồm 0,1 mol Mg và 0,2 mol Zn phản ứng hoàn toàn với hỗn hợp khí `O2` và `Cl2` (vừa đủ) thu được 31,2 g hỗn hợp muối và oxide.
 + Giá trị của m là 15,4. > 0,1 · 24 + 0,2 · 65 = 15,4 (g).
 + Tổng số mol electron kim loại nhường là 0,6 mol. > 2 · 0,1 + 2 · 0,2 = 0,6 (mol).
@@ -253,8 +253,8 @@ Cho 6,5 g Zn phản ứng hết với dung dịch HCl.
 > 80x + 160x = 24 nên x = 0,1 mol. n(O bị lấy) = 0,1 + 0,3 = 0,4 mol; m = 24 − 0,4 · 16 = 17,6 (g).
 ?tl Để xác định nồng độ cồn trong máu, người ta dùng phản ứng `C2H5OH + 2K2Cr2O7 + 8H2SO4 -> 2CO2 + 2Cr2(SO4)3 + 2K2SO4 + 11H2O`. Chuẩn độ 25 g huyết tương của một lái xe cần 20 mL dung dịch `K2Cr2O7` 0,01 M. Tính phần trăm khối lượng `C2H5OH` trong huyết tương.
 > n(`K2Cr2O7`) = 0,02 · 0,01 = 0,0002 mol.<br>n(`C2H5OH`) = 0,0002 : 2 = 0,0001 mol; m = 0,0001 · 46 = 0,0046 g.<br>C% = 0,0046 : 25 · 100% = 0,0184%.
-?tl Hòa tan hoàn toàn 27,2 g hỗn hợp X gồm Fe và `Fe2O3` bằng dung dịch HCl dư, thu được 0,1 mol `H2` và dung dịch chỉ chứa muối `FeCl2` cùng HCl dư. Biết `Fe + 2FeCl3 -> 3FeCl2`. Tính số mol Fe và `Fe2O3` trong X.
-> Gọi x = n(Fe), y = n(`Fe2O3`): 56x + 160y = 27,2.<br>Bảo toàn electron: 2x = 2y (Fe (+3) về Fe (+2)) + 2 · 0,1, nên x − y = 0,1.<br>Giải ra x = 0,2; y = 0,1. Vậy X có 0,2 mol Fe và 0,1 mol `Fe2O3`.
+?tl Có hai cách điều chế `CuSO4` từ Cu: (1) `Cu + O2 + H2SO4 loãng -> CuSO4 + H2O`; (2) `Cu + H2SO4 đặc ->[t°] CuSO4 + SO2 + H2O`. Lập phương trình hóa học, chỉ rõ chất oxi hóa, chất khử. Cách nào tiết kiệm acid và ít gây ô nhiễm hơn?
+> (1) `2Cu + O2 + 2H2SO4 -> 2CuSO4 + 2H2O`: Cu là chất khử, `O2` là chất oxi hóa.<br>(2) `Cu + 2H2SO4 ->[t°] CuSO4 + SO2 + 2H2O`: Cu là chất khử, `H2SO4` đặc là chất oxi hóa.<br>Để tạo 1 mol `CuSO4`, cách (1) cần 1 mol `H2SO4`, cách (2) cần 2 mol và sinh ra khí `SO2` độc. Cách (1) tiết kiệm acid và ít ô nhiễm hơn.
 ?tl Sắt để ngoài không khí ẩm bị gỉ, có thể viết gọn: `4Fe + 3O2 + 2nH2O -> 2Fe2O3·nH2O`. Mỗi năm một cây cầu thép mất 84 kg Fe do bị gỉ. Tính thể tích khí `O2` (m³, đkc) đã phản ứng.
 > n(Fe) = 84 : 56 = 1,5 (kmol).<br>n(`O2`) = 1,5 · 3 : 4 = 1,125 (kmol).<br>V = 1,125 · 24,79 ≈ 27,89 (m³).
 """)

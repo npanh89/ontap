@@ -284,11 +284,11 @@ Vì sao nấu thịt bằng nồi áp suất nhanh mềm hơn nồi thường?
 - 1,5
 - 1,125
 > γ(X) = 3, γ(Y) = 2. Tăng 20 °C: X tăng 9 lần, Y tăng 4 lần; 9 : 4 = 2,25.
-?ds Một hóa thạch được xác định niên đại nhờ sự phân rã có tốc độ không đổi theo quy luật: cứ sau 5 730 năm lượng ¹⁴C còn một nửa.
-+ Sau 11 460 năm lượng ¹⁴C còn 25% so với ban đầu. > Hai chu kì: 1/2 · 1/2 = 1/4.
-- Sau 17 190 năm lượng ¹⁴C đã phân rã hết. > Ba chu kì, còn 1/8 tức 12,5%.
-+ Mẫu còn 6,25% lượng ¹⁴C có tuổi khoảng 22 920 năm. > 6,25% = 1/16 = (1/2)⁴: 4 · 5 730 = 22 920 (năm).
-- Lượng ¹⁴C mất đi trong mỗi chu kì là như nhau. > Mỗi chu kì mất một nửa lượng còn lại nên lượng mất đi giảm dần.
+?ds Trộn dung dịch `Na2S2O3` với dung dịch `H2SO4`, dung dịch đục dần do tạo sulfur: `Na2S2O3 + H2SO4 -> Na2SO4 + S + SO2 + H2O`. Đặt cốc lên tờ giấy có dấu X, ghi thời gian đến khi không nhìn thấy dấu X: {{bang("Thí nghiệm|C(Na₂S₂O₃)|Nhiệt độ|Thời gian;;1|0,05 M|25 °C|96 s;;2|0,10 M|25 °C|48 s;;3|0,05 M|35 °C|40 s")}} Thể tích các dung dịch và nồng độ `H2SO4` như nhau.
++ Thí nghiệm 1 và 2 cho thấy nồng độ tăng thì phản ứng nhanh hơn. > Chỉ khác nồng độ `Na2S2O3`, thời gian giảm từ 96 s còn 48 s.
+- Thí nghiệm 2 và 3 cho thấy ảnh hưởng của riêng nhiệt độ. > Hai thí nghiệm này khác nhau cả nồng độ lẫn nhiệt độ.
++ Hệ số nhiệt độ γ của phản ứng khoảng 2,4. > So thí nghiệm 1 và 3: nhiệt độ tăng 10 °C, γ = 96 : 40 = 2,4.
+- Ở 45 °C với `Na2S2O3` 0,05 M, thời gian khoảng 20 s. > 40 : 2,4 ≈ 16,7 (s).
 ?so Ở 30 °C, thịt bắt đầu ôi sau 4 giờ. Coi γ = 2,5. Ở 10 °C, thịt giữ được bao nhiêu giờ? | 25 | giờ
 > Tốc độ giảm 2,5² = 6,25 lần; t = 4 · 6,25 = 25 (giờ).
 ?so Trên đỉnh núi, nước sôi ở 90 °C. Luộc một quả trứng ở 100 °C cần 6 phút. Coi tốc độ làm chín trứng có γ = 3. Trên đỉnh núi cần bao nhiêu phút để luộc trứng chín như vậy? | 18 | phút
