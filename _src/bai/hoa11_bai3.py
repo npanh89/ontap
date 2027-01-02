@@ -3,7 +3,7 @@ B = bai(3, "Ôn tập chương 1: Cân bằng hóa học", "🧩", """
 🗂️ | Hệ thống kiến thức | Cân bằng hóa học, hằng số cân bằng, Le Chatelier
 💧 | Dung dịch nước | Điện li, acid – base, pH
 🧪 | Thực nghiệm | Chuẩn độ, thủy phân ion, chất chỉ thị
-🧮 | Bài toán tổng hợp | K_C, pH sau khi trộn, hiệu suất
+🧮 | Bài toán tổng hợp | Hằng số cân bằng, pH sau khi trộn, hiệu suất
 """, r"""
 @@ I. Hệ thống kiến thức
 @ Hoạt động 1. Cân bằng hóa học
