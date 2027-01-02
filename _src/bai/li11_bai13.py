@@ -186,7 +186,7 @@ Vỗ tay trước miệng những ống nứa dài ngắn khác nhau (đàn klô
 - 33 cm
 - 16,7 cm
 > 5·λ/2 = 1 m.
-? Hình nào mô tả đúng ống khí hở một đầu, L = 3λ/4? Hình dưới có L bằng{{ong(2)}}
+? Hình dưới mô tả sóng dừng của cột khí trong ống một đầu kín, một đầu hở. Chiều dài L của ống bằng{{ong(2)}}
 = 3λ/4
 - λ/4
 - 5λ/4

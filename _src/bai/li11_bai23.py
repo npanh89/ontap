@@ -282,7 +282,7 @@ Vì sao bóng đèn sợi đốt thường bị đứt dây tóc đúng lúc v�
 > Dòng qua sơn 0,9 A, U = 0,1·0,9 = 0,09 V; R_s = 0,09 : 0,9 = 0,1 Ω.
 ?so Vôn kế có điện trở 5 kΩ đo được tối đa 10 V. Muốn đo đến 50 V phải mắc nối tiếp với nó điện trở phụ bao nhiêu kilôôm? | 20 | kΩ
 > I = 10 : 5000 = 2 mA; R_p = 40 V : 2 mA = 20 kΩ.
-?tl Bóng đèn sợi đốt 12 V có dòng điện 0,5 A khi sáng bình thường. Dây tóc vonfram có α = 4,5·10⁻³ K⁻¹, điện trở ở 20 °C là 2 Ω. Tính nhiệt độ của dây tóc khi sáng.
+?tl Bóng đèn sợi đốt 12 V có dòng điện 0,5 A khi sáng bình thường. Dây tóc vonfram có α = 4,5·10⁻³ K⁻¹, điện trở ở 20 °C là 2 Ω. Tính nhiệt độ của dây tóc khi sáng, dùng R = R₀[1 + α(t − t₀)].
 ~ gan(11/4.5e-3+20, 2464)
 > Khi sáng R = 12 : 0,5 = 24 Ω.<br>24 = 2[1 + α(t − 20)] nên α(t − 20) = 11, t = 20 + 11 : (4,5·10⁻³) ≈ 2464 °C (khoảng 2500 °C).
 ?tl Thiết kế mạch báo nóng đơn giản gồm nguồn 6 V, nhiệt điện trở NTC (10 kΩ ở 25 °C, 2 kΩ ở 60 °C) nối tiếp điện trở R = 4 kΩ. Tính hiệu điện thế hai đầu R ở hai nhiệt độ và nêu cách dùng tín hiệu này.

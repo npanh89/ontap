@@ -250,26 +250,25 @@ Tòa tháp Taipei 101 có quả cầu thép nặng 660 tấn treo gần đỉnh.
 ?tl Nêu hai cách để giảm rung cho máy giặt khi vắt và giải thích dựa vào kiến thức về dao động cưỡng bức.
 > 1) Kê máy chắc, cân bằng, xếp quần áo đều trong lồng: giảm biên độ ngoại lực do khối lượng lệch tâm.<br>2) Dùng chân đế cao su, bộ giảm chấn: tăng lực cản làm giảm biên độ.<br>Ngoài ra nhà sản xuất chọn tốc độ vắt khác xa tần số riêng của máy để tránh cộng hưởng.
 # nc | Bài tập nâng cao | Nâng cao | 35
-? Con lắc lò xo nằm ngang k, m, hệ số ma sát trượt μ. Độ giảm biên độ sau mỗi nửa chu kì là
-= $\dfrac{2\mu mg}{k}$
-- $\dfrac{4\mu mg}{k}$
-- $\dfrac{\mu mg}{k}$
-- $\dfrac{\mu mg}{2k}$
-> ½k(A₁² − A₂²) = μmg(A₁ + A₂).
-? Con lắc lò xo k = 100 N/m, m = 100 g, μ = 0,1, g = 10 m/s², biên độ đầu 5 cm. Độ giảm biên độ sau mỗi chu kì là
-= 4 mm
-- 2 mm
-- 1 mm
-- 8 mm
-~ gan(4*.1*.1*10/100, .004)
-> 4μmg/k.
-? Với con lắc ở câu trên, tổng quãng đường vật đi được đến khi dừng (coi dừng ở vị trí cân bằng) khoảng
-= 1,25 m
-- 0,125 m
-- 2,5 m
-- 12,5 m
-~ gan(.5*100*.0025/(.1*.1*10), 1.25)
-> ½kA² = μmg·s.
+? Biên độ dao động tắt dần còn lại 90% sau mỗi chu kì. Sau mỗi chu kì cơ năng mất đi
+= 19%
+- 10%
+- 81%
+- 20%
+> 1 − 0,9² = 0,19.
+? Con lắc lò xo k = 100 N/m có biên độ ban đầu 5 cm, dao động tắt dần đến khi dừng ở vị trí cân bằng. Nhiệt lượng tỏa ra là
+= 0,125 J
+- 0,25 J
+- 2,5 J
+- 12,5 J
+~ gan(50*.0025, .125)
+> Bằng cơ năng ban đầu ½kA².
+? Một tòa nhà có tần số dao động riêng 0,2 Hz. Cơn gió giật gây nguy hiểm nhất khi các đợt giật cách nhau
+= 5 s
+- 0,2 s
+- 2 s
+- 10 s
+> Chu kì ngoại lực bằng chu kì riêng 1 : 0,2.
 ? Khi tần số ngoại lực là f₁ = 3 Hz hoặc f₂ = 7 Hz thì biên độ dao động bằng nhau. Tần số riêng f₀ của hệ
 = nằm trong khoảng từ 3 Hz đến 7 Hz
 - nhỏ hơn 3 Hz
@@ -285,9 +284,9 @@ Tòa tháp Taipei 101 có quả cầu thép nặng 660 tấn treo gần đỉnh.
 > P = 0,5 : 100 = 0,005 W = 5 mW.
 ?so Một tấm ván có tần số riêng 2,5 Hz bắc qua mương. Bé đi mỗi bước 40 cm qua ván. Bé phải tránh tốc độ bao nhiêu m/s? | 1 | m/s
 > v = 0,4·2,5 = 1 m/s.
-?tl Con lắc lò xo nằm ngang k = 40 N/m, m = 200 g, μ = 0,05, g = 10 m/s². Kéo vật lệch 6 cm rồi thả nhẹ. Tính tốc độ lớn nhất của vật.
-~ gan(.05*.2*10/40, .0025) and gan(sqrt(200)*.0575, .813)
-> Tốc độ lớn nhất khi lực đàn hồi cân bằng với ma sát lần đầu: kx₀ = μmg nên x₀ = 0,1 : 40 = 2,5 mm.<br>½kA² − ½kx₀² − μmg(A − x₀) = ½mv². Biến đổi: v = ω(A − x₀) = √200·(0,06 − 0,0025) ≈ 0,81 m/s.
+?tl Một con lắc mất 6% cơ năng sau mỗi chu kì. a) Biên độ giảm bao nhiêu phần trăm sau mỗi chu kì? b) Con lắc có cơ năng ban đầu 0,2 J, chu kì 2 s. Để duy trì dao động với biên độ đầu, mỗi phút phải cung cấp bao nhiêu năng lượng?
+~ gan(1-sqrt(.94), .0305) and gan(.2*.06*30, .36)
+> a) A'/A = √0,94 ≈ 0,97: biên độ giảm khoảng 3%.<br>b) Mỗi chu kì bù 0,06·0,2 = 0,012 J. Một phút có 30 chu kì: 30·0,012 = 0,36 J.
 ?tl Thiết kế một thí nghiệm đơn giản cho thấy hiện tượng cộng hưởng với các con lắc đơn. Nêu dụng cụ, cách làm, kết quả dự kiến.
 > Dụng cụ: một sợi dây căng ngang giữa hai giá, 4 con lắc đơn có chiều dài khác nhau, trong đó có hai con lắc cùng chiều dài.<br>Cách làm: treo các con lắc vào dây ngang; kéo lệch một trong hai con lắc cùng chiều dài rồi thả.<br>Kết quả: dao động truyền qua dây ngang, con lắc cùng chiều dài (cùng tần số riêng) dao động mạnh dần lên rõ rệt, các con lắc khác chỉ dao động nhẹ.
 """)

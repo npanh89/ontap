@@ -248,42 +248,44 @@ Con lắc đơn dài 1,00 m dao động góc nhỏ thực hiện 50 dao động 
 ~ gan(sqrt(2*.02/.1)/10, .0632)
 > Chu kì dao động T = 2·0,1π = 0,2π s, ω = 10 rad/s.<br>½mω²A² = 0,02 J: A² = 0,04 : (0,1·100) = 4·10⁻³, A ≈ 0,063 m = 6,3 cm.
 # nc | Bài tập nâng cao | Nâng cao | 40
-? Hai lò xo có độ cứng k giống nhau ghép song song với vật m. So với dùng một lò xo, chu kì dao động
-= giảm √2 lần
-- tăng √2 lần
-- giảm 2 lần
+? Với con lắc đơn dao động góc nhỏ, li độ cong s, thế năng (mốc ở vị trí cân bằng) gần đúng bằng
+= $\dfrac12 m\dfrac gl s^2$
+- $\dfrac12 mgl s^2$
+- $\dfrac12 m\dfrac lg s^2$
+- $mgls$
+> 1 − cosα ≈ α²/2 và α = s/l.
+? Thay vật của con lắc lò xo bằng vật nặng gấp 4 lần, kéo lệch cùng biên độ A rồi thả nhẹ. So với trước, tốc độ cực đại của vật
+= giảm 2 lần
+- giảm 4 lần
+- tăng 2 lần
 - không đổi
-> Độ cứng hệ là 2k.
-? Con lắc lò xo treo thẳng đứng, ở vị trí cân bằng lò xo dãn Δl₀. Chu kì dao động là
-= $T = 2\pi\sqrt{\dfrac{\Delta l_0}{g}}$
-- $T = 2\pi\sqrt{\dfrac{g}{\Delta l_0}}$
-- $T = \sqrt{\dfrac{\Delta l_0}{g}}$
-- $T = 2\pi\sqrt{\dfrac{m}{\Delta l_0}}$
-> mg = kΔl₀ nên m/k = Δl₀/g.
-? Con lắc đơn dài l dao động, khi qua vị trí cân bằng dây vướng vào đinh cách điểm treo l/2 (theo phương thẳng đứng). Chu kì dao động nhỏ của hệ là
-= $\pi\sqrt{\dfrac lg} + \pi\sqrt{\dfrac{l}{2g}}$
-- $2\pi\sqrt{\dfrac lg}$
-- $2\pi\sqrt{\dfrac{l}{2g}}$
-- $\pi\sqrt{\dfrac{3l}{2g}}$
-> Nửa chu kì với dây l, nửa chu kì với dây l/2.
+> Cơ năng ½kA² không đổi, v_max = A√(k/m).
+? Lúc t = 0 vật ở biên dương. Thời điểm đầu tiên động năng bằng thế năng là
+= T/8
+- T/4
+- T/6
+- T/2
+> |x| = A/√2, pha quay được 45°.
 ? Trong một chu kì, thời gian động năng lớn hơn hoặc bằng 3 lần thế năng là
 = T/3
 - T/2
 - T/6
 - 2T/3
 > W_t ≤ W/4 khi |x| ≤ A/2.
-?ds Con lắc lò xo treo thẳng đứng, k = 100 N/m, m = 250 g, g = 10 m/s². Từ vị trí cân bằng kéo xuống thêm 4 cm rồi thả nhẹ.
-+ Ở vị trí cân bằng lò xo dãn 2,5 cm. > 2,5 : 100 = 0,025 m.
-+ Tần số góc là 20 rad/s. > √(100 : 0,25).
-+ Lực đàn hồi cực đại là 6,5 N. > 100·0,065.
-- Lực đàn hồi cực tiểu là 1,5 N. > A = 4 cm > 2,5 cm nên có lúc lò xo không biến dạng, lực cực tiểu bằng 0.
-?so Con lắc lò xo nằm ngang đang dao động biên độ 8 cm. Khi vật qua vị trí cân bằng, một vật khác có khối lượng bằng 3 lần vật đầu rơi thẳng đứng dính vào vật. Biên độ mới là bao nhiêu? | 4 | cm
-> Động lượng theo phương ngang bảo toàn: v' = v/4. ω' = ω/2. A' = v'/ω' = A/2 = 4 cm.
+?ds Con lắc đơn dài 1 m, vật 200 g, kéo lệch góc 0,1 rad rồi thả nhẹ, g = 9,8 m/s², bỏ qua lực cản.
++ Biên độ cong là 10 cm. > s₀ = lα₀ = 1·0,1.
++ Cơ năng khoảng 9,8 mJ. > ½·0,2·(9,8/1)·0,1².
++ Tốc độ cực đại khoảng 0,31 m/s. > ωs₀ = 3,13·0,1.
+- Khi dây lệch 0,05 rad, động năng bằng thế năng. > Thế năng bằng 1/4 cơ năng nên động năng gấp 3 lần thế năng.
+~ gan(.5*.2*9.8*.01, 9.8e-3) and gan(sqrt(9.8)*.1, .313)
+?so Con lắc lò xo có k = 100 N/m, m = 250 g. Tại li độ 3 cm vật có tốc độ 80 cm/s. Biên độ dao động là bao nhiêu? | 5 | cm
+~ gan(sqrt(.03**2+.64/400), .05)
+> ω = √(100 : 0,25) = 20 rad/s. A² = x² + v²/ω² = 3² + (80 : 20)² = 25 nên A = 5 cm.
 ?so Hai con lắc đơn có chiều dài hơn kém nhau 30 cm. Trong cùng thời gian con lắc thứ nhất thực hiện 10 dao động, con lắc thứ hai 20 dao động. Chiều dài con lắc thứ hai là bao nhiêu? | 10 | cm
 > l₁/l₂ = 4; l₁ − l₂ = 30 nên l₂ = 10 cm.
-?tl Con lắc lò xo nằm ngang, k = 100 N/m, vật m = 1 kg đứng yên ở vị trí cân bằng. Viên bi m₀ = 250 g bay ngang dọc trục lò xo với tốc độ 2 m/s đến va chạm và dính vào vật. Tính biên độ và tần số góc sau va chạm.
-~ gan(.25*2/1.25, .4) and gan(sqrt(100/1.25), 8.94) and gan(.4/8.944, .0447)
-> Bảo toàn động lượng: V = 0,25·2 : 1,25 = 0,4 m/s (tại vị trí cân bằng nên là v_max).<br>ω = √(100 : 1,25) = √80 ≈ 8,94 rad/s. A = V : ω ≈ 0,045 m = 4,5 cm.
+?tl Con lắc lò xo nằm ngang k = 100 N/m, m = 400 g, kéo lệch 6 cm rồi thả nhẹ. a) Tính cơ năng và tốc độ cực đại. b) Tìm li độ và tốc độ khi thế năng bằng 8 lần động năng.
+~ gan(.5*100*.0036, .18) and gan(sqrt(2*.18/.4), .949) and gan(sqrt(2*.02/.4), .316)
+> a) W = ½·100·0,06² = 0,18 J. v_max = √(2W/m) = √0,9 ≈ 0,95 m/s.<br>b) W_t = 8W_đ nên W_đ = W/9 = 0,02 J, W_t = 8W/9. Tốc độ v = v_max/3 ≈ 0,32 m/s.<br>x = ±A√(8/9) ≈ ±5,7 cm.
 ?tl Chứng minh rằng với góc nhỏ, con lắc đơn dao động điều hòa và tìm tần số góc.
 > Thành phần trọng lực theo phương tiếp tuyến: F_t = −mg·sinα. Với α nhỏ (rad), sinα ≈ α = s/l, s là li độ cong.<br>ma = −mg·s/l nên a = −(g/l)s, có dạng a = −ω²s.<br>Vậy con lắc dao động điều hòa với $\omega = \sqrt{\dfrac gl}$, $T = 2\pi\sqrt{\dfrac lg}$.
 """)

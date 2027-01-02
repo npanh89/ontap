@@ -27,9 +27,10 @@ $U_{MN} = V_M - V_N = \dfrac{A_{MN}}{q}$
 : d) Chọn bản âm có điện thế 0, bản dương có U = 100 V, hai bản cách nhau 5 cm. Điểm cách bản âm 2 cm có điện thế [[40 V|60 V|20 V|200 V]].
 ~ gan(100/5*2, 40)
 ! vectơ cường độ điện trường hướng từ nơi có điện thế cao sang nơi có điện thế thấp.
-@ Hoạt động 4. Electron-vôn
-: a) Khi electron đi qua hiệu điện thế 1 V, công của lực điện có độ lớn [[1,6·10⁻¹⁹ J|1 J|9,1·10⁻³¹ J]], gọi là 1 eV.
-: b) 3 eV = [[4,8·10⁻¹⁹ J|1,9·10⁻¹⁹ J|3 J]].
+@ Hoạt động 4. Điện thế gần mặt đất
+Gần mặt đất, điện trường có thể coi là đều, hướng thẳng đứng xuống dưới, E ≈ 114 V/m. Chọn mốc điện thế ở mặt đất.
+: a) Lên càng cao (ngược chiều đường sức) thì điện thế càng [[lớn|nhỏ]].
+: b) Điểm cách mặt đất 5 m có điện thế V = E·h = [[570 V|22,8 V|119 V]].
 @@ II. Luyện tập
 @ Bài 1. Ghép công thức
 % V = W/q | U = A/q | E = U/d | A = qU
@@ -42,7 +43,7 @@ Electron đi từ A đến B, V<sub>A</sub> = 20 V, V<sub>B</sub> = 70 V.
 ~ gan(-e_*(20-70), 8e-18)
 : a) U<sub>AB</sub> = [[−50 V|50 V|90 V]].
 : b) Công của lực điện: A = −1,6·10⁻¹⁹·(−50) = [[8·10⁻¹⁸ J|−8·10⁻¹⁸ J|3,2·10⁻²¹ J]].
-: c) Động năng của electron [[tăng|giảm|không đổi]] [[50 eV|20 eV|70 eV]].
+: c) Động năng của electron [[tăng|giảm|không đổi]] một lượng [[8·10⁻¹⁸ J|50 J|1,6·10⁻¹⁹ J]].
 @w Bài 3. Trình bày lời giải
 Hai bản phẳng song song cách nhau 4 cm, hiệu điện thế 240 V. Chọn điện thế bản âm bằng 0. Tính điện thế tại điểm M cách bản dương 1 cm và công của lực điện khi điện tích q = 3·10⁻⁸ C đi từ M đến bản âm.
 ~ gan(240/4*3, 180) and gan(3e-8*180, 5.4e-6)
@@ -137,12 +138,12 @@ Vì sao vỏ kim loại của máy giặt, tủ lạnh nên được nối đấ
 - oát kế
 - nhiệt kế
 > Mắc song song với đoạn cần đo.
-? 1 electron-vôn (eV) bằng
+? Một electron dịch chuyển giữa hai điểm có hiệu điện thế 1 V thì công của lực điện có độ lớn
 = 1,6·10⁻¹⁹ J
 - 1,6·10¹⁹ J
 - 1 J
 - 9,1·10⁻³¹ J
-> Công của lực điện khi e đi qua hiệu điện thế 1 V.
+> |A| = e·U = 1,6·10⁻¹⁹·1.
 ? Nếu thay đổi cách chọn mốc điện thế thì
 = điện thế tại mỗi điểm thay đổi, hiệu điện thế giữa hai điểm không đổi
 - điện thế và hiệu điện thế đều thay đổi
@@ -152,8 +153,8 @@ Vì sao vỏ kim loại của máy giặt, tủ lạnh nên được nối đấ
 ?ds Trong điện trường, V_M = 30 V, V_N = −10 V.
 + U_MN = 40 V. > 30 − (−10).
 - U_NM = 40 V. > U_NM = −40 V.
-+ Proton đi từ M đến N thì lực điện sinh công 40 eV. > A = eU_MN.
-+ Electron đi từ N đến M thì lực điện sinh công dương. > A = (−e)(−40) = 40 eV.
++ Proton đi từ M đến N thì lực điện sinh công 6,4·10⁻¹⁸ J. > A = eU_MN = 1,6·10⁻¹⁹·40.
++ Electron đi từ N đến M thì lực điện sinh công dương. > A = (−e)(−40) = 6,4·10⁻¹⁸ J > 0.
 ?ds Hai bản phẳng cách nhau 10 cm, hiệu điện thế 500 V, bản âm nối đất.
 + Cường độ điện trường giữa hai bản là 5000 V/m. > 500 : 0,1.
 + Điện thế của bản âm bằng 0. > Nối đất.
@@ -183,7 +184,7 @@ Vì sao vỏ kim loại của máy giặt, tủ lạnh nên được nối đấ
 - 200 J
 - 8·10⁻²² J
 ~ gan(200*e_, 3.2e-17)
-> W = eU = 200 eV.
+> W = eU = 1,6·10⁻¹⁹·200.
 ? Trong điện trường đều, M, N, P nằm trên một đường sức theo thứ tự đó, MN = 2 cm, NP = 3 cm, U_MN = 40 V. U_MP bằng
 = 100 V
 - 60 V
@@ -236,8 +237,8 @@ Vì sao vỏ kim loại của máy giặt, tủ lạnh nên được nối đấ
 > E = 60 V : 0,03 m.
 ?ds Một electron bay từ bản âm sang bản dương của hai bản phẳng cách nhau 2 cm, U = 400 V, vận tốc đầu bằng 0.
 + Cường độ điện trường bằng 2·10⁴ V/m. > 400 : 0,02.
-+ Động năng của electron tại bản dương là 400 eV. > W = eU.
-- Thế năng của electron tăng 400 eV. > Giảm 400 eV.
++ Động năng của electron tại bản dương là 6,4·10⁻¹⁷ J. > W = eU = 1,6·10⁻¹⁹·400.
+- Thế năng của electron tăng 6,4·10⁻¹⁷ J. > Lực điện sinh công dương nên thế năng giảm 6,4·10⁻¹⁷ J.
 - Nếu khoảng cách hai bản tăng gấp đôi, U giữ nguyên thì động năng tại bản dương giảm một nửa. > Động năng chỉ phụ thuộc U.
 ?ds Ba điểm A, B, C trong điện trường đều tạo thành tam giác vuông tại B. Đường sức song song với AB, chiều từ A đến B. AB = 4 cm, BC = 3 cm, E = 5000 V/m.
 + U_AB = 200 V. > 5000·0,04.
@@ -257,19 +258,19 @@ Vì sao vỏ kim loại của máy giặt, tủ lạnh nên được nối đấ
 ~ gan(.5*me*1e14, 4.55e-17) and gan(4.55e-17/e_, 284)
 > Định lí động năng: 0 − ½mv² = (−e)U_MN nên U_MN = mv² : (2e) = 9,1·10⁻³¹·10¹⁴ : (3,2·10⁻¹⁹) ≈ 284 V.<br>U_MN > 0 nên M có điện thế cao hơn N.
 # nc | Bài tập nâng cao | Nâng cao | 40
-? Chọn điện thế ở vô cực bằng 0. Điện thế tại điểm cách điện tích điểm Q một khoảng r là V = kQ/r. Với Q = 2·10⁻⁹ C, r = 6 cm, điện thế bằng
-= 300 V
-- 5000 V
-- 30 V
-- 1200 V
-~ gan(k*2e-9/.06, 300)
-> V = 18 : 0,06.
-? Tại trung điểm của đoạn nối hai điện tích +q và −q (mốc ở vô cực)
-= điện thế bằng 0, cường độ điện trường khác 0
-- điện thế và cường độ điện trường đều bằng 0
-- điện thế khác 0, cường độ điện trường bằng 0
-- điện thế và cường độ điện trường đều khác 0
-> Điện thế cộng đại số: kq/r − kq/r = 0; hai vectơ E cùng chiều.
+? Điện trường gần mặt đất coi là đều, hướng thẳng đứng xuống, E = 114 V/m. Chọn điện thế ở mặt đất bằng 0. Điện thế tại đỉnh một cột cao 3,5 m là
+= 399 V
+- −399 V
+- 32,6 V
+- 117,5 V
+~ gan(114*3.5, 399)
+> V = E·h = 114·3,5 = 399 V. Đi lên là ngược chiều đường sức nên điện thế tăng, V > 0.
+? Trong điện trường đều, hai điểm M và N có V_M = V_N. Điện tích q đi từ M đến N theo một đường cong bất kì thì
+= công của lực điện bằng 0
+- lực điện tác dụng lên q luôn bằng 0
+- công của lực điện phụ thuộc độ dài đường cong
+- cường độ điện trường tại M bằng 0
+> A_MN = q(V_M − V_N) = 0. Lực điện qE vẫn khác 0 dọc đường đi.
 ? Hạt alpha (điện tích 2e) từ nghỉ qua hiệu điện thế U có động năng so với proton qua cùng hiệu điện thế là
 = gấp 2 lần
 - gấp 4 lần

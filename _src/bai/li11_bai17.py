@@ -297,8 +297,11 @@ Hai điện tích q₁ = 1 μC tại A và q₂ = 9 μC tại B, AB = 40 cm. Tì
 > P = 0,03 N; F = 0,04 N; T = √(0,03² + 0,04²) = 0,05 N = 50 mN.
 ?so Hai điện tích q₁ = 1 nC và q₂ = 4 nC đặt tại A, B cách nhau 12 cm. Điểm M có cường độ điện trường bằng 0 cách A bao nhiêu xentimét? | 4 | cm
 > M nằm giữa A và B: 12 − x = 2x nên x = 4 cm.
-?tl Hai điện tích q₁ = q₂ = q > 0 đặt tại A và B, AB = 2a. Điểm M trên trung trực AB cách trung điểm H một khoảng x. Lập biểu thức cường độ điện trường tại M và tìm x để E lớn nhất.
-> MA² = a² + x². $E_1 = E_2 = \dfrac{kq}{a^2+x^2}$, E = 2E₁cosα với cosα = $\dfrac{x}{\sqrt{a^2+x^2}}$.<br>$E = \dfrac{2kqx}{(a^2+x^2)^{3/2}}$.<br>Áp dụng bất đẳng thức Cauchy: $a^2+x^2 = \dfrac{a^2}{2}+\dfrac{a^2}{2}+x^2 \ge 3\sqrt[3]{\dfrac{a^4x^2}{4}}$ nên $(a^2+x^2)^{3/2} \ge \dfrac{3\sqrt3}{2}a^2x$.<br>$E_{max} = \dfrac{4kq}{3\sqrt3a^2}$ khi $x = \dfrac{a}{\sqrt2}$.
+?tl Hai điện tích q₁ = 10⁻⁸ C và q₂ = −10⁻⁸ C đặt tại A và B cách nhau 6 cm trong không khí. H là trung điểm AB, M nằm trên trung trực của AB, cách H 4 cm. a) Tính cường độ điện trường tại H. b) Tính cường độ điện trường tại M, nêu hướng.
+~ gan(2*k*1e-8/.03**2, 2e5)
+~ gan(k*1e-8/.05**2, 3.6e4)
+~ gan(2*3.6e4*3/5, 43200)
+> a) Tại H hai vectơ cùng hướng từ A đến B: E = 2·9·10⁹·10⁻⁸ : 0,03² = 2·10⁵ V/m.<br>b) MA = MB = √(3² + 4²) = 5 cm; E₁ = E₂ = 90 : (25·10⁻⁴) = 3,6·10⁴ V/m. E₁ hướng ra xa A, E₂ hướng về B.<br>Hai thành phần vuông góc với AB triệt tiêu, hai thành phần song song với AB cộng lại: E = 2E₁·(3 : 5) = 4,32·10⁴ V/m, song song với AB, hướng từ A sang B.
 ?tl Điện tích q₁ = 2·10⁻⁸ C đặt tại A, q₂ đặt tại B trong không khí, AB = 10 cm. Cường độ điện trường tại C trên đoạn AB, CA = 4 cm, bằng 0. Tính q₂.
 ~ gan(2e-8*36/16, 4.5e-8)
 > C nằm giữa A và B nên hai điện trường ngược chiều khi q₂ cùng dấu q₁: q₂ > 0.<br>CB = 6 cm. $\dfrac{q_1}{16} = \dfrac{q_2}{36}$ nên q₂ = 2,25q₁ = 4,5·10⁻⁸ C.

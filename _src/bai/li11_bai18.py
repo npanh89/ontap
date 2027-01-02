@@ -301,7 +301,8 @@ Máy tạo ra nhiều ion âm phát vào phòng. Vì sao nhờ vậy mà bụi m
 ?tl Hai bản phẳng nằm ngang cách nhau d = 2 cm, dài L = 5 cm. Electron bay vào chính giữa theo phương ngang với v₀ = 2·10⁷ m/s. Tính hiệu điện thế lớn nhất để electron vẫn bay ra khỏi hai bản.
 ~ gan(2*.01/(2.5e-9)**2, 3.2e15) and gan(3.2e15*me*.02/e_, 364)
 > t = L : v₀ = 2,5·10⁻⁹ s. Điều kiện: y = ½at² ≤ d/2 = 0,01 m.<br>a ≤ 0,02 : (6,25·10⁻¹⁸) = 3,2·10¹⁵ m/s².<br>a = eU/(md) nên U ≤ amd : e = 3,2·10¹⁵·9,1·10⁻³¹·0,02 : (1,6·10⁻¹⁹) = 364 V.
-?tl Một quả cầu nhỏ khối lượng 1 g, điện tích 2·10⁻⁸ C được thả nhẹ trong điện trường đều nằm ngang E = 5·10⁵ V/m. Lấy g = 10 m/s². Quả cầu chuyển động thế nào? Tính tốc độ sau 0,2 s.
-~ gan(2e-8*5e5, .01)
-> Trọng lực P = 0,01 N hướng xuống, lực điện F = qE = 0,01 N nằm ngang. Hợp lực không đổi $0,01\sqrt2$ N, hợp góc 45° với phương thẳng đứng.<br>Quả cầu thả từ nghỉ nên chuyển động thẳng nhanh dần đều theo hướng hợp lực, a = 10√2 ≈ 14,1 m/s².<br>v = at = 14,1·0,2 ≈ 2,8 m/s.
+?tl Trong ống phóng tia điện tử của dao động kí, electron rời cathode không vận tốc đầu, được tăng tốc bởi hiệu điện thế 455 V rồi bay vào chính giữa hai bản lái tia song song, dài 4 cm, cách nhau 1 cm, hiệu điện thế 18,2 V. a) Tính tốc độ electron khi vào hai bản. b) Tính độ lệch khi ra khỏi hai bản. c) Muốn vệt sáng trên màn lệch nhiều hơn thì thay đổi hiệu điện thế giữa hai bản thế nào?
+~ gan((2*1.6e-19*455/9.1e-31)**.5, 1.265e7)
+~ gan(.5*(1.6e-19*1820/9.1e-31)*(.04**2/1.6e14), 1.6e-3)
+> a) Hiệu điện thế 455 V truyền cho electron v₀² = 2eU₀ : m = 2·1,6·10⁻¹⁹·455 : (9,1·10⁻³¹) = 1,6·10¹⁴ nên v₀ ≈ 1,26·10⁷ m/s.<br>b) E = 18,2 : 0,01 = 1820 V/m; a = eE : m = 3,2·10¹⁴ m/s².<br>t² = L² : v₀² = 1,6·10⁻³ : (1,6·10¹⁴) = 10⁻¹⁷ s²; y = ½at² = 1,6·10⁻³ m = 1,6 mm (nhỏ hơn 5 mm nên electron không chạm bản).<br>c) Tăng hiệu điện thế giữa hai bản thì E, a và độ lệch y đều tăng.
 """)

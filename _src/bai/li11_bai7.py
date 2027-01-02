@@ -224,12 +224,13 @@ Mô tả sự chuyển hóa năng lượng khi một em bé chơi xích đu, t�
 - 0,1 s
 - 0,8 s
 > Từ A đến A/√2 mất T/8.
-? Con lắc lò xo dao động biên độ A. Khi vật ở biên, giữ chặt điểm chính giữa lò xo. Sau đó thế năng đàn hồi của phần lò xo còn dao động bằng
-= một nửa cơ năng ban đầu
-- cơ năng ban đầu
-- một phần tư cơ năng ban đầu
-- hai lần cơ năng ban đầu
-> Thế năng phân bố đều trên lò xo, nửa lò xo giữ một nửa năng lượng.
+? Vật 400 g dao động điều hòa với chu kì 1 s, biên độ 5 cm. Lấy π² = 10. Thế năng cực đại là
+= 20 mJ
+- 10 mJ
+- 40 mJ
+- 5 mJ
+~ gan(.5*.4*40*.0025, .02)
+> ½·0,4·40·0,0025.
 ?ds Con lắc lò xo có đồ thị động năng theo thời gian như hình, m = 200 g, lúc t = 0 vật ở biên dương. Lấy π² = 10.{{dt([(DO,"",lambda s: 8*(1-cos(2*pi*s/.5)))],(0,1,.125),(0,16,4),"t (s)","Wđ (mJ)")}}
 + Chu kì dao động là 1 s. > Chu kì động năng là 0,5 s.
 + Cơ năng là 16 mJ. > Giá trị cực đại.
@@ -254,12 +255,13 @@ Mô tả sự chuyển hóa năng lượng khi một em bé chơi xích đu, t�
 ~ gan(sqrt(2*9.8*1.2*(1-cos(pi/6))), 1.775) and gan(sqrt(2*9.8*1.2*(cos(pi/12)-cos(pi/6))), 1.53)
 > Vị trí cân bằng: v = √[2gl(1 − cos30°)] = √(23,52·0,134) ≈ 1,78 m/s.<br>Tại 15°: v = √[2gl(cos15° − cos30°)] = √(23,52·0,0999) ≈ 1,53 m/s.
 # nc | Bài tập nâng cao | Nâng cao | 40
-? Con lắc lò xo dao động biên độ A. Khi vật qua vị trí cân bằng, giữ chặt điểm chính giữa lò xo. Biên độ mới là
-= A/√2
-- A/2
-- A√2
-- A
-> v không đổi, độ cứng mới 2k: ½·2k·A'² = ½kA².
+? Lúc vật có li độ x = −4 cm thì gia tốc là 16 m/s². Tần số dao động (lấy π² = 10) khoảng
+= 3,2 Hz
+- 20 Hz
+- 6,3 Hz
+- 1,6 Hz
+~ gan(20/(2*sqrt(10)), 3.16)
+> ω² = −a/x = 16 : 0,04 = 400.
 ? Hai dao động có W₁ = 4W₂, cùng khối lượng, T₁ = T₂/2. Tỉ số biên độ A₁/A₂ là
 = 1
 - 2
@@ -272,12 +274,12 @@ Mô tả sự chuyển hóa năng lượng khi một em bé chơi xích đu, t�
 - 0,8 s
 - 0,6 s
 > Từ A/2 đến A/√2: pha đổi từ 60° xuống 45°, tức 15° = T/24 = 0,1 s.
-? Con lắc lò xo thẳng đứng dao động biên độ A nhỏ hơn độ dãn Δl₀ ở vị trí cân bằng. Chọn mốc thế năng tại vị trí cân bằng thì tổng thế năng (trọng trường và đàn hồi) tại li độ x là
-= ½kx²
-- ½k(Δl₀ + x)²
-- mgx
-- ½kx² + mgx
-> Phần mgx và kΔl₀x triệt tiêu.
+? Một vật dao động điều hòa, tại hai thời điểm vật có (x₁ = 3 cm; W_đ = 16 mJ) và (x₂ = 4 cm; W_đ = 9 mJ). Cơ năng của vật là
+= 25 mJ
+- 16 mJ
+- 50 mJ
+- 32 mJ
+> 9c + 16 = 16c + 9 nên c = 1 mJ/cm².
 ?ds Con lắc lò xo k = 50 N/m, vật m₁ = 300 g trên mặt ngang nhẵn, đang dao động biên độ 10 cm. Khi vật ở biên, đặt nhẹ vật m₂ = 200 g dính lên m₁.
 + Biên độ dao động vẫn là 10 cm. > Tại biên vận tốc bằng 0.
 + Cơ năng không đổi. > ½kA².
@@ -290,7 +292,7 @@ Mô tả sự chuyển hóa năng lượng khi một em bé chơi xích đu, t�
 ?tl Con lắc lò xo nằm ngang dao động. Lúc t₁ vật có động năng 27 mJ, thế năng 9 mJ và đang đi ra biên. Tìm khoảng thời gian ngắn nhất (theo T) đến khi động năng bằng 9 mJ, thế năng bằng 27 mJ. Nếu m = 200 g, khoảng thời gian đó là 0,05 s thì biên độ là bao nhiêu (π² = 10)?
 ~ gan(sqrt(.00324), .0569) and gan(2*.036/.2/(40/.36), .00324)
 > W = 36 mJ. Lúc đầu W_t = W/4: |x| = A/2. Lúc sau W_t = ¾W: |x| = A√3/2. Pha đổi từ 60° xuống 30°: T/12.<br>T = 0,6 s, ω² = 40 : 0,36 ≈ 111 (rad/s)².<br>A² = 2W : (mω²) = 0,072 : 22,2 ≈ 3,24·10⁻³, A ≈ 5,7 cm.
-?tl Viên đạn 10 g bay ngang với tốc độ v₀ cắm vào khối gỗ 990 g gắn với lò xo k = 100 N/m nằm ngang trên mặt nhẵn. Lò xo bị nén nhiều nhất 20 cm. Tính v₀.
-~ gan(.2*10*100, 200)
-> Sau va chạm khối lượng 1 kg, ω = 10 rad/s, V = ωA = 10·0,2 = 2 m/s.<br>Bảo toàn động lượng: 0,01·v₀ = 1·2 nên v₀ = 200 m/s.
+?tl Con lắc lò xo có vật 400 g, chu kì 1 s, cơ năng 20 mJ. Lúc t = 0 vật ở li độ x = A/2 và đang đi theo chiều dương. Lấy π² = 10. Viết phương trình dao động.
+~ gan(sqrt(2*.02/(.4*40)), .05)
+> ω = 2π rad/s. A² = 2W/(mω²) = 0,04 : (0,4·40) = 2,5·10⁻³ nên A = 0,05 m = 5 cm.<br>cosφ = 1/2, v > 0 nên φ = −π/3.<br>x = 5cos(2πt − π/3) (cm).
 """)
