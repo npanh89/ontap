@@ -43,7 +43,7 @@ def tinh(e, sd):
 def bang(a, b, sai=1e-7):
     for sd in (1, 2, 3):
         try: x, y = tinh(a, sd)[0], tinh(b, sd)[0]
-        except (ZeroDivisionError, OverflowError, TypeError): return None
+        except (ZeroDivisionError, OverflowError, TypeError, SyntaxError): return None
         except ValueError: return None
         if isinstance(x, complex) or isinstance(y, complex): return None
         if abs(x - y) > sai * max(1, abs(x), abs(y)): return False
