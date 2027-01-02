@@ -75,7 +75,7 @@ BAI_TAP = [
    C("Chia 9 quyển sách khác nhau cho 3 bạn, mỗi bạn 3 quyển. Số cách là", "$1680$", "$280$", "$84$", "$504$", r"$\mathrm C_9^3\cdot\mathrm C_6^3\cdot\mathrm C_3^3=84\cdot20\cdot1=1680$."),
    C("Xếp 5 nam và 3 nữ thành hàng ngang sao cho không có hai nữ nào đứng cạnh nhau. Số cách là", "$14\\,400$", "$4\\,320$", "$40\\,320$", "$2\\,400$", r"Xếp nam $5!=120$, có 6 khoảng trống, xếp nữ: $\mathrm A_6^3=120$. Kết quả $14\,400$."),
    C("Cho đa giác đều 12 đỉnh. Số hình chữ nhật có bốn đỉnh là đỉnh của đa giác là", "$15$", "$66$", "$495$", "$30$", r"Có 6 đường chéo qua tâm, mỗi cặp cho một hình chữ nhật: $\mathrm C_6^2=15$."),
-   C(r"Số nghiệm của phương trình $\mathrm A_n^2=2\,\mathrm C_n^{3}$ với $n$ nguyên, $n\ge3$ là", "$1$", "$0$", "$2$", "$3$", r"$n(n-1)=\dfrac{n(n-1)(n-2)}3\Leftrightarrow n-2=3\Leftrightarrow n=5$."),
+   C("Từ các chữ số 1; 2; 3; 4; 5; 6; 7 lập được bao nhiêu số có ba chữ số mà các chữ số tăng dần từ trái sang phải?", "$35$", "$210$", "$42$", "$343$", r"Mỗi cách chọn 3 chữ số khác nhau chỉ cho đúng một cách xếp tăng dần: $\mathrm C_7^3=35$."),
    C("Có bao nhiêu số có 3 chữ số $\\overline{abc}$ thỏa mãn $a\\gt b\\gt c$?", "$120$", "$84$", "$720$", "$504$", r"Chọn 3 trong 10 chữ số, có đúng một cách xếp giảm dần (chữ số đầu luôn khác 0): $\mathrm C_{10}^3=120$."),
   ], tf=[
    D("Một lớp có 3 tổ, mỗi tổ có 10 học sinh. Chọn 3 học sinh vào đội cờ đỏ.", ("Có 4060 cách chọn tùy ý.", True, r"$\mathrm C_{30}^3=4060$."), ("Có 1000 cách chọn mỗi tổ một người.", True, "$10^3$."), ("Có 120 cách chọn cả ba người cùng tổ.", False, r"$3\cdot\mathrm C_{10}^3=360$."), ("Có 2700 cách chọn ba người thuộc đúng hai tổ.", True, "$4060-1000-360=2700$.")),

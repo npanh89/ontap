@@ -63,7 +63,7 @@ BAI_TAP = [
  bo("toan10-bai3-vd", "Bài tập vận dụng", "Nâng cao", 40, mc=[
    C("Tìm $m$ để hai điểm $A(1;1)$, $B(2;-3)$ nằm về hai phía của đường thẳng $x+y=m$.", "$-1\\lt m\\lt2$", "$m\\gt2$", "$m\\lt-1$", "$-1\\le m\\le2$", "Giá trị của $x+y$ tại $A$ là 2, tại $B$ là $-1$; $m$ nằm giữa hai giá trị."),
    C("Mọi nghiệm của $x+y\\le1$ đều là nghiệm của bất phương trình nào?", "$x+y\\le3$", "$x+y\\le0$", "$x-y\\le1$", "$2x+2y\\le1$", "$x+y\\le1\\le3$."),
-   C("Miền nghiệm của bất phương trình $|x+y|\\le2$ là", "dải nằm giữa hai đường thẳng song song, kể cả hai bờ", "một nửa mặt phẳng", "một hình vuông", "một đường thẳng", "$-2\\le x+y\\le2$: nằm giữa $x+y=-2$ và $x+y=2$."),
+   C(r"Tìm $a$ để đường thẳng bờ của miền nghiệm bất phương trình $ax+2y\le6$ đi qua điểm $A(2;1)$.", "$a=2$", "$a=1$", "$a=4$", "$a=3$", r"Bờ là $ax+2y=6$. Thay tọa độ $A$: $2a+2=6\Leftrightarrow a=2$."),
    C("Cho $3x+2y\\le12$, $x\\ge0$, $y\\ge0$. Số điểm có tọa độ nguyên trên đoạn bờ nối $(4;0)$ và $(0;6)$ là", "$3$", "$2$", "$4$", "$5$", "$(4;0)$, $(2;3)$, $(0;6)$."),
    C("Taxi tính 12 nghìn đồng mỗi km và 2 nghìn đồng mỗi phút chờ. Khách có 150 nghìn đồng, đi 10 km. Thời gian chờ tối đa là", "15 phút", "12 phút", "30 phút", "10 phút", "$120+2y\\le150\\Leftrightarrow y\\le15$."),
    C("Tìm $m$ để mọi điểm $(t;2t)$ ($t$ là số thực) đều thuộc miền nghiệm của $2x-y\\lt m$.", "$m\\gt0$", "$m\\ge0$", "$m\\lt0$", "$m\\gt2$", "$2t-2t=0\\lt m$."),

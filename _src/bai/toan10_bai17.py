@@ -73,8 +73,8 @@ BAI_TAP = [
   ]),
  bo("toan10-bai17-vd", "Bài tập vận dụng", "Nâng cao", 50, mc=[
    C("Tìm $m$ để $(m-1)x^2+2(m-1)x+3\\gt0$ với mọi $x$.", "$1\\le m\\lt4$", "$1\\lt m\\lt4$", "$m\\gt1$", "$m\\lt4$", r"$m=1$: $3\gt0$ đúng. $m\ne1$: cần $m\gt1$ và $\Delta'=(m-1)(m-4)\lt0$, tức là $1\lt m\lt4$. Gộp lại $1\le m\lt4$."),
-   C(r"Tập nghiệm của bất phương trình $(x-1)(x^2-5x+6)\lt0$ là", r"$(-\infty;1)\cup(2;3)$", r"$(1;2)\cup(3;+\infty)$", "$(2;3)$", r"$(-\infty;1)$", "Ba nghiệm 1, 2, 3. Với $x\\gt3$ biểu thức dương, qua mỗi nghiệm đổi dấu: âm trên $(2;3)$ và $(-\\infty;1)$."),
-   C(r"Tập nghiệm của bất phương trình $\dfrac{x^2-4}{x^2+1}\le0$ là", "$[-2;2]$", "$(-2;2)$", r"$(-\infty;-2]\cup[2;+\infty)$", r"$\mathbb R$", "Mẫu $x^2+1\\gt0$ nên bất phương trình tương đương $x^2-4\\le0$."),
+   C("Parabol $y=x^2-4x+1$ nằm phía dưới đường thẳng $y=x-3$ khi", "$1\\lt x\\lt4$", "$x\\lt1$ hoặc $x\\gt4$", "$-4\\lt x\\lt-1$", "$x\\gt4$", r"$x^2-4x+1\lt x-3\Leftrightarrow x^2-5x+4\lt0\Leftrightarrow1\lt x\lt4$."),
+   C("Nhiệt độ (°C) trong nhà kính sau $t$ giờ kể từ 6 giờ sáng là $T=-0{,}5t^2+6t+10$ ($0\\le t\\le12$). Nhiệt độ không thấp hơn 20 °C trong thời gian bao lâu?", "8 giờ", "10 giờ", "12 giờ", "6 giờ", r"$-0{,}5t^2+6t+10\ge20\Leftrightarrow t^2-12t+20\le0\Leftrightarrow2\le t\le10$, kéo dài 8 giờ."),
    C("Tìm $m$ để bất phương trình $x^2-4x+m\\le0$ có nghiệm.", "$m\\le4$", "$m\\lt4$", "$m\\ge4$", "$m\\gt4$", r"Bất phương trình vô nghiệm khi $x^2-4x+m\gt0$ với mọi $x$, tức là $\Delta'=4-m\lt0\Leftrightarrow m\gt4$. Vậy có nghiệm khi $m\le4$."),
    C("Tìm tất cả $m$ để $x^2-2x-m\\ge0$ với mọi $x\\ge2$.", "$m\\le0$", "$m\\le-1$", "$m\\ge0$", "$m\\lt-1$", "$m\\le x^2-2x$ với mọi $x\\ge2$. Hàm số $x^2-2x$ đồng biến trên $(1;+\\infty)$ nên nhỏ nhất trên $[2;+\\infty)$ bằng $0$."),
    C("Cho $f(x)=ax^2+bx+c$ có $a\\lt0$ và $f(3)\\gt0$. Khẳng định nào đúng?", "Phương trình $f(x)=0$ có hai nghiệm $x_1\\lt3\\lt x_2$", "Phương trình $f(x)=0$ vô nghiệm", "Phương trình $f(x)=0$ có nghiệm kép", "$f(x)\\gt0$ với mọi $x$", "$f(3)$ trái dấu với $a$ nên $f$ phải có hai nghiệm phân biệt và 3 nằm giữa hai nghiệm."),

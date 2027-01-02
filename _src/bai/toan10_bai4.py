@@ -44,7 +44,7 @@ BAI_TAP = [
    C("Phần tô màu là miền nghiệm của hệ gồm $x\\ge0$, $y\\ge0$ và" + H1, "$x+y\\le4$, $x+3y\\le6$", "$x+y\\le4$, $3x+y\\le6$", "$x+y\\ge4$, $x+3y\\le6$", "$x+y\\le4$, $x+3y\\ge6$", "Hai đường thẳng qua $(4;0),(0;4)$ và $(6;0),(0;2)$; miền chứa $O$."),
    C(r"Miền nghiệm của hệ $\begin{cases}y\ge0\\x-y\ge0\\x+y\le6\end{cases}$ là tam giác có diện tích", "$9$", "$18$", "$12$", "$6$", "Đỉnh $(0;0)$, $(6;0)$, $(3;3)$: $\\dfrac12\\cdot6\\cdot3=9$."),
    C(r"Giá trị lớn nhất của $F=2x+3y$ với $\begin{cases}x\ge0\\y\ge0\\x+y\le6\\x+2y\le10\end{cases}$ là", "$16$", "$15$", "$12$", "$18$", "Đỉnh $(0;0)$, $(6;0)$, $(2;4)$, $(0;5)$: 0; 12; 16; 15."),
-   C(r"Giá trị nhỏ nhất của $F=3x+2y$ với $\begin{cases}x\ge0\\y\ge0\\x+y\ge3\end{cases}$ là", "$6$", "$9$", "$0$", "$5$", "$F=2(x+y)+x\\ge6$, dấu bằng tại $(0;3)$."),
+   C(r"Giá trị nhỏ nhất của $F=3x-2y$ với $\begin{cases}x\ge0\\y\ge0\\x+y\le3\end{cases}$ là", "$-6$", "$0$", "$9$", "$-9$", "Đỉnh $(0;0)$, $(3;0)$, $(0;3)$: 0; 9; $-6$."),
    C(r"Tìm $m$ để $(2;m)$ là nghiệm của hệ $\begin{cases}x+y\le5\\2x-y\le3\end{cases}$.", "$1\\le m\\le3$", "$m\\ge1$", "$m\\le3$", "$-1\\le m\\le3$", "$m\\le3$ và $4-m\\le3\\Leftrightarrow m\\ge1$."),
    C(r"Hệ nào có miền nghiệm là tam giác có đỉnh $(0;0)$, $(2;0)$, $(0;4)$?", r"$\begin{cases}x\ge0\\y\ge0\\2x+y\le4\end{cases}$", r"$\begin{cases}x\ge0\\y\ge0\\x+2y\le4\end{cases}$", r"$\begin{cases}x\ge0\\y\ge0\\2x+y\ge4\end{cases}$", r"$\begin{cases}x\ge0\\y\le0\\2x+y\le4\end{cases}$", "Đường thẳng qua $(2;0)$, $(0;4)$ là $2x+y=4$."),
    C("Xưởng có 40 giờ máy, sản phẩm A cần 2 giờ máy, sản phẩm B cần 1 giờ máy; tổng số sản phẩm không quá 30. Số sản phẩm A nhiều nhất là", "$20$", "$30$", "$10$", "$40$", "$2x+y\\le40$ với $y=0$ thì $x\\le20$."),
@@ -56,7 +56,7 @@ BAI_TAP = [
    D(r"Cho hệ $\begin{cases}x-y\ge-2\\x+y\le4\\y\ge0\end{cases}$.", ("Miền nghiệm là miền tam giác.", True, "Ba đường thẳng cắt nhau tạo thành tam giác."), ("$(1;3)$ là một đỉnh của miền nghiệm.", True, "Giao của $x-y=-2$ và $x+y=4$."), ("Diện tích miền nghiệm là 9.", True, "Đáy từ $(-2;0)$ đến $(4;0)$ dài 6, chiều cao 3."), ("Giá trị lớn nhất của $F=x+2y$ là 6.", False, "$-2$; 4; 7. Lớn nhất là 7.")),
   ], sa=[
    S(r"Tìm giá trị lớn nhất của $F=5x+4y$ với $\begin{cases}x\ge0\\y\ge0\\x+y\le8\\2x+y\le12\end{cases}$.", 36, "Đỉnh $(0;0)$, $(6;0)$, $(4;4)$, $(0;8)$: 0; 30; 36; 32."),
-   S(r"Tìm giá trị nhỏ nhất của $F=4x+3y$ với $\begin{cases}x\ge0\\y\ge0\\2x+y\ge4\\x+y\ge3\end{cases}$.", 10, "Đỉnh $(0;4)$, $(1;2)$, $(3;0)$: 12; 10; 12. Khi đi xa gốc, $F$ tăng nên nhỏ nhất bằng 10."),
+   S(r"Tìm giá trị nhỏ nhất của $F=4x+3y$ với $\begin{cases}0\le x\le4\\0\le y\le5\\2x+y\ge4\\x+y\ge3\end{cases}$.", 10, "Miền nghiệm có đỉnh $(0;4)$, $(0;5)$, $(4;5)$, $(4;0)$, $(3;0)$, $(1;2)$. Giá trị của $F$ lần lượt: 12; 15; 31; 16; 12; 10. Nhỏ nhất bằng 10."),
    S(r"Tính diện tích miền nghiệm của hệ $\begin{cases}x\ge0\\y\ge0\\x+y\le4\\x+3y\le6\end{cases}$.", 5, "Đỉnh $(0;0),(4;0),(3;1),(0;2)$. Chia thành hình thang $\\dfrac{(2+1)\\cdot3}2=4{,}5$ và tam giác $\\dfrac12\\cdot1\\cdot1=0{,}5$."),
    S(r"Có bao nhiêu số nguyên $m$ để $(m;1)$ là nghiệm của hệ $\begin{cases}x+2y\le7\\3x-y\ge-4\end{cases}$?", 7, "$m\\le5$ và $3m\\ge-3\\Leftrightarrow m\\ge-1$: từ $-1$ đến 5 có 7 số."),
   ], es=[
@@ -66,7 +66,7 @@ BAI_TAP = [
  bo("toan10-bai4-vd", "Bài tập vận dụng", "Nâng cao", 50, mc=[
    C(r"Tìm $m$ để hệ $\begin{cases}x+y\ge2\\x+y\le m\end{cases}$ có nghiệm.", "$m\\ge2$", "$m\\gt2$", "$m\\le2$", "$m=2$", "Cần có số nằm giữa 2 và $m$; $m=2$ vẫn được đường thẳng $x+y=2$."),
    C(r"Biểu thức $F=x+y$ trên miền nghiệm của hệ $\begin{cases}x\ge0\\y\ge0\\x+y\le5\\x\le3\end{cases}$ đạt giá trị lớn nhất tại", "vô số điểm", "đúng một điểm", "đúng hai điểm", "không có điểm nào", "$F=5$ tại mọi điểm trên cạnh nối $(3;2)$ và $(0;5)$."),
-   C(r"Giá trị lớn nhất của $F=x^2+y^2$ trên tam giác có đỉnh $O(0;0)$, $(4;0)$, $(0;3)$ là", "$16$", "$25$", "$9$", "$7$", "$x^2+y^2$ là bình phương khoảng cách tới $O$, điểm xa $O$ nhất là $(4;0)$."),
+   C(r"Trên miền tam giác có đỉnh $O(0;0)$, $(4;0)$, $(0;3)$, hiệu giữa giá trị lớn nhất và giá trị nhỏ nhất của $F=3x-2y$ là", "$18$", "$12$", "$6$", "$15$", "Tại các đỉnh: 0; 12; $-6$. Hiệu bằng $12-(-6)=18$."),
    C("Xe lớn chở 40 khách, giá thuê 4 triệu đồng; xe nhỏ chở 10 khách, giá 1,2 triệu đồng. Có 7 xe lớn, 8 xe nhỏ. Để chở 300 khách, chi phí thấp nhất là", "30,4 triệu đồng", "30,8 triệu đồng", "28 triệu đồng", "31,2 triệu đồng", "$40x+10y\\ge300$, $x\\le7$, $y\\le8$. $x=7$: $y=2$: $28+2{,}4=30{,}4$. $x=6$: $y=6$: $24+7{,}2=31{,}2$."),
    C(r"Tìm $a\gt0$ để miền nghiệm của hệ $\begin{cases}x\ge0\\y\ge0\\x+2y\le a\end{cases}$ có diện tích bằng 9.", "$6$", "$9$", "$3$", "$18$", r"Đỉnh $(a;0)$, $\left(0;\dfrac a2\right)$: $\dfrac{a^2}4=9$."),
    C("Trên miền đa giác có đỉnh $(0;0)$, $(4;0)$, $(3;3)$, $(0;5)$, tìm $m$ dương để $F=mx+y$ đạt giá trị lớn nhất tại $(4;0)$ và $(3;3)$.", "$3$", "$1$", "$2$", "$4$", "$4m=3m+3\\Leftrightarrow m=3$; khi đó $F=12\\gt5$."),

@@ -58,7 +58,7 @@ BAI_TAP = [
    S("Tam giác có ba đỉnh $(0;0)$, $(6;0)$, $(2;5)$ có diện tích bao nhiêu?", 15, "Đáy 6, chiều cao 5."),
    S(r"Cho $\vec a=(3;-2)$, $\vec b=(-1;4)$, $\vec c=(7;2)$ và $\vec c=x\vec a+y\vec b$. Tính $x+y$.", 5, r"$3x-y=7$, $-2x+4y=2$: $x=3$, $y=2$."),
   ], es=[
-   E("Cho $A(-4;1)$, $B(2;4)$, $C(2;-2)$.<br>a) Chứng minh tam giác $ABC$ cân tại $A$ và tính chu vi, diện tích.<br>b) Tìm tọa độ trực tâm $H$.", "a) $AB=\\sqrt{36+9}=3\\sqrt5$, $AC=\\sqrt{36+9}=3\\sqrt5$, $BC=6$. Chu vi $6+6\\sqrt5$. Trung điểm $BC$: $(2;1)$, $AI=6$, diện tích $\\dfrac12\\cdot6\\cdot6=18$.<br>b) $BC$ thẳng đứng nên $H$ thuộc đường $y=1$: $H(x;1)$. $BH\\perp AC$: tam giác tạo bởi $B$, $H$ và $K=H+\\overrightarrow{AC}$ vuông tại $H$, tức là $BK^2=BH^2+AC^2$.<br>$K(x+6;-2)$: $(x+4)^2+36=(x-2)^2+9+45\\Leftrightarrow12x=6\\Leftrightarrow x=\\dfrac12$. Vậy $H\\left(\\dfrac12;1\\right)$."),
+   E("Cho $A(-4;1)$, $B(2;4)$, $C(2;-2)$.<br>a) Chứng minh tam giác $ABC$ cân tại $A$ và tính chu vi, diện tích.<br>b) Tìm tọa độ trọng tâm $G$ và điểm $D$ sao cho $ABDC$ là hình bình hành. Hình bình hành đó là hình gì?", r"a) $AB=\sqrt{36+9}=3\sqrt5$, $AC=\sqrt{36+9}=3\sqrt5$, $BC=6$. Chu vi $6+6\sqrt5$. Trung điểm $BC$: $I(2;1)$, $AI=6$, diện tích $\dfrac12\cdot6\cdot6=18$.<br>b) $G(0;1)$. $ABDC$ là hình bình hành khi $\overrightarrow{AB}=\overrightarrow{CD}$: $(6;3)=(x_D-2;y_D+2)$ nên $D(8;1)$. Vì $AB=AC$ nên $ABDC$ là hình thoi."),
    E("Cho $A(1;3)$, $B(4;0)$. Tìm điểm $M$ sao cho $3\\overrightarrow{AM}+\\overrightarrow{AB}=\\vec0$ và tính $AM$.", r"$\overrightarrow{AM}=-\dfrac13(3;-3)=(-1;1)$ nên $M(0;4)$, $AM=\sqrt2$."),
   ]),
  bo("toan10-bai10-vd", "Bài tập vận dụng", "Nâng cao", 50, mc=[

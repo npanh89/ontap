@@ -80,7 +80,7 @@ BAI_TAP = [
  bo("toan10-bai15-vd", "Bài tập vận dụng", "Nâng cao", 50, mc=[
    C(r"Tập xác định của hàm số $y=\dfrac{\sqrt{x+3}}{|x|-2}$ là", r"$[-3;+\infty)\setminus\{-2;2\}$", r"$[-3;+\infty)\setminus\{2\}$", r"$(-3;+\infty)\setminus\{-2;2\}$", r"$\mathbb R\setminus\{-2;2\}$", r"$x\ge-3$ và $|x|\ne2\Leftrightarrow x\ne\pm2$. Cả $-2$ và $2$ đều lớn hơn $-3$ nên đều phải loại."),
    C("Tìm $m$ để hàm số $y=\\sqrt{x-m}$ xác định với mọi $x\\in[2;5]$.", "$m\\le2$", "$m\\ge2$", "$m\\le5$", "$m\\lt2$", "Tập xác định là $[m;+\\infty)$. Cần $[2;5]\\subset[m;+\\infty)$, tức là $m\\le2$."),
-   C("Cho hàm số $f$ thỏa mãn $f(2x-1)=4x+3$ với mọi $x$. Khi đó $f(x)$ bằng", "$2x+5$", "$2x+1$", "$4x+5$", "$2x+3$", "Đặt $t=2x-1$ thì $4x=2t+2$, nên $f(t)=2t+5$."),
+   C("Cho hàm số $f(x)=x^2-2x$. Với $a$ là số thực, $f(a+1)$ bằng", "$a^2-1$", "$a^2-2a$", "$a^2+2a-1$", "$a^2-2a+1$", "$(a+1)^2-2(a+1)=a^2+2a+1-2a-2=a^2-1$."),
    C("Cho hàm số $f(x)$ đồng biến trên $\\mathbb R$. Bất đẳng thức $f(2m)\\gt f(m+3)$ xảy ra khi", "$m\\gt3$", "$m\\lt3$", "$m\\gt1$", "$m\\gt-3$", "Hàm số đồng biến nên $f(2m)\\gt f(m+3)\\Leftrightarrow2m\\gt m+3\\Leftrightarrow m\\gt3$."),
    C("Một tấm tôn rộng 30 cm được gập hai bên lên vuông góc, mỗi bên $x$ cm, để làm máng nước có mặt cắt hình chữ nhật. Diện tích mặt cắt là hàm số", "$S=x(30-2x),\\ 0\\lt x\\lt15$", "$S=x(30-x),\\ 0\\lt x\\lt30$", "$S=2x(30-x),\\ 0\\lt x\\lt15$", "$S=x(15-x),\\ 0\\lt x\\lt15$", "Đáy còn lại $30-2x$ (cm), chiều cao $x$ (cm). Điều kiện $30-2x\\gt0$ nên $0\\lt x\\lt15$."),
    C("Giá trị lớn nhất của hàm số $f(x)=-2x+7$ trên đoạn $[1;4]$ là", "$5$", "$-1$", "$7$", "$4$", "Hàm số nghịch biến nên lớn nhất tại đầu mút trái: $f(1)=5$."),
