@@ -14,6 +14,7 @@ def bai(ma, so, ten, em, trong, phieu, baitap):
     mon, lop = re.fullmatch(r"([a-z]+)(\d+)", ma).groups()
     kho = dict(vars(hinh9))
     if importlib.util.find_spec("hinh_" + mon): kho.update(vars(importlib.import_module("hinh_" + mon)))
+    if importlib.util.find_spec("hinh_" + ma): kho.update(vars(importlib.import_module("hinh_" + ma)))  # hinh rieng cua mot lop, vi du _src/hinh_sinh10.py
     key = f"{ma}-bai{so}"; rd = random.Random(key); cu, k9.KHO = k9.KHO, kho
     try: P, B = k9._phieu(phieu, rd), k9._baitap(baitap, key, rd)
     finally: k9.KHO = cu
