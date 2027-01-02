@@ -193,3 +193,13 @@ def do_thi(ds, ox, oy, nx, ny, w=330, h=230, kx=1, ky=1, gx=10, gy=10):
         q = [(X0 + x / kx * dx, Y0 - y / ky * dy) for x, y in P]
         b += f'<polyline points="{" ".join(f"{x:.1f},{y:.1f}" for x, y in q)}" fill="none" stroke="{c}" stroke-width="2.5"/>' + t(q[-1][0] + 5, q[-1][1] + 1, ten, c, "start", 12)
     return svg(w, h, b)
+def cam_ung(mui="", cuc="N", led=True):
+    """Nam cham va cuon day noi 2 den LED nguoc cuc. mui: '>' dua vao, '<' rut ra, '' dung yen; cuc = cuc gan cuon day."""
+    b = f'<rect x="20" y="52" width="55" height="34" fill="{XA if cuc == "N" else DO}"/><rect x="75" y="52" width="55" height="34" fill="{DO if cuc == "N" else XA}"/>' + t(47, 75, "S" if cuc == "N" else "N", "#fff", f=16) + t(102, 75, cuc, "#fff", f=16)
+    if mui: b += mt(50, 34, 110, 34, M, 3) if mui == ">" else mt(110, 34, 50, 34, M, 3)
+    for i in range(8): b += f'<ellipse cx="{190+i*16}" cy="69" rx="9" ry="32" fill="none" stroke="#b45309" stroke-width="3"/>'
+    b += ln(186, 100, 186, 150, "#b45309") + ln(306, 100, 306, 150, "#b45309") + t(250, 24, "Cuộn dây", "#475569", f=12)
+    for y, q, n in ((130, 1, "LED 1"), (165, -1, "LED 2")):
+        b += ln(186, y, 306, y) + f'<path d="M{246-10*q} {y-9}L{246-10*q} {y+9}L{246+8*q} {y}Z" fill="#fde047" stroke="{M}" stroke-width="2"/>' + ln(246 + 8 * q, y - 9, 246 + 8 * q, y + 9) + t(330, y + 5, n, a="start", f=12)
+    b += ln(186, 100, 186, 165) + ln(306, 100, 306, 165)
+    return svg(390, 182, b)
