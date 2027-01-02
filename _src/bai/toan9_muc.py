@@ -9,6 +9,10 @@ MUC = {
  24: ("Bảng tần số, tần số tương đối ghép nhóm và biểu đồ", "🗂️", [("🗂️", "Ghép nhóm dữ liệu", "Nhóm [a; b), tần số của nhóm"), ("📋", "Bảng ghép nhóm", "Tần số và tần số tương đối ghép nhóm"), ("📊", "Biểu đồ ghép nhóm", "Dạng cột và dạng đoạn thẳng")]),
  25: ("Phép thử ngẫu nhiên và không gian mẫu", "🎲", [("🎲", "Phép thử ngẫu nhiên", "Nhận biết phép thử và kết quả có thể"), ("🗃️", "Không gian mẫu", "Liệt kê, lập bảng, vẽ sơ đồ hình cây"), ("🔁", "Có hoàn lại, không hoàn lại", "Phân biệt hai cách lấy mẫu")]),
  26: ("Xác suất của biến cố liên quan tới phép thử", "🎯", [("✅", "Kết quả thuận lợi", "Đếm kết quả làm cho biến cố xảy ra"), ("🎯", "Tính xác suất", "Số kết quả thuận lợi chia cho số kết quả có thể"), ("⚖️", "Trò chơi công bằng", "Dùng xác suất để nhận xét trò chơi")]),
+ 27: ("Góc nội tiếp", "📐", [("🔍", "Góc nội tiếp", "Nhận biết góc nội tiếp và cung bị chắn"), ("📏", "Số đo góc nội tiếp", "Bằng nửa số đo cung bị chắn"), ("🧩", "Chứng minh hình học", "Góc vuông, góc bằng nhau, tam giác đồng dạng")]),
+ 28: ("Đường tròn ngoại tiếp và đường tròn nội tiếp của một tam giác", "⭕", [("⭕", "Đường tròn ngoại tiếp", "Giao điểm ba đường trung trực"), ("🔵", "Đường tròn nội tiếp", "Giao điểm ba đường phân giác"), ("🔺", "Tam giác vuông, tam giác đều", "Công thức tính R và r")]),
+ 29: ("Tứ giác nội tiếp", "🔶", [("🔶", "Tứ giác nội tiếp", "Bốn đỉnh cùng nằm trên một đường tròn"), ("➕", "Tổng hai góc đối", "Bằng 180°, áp dụng tính góc"), ("🟦", "Hình chữ nhật, hình vuông", "Tâm và bán kính đường tròn ngoại tiếp")]),
+ 30: ("Đa giác đều", "⬡", [("⬡", "Đa giác đều", "Các cạnh bằng nhau, các góc bằng nhau"), ("📐", "Số đo góc", "Góc trong và góc ở tâm của đa giác đều"), ("🔄", "Phép quay", "Các góc quay giữ nguyên đa giác đều")]),
 }
 MAU = ["rgba(139,92,246,.25)", "rgba(34,211,238,.2)", "rgba(244,114,182,.22)", "rgba(251,191,36,.2)"]
 LN = ["Tân binh", "Thợ giải hệ phương trình", "Cao thủ căn thức", "Người đo bóng nắng", "Hiệp sĩ đường tròn", "Bậc thầy parabol", "Thám tử số liệu", "Chuyên gia Toán 9", "Nhà toán học nhí", "Huyền thoại lớp 9"]

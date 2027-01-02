@@ -59,7 +59,7 @@ class Hinh:
         for k, p in h.P.items():
             if k[0] == "_": continue
             c = T(p); b += f'<circle cx="{c[0]:.1f}" cy="{c[1]:.1f}" r="2.8" fill="{K}"/>'
-            if k in h.n: dx, dy, a = LE[h.n[k]]; b += f'<text x="{c[0] + dx:.1f}" y="{c[1] + dy:.1f}" text-anchor="{a}" font-style="italic">{k}</text>'
+            if k in h.n: dx, dy, a = LE[h.n[k]]; b += f'<text x="{c[0] + dx:.1f}" y="{c[1] + dy:.1f}" text-anchor="{a}" font-style="italic" stroke="#fff" stroke-width="3" paint-order="stroke">{k}</text>'
         return khung((x1 - x0) * h.s + 2 * h.le, (y1 - y0) * h.s + 2 * h.le, b)
 def do_thi(ds, xr, yr, diem=(), s=32, mau=(K, "#dc2626", "#059669")):
     """ds: [(ham, a, b, ten)]; diem: [(x, y, nhan)] co duong giong dut; xr, yr: khoang so nguyen tren truc."""
