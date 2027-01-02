@@ -71,7 +71,7 @@ BAI_TAP = [
   mc=[
    C(r"Số đường tiệm cận ngang của đồ thị hàm số $y=\dfrac{x}{\sqrt{x^2+1}}$ là", ["$2$", "$1$", "$0$", "$3$"], r"$\lim\limits_{x\to+\infty}y=1$, $\lim\limits_{x\to-\infty}y=-1$.", "len({limit(x/sqrt(x**2+1),x,oo),limit(x/sqrt(x**2+1),x,-oo)})"),
    C(r"Đồ thị hàm số $y=\dfrac{\sqrt{x-1}}{x-5}$ có tổng số tiệm cận đứng và ngang là", ["$2$", "$1$", "$3$", "$0$"], r"Tập xác định $[1;+\infty)\setminus\{5\}$: đứng $x=5$, ngang $y=0$.", "2"),
-   C(r"Đồ thị hàm số $y=\dfrac{\sqrt{x+9}-3}{x^2+x}$ có bao nhiêu tiệm cận đứng?", ["$1$", "$2$", "$0$", "$3$"], r"Tại $x=0$ giới hạn hữu hạn ($\dfrac16$); tại $x=-1$ giới hạn vô cực.", "1 if limit((sqrt(x+9)-3)/(x**2+x),x,0)==R(1,6) else 0"),
+   C(r"Khối lượng còn lại của một chất phóng xạ sau $t$ ngày là $m(t)=20e^{-0{,}05t}$ (gam). Tiệm cận ngang $y=0$ của đồ thị hàm số này (khi $t\to+\infty$) cho biết", [r"khối lượng còn lại dần về $0$ khi thời gian đủ lớn", r"sau $20$ ngày chất phóng xạ hết hẳn", r"lúc đầu có $0$ gam chất phóng xạ", r"khối lượng còn lại không thay đổi"], r"$\lim\limits_{t\to+\infty}20e^{-0{,}05t}=0$. Khối lượng giảm dần về $0$ nhưng luôn dương."),
    C(r"Tìm tất cả giá trị của $m$ để đồ thị hàm số $y=\dfrac{x+1}{x^2-2x+m}$ có hai tiệm cận đứng.", [r"$m < 1$ và $m\ne-3$", "$m < 1$", r"$m > 1$", r"$m\ne-3$"], r"$\Delta'=1-m > 0$ và $x=-1$ không là nghiệm của mẫu: $3+m\ne0$."),
    C(r"Khoảng cách từ gốc tọa độ đến tiệm cận xiên của đồ thị hàm số $y=\dfrac{x^2+2x-1}{x-1}$ bằng", [r"$\dfrac{3\sqrt2}{2}$", "$3$", r"$\sqrt2$", r"$\dfrac{\sqrt2}{2}$"], r"$y=x+3+\dfrac{2}{x-1}$; khoảng cách từ $O$ đến $x-y+3=0$ là $\dfrac{3}{\sqrt2}$.", "tcx((x**2+2*x-1)/(x-1)).subs(x,0)/sqrt(2)"),
    C(r"Đồ thị hàm số $y=\dfrac{mx^2+x-1}{x+2}$ có tiệm cận xiên song song với đường thẳng $y=3x$ khi", ["$m=3$", "$m=-3$", "$m=1$", r"$m=\dfrac13$"], r"Hệ số góc của tiệm cận xiên là $\lim\limits_{x\to\pm\infty}\dfrac yx=m$. Khi $m=3$: $y=3x-5$, song song với $y=3x$.", "3"),
@@ -91,7 +91,7 @@ BAI_TAP = [
      T(r"Nồng độ muối luôn tăng nhưng không bao giờ đạt $30$ g/L.", True, r"$C'(t)=\dfrac{6000}{(200+t)^2} > 0$ và $\dfrac{30t}{200+t} < 30$.")),
   ],
   sa=[
-   S(r"Có bao nhiêu giá trị nguyên của $m\in[-10;10]$ để đồ thị hàm số $y=\dfrac{x-2}{x^2-mx+4}$ không có tiệm cận đứng?", 7, r"Mẫu vô nghiệm: $m^2-16 < 0\Leftrightarrow-4 < m < 4$, có $7$ giá trị. Nếu $m=4$: $y=\dfrac{1}{x-2}$ vẫn có tiệm cận đứng; $m=-4$ hoặc $|m| > 4$ cũng có.", "len([i for i in range(-10,11) if i*i<16])"),
+   S(r"Tiệm cận xiên của đồ thị hàm số $y=\dfrac{2x^2+3x-1}{x-1}$ là đường thẳng $y=ax+b$. Tính $a+b$.", 7, r"Chia đa thức: $y=2x+5+\dfrac{4}{x-1}$ nên tiệm cận xiên là $y=2x+5$, $a+b=7$.", "tcx((2*x**2+3*x-1)/(x-1)).subs(x,1)"),
    S(r"Tiệm cận xiên của đồ thị $y=\dfrac{x^2-4x+5}{x-2}$ cùng hai trục tọa độ tạo thành tam giác có diện tích bằng bao nhiêu?", 2, r"$y=x-2+\dfrac{1}{x-2}$; cắt trục tại $(2;0)$, $(0;-2)$, diện tích $2$.", "tcx((x**2-4*x+5)/(x-2)).subs(x,0)**2/2"),
   ],
   es=[
@@ -101,7 +101,7 @@ BAI_TAP = [
  bo("toan12-bai3-vd", "Bài tập vận dụng", "Nâng cao", 35,
   mc=[
    C(r"Số dân của một thị trấn sau $t$ năm kể từ 2020 được ước tính bởi $N(t)=\dfrac{26t+10}{t+5}$ (nghìn người). Về lâu dài số dân tiến gần đến", [r"$26$ nghìn người", r"$10$ nghìn người", r"$2$ nghìn người", r"$5$ nghìn người"], r"$\lim\limits_{t\to+\infty}N(t)=26$.", "limit((26*x+10)/(x+5),x,oo)==26"),
-   C(r"Cho hàm số bậc ba $f(x)$ có $f(x)=0$ tại đúng ba điểm $x=-1$, $x=1$, $x=2$. Đồ thị hàm số $y=\dfrac{x-1}{f(x)}$ có số tiệm cận đứng và ngang là", ["$3$", "$4$", "$2$", "$1$"], r"Đứng: $x=-1$, $x=2$ ($x=1$ bị rút gọn). Ngang: $y=0$.", "3"),
+   C(r"Một mảnh vườn hình chữ nhật có diện tích $100$ m², một cạnh dài $x$ (m). Chu vi mảnh vườn là $P(x)=2x+\dfrac{200}{x}$ (m), $x > 0$. Tiệm cận xiên của đồ thị hàm số $P(x)$ là", ["$y=2x$", "$y=2x+200$", "$y=200x$", "$y=x$"], r"$\lim\limits_{x\to+\infty}[P(x)-2x]=\lim\limits_{x\to+\infty}\dfrac{200}{x}=0$. Khi $x$ rất lớn, chu vi gần bằng hai lần cạnh đó."),
    C(r"Để loại bỏ $p\%$ chất thải trong nước, một nhà máy tốn $C(p)=\dfrac{45p}{100-p}$ (triệu đồng), $0\le p < 100$. Tiệm cận đứng $p=100$ cho biết", [r"chi phí tăng không giới hạn khi muốn loại bỏ gần hết chất thải", r"chi phí tối đa là $100$ triệu đồng", r"loại bỏ $100\%$ chất thải tốn $45$ triệu đồng", r"chi phí giảm dần khi $p$ tăng"], r"$\lim\limits_{p\to100^-}C(p)=+\infty$."),
   ],
   tf=[

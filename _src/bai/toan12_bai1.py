@@ -108,8 +108,8 @@ BAI_TAP = [
   ]),
  bo("toan12-bai1-vd", "Bài tập vận dụng", "Nâng cao", 45,
   mc=[
-   C(r"Cho $f'(x)=x(x-3)$. Hàm số $g(x)=f(x^2)$ có bao nhiêu điểm cực trị?", ["$3$", "$5$", "$2$", "$1$"], r"$g'(x)=2xf'(x^2)=2x\cdot x^2(x^2-3)=2x^3(x^2-3)$ đổi dấu tại $0$; $\pm\sqrt3$.", "3"),
-   C(r"Cho $f'(x)=(x-1)(x-4)$. Hàm số $g(x)=f(2-x)$ đồng biến trên khoảng", ["$(-2;1)$", "$(1;4)$", r"$(1;+\infty)$", r"$(-\infty;-2)$"], r"$g'(x)=-f'(2-x)=-(1-x)(-2-x) > 0\Leftrightarrow(1-x)(x+2) > 0\Leftrightarrow-2 < x < 1$.", "expand(-(1-x)*(-2-x)).subs(x,0)>0 and expand(-(1-x)*(-2-x)).subs(x,2)<0"),
+   C(r"Cho hàm số $y=|x-3|$. Khẳng định nào đúng?", [r"Hàm số đạt cực tiểu tại $x=3$ dù không có đạo hàm tại điểm đó", r"Hàm số không có cực trị vì không có đạo hàm tại $x=3$", r"Hàm số đạt cực đại tại $x=3$", r"Hàm số đồng biến trên $\mathbb{R}$"], r"$y=3-x$ nghịch biến trên $(-\infty;3)$, $y=x-3$ đồng biến trên $(3;+\infty)$ nên hàm số đạt cực tiểu tại $x=3$. Tại đó đồ thị gãy góc nên không có đạo hàm."),
+   C(r"Hàm số $f(x)$ có đạo hàm trên $\mathbb{R}$, $f'(x) > 0$ trên $(-\infty;-1)$ và $(3;+\infty)$, $f'(x) < 0$ trên $(-1;3)$. Khẳng định nào đúng?", ["$f(0) > f(2)$", "$f(0) < f(2)$", "$f(4) > f(5)$", "$f(-3) > f(-2)$"], r"$f(x)$ nghịch biến trên $(-1;3)$ mà $0 < 2$ nên $f(0) > f(2)$. Trên $(3;+\infty)$ và $(-\infty;-1)$ hàm số đồng biến nên hai khẳng định còn lại sai."),
    C(r"Số giá trị nguyên của $m$ để hàm số $y=\dfrac13x^3-mx^2+(m+6)x$ đồng biến trên $\mathbb{R}$ là", ["$6$", "$5$", "$4$", "$7$"], r"$y'=x^2-2mx+m+6$, $\Delta'=m^2-m-6\le0\Leftrightarrow-2\le m\le3$.", "len([i for i in range(-50,50) if i*i-i-6<=0])"),
    C(r"Nồng độ thuốc trong máu sau $t$ giờ là $C(t)=\dfrac{5t}{t^2+4}$ (mg/L), $t\ge0$. Nồng độ tăng trong khoảng thời gian", ["từ $0$ đến $2$ giờ", "từ $0$ đến $4$ giờ", "từ $2$ giờ trở đi", "từ $0$ đến $5$ giờ"], r"$C'(t)=\dfrac{5(4-t^2)}{(t^2+4)^2} > 0\Leftrightarrow0\le t < 2$.", "simplify(dh(5*x/(x**2+4))-5*(4-x**2)/(x**2+4)**2)==0"),
   ],
@@ -122,10 +122,10 @@ BAI_TAP = [
   ],
   sa=[
    S(r"Một vật chuyển động theo phương trình $s(t)=t^3-9t^2+24t$ (mét, $t$ tính bằng giây, $t\ge0$). Trong khoảng thời gian từ $t=a$ đến $t=b$ vật chuyển động theo chiều âm. Tính $b-a$.", 2, r"$v=3(t-2)(t-4) < 0\Leftrightarrow2 < t < 4$.", "ct(x**3-9*x**2+24*x)[1][0]-ct(x**3-9*x**2+24*x)[0][0]", "giây"),
-   S(r"Đồ thị hàm số $y=x^4-2mx^2+1$ $(m > 0)$ có ba điểm cực trị tạo thành một tam giác vuông. Tìm $m$.", 1, r"Ba điểm $(0;1)$, $(\pm\sqrt m;1-m^2)$. Vuông tại $(0;1)$: $-m+m^4=0\Rightarrow m=1$.", "[i for i in solve(m**4-m,m) if i.is_real and i>0][0]"),
+   S(r"Một vật được phóng thẳng đứng lên trên, độ cao sau $t$ giây là $h(t)=2+24{,}5t-4{,}9t^2$ (mét). Vật đi lên trong bao nhiêu giây đầu tiên?", 2.5, r"$h'(t)=24{,}5-9{,}8t > 0\Leftrightarrow t < 2{,}5$. Vật đi lên trong $2{,}5$ giây đầu.", "solve(R(245,10)-R(98,10)*x,x)[0]", "giây"),
   ],
   es=[
-   L(r"Tìm tất cả giá trị của $m$ để hàm số $y=x^3-3x^2-mx+2$ nghịch biến trên khoảng $(0;3)$.", r"$y'=3x^2-6x-m\le0$ với mọi $x\in(0;3)$ $\Leftrightarrow m\ge3x^2-6x$ trên $(0;3)$.<br>$g(x)=3x^2-6x$ có $g(x) < g(3)=9$ trên $(0;3)$ và $g(x)$ tiến tới $9$ khi $x\to3$. Vậy $m\ge9$.", "gt(3*x**2-6*x,3)==9"),
+   L(r"Số dân của một thị trấn sau $t$ năm kể từ năm 2020 được ước tính bởi $N(t)=\dfrac{30t+20}{t+2}$ (nghìn người), $t\ge0$.<br>a) Tính số dân năm 2020 và năm 2025 (làm tròn đến hàng phần mười của nghìn người).<br>b) Chứng tỏ số dân luôn tăng nhưng không vượt quá $30$ nghìn người.<br>c) Tính tốc độ tăng dân số vào năm 2023.", r"a) $N(0)=10$ (nghìn người); $N(5)=\dfrac{170}{7}\approx24{,}3$ (nghìn người).<br>b) $N'(t)=\dfrac{30(t+2)-(30t+20)}{(t+2)^2}=\dfrac{40}{(t+2)^2} > 0$ nên số dân luôn tăng. Ta có $N(t)=30-\dfrac{40}{t+2} < 30$ với mọi $t\ge0$.<br>c) Năm 2023 ứng với $t=3$: $N'(3)=\dfrac{40}{25}=1{,}6$ (nghìn người/năm)."),
    L(r"Lợi nhuận (triệu đồng) của một cửa hàng khi chi $x$ triệu đồng quảng cáo mỗi tháng là $P(x)=-x^3+15x^2+72x+100$, $0\le x\le15$.<br>a) Tăng chi quảng cáo đến mức nào thì lợi nhuận còn tăng?<br>b) Lợi nhuận cực đại là bao nhiêu?", r"a) $P'(x)=-3x^2+30x+72=-3(x-12)(x+2)$. $P'(x) > 0$ khi $0\le x < 12$. Lợi nhuận còn tăng khi chi dưới $12$ triệu đồng.<br>b) $P(12)=-1728+2160+864+100=1396$ (triệu đồng).", "gt(-x**3+15*x**2+72*x+100,12)==1396"),
   ]),
 ]

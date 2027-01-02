@@ -61,7 +61,7 @@ TN = [
   ],
   sa=[
    S(r"Nhiệt độ trong nhà kính lúc $t$ giờ $(0\le t\le12)$ là $T(t)=20+4t-\dfrac{t^2}{4}$ (°C). Tính nhiệt độ trung bình trong $12$ giờ đó.", 32, r"$\dfrac{1}{12}\I_0^{12}\left(20+4t-\dfrac{t^2}{4}\right)\dt=\dfrac{240+288-144}{12}=32$ (°C).", "I_(20+4*x-x**2/4,0,12)/12", "°C"),
-   S(r"Cho $f(x)$ liên tục trên $\mathbb{R}$ thỏa mãn $f(x)=3x^2-\I_0^1f(t)\dt$. Tính $f(2)$.", 11.5, r"Đặt $k=\I_0^1f(t)\dt$. $k=\I_0^1(3t^2-k)\dt=1-k\Rightarrow k=\dfrac12$. $f(2)=12-0{,}5=11{,}5$.", "12-R(1,2)"),
+   S(r"Lợi nhuận biên của một sản phẩm khi bán được $x$ sản phẩm là $P'(x)=30-0{,}02x$ (nghìn đồng/sản phẩm). Lợi nhuận thay đổi bao nhiêu nghìn đồng khi số sản phẩm bán được tăng từ $100$ lên $200$?", 2700, r"$P(200)-P(100)=\I_{100}^{200}(30-0{,}02x)\dx=(30x-0{,}01x^2)\Big|_{100}^{200}=5600-2900=2700$ (nghìn đồng).", "I_(30-x/50,100,200)", "nghìn đồng"),
    S(r"Lưu lượng nước chảy vào hồ là $r(t)=60+6t$ (m³/giờ), nước chảy ra đều $50$ m³/giờ. Ban đầu hồ có $500$ m³ nước. Sau $10$ giờ hồ có bao nhiêu mét khối nước?", 900, r"$500+\I_0^{10}(60+6t-50)\dt=500+100+300=900$.", "500+I_(10+6*x,0,10)", "m³"),
   ]),
 ]

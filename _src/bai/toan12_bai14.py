@@ -34,6 +34,8 @@ c) Khoảng cách từ $M(1;-1;4)$ đến $(P)$: tử số là $|1+2+8-3|=$ [[8|
   r"a) $\dfrac x3+\dfrac{y}{-2}+\dfrac z6=1\Leftrightarrow2x-3y+z-6=0$.<br>b) $d(O,(ABC))=\dfrac{|-6|}{\sqrt{4+9+1}}=\dfrac{6}{\sqrt{14}}=\dfrac{3\sqrt{14}}{7}$."),
  viet("vd", "Bài 3. Mái nhà để xe", r"Chọn hệ trục $Oxyz$ có mặt phẳng $(Oxy)$ trùng với mặt sân, đơn vị mét. Mái che nhà để xe là một phần mặt phẳng đi qua ba đầu cột $A(0;0;3)$, $B(6;0;3)$, $C(0;4;2)$.<br>a) Viết phương trình mặt phẳng mái che.<br>b) Cột thứ tư dựng tại điểm $(6;4;0)$ trên sân. Cột này phải cao bao nhiêu để đầu cột chạm đúng mái?",
   r"a) $\V{AB}=(6;0;0)$, $\V{AC}=(0;4;-1)$, $[\V{AB},\V{AC}]=(0;6;24)$, chọn $\vec n=(0;1;4)$. Phương trình: $y+4(z-3)=0\Leftrightarrow y+4z-12=0$.<br>b) Đầu cột $D(6;4;h)$ thuộc mái: $4+4h-12=0\Leftrightarrow h=2$. Cột cao $2$ m.", P3),
+   viet("mo", "Bài 4. Mômen lực", r"Khi lực $\vec F$ tác dụng tại điểm $P$ lên một vật có thể quay quanh $O$, mômen của lực đối với $O$ là vectơ $\vec M=[\V{OP},\vec F]$. Một cờ lê có $O$ ở tâm đai ốc, tay cầm tại $P(0{,}2;0{,}1;0)$ (đơn vị mét), lực tác dụng $\vec F=(0;0;-60)$ (N).<br>a) Tìm tọa độ của $\vec M$.<br>b) Tính độ lớn của mômen lực (làm tròn đến hàng phần mười, đơn vị N·m).",
+  r"a) $\vec M=\big(0{,}1\cdot(-60)-0\cdot0;\ 0\cdot0-0{,}2\cdot(-60);\ 0{,}2\cdot0-0{,}1\cdot0\big)=(-6;12;0)$.<br>b) $|\vec M|=\sqrt{36+144}=6\sqrt5\approx13{,}4$ (N·m)."),
 ]
 BAI_TAP = [
  bo("toan12-bai14-cb", "Bài tập cơ bản", "Cơ bản", 45,
@@ -125,9 +127,9 @@ BAI_TAP = [
   ]),
  bo("toan12-bai14-vd", "Bài tập vận dụng", "Nâng cao", 50,
   mc=[
-   C(r"Gọi $(P)$ là mặt phẳng đi qua $H(2;1;2)$ sao cho khoảng cách từ gốc $O$ đến $(P)$ là lớn nhất. Phương trình của $(P)$ là", ["$2x+y+2z-9=0$", "$2x+y+2z=0$", "$x+2y+2z-8=0$", "$2x+y+2z-3=0$"], r"$d(O,(P))\le OH$, dấu bằng khi $OH\perp(P)$, tức $\vec n=\V{OH}$.", "mpn((2,1,2),(2,1,2))"),
-   C(r"Mặt phẳng $(P)$ đi qua $M(1;1;1)$, cắt các tia $Ox$, $Oy$, $Oz$ tại $A$, $B$, $C$. Thể tích nhỏ nhất của tứ diện $OABC$ bằng", [r"$\dfrac92$", "$27$", r"$\dfrac{27}{2}$", "$9$"], r"$\dfrac1a+\dfrac1b+\dfrac1c=1\ge\dfrac{3}{\sqrt[3]{abc}}\Rightarrow abc\ge27$, $V=\dfrac{abc}{6}\ge\dfrac92$, xảy ra khi $a=b=c=3$.", "R(27,6)"),
-   C(r"Cho $A(1;2;3)$, $B(5;4;-1)$. Điểm $M$ thuộc mặt phẳng $(Oxy)$ sao cho $MA^2+MB^2$ nhỏ nhất là", ["$M(3;3;0)$", "$M(3;3;1)$", "$M(2;1;0)$", "$M(6;6;0)$"], r"$MA^2+MB^2=2MI^2+\dfrac{AB^2}{2}$ với $I(3;3;1)$ là trung điểm $AB$. $MI$ nhỏ nhất khi $M$ là hình chiếu của $I$ trên $(Oxy)$.", "(3,3,0)"),
+   C(r"Mômen của lực $\vec F$ đặt tại $P$ đối với điểm $O$ là $\vec M=[\V{OP},\vec F]$. Cho $P(0{,}3;0{,}4;0)$ (đơn vị mét), $\vec F=(0;0;-50)$ (N). Độ lớn của mômen lực bằng", ["$25$ N·m", "$15$ N·m", "$35$ N·m", "$20$ N·m"], r"$\vec M=(-20;15;0)$, $|\vec M|=\sqrt{400+225}=25$ (N·m).", "dai(ch((R(3,10),R(4,10),0),(0,0,-50)))"),
+   C(r"Trong một bản thiết kế (đơn vị mét), mặt sàn là mặt phẳng $(P)$: $x+2y-2z+3=0$, trần nhà song song với sàn và đi qua điểm $A(1;1;-3)$. Khoảng cách từ sàn đến trần bằng", ["$4$ m", "$12$ m", "$3$ m", "$2$ m"], r"Khoảng cách giữa hai mặt phẳng song song bằng $d(A,(P))=\dfrac{|1+2+6+3|}{3}=4$ (m).", "kc((1,1,-3),(1,2,-2,3))"),
+   C(r"Cho $A(1;0;0)$, $B(0;2;0)$, $C(0;0;3)$ và $D(1;2;m)$. Bốn điểm $A$, $B$, $C$, $D$ cùng thuộc một mặt phẳng khi $m$ bằng", ["$-3$", "$3$", "$0$", "$-6$"], r"$(ABC)$: $\dfrac x1+\dfrac y2+\dfrac z3=1$. Thay tọa độ $D$: $1+1+\dfrac m3=1\Leftrightarrow m=-3$.", "solve(1+1+m/3-1,m)[0]"),
    C(r"Cho hai điểm $A(1;0;2)$, $B(3;2;6)$ và mặt phẳng $(P)$: $x+y+z-20=0$. Nhận xét nào đúng?", ["$A$ và $B$ nằm cùng phía đối với $(P)$", "$A$ và $B$ nằm khác phía đối với $(P)$", "$A$ thuộc $(P)$", "$AB$ song song với $(P)$"], r"Thay vào vế trái: $A$ cho $-17$, $B$ cho $-9$, cùng dấu nên cùng phía. $\V{AB}\cdot\vec n=8\ne0$ nên $AB$ không song song với $(P)$.", "the(x+y+z-20,(1,0,2))*the(x+y+z-20,(3,2,6))>0"),
    C(r"Một tấm pin mặt trời phẳng có vectơ pháp tuyến $\vec n=(0;-3;4)$, mặt đất là mặt phẳng $(Oxy)$. Mép dưới tấm pin nằm ngay phía trên trục $Ox$, song song với $Ox$ và cách mặt đất $1$ m. Phương trình mặt phẳng chứa tấm pin là", ["$3y-4z+4=0$", "$3y-4z-4=0$", "$3y-4z=0$", "$4y-3z+3=0$"], r"Tấm pin đi qua $(0;0;1)$: $-3y+4(z-1)=0\Leftrightarrow3y-4z+4=0$.", "mpn((0,-3,4),(0,0,1))"),
    C(r"Cho tứ diện $OABC$ có $OA$, $OB$, $OC$ đôi một vuông góc, $OA=1$, $OB=2$, $OC=2$. Khoảng cách từ $O$ đến $(ABC)$ bằng", [r"$\dfrac{\sqrt6}{3}$", r"$\dfrac{2}{3}$", r"$\dfrac{\sqrt6}{2}$", r"$\sqrt6$"], r"$(ABC)$: $x+\dfrac y2+\dfrac z2=1\Leftrightarrow2x+y+z-2=0$, $d=\dfrac{2}{\sqrt6}=\dfrac{\sqrt6}{3}$.", "kc((0,0,0),(2,1,1,-2))"),
@@ -142,12 +144,12 @@ BAI_TAP = [
      T(r"$A$ và $B$ cùng phía đối với $(P)$.", True, r"Hai giá trị là $-6$ và $-4$, cùng dấu."),
      T(r"$AB$ song song với $(P)$.", False, r"$\V{AB}\cdot\vec n=2+2-2=2\ne0$.", "vh((2,2,-2),(1,1,1))==0"),
      T(r"Điểm đối xứng với $A$ qua $(P)$ là $A'(5;3;6)$.", True, r"Hình chiếu $H=A+2(1;1;1)=(3;1;4)\in(P)$, $A'=2H-A=(5;3;6)$.", "the(x+y+z-8,(3,1,4))==0 and tuple(2*i-j for i,j in zip((3,1,4),(1,-1,2)))==(5,3,6)"),
-     T(r"Giá trị nhỏ nhất của $MA+MB$ với $M\in(P)$ bằng $2\sqrt3$.", False, r"$MA+MB=MA'+MB\ge A'B=\sqrt{4+4+36}=2\sqrt{11}$.", "dai(tru((5,3,6),(3,1,0)))==2*sqrt(3)")),
+     T(r"Trung điểm của đoạn $AB$ thuộc $(P)$.", False, r"Trung điểm là $(2;0;1)$, thay vào vế trái được $2+0+1-8=-5\ne0$.", "the(x+y+z-8,(2,0,1))==0")),
   ],
   sa=[
    S(r"Một camera đặt tại $C(2;1;6)$ trong nhà xưởng (đơn vị mét). Băng chuyền nằm trên mặt phẳng nghiêng $2x+2y-z+12=0$. Tính khoảng cách từ camera đến mặt phẳng băng chuyền (mét).", 4, r"$\dfrac{|4+2-6+12|}{3}=4$.", "kc((2,1,6),(2,2,-1,12))", "m"),
    S(r"Một khối đá hình tứ diện có các đỉnh $A(0;0;0)$, $B(4;0;0)$, $C(1;3;0)$, $D(1;1;5)$ (đơn vị dm). Tính thể tích khối đá (dm³).", 10, r"$S_{ABC}=\dfrac12\cdot4\cdot3=6$, chiều cao $5$. $V=\dfrac13\cdot6\cdot5=10$.", "Abs(vh(ch((4,0,0),(1,3,0)),(1,1,5)))/6", "dm³"),
-   S(r"Mặt phẳng $(P)$ đi qua $M(1;4;9)$, cắt các tia $Ox$, $Oy$, $Oz$ tại $A$, $B$, $C$ sao cho $OA+OB+OC$ nhỏ nhất. Giá trị nhỏ nhất đó bằng bao nhiêu?", 36, r"$\dfrac1a+\dfrac4b+\dfrac9c=1$. Theo bất đẳng thức Bunyakovsky, $a+b+c=(a+b+c)\left(\dfrac1a+\dfrac4b+\dfrac9c\right)\ge(1+2+3)^2=36$, xảy ra khi $a=6$, $b=12$, $c=18$.", "36 if R(1,6)+R(4,12)+R(9,18)==1 and 6+12+18==36 else 0"),
+   S(r"Một người vặn đai ốc tại $O$ bằng cờ lê, đặt lực $\vec F=(0;0;-80)$ (N) tại điểm $P(0;0{,}25;0)$ (đơn vị mét). Tính độ lớn của mômen lực $\vec M=[\V{OP},\vec F]$ (N·m).", 20, r"$\vec M=\big(0{,}25\cdot(-80);0;0\big)=(-20;0;0)$ nên $|\vec M|=20$ (N·m).", "dai(ch((0,R(1,4),0),(0,0,-80)))", "N·m"),
   ],
   es=[
    L(r"Cho hình lập phương $ABCD.A'B'C'D'$ cạnh $a$. Gọi $M$, $N$ lần lượt là trung điểm của $BB'$, $CD$. Bằng phương pháp tọa độ, tính khoảng cách từ $A$ đến mặt phẳng $(A'MN)$.", r"Chọn gốc $A$, $B(a;0;0)$, $D(0;a;0)$, $A'(0;0;a)$; $M\left(a;0;\dfrac a2\right)$, $N\left(\dfrac a2;a;0\right)$. Cho $a=2$ để tính: $A'(0;0;2)$, $M(2;0;1)$, $N(1;2;0)$.<br>$\V{A'M}=(2;0;-1)$, $\V{A'N}=(1;2;-2)$, $\vec n=(2;3;4)$.<br>$(A'MN)$: $2x+3y+4z-8=0$, $d(A)=\dfrac{8}{\sqrt{29}}$ khi $a=2$.<br>Vậy với cạnh $a$: $d=\dfrac{4a}{\sqrt{29}}=\dfrac{4a\sqrt{29}}{29}$.", "[ch((2,0,-1),(1,2,-2))==(2,3,4), kc((0,0,0),(2,3,4,-8))==8/sqrt(29)]"),

@@ -38,7 +38,7 @@ TN = [
    C(r"Tam giác $ABC$ có $A(0;0;1)$, $B(1;2;1)$, $C(2;-1;1)$ là tam giác", ["vuông cân tại $A$", "đều", "vuông tại $B$", "cân tại $B$ nhưng không vuông"], r"$\V{AB}=(1;2;0)$, $\V{AC}=(2;-1;0)$: tích bằng $0$, độ dài bằng nhau.", "vh((1,2,0),(2,-1,0))==0 and dai((1,2,0))==dai((2,-1,0))"),
    C(r"Cho $A(1;2;3)$, $B(5;0;1)$. Điểm $M$ thuộc $Ox$ cách đều $A$ và $B$ có hoành độ", [r"$\dfrac32$", "$3$", "$2$", r"$\dfrac52$"], r"$(x-1)^2+13=(x-5)^2+1\Leftrightarrow8x=12$.", "solve((x-1)**2+13-(x-5)**2-1,x)[0]"),
    C(r"Cho $|\vec a|=3$, $\vec b=(1;2;2)$ cùng hướng với $\vec a$. Tọa độ $\vec a$ là", ["$(1;2;2)$", "$(3;6;6)$", "$(-1;-2;-2)$", r"$\left(\dfrac13;\dfrac23;\dfrac23\right)$"], r"$|\vec b|=3$ nên $\vec a=\vec b$.", "(1,2,2)"),
-   C(r"Cho $A(1;1;1)$, $B(3;1;-1)$. Điểm $M\in(Oxy)$ để $MA^2+MB^2$ nhỏ nhất là", ["$(2;1;0)$", "$(1;1;0)$", "$(3;1;0)$", "$(4;2;0)$"], r"$MA^2+MB^2=2MI^2+\dfrac{AB^2}{2}$, $I(2;1;0)$ là trung điểm $AB$, thuộc $(Oxy)$."),
+   C(r"Cho $A(1;1;1)$, $B(4;1;-2)$. Điểm $M$ thỏa mãn $\V{MA}+2\V{MB}=\vec0$ có tọa độ là", ["$(3;1;-1)$", "$(2;1;0)$", "$(9;3;-3)$", "$(7;1;-5)$"], r"$\V{OM}=\dfrac13(\V{OA}+2\V{OB})=\dfrac13(9;3;-3)=(3;1;-1)$.", "tuple((R(i)+2*j)/3 for i,j in zip((1,1,1),(4,1,-2)))"),
    C(r"Cho $\vec u=(2;-1;1)$, $\vec v=(m;3;-1)$. Góc giữa hai vectơ là góc tù khi", ["$m < 2$", "$m > 2$", "$m < 4$", r"$m\le2$"], r"$2m-3-1 < 0\Leftrightarrow m < 2$. Hai vectơ không thể ngược hướng vì $\dfrac{3}{-1}\ne\dfrac{-1}{1}$."),
   ],
   tf=[

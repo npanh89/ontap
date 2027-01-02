@@ -19,10 +19,16 @@ b) $x^2+y^2+z^2-2x+2y+5=0$: [[không phải phương trình mặt cầu|là phư
 c) $x^2+y^2+2z^2-4x=0$: [[không phải phương trình mặt cầu|là phương trình mặt cầu]]
 d) $2x^2+2y^2+2z^2-8x=0$: [[là phương trình mặt cầu|không phải phương trình mặt cầu]]""",
   r"Lưu ý: hệ số của $x^2$, $y^2$, $z^2$ phải bằng nhau. Câu d) chia hai vế cho $2$ rồi mới đọc tâm."),
+   chon("vk", "Hoạt động 4. Vĩ độ, kinh độ và tọa độ", r"Coi bề mặt Trái Đất là mặt cầu tâm $O$, bán kính $R$. Chọn hệ trục $Oxyz$: tia $Oz$ đi qua cực Bắc, tia $Ox$ đi qua giao điểm của xích đạo và kinh tuyến gốc, tia $Oy$ đi qua điểm thuộc xích đạo có kinh độ $90^\circ$E. Điểm $P$ có vĩ độ $\alpha^\circ$N, kinh độ $\beta^\circ$E có tọa độ $P(R\cos\alpha^\circ\cos\beta^\circ;\,R\cos\alpha^\circ\sin\beta^\circ;\,R\sin\alpha^\circ)$.",
+  r"""a) Giao điểm của xích đạo và kinh tuyến gốc ($0^\circ$N, $0^\circ$E) là [[(R; 0; 0)|(0; R; 0)|(0; 0; R)]]
+b) Cực Bắc có vĩ độ $90^\circ$N nên có tọa độ [[(0; 0; R)|(R; 0; 0)|(0; 0; −R)]]
+c) Lấy $R=1$. Điểm $B$ ở $30^\circ$N, $60^\circ$E có cao độ bằng [[1/2|√3/2|1]], hoành độ bằng [[√3/4|3/4|1/4]]
+d) Với $A(1;0;0)$ và điểm $B$ ở câu c), $\cos\widehat{AOB}=\overrightarrow{OA}\cdot\overrightarrow{OB}=$ [[√3/4|3/4|1/2]]""",
+  r"Ghi nhớ: đường đi ngắn nhất trên mặt đất từ $A$ đến $B$ là cung tròn tâm $O$, dài $\dfrac{n}{180}\pi R$ với $n^\circ=\widehat{AOB}$ và $\cos\widehat{AOB}=\dfrac{\V{OA}\cdot\V{OB}}{R^2}$. Vĩ độ Nam thì lấy $\alpha$ âm, kinh độ Tây thì lấy $\beta$ âm."),
  viet("b1", "Bài 1. Viết phương trình mặt cầu", r"Viết phương trình mặt cầu $(S)$ trong mỗi trường hợp:<br>a) tâm $I(2;0;-1)$, bán kính $3$;<br>b) tâm $I(1;1;2)$ và đi qua $A(3;2;0)$;<br>c) đường kính $AB$ với $A(1;2;3)$, $B(3;4;-1)$;<br>d) tâm $I(1;2;-1)$ và tiếp xúc với $(P)$: $2x-y+2z-7=0$.",
   r"a) $(x-2)^2+y^2+(z+1)^2=9$.<br>b) $R^2=IA^2=4+1+4=9$: $(x-1)^2+(y-1)^2+(z-2)^2=9$.<br>c) Tâm $I(2;3;1)$, $R^2=IA^2=1+1+4=6$: $(x-2)^2+(y-3)^2+(z-1)^2=6$.<br>d) $R=d(I,(P))=\dfrac{|2-2-2-7|}{3}=3$: $(x-1)^2+(y-2)^2+(z+1)^2=9$.", P2),
- viet("b2", "Bài 2. Đường thẳng cắt mặt cầu", r"Cho $(S)$: $x^2+y^2+z^2=9$ và $d$: $\TS{1+t}{2+t}{2}$. Tìm giao điểm của $d$ và $(S)$.",
-  r"$(1+t)^2+(2+t)^2+4=9\Leftrightarrow2t^2+6t=0\Leftrightarrow t=0$ hoặc $t=-3$.<br>Hai giao điểm $(1;2;2)$ và $(-2;-1;2)$."),
+ viet("b2", "Bài 2. Khoảng cách trên mặt đất", r"Coi Trái Đất là khối cầu bán kính $6371$ km. Dùng hệ trục ở Hoạt động 4, tính khoảng cách trên mặt đất giữa $A$ ($30^\circ$N, $0^\circ$E) và $B$ ($30^\circ$N, $90^\circ$E), làm tròn đến hàng chục kilômét.",
+  r"Lấy bán kính Trái Đất làm đơn vị: $A\left(\dfrac{\sqrt3}{2};0;\dfrac12\right)$, $B\left(0;\dfrac{\sqrt3}{2};\dfrac12\right)$.<br>$\cos\widehat{AOB}=\V{OA}\cdot\V{OB}=\dfrac14$ nên $\widehat{AOB}\approx75{,}52^\circ$.<br>Khoảng cách: $\dfrac{75{,}52}{180}\pi\cdot6371\approx8400$ (km)."),
  viet("vd", "Bài 3. Vùng phủ sóng", r"Một trạm phát sóng đặt ở đỉnh cột tại $I(2;1;0{,}05)$ (đơn vị km), phủ sóng trong bán kính $3$ km.<br>a) Viết phương trình mặt cầu mô tả ranh giới vùng phủ sóng.<br>b) Nhà bạn Lan ở vị trí $L(4;3;0)$, nhà bạn Minh ở vị trí $M(4;4;0{,}05)$. Nhà bạn nào bắt được sóng?",
   r"a) $(x-2)^2+(y-1)^2+(z-0{,}05)^2=9$.<br>b) $IL=\sqrt{4+4+0{,}0025}\approx2{,}83 < 3$: nhà Lan bắt được sóng.<br>$IM=\sqrt{4+9}\approx3{,}61 > 3$: nhà Minh không bắt được sóng của trạm này.", P3),
 ]
@@ -70,18 +76,18 @@ BAI_TAP = [
    C(r"Mặt cầu đi qua bốn điểm $O(0;0;0)$, $A(2;0;0)$, $B(0;4;0)$, $C(0;0;6)$ có tâm là", ["$(1;2;3)$", "$(2;4;6)$", r"$\left(\dfrac23;\dfrac43;2\right)$", "$(1;2;0)$"], r"Tâm cách đều $O$ và $A$ nên $x=1$; tương tự $y=2$, $z=3$.", "(1,2,3)"),
    C(r"Mặt cầu $(S)$: $(x-1)^2+(y-2)^2+(z-2)^2=9$ và mặt phẳng $(P)$: $2x-y-2z+1=0$. Khoảng cách từ tâm của $(S)$ đến $(P)$ bằng", ["$1$", "$3$", r"$\dfrac13$", "$2$"], r"$\dfrac{|2-2-4+1|}{3}=1$.", "kc((1,2,2),(2,-1,-2,1))"),
    C(r"Mặt phẳng cách tâm mặt cầu bán kính $5$ một khoảng bằng $3$ thì cắt mặt cầu theo đường tròn có bán kính", ["$4$", "$2$", "$8$", r"$\sqrt{34}$"], r"$r=\sqrt{R^2-d^2}=\sqrt{25-9}=4$.", "sqrt(25-9)"),
-   C(r"Mặt phẳng tiếp xúc với mặt cầu $(x-1)^2+y^2+(z+2)^2=9$ tại $A(3;1;0)$ có phương trình là", ["$2x+y+2z-7=0$", "$2x+y+2z+7=0$", "$3x+y-3=0$", "$2x+y-2z-7=0$"], r"$I(1;0;-2)$, $\V{IA}=(2;1;2)$: $2(x-3)+(y-1)+2z=0$.", "mpn((2,1,2),(3,1,0))"),
+   C(r"Lấy bán kính Trái Đất làm đơn vị, tia $Oz$ đi qua cực Bắc, tia $Ox$ đi qua giao điểm của xích đạo và kinh tuyến gốc. Điểm ở vĩ độ $30^\circ$S trên kinh tuyến gốc có tọa độ là", [r"$\left(\dfrac{\sqrt3}{2};0;-\dfrac12\right)$", r"$\left(\dfrac{\sqrt3}{2};0;\dfrac12\right)$", r"$\left(\dfrac12;0;-\dfrac{\sqrt3}{2}\right)$", r"$\left(0;\dfrac{\sqrt3}{2};-\dfrac12\right)$"], r"Vĩ độ Nam nên $\alpha=-30$, kinh độ $\beta=0$: $(\cos(-30^\circ);0;\sin(-30^\circ))$.", "(cos(-pi/6),0,sin(-pi/6))"),
    C(r"Có bao nhiêu số nguyên $m$ để $x^2+y^2+z^2+2x-2y+m=0$ là phương trình mặt cầu có bán kính lớn hơn $1$ và $m\ge-3$?", ["$4$", "$5$", "$3$", "$6$"], r"$R^2=2-m > 1\Leftrightarrow m < 1$. Kết hợp $m\ge-3$: $m\in\{-3;-2;-1;0\}$.", "len([i for i in range(-3,50) if 2-i>1])"),
    C(r"Mặt cầu tâm $I(3;4;5)$ tiếp xúc với trục $Oz$ có bán kính bằng", ["$5$", "$3$", "$4$", r"$5\sqrt2$"], r"Hình chiếu của $I$ trên $Oz$ là $(0;0;5)$, khoảng cách $\sqrt{9+16}=5$.", "dai((3,4,0))"),
-   C(r"Hai mặt cầu tâm $O$ bán kính $2$ và tâm $I(3;4;0)$ bán kính $3$", ["có đúng một điểm chung", "không có điểm chung", "cắt nhau theo một đường tròn", "trùng nhau"], r"$OI=5=2+3$ nên hai mặt cầu tiếp xúc ngoài.", "dai((3,4,0))==5"),
-   C(r"Mặt cầu $(S)$ tâm $I(1;1;1)$ cắt trục $Ox$ tại hai điểm $A$, $B$ với $AB=2\sqrt2$. Bán kính của $(S)$ bằng", ["$2$", r"$\sqrt2$", "$4$", r"$\sqrt{10}$"], r"$d(I,Ox)=\sqrt2$, $R^2=2+(\sqrt2)^2=4$.", "sqrt(2+2)"),
+   C(r"Coi Trái Đất là khối cầu tâm $O$, bán kính $6371$ km. Hai địa điểm $A$, $B$ có $\widehat{AOB}=45^\circ$. Khoảng cách trên mặt đất giữa $A$ và $B$ xấp xỉ", [r"$5004$ km", r"$6371$ km", r"$2502$ km", r"$10008$ km"], r"Độ dài cung: $\dfrac{45}{180}\pi\cdot6371\approx5004$ (km).", "round(float(pi*6371/4))"),
+   C(r"Mặt cầu có tâm thuộc trục $Ox$ và đi qua hai điểm $A(1;2;0)$, $B(3;0;0)$ có tâm là", ["$(1;0;0)$", "$(2;0;0)$", "$(3;0;0)$", "$(-1;0;0)$"], r"$I(a;0;0)$: $(a-1)^2+4=(a-3)^2\Leftrightarrow4a=4\Leftrightarrow a=1$.", "(solve((a-1)**2+4-(a-3)**2,a)[0],0,0)"),
   ],
   tf=[
-   D(r"Cho $(S)$: $(x-1)^2+(y+1)^2+(z-2)^2=16$ và $(P)$: $2x+y-2z-3=0$.",
-     T(r"Khoảng cách từ tâm $I$ của $(S)$ đến $(P)$ bằng $2$.", True, r"$\dfrac{|2-1-4-3|}{3}=2$.", "kc((1,-1,2),(2,1,-2,-3))==2"),
-     T(r"$(P)$ cắt $(S)$ theo một đường tròn.", True, r"$2 < 4$."),
-     T(r"Bán kính đường tròn giao tuyến bằng $2$.", False, r"$\sqrt{16-4}=2\sqrt3$."),
-     T(r"Mặt phẳng $2x+y-2z+15=0$ tiếp xúc với $(S)$.", True, r"$\dfrac{|2-1-4+15|}{3}=4=R$.", "kc((1,-1,2),(2,1,-2,15))==4")),
+   D(r"Coi Trái Đất là khối cầu tâm $O$, bán kính $R=6371$ km; tia $Ox$ đi qua điểm $A$ ($0^\circ$N, $0^\circ$E), tia $Oy$ đi qua điểm $B$ ($0^\circ$N, $90^\circ$E), tia $Oz$ đi qua cực Bắc $C$.",
+     T(r"Bề mặt Trái Đất có phương trình $x^2+y^2+z^2=6371^2$.", True, r"Tâm là gốc tọa độ, bán kính $6371$."),
+     T(r"Điểm $B$ có tọa độ $(0;6371;0)$.", True, r"$B$ thuộc tia $Oy$ và $OB=R$."),
+     T(r"Góc $\widehat{AOC}$ bằng $60^\circ$.", False, r"$\V{OA}\cdot\V{OC}=0$ nên góc bằng $90^\circ$."),
+     T(r"Khoảng cách trên mặt đất từ $A$ đến $B$ xấp xỉ $10\,008$ km.", True, r"Một phần tư đường tròn lớn: $\dfrac{90}{180}\pi\cdot6371\approx10\,008$ (km).", "round(float(pi*6371/2))==10008")),
    D(r"Cho $d$: $\TS{t}{0}{1}$ và mặt cầu $(S)$: $(x-2)^2+y^2+(z-1)^2=9$.",
      T(r"$d$ đi qua tâm của $(S)$.", True, r"Với $t=2$ được $(2;0;1)$."),
      T(r"$d$ cắt $(S)$ tại hai điểm.", True, r"$(t-2)^2=9\Leftrightarrow t=5$ hoặc $t=-1$."),
@@ -89,19 +95,19 @@ BAI_TAP = [
      T(r"Một trong hai giao điểm là $(-1;0;1)$.", True, r"Ứng với $t=-1$.")),
   ],
   sa=[
-   S(r"Mặt cầu tâm $I(1;2;-3)$ cắt mặt phẳng $(P)$: $2x-2y+z-4=0$ theo đường tròn bán kính $4$. Tính bán kính mặt cầu.", 5, r"$d=\dfrac{|2-4-3-4|}{3}=3$, $R=\sqrt{9+16}=5$.", "sqrt(kc((1,2,-3),(2,-2,1,-4))**2+16)"),
+   S(r"Hai địa điểm cùng nằm trên kinh tuyến $105^\circ$E, có vĩ độ $10^\circ$N và $21^\circ$N. Coi Trái Đất là khối cầu bán kính $6371$ km. Khoảng cách trên mặt đất giữa hai địa điểm đó là bao nhiêu kilômét (làm tròn đến hàng đơn vị)?", 1223, r"Cùng kinh tuyến nên góc ở tâm là $21^\circ-10^\circ=11^\circ$. Khoảng cách $\dfrac{11}{180}\pi\cdot6371\approx1223$ (km).", "round(float(pi*6371*11/180))", "km"),
    S(r"Cho $(S)$: $x^2+y^2+z^2=4$ và $A(3;4;12)$. Khoảng cách ngắn nhất từ $A$ đến một điểm của $(S)$ bằng bao nhiêu?", 11, r"$OA=13$, khoảng cách ngắn nhất $13-2=11$.", "dai((3,4,12))-2"),
    S(r"Tìm số dương $m$ để $(P)$: $x+2y+2z+m=0$ tiếp xúc với $(S)$: $(x-1)^2+(y-1)^2+(z-1)^2=16$.", 7, r"$\dfrac{|5+m|}{3}=4\Leftrightarrow m=7$ hoặc $m=-17$. Chọn $m=7$.", "[i for i in range(1,50) if kc((1,1,1),(1,2,2,i))==4][0]"),
   ],
   es=[
-   L(r"Viết phương trình mặt cầu đi qua bốn điểm $A(1;1;0)$, $B(1;0;1)$, $C(0;1;1)$, $D(1;1;1)$.", r"Gọi $(S)$: $x^2+y^2+z^2-2ax-2by-2cz+d=0$.<br>$A$: $2-2a-2b+d=0$; $B$: $2-2a-2c+d=0$; $C$: $2-2b-2c+d=0$; $D$: $3-2a-2b-2c+d=0$.<br>Lấy $D$ trừ $A$: $1-2c=0\Rightarrow c=\dfrac12$; tương tự $a=b=\dfrac12$; $d=0$.<br>$(S)$: $x^2+y^2+z^2-x-y-z=0$.", "all(the(x**2+y**2+z**2-x-y-z,p)==0 for p in [(1,1,0),(1,0,1),(0,1,1),(1,1,1)])"),
-   L(r"Cho $(S)$: $x^2+y^2+z^2-2x-4y-4z=0$. Viết phương trình các mặt phẳng song song với $(Q)$: $x+2y-2z=0$ và tiếp xúc với $(S)$.", r"$I(1;2;2)$, $R=3$. $(P)$: $x+2y-2z+d=0$ $(d\ne0)$.<br>$\dfrac{|1+4-4+d|}{3}=3\Leftrightarrow|1+d|=9\Leftrightarrow d=8$ hoặc $d=-10$.<br>Vậy $x+2y-2z+8=0$ hoặc $x+2y-2z-10=0$.", "[kc((1,2,2),(1,2,-2,8))==3, kc((1,2,2),(1,2,-2,-10))==3]"),
+   L(r"Cho mặt cầu $(S)$: $x^2+y^2+z^2-2x+6y-4z-11=0$.<br>a) Tìm tâm $I$ và bán kính của $(S)$.<br>b) Điểm $M(1;3;2)$ nằm trong, nằm trên hay nằm ngoài $(S)$?<br>c) Viết phương trình mặt cầu có cùng tâm với $(S)$ và đi qua $B(3;-2;4)$.", r"a) $I(1;-3;2)$, $R=\sqrt{1+9+4+11}=5$.<br>b) $IM=6 > 5$ nên $M$ nằm ngoài $(S)$.<br>c) $IB=\sqrt{4+1+4}=3$. Phương trình: $(x-1)^2+(y+3)^2+(z-2)^2=9$."),
+   L(r"Coi Trái Đất là khối cầu tâm $O$, bán kính $6371$ km. Thành phố $A$ ở vị trí $21^\circ$N, $106^\circ$E; thành phố $B$ ở vị trí $36^\circ$N, $140^\circ$E. Tính khoảng cách trên mặt đất giữa hai thành phố (làm tròn đến hàng chục kilômét).", r"Lấy bán kính Trái Đất làm đơn vị, tọa độ $(\cos\alpha\cos\beta;\cos\alpha\sin\beta;\sin\alpha)$:<br>$A(-0{,}2573;0{,}8974;0{,}3584)$, $B(-0{,}6197;0{,}5200;0{,}5878)$.<br>$\cos\widehat{AOB}=\V{OA}\cdot\V{OB}\approx0{,}8368$ nên $\widehat{AOB}\approx33{,}2^\circ$.<br>Khoảng cách: $\dfrac{33{,}2}{180}\pi\cdot6371\approx3690$ (km)."),
   ]),
  bo("toan12-bai17-vd", "Bài tập vận dụng", "Nâng cao", 45,
   mc=[
-   C(r"Cho $A(1;0;0)$, $B(5;0;0)$. Tập hợp các điểm $M$ thỏa mãn $MA=3MB$ là mặt cầu có bán kính", [r"$\dfrac32$", "$3$", r"$\dfrac94$", r"$\dfrac12$"], r"$(x-1)^2+y^2+z^2=9[(x-5)^2+y^2+z^2]\Leftrightarrow x^2+y^2+z^2-11x+28=0$. $R^2=\dfrac{121}{4}-28=\dfrac94$.", "sqrt(R(121,4)-28)"),
+   C(r"Lấy bán kính Trái Đất làm đơn vị, tia $Oz$ đi qua cực Bắc, tia $Ox$ đi qua điểm ($0^\circ$N, $0^\circ$E), tia $Oy$ đi qua điểm ($0^\circ$N, $90^\circ$E). Điểm $P\left(\dfrac12;\dfrac{\sqrt3}{2};0\right)$ ở vị trí nào?", [r"$0^\circ$N, $60^\circ$E", r"$0^\circ$N, $30^\circ$E", r"$60^\circ$N, $0^\circ$E", r"$30^\circ$N, $90^\circ$E"], r"Cao độ bằng $0$ nên $P$ thuộc xích đạo. $\cos\beta^\circ=\dfrac12$, $\sin\beta^\circ=\dfrac{\sqrt3}{2}$ nên $\beta=60$."),
    C(r"Trái Đất được coi là khối cầu bán kính $6400$ km, tâm là gốc tọa độ. Một vệ tinh ở vị trí cách tâm $26\,600$ km. Khoảng cách ngắn nhất từ vệ tinh đến mặt đất là", [r"$20\,200$ km", r"$26\,600$ km", r"$33\,000$ km", r"$19\,800$ km"], r"$26\,600-6400=20\,200$ (km).", "26600-6400==20200"),
-   C(r"Cho $(S)$: $(x-1)^2+(y-2)^2+(z-3)^2=9$ và $A(1;2;8)$. Từ $A$ kẻ tiếp tuyến $AT$ đến $(S)$ ($T$ là tiếp điểm). Độ dài $AT$ bằng", ["$4$", "$5$", "$2$", r"$\sqrt{34}$"], r"$IA=5$, $AT=\sqrt{25-9}=4$.", "sqrt(25-9)"),
+   C(r"Một bồn chứa hình cầu đặt trên giá đỡ có phương trình $(x-2)^2+(y-2)^2+(z-5)^2=9$ (đơn vị mét, mặt đất là $(Oxy)$). Điểm thấp nhất của bồn cách mặt đất", ["$2$ m", "$5$ m", "$3$ m", "$8$ m"], r"Tâm ở độ cao $5$ m, bán kính $3$ m nên điểm thấp nhất ở độ cao $5-3=2$ (m).", "5-sqrt(9)"),
    C(r"Cho $(S)$: $x^2+y^2+z^2=1$ và $(P)$: $x+2y+2z-9=0$. Khoảng cách ngắn nhất giữa điểm $M\in(S)$ và điểm $N\in(P)$ bằng", ["$2$", "$3$", "$1$", "$4$"], r"$d(O,(P))=3$, $3-1=2$.", "kc((0,0,0),(1,2,2,-9))-1"),
   ],
   tf=[
@@ -119,7 +125,7 @@ BAI_TAP = [
   sa=[
    S(r"Trên mặt phẳng nằm ngang $(Oxy)$ có hai quả cầu tiếp xúc với mặt phẳng và tiếp xúc ngoài với nhau, bán kính $4$ cm và $9$ cm. Khoảng cách giữa hai điểm tiếp xúc với mặt phẳng bằng bao nhiêu cm?", 12, r"Hai tâm $(0;0;4)$ và $(a;0;9)$: $a^2+25=13^2\Rightarrow a=12$.", "sqrt(13**2-5**2)", "cm"),
    S(r"Một bồn chứa hình cầu có phương trình $(x-3)^2+(y-3)^2+(z-3)^2=9$ (đơn vị mét). Mặt nước là mặt phẳng $z=4$. Diện tích mặt nước bằng $a\pi$ (m²). Tìm $a$.", 8, r"$d=1$, $r^2=9-1=8$, diện tích $8\pi$.", "9-1"),
-   S(r"Cho $A(2;0;0)$, $B(0;2;0)$ và $(S)$: $x^2+y^2+(z-3)^2=1$. Với $M\in(S)$, giá trị nhỏ nhất của $MA^2+MB^2$ bằng bao nhiêu? (Làm tròn đến hàng phần mười.)", 14.7, r"Gọi $E(1;1;0)$ là trung điểm $AB$, $AB^2=8$: $MA^2+MB^2=2ME^2+4$. $IE=\sqrt{1+1+9}=\sqrt{11}$, $ME_{\min}=\sqrt{11}-1$. Giá trị nhỏ nhất $2(\sqrt{11}-1)^2+4\approx14{,}7$.", "tron(2*(sqrt(11)-1)**2+4,1)"),
+   S(r"Coi Trái Đất là khối cầu bán kính $6371$ km. Tính khoảng cách trên mặt đất giữa $A$ ($45^\circ$N, $0^\circ$E) và $B$ ($45^\circ$N, $90^\circ$E), làm tròn đến kilômét.", 6672, r"Lấy bán kính làm đơn vị: $A\left(\dfrac{\sqrt2}{2};0;\dfrac{\sqrt2}{2}\right)$, $B\left(0;\dfrac{\sqrt2}{2};\dfrac{\sqrt2}{2}\right)$. $\cos\widehat{AOB}=\dfrac12$ nên $\widehat{AOB}=60^\circ$. Khoảng cách $\dfrac{60}{180}\pi\cdot6371\approx6672$ (km).", "round(float(acos(vh((sqrt(2)/2,0,sqrt(2)/2),(0,sqrt(2)/2,sqrt(2)/2)))*6371))", "km"),
   ],
   es=[
    L(r"Trong hệ thống định vị, khoảng cách từ một thiết bị $M$ đến bốn vệ tinh giúp xác định vị trí của $M$. Với mô hình đơn giản: $A(0;0;0)$, $B(4;0;0)$, $C(0;4;0)$, $D(0;0;4)$, biết $MA=3$, $MB=3$, $MC=\sqrt{17}$, $MD=3$. Tìm tọa độ của $M$.", r"$MA^2=x^2+y^2+z^2=9$; $MB^2=MA^2-8x+16=9\Rightarrow x=2$.<br>$MC^2=9-8y+16=17\Rightarrow y=1$; $MD^2=9-8z+16=9\Rightarrow z=2$.<br>Thử lại: $4+1+4=9$ (đúng). Vậy $M(2;1;2)$.", "[dai((2,1,2))==3, dai((-2,1,2))==3, dai((2,-3,2))==sqrt(17), dai((2,1,-2))==3]"),

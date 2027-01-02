@@ -79,7 +79,7 @@ BAI_TAP = [
    C(r"Tìm $m$ để đồ thị hàm số $y=x^3-3x^2+m$ cắt trục hoành tại ba điểm phân biệt.", ["$0 < m < 4$", "$-4 < m < 0$", "$m > 4$", r"$0\le m\le4$"], r"Giá trị cực đại $m$, cực tiểu $m-4$: cần $m-4 < 0 < m$."),
    C(r"Tiếp tuyến của đồ thị $y=x^3-3x^2+2$ tại điểm có hoành độ $x=3$ có phương trình", ["$y=9x-25$", "$y=9x-29$", "$y=9x+2$", "$y=3x-7$"], r"$y(3)=2$, $y'(3)=9$: $y=9(x-3)+2$.", "expand(9*(x-3)+gt(x**3-3*x**2+2,3))==9*x-25"),
    C(r"Hệ số góc nhỏ nhất của tiếp tuyến của đồ thị $y=x^3-6x^2+5x-1$ bằng", ["$-7$", "$5$", "$-1$", "$-12$"], r"$y'=3(x-2)^2-7\ge-7$.", "gt(3*x**2-12*x+5,2)"),
-   C(r"Số giao điểm của đồ thị $y=x^4-4x^2$ và đường thẳng $y=-3$ là", ["$4$", "$2$", "$3$", "$0$"], r"$x^4-4x^2+3=0\Leftrightarrow x^2=1$ hoặc $x^2=3$.", "len(solve(x**4-4*x**2+3,x))"),
+   C(r"Số giao điểm của đồ thị hàm số $y=x^3-3x^2+2$ và đường thẳng $y=-2$ là", ["$2$", "$1$", "$3$", "$0$"], r"$x^3-3x^2+4=0\Leftrightarrow(x+1)(x-2)^2=0\Leftrightarrow x=-1$ hoặc $x=2$. Đường thẳng $y=-2$ đi qua điểm cực tiểu.", "len(solve(x**3-3*x**2+4,x))"),
    C(r"Đường thẳng đi qua hai điểm cực trị của đồ thị hàm số $y=\dfrac{x^2-2x+2}{x-1}$ có phương trình là", ["$y=2x-2$", "$y=x-1$", "$y=2x+2$", "$y=-2x+2$"], r"Hai điểm $(0;-2)$ và $(2;2)$.", "gt((x**2-2*x+2)/(x-1),0)==-2 and gt((x**2-2*x+2)/(x-1),2)==2"),
   ],
   tf=[
@@ -104,9 +104,9 @@ BAI_TAP = [
   ]),
  bo("toan12-bai4-vd", "Bài tập vận dụng", "Nâng cao", 35,
   mc=[
-   C(r"Cho hàm số $f(x)=x^3-3x^2+2$ có đồ thị như hình vẽ." + H1 + r"Phương trình $|f(x)|=1$ có bao nhiêu nghiệm?", ["$6$", "$3$", "$4$", "$5$"], r"$f(x)=1$ có $3$ nghiệm, $f(x)=-1$ có $3$ nghiệm, các nghiệm đều khác nhau.", "len(Poly(x**3-3*x**2+1,x).real_roots())+len(Poly(x**3-3*x**2+3,x).real_roots())"),
-   C(r"Với $f(x)=x^3-3x^2+2$, phương trình $f(f(x))=2$ có bao nhiêu nghiệm thực phân biệt?", ["$4$", "$6$", "$3$", "$5$"], r"$f(u)=2\Leftrightarrow u=0$ hoặc $u=3$. $f(x)=0$ có $3$ nghiệm; $f(x)=3$ có $1$ nghiệm. Tổng $4$.", "len(Poly(x**3-3*x**2+2,x).real_roots())+len(Poly(x**3-3*x**2-1,x).real_roots())"),
-   C(r"Đồ thị $(C)$: $y=\dfrac{2x-1}{x+1}$ và đường thẳng $y=x+m$ cắt nhau tại hai điểm phân biệt thuộc hai nhánh khác nhau khi", [r"không có giá trị nào của $m$", "$m > 1$", "$m < -3$", r"$m\ne-1$"], r"$(x+m)(x+1)=2x-1\Leftrightarrow g(x)=x^2+(m-1)x+m+1=0$. Hai nhánh khác nhau cần $g(-1) < 0$, nhưng $g(-1)=1-m+1+m+1=3 > 0$.", "expand((1-(m-1)+m+1))==3"),
+   C(r"Mắc song song điện trở $10\ \Omega$ với một biến trở có điện trở $x$ $(\Omega)$, $x > 0$. Điện trở tương đương là $R(x)=\dfrac{10x}{x+10}$ $(\Omega)$. Khi $x$ tăng dần thì $R(x)$", [r"tăng dần và luôn nhỏ hơn $10\ \Omega$", r"tăng dần và có lúc vượt quá $10\ \Omega$", r"giảm dần về $0\ \Omega$", r"không thay đổi"], r"$R'(x)=\dfrac{100}{(x+10)^2} > 0$ nên $R(x)$ tăng. Tiệm cận ngang $y=10$ và $R(x)=10-\dfrac{100}{x+10} < 10$."),
+   C(r"Một bể chứa $500$ lít nước tinh khiết. Người ta bơm vào bể nước muối có nồng độ $20$ g/lít với tốc độ $10$ lít/phút. Nồng độ muối (g/lít) trong bể sau $t$ phút là", [r"$\dfrac{20t}{t+50}$", r"$\dfrac{20t}{t+500}$", r"$\dfrac{200t}{t+50}$", r"$\dfrac{10t}{t+50}$"], r"Sau $t$ phút, lượng muối là $20\cdot10t=200t$ (g), thể tích nước là $500+10t$ (lít). Nồng độ $\dfrac{200t}{500+10t}=\dfrac{20t}{t+50}$.", "200*t/(500+10*t)"),
+   C(r"Chi phí để sản xuất $x$ sản phẩm là $C(x)=x^2+30x+900$ (nghìn đồng). Chi phí trung bình cho mỗi sản phẩm là $\overline C(x)=\dfrac{C(x)}{x}$. Chi phí trung bình nhỏ nhất bằng", ["$90$ nghìn đồng", "$30$ nghìn đồng", "$60$ nghìn đồng", "$120$ nghìn đồng"], r"$\overline C(x)=x+30+\dfrac{900}{x}$, $\overline C'(x)=1-\dfrac{900}{x^2}=0\Leftrightarrow x=30$ (vì $x > 0$). $\overline C(30)=90$.", "gt(x+30+900/x,30)"),
   ],
   tf=[
    D(r"Một đoạn đường đồi được mô phỏng bởi đồ thị $y=-\dfrac{1}{4}x^3+\dfrac34x^2+1$ với $0\le x\le3$ (đơn vị km).",

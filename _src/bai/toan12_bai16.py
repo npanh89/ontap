@@ -105,7 +105,7 @@ BAI_TAP = [
   ],
   es=[
    L(r"Cho hình chóp $S.ABC$ có đáy là tam giác vuông tại $B$, $AB=1$, $BC=\sqrt3$, $SA\perp(ABC)$, $SA=1$. Tính góc giữa:<br>a) $SC$ và $AB$ (làm tròn đến độ);<br>b) hai mặt phẳng $(SBC)$ và $(ABC)$.", r"Chọn gốc $B$, $A(1;0;0)$, $C(0;\sqrt3;0)$, $S(1;0;1)$.<br>a) $\V{SC}=(-1;\sqrt3;-1)$, $\V{AB}=(-1;0;0)$: $\cos=\dfrac{1}{\sqrt5}$, góc $\approx63^\circ$.<br>b) $\V{BS}=(1;0;1)$, $\V{BC}=(0;\sqrt3;0)$, $\vec n=(-\sqrt3;0;\sqrt3)$, chọn $(-1;0;1)$: $\cos=\dfrac{1}{\sqrt2}$, góc bằng $45^\circ$.", "[gan(goc(1/sqrt(5)),63), cosv((-1,0,1),(0,0,1))==sqrt(2)/2]"),
-   L(r"Viết phương trình mặt phẳng $(P)$ đi qua gốc $O$, chứa trục $Ox$ và tạo với mặt phẳng $(Q)$: $y+z-2=0$ một góc $60^\circ$.", r"$(P)$ chứa $Ox$ nên có dạng $by+cz=0$, $\vec n=(0;b;c)$.<br>$\dfrac{|b+c|}{\sqrt2\cdot\sqrt{b^2+c^2}}=\dfrac12\Leftrightarrow2(b+c)^2=b^2+c^2\Leftrightarrow b^2+4bc+c^2=0$.<br>Chọn $c=1$: $b=-2\pm\sqrt3$. Vậy $(P)$: $(-2+\sqrt3)y+z=0$ hoặc $(-2-\sqrt3)y+z=0$.", "set(solve(x**2+4*x+1,x))=={-2+sqrt(3),-2-sqrt(3)}"),
+   L(r"Một mái che phẳng đặt trên đầu ba cột thẳng đứng. Chân ba cột là $O(0;0;0)$, $A(6;0;0)$, $B(0;8;0)$ (đơn vị mét, mặt đất là $(Oxy)$), chiều cao ba cột lần lượt là $8$ m, $6$ m, $4$ m. Tính góc giữa mái che và mặt đất (làm tròn đến độ).", r"Ba đầu cột: $O'(0;0;8)$, $A'(6;0;6)$, $B'(0;8;4)$. $\V{O'A'}=(6;0;-2)$, $\V{O'B'}=(0;8;-4)$.<br>$[\V{O'A'},\V{O'B'}]=(16;24;48)$, chọn $\vec n=(2;3;6)$. Mặt đất có vectơ pháp tuyến $\vec k=(0;0;1)$.<br>$\cos\alpha=\dfrac{6}{\sqrt{4+9+36}}=\dfrac67$, suy ra $\alpha\approx31^\circ$."),
   ]),
  bo("toan12-bai16-vd", "Bài tập vận dụng", "Nâng cao", 40,
   mc=[
