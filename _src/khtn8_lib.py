@@ -116,6 +116,12 @@ def cot(rows, donvi="", w=420, cao=150, mau="#0891b2"):
         h = cao * v / m; x = 15 + b * i + b * .2
         g += hcn(round(x, 1), round(cao + 30 - h, 1), round(b * .6, 1), round(h, 1), mau, mau, dw=0) + chu(round(x + b * .3, 1), round(cao + 24 - h, 1), vn(v), s=13) + chu(round(x + b * .3, 1), cao + 48, t, s=12)
     return svg(w, cao + 60, g + (chu(15, 14, donvi, s=12, a="start") if donvi else ""))
+def do_thi(pts, xl, yl, xm, ym, xs, ys, w=380, h=230):
+    """Do thi duong: pts = [(x, y)] hoac list nhieu duong, truc toi da xm, ym, vach chia xs, ys."""
+    X = lambda v: round(50 + (w - 75) * v / xm, 1); Y = lambda v: round(h - 40 - (h - 70) * v / ym, 1)
+    g = "".join(duong(f"M{X(v)} {Y(0)}V{Y(ym)}", "#cbd5e1", 1) + chu(X(v), h - 24, f"{v:g}", s=12) for v in xs) + "".join(duong(f"M{X(0)} {Y(v)}H{X(xm)}", "#cbd5e1", 1) + chu(44, Y(v) + 4, f"{v:g}", s=12, a="end") for v in ys)
+    g += ten(50, h - 40, w - 12, h - 40) + ten(50, h - 40, 50, 14) + "".join(duong("M" + "L".join(f"{X(a)} {Y(b)}" for a, b in p), m, 2.5, n) + "".join(tron(X(a), Y(b), 3.5, m, m) for a, b in p) for p, m, n in zip(pts if isinstance(pts[0], list) else [pts], ("#dc2626", "#2563eb", "#15803d"), ("", "7 4", "2 4")))
+    return svg(w, h, g + chu(w - 10, h - 6, xl, s=12, a="end") + chu(58, 18, yl, s=12, a="start"))
 def luoi(nut, canh, w=440, h=230):
     """Luoi thuc an: nut {ten: (x, y)}, canh [(a, b)] mui ten tu thuc an den sinh vat an no."""
     import math

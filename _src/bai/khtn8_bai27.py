@@ -1,11 +1,5 @@
 # KHTN 8 (KNTT) - Bai 27
 from khtn8_lib import *
-def do_thi(pts, xl, yl, xm, ym, xs, ys, w=380, h=230):
-    """Do thi duong: pts [(x, y)], truc toi da xm, ym, vach chia xs, ys."""
-    X = lambda v: round(50 + (w - 75) * v / xm, 1); Y = lambda v: round(h - 40 - (h - 70) * v / ym, 1)
-    g = "".join(duong(f"M{X(v)} {Y(0)}V{Y(ym)}", "#cbd5e1", 1) + chu(X(v), h - 24, f"{v:g}", s=12) for v in xs) + "".join(duong(f"M{X(0)} {Y(v)}H{X(xm)}", "#cbd5e1", 1) + chu(44, Y(v) + 4, f"{v:g}", s=12, a="end") for v in ys)
-    g += ten(50, h - 40, w - 12, h - 40) + ten(50, h - 40, 50, 14) + duong("M" + "L".join(f"{X(a)} {Y(b)}" for a, b in pts), "#dc2626", 2.5) + "".join(tron(X(a), Y(b), 3.5, "#dc2626", "#dc2626") for a, b in pts)
-    return svg(w, h, g + chu(w - 10, h - 6, xl, s=12, a="end") + chu(58, 18, yl, s=12, a="start"))
 def nlk():
     g = hcn(20, 20, 90, 60, "#e2e8f0", r=6) + chu(65, 42, "Nguồn", s=13) + chu(65, 60, "điện", s=13) + hcn(150, 20, 100, 60, "#dcfce7", r=6) + chu(200, 44, "1 260 J", "#166534", 17) + chu(200, 66, "joulemeter", s=12)
     g += duong("M110 35H150M110 65H150") + duong("M250 35H345V130M250 65H325V130") + '<rect x="284" y="135" width="112" height="75" fill="#bfdbfe"/>' + duong("M270 105V220H410V105", w=5) + duong("M284 112V210H396V112")
