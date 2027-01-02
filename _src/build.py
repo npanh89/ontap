@@ -120,6 +120,7 @@ import toan8_ds  # Toan 8: them bai vao _src/bai/toan8_ds.py
 BAI += toan8_ds.BAI(struct, lop="8", mon="toan", MON_NAME="Toán 8", MON_SHORT="Toán 8", MON_EMOJI="📐", LN=LN_TOAN, SCORE_NOTE=NOTE_DEFAULT.replace("mỗi câu trắc nghiệm và mỗi câu Đúng/Sai", "mỗi câu trắc nghiệm, Đúng/Sai và trả lời ngắn"))
 import toan11_ds; BAI += toan11_ds.bai(struct, LN_T11, NOTE_DEFAULT)  # cac bai Toan 11 khai bao trong _src/bai/toan11_ds.py
 import toan12_ds; BAI += [dict(T12, PANEL=struct(d.pop("rows")), **d) for d in toan12_ds.DS]  # cac bai Toan 12 khai bao trong _src/bai/toan12_ds.py
+import toan10_ds; BAI += toan10_ds.BAI(struct, LN_T10)  # Toan 10: danh sach bai o _src/bai/toan10_ds.py
 for b in BAI:
     if b["lop"] == "12": b["SCORE_NOTE"] = NOTE_DEFAULT.replace("mỗi câu trắc nghiệm và mỗi câu Đúng/Sai", "mỗi câu trắc nghiệm, Đúng/Sai và trả lời ngắn")
 import toan9_muc; BAI += toan9_muc.BAI(struct)  # Toan 9: danh muc bai nam trong _src/bai/toan9_muc.py
